@@ -4,6 +4,8 @@ This is the content of the running app, printed from its own files.
 
 ## Curriculum
 
+Official place: Maths is set for Year 5. English is set for Years 5 and 6 together, and only the official grammar list names single years. Spoken language is set for Years 1 to 6 together. The split inside those years, the order and the prerequisites are this app's own plan.
+
 ### Maths
 
 #### Place value
@@ -143,9 +145,9 @@ This is the content of the running app, printed from its own files.
   Small skills: find the main point of each paragraph; leave out small details; say it briefly. Usual mistakes: copies a detail instead of the main idea. Stands on: R3 Retrieve and record information from non-fiction. Picture: words.
 - **R7 Tell fact from opinion**  
   Small skills: ask “can it be checked?”; notice judging words such as best. Usual mistakes: thinks an opinion is a false fact. Stands on: R3 Retrieve and record information from non-fiction. Picture: words.
-- **R8 Discuss how authors use language, including figurative language** (marked Year 6)  
+- **R8 Discuss how authors use language, including figurative language** (planned for Year 6)  
   Small skills: find the comparison; say what picture it makes; say why the writer chose it. Usual mistakes: names a simile but does not explain its effect. Stands on: R4 Infer feelings, thoughts and motives, with evidence. Picture: words.
-- **R9 Compare within and across books; discuss themes** (marked Year 6)  
+- **R9 Compare within and across books; discuss themes** (planned for Year 6)  
   Small skills: find what is the same; find what is different; prove both. Usual mistakes: describes each text but never compares. Stands on: R6 Summarise main ideas from more than one paragraph. Picture: words.
 
 #### Grammar and punctuation
@@ -162,13 +164,13 @@ This is the content of the running app, printed from its own files.
   Small skills: use have, has or had with the past form; show which action came first. Usual mistakes: writes “I have went”. Stands on: nothing earlier. Picture: line.
 - **G6 Use expanded noun phrases**  
   Small skills: add adjectives before; add “with” or “of” after; keep it clear. Usual mistakes: piles up adjectives. Stands on: nothing earlier. Picture: words.
-- **G7 Use passive verbs** (marked Year 6)  
+- **G7 Use passive verbs** (Year 6 in the official grammar list)  
   Small skills: put what receives the action first; use a form of be; leave out or add “by”. Usual mistakes: changes who does the action. Stands on: G5 Use the perfect form of verbs for time and cause. Picture: words.
-- **G8 Join clauses with semicolons, colons or dashes** (marked Year 6)  
+- **G8 Join clauses with semicolons, colons or dashes** (Year 6 in the official grammar list)  
   Small skills: check both halves are full sentences; choose ; or : or a dash. Usual mistakes: uses a semicolon before a part that is not a sentence. Stands on: G4 Use commas to make meaning clear. Picture: words.
-- **G9 Use hyphens, colons in lists and consistent bullet points** (marked Year 6)  
+- **G9 Use hyphens, colons in lists and consistent bullet points** (Year 6 in the official grammar list)  
   Small skills: use a hyphen to join; use a colon before a list; punctuate bullets the same way. Usual mistakes: puts a colon after a verb such as “are:”. Stands on: G4 Use commas to make meaning clear. Picture: words.
-- **G10 Recognise formal language and the subjunctive** (marked Year 6)  
+- **G10 Recognise formal language and the subjunctive** (Year 6 in the official grammar list)  
   Small skills: notice formal words; use “If I were”; choose the right tone. Usual mistakes: mixes chatty words into formal writing. Stands on: G7 Use passive verbs. Picture: words.
 
 #### Writing
@@ -181,13 +183,13 @@ This is the content of the running app, printed from its own files.
   Small skills: use the senses; show a feeling by action; choose exact words. Usual mistakes: tells everything: “he was sad”. Stands on: G6 Use expanded noun phrases. Picture: words.
 - **W4 Link ideas within a paragraph**  
   Small skills: use linking words; use pronouns; keep one idea. Usual mistakes: jumps between ideas. Stands on: W1 Plan for a clear audience and purpose. Picture: words.
-- **W11 Link ideas across paragraphs** (marked Year 6)  
+- **W11 Link ideas across paragraphs** (planned for Year 6)  
   Small skills: link the start of a paragraph to the one before; use time or place; repeat a key word. Usual mistakes: starts every paragraph with “Then”. Stands on: W4 Link ideas within a paragraph. Picture: words.
-- **W5 Use dialogue to show character and move the story on** (marked Year 6)  
+- **W5 Use dialogue to show character and move the story on** (planned for Year 6)  
   Small skills: use speech that shows character; move the story on; new speaker, new line. Usual mistakes: writes long chat where nothing happens. Stands on: W3 Describe settings, characters and atmosphere. Picture: words.
 - **W6 Use headings and layout to guide the reader**  
   Small skills: use headings; use subheadings; use bullets where they help. Usual mistakes: gives a heading that does not match its text. Stands on: W4 Link ideas within a paragraph. Picture: words.
-- **W7 Shorten a longer passage (précis)** (marked Year 6)  
+- **W7 Shorten a longer passage (précis)** (planned for Year 6)  
   Small skills: keep the main points; cut examples; use fewer words. Usual mistakes: cuts the ending only. Stands on: R6 Summarise main ideas from more than one paragraph. Picture: words.
 - **W8 Edit your own writing to improve effect and clarity**  
   Small skills: read as the reader; change weak words; move or cut. Usual mistakes: changes only the spelling. Stands on: W4 Link ideas within a paragraph. Picture: words.
@@ -206,7 +208,7 @@ This is the content of the running app, printed from its own files.
   Small skills: use the first three letters; read more than one meaning; choose a synonym that fits. Usual mistakes: swaps in a synonym with the wrong feeling. Stands on: nothing earlier. Picture: words.
 - **H4 Write legibly, fluently and with growing speed**  
   Small skills: join letters; keep size even; build speed. Usual mistakes: goes fast before letters are clear. Stands on: nothing earlier. Picture: words.
-- **H5 Present and debate, keeping to the topic** (marked Year 6)  
+- **H5 Present and debate, keeping to the topic** (planned for Year 6)  
   Small skills: plan points; speak clearly; answer what others said. Usual mistakes: reads every word from notes. Stands on: R7 Tell fact from opinion. Picture: words.
 - **H6 Read poems and your own writing aloud with intonation**  
   Small skills: use pauses; change your voice; learn lines. Usual mistakes: stops at the end of every line. Stands on: nothing earlier. Picture: words.
@@ -222,7 +224,7 @@ This is the content of the running app, printed from its own files.
 
 ## Official requirements and where each is taught and checked
 
-! also needs another person. ^ also needs paper or real things. ~ taught in Year 6.
+! also needs another person. ^ also needs paper or real things. ~ taught in Year 6, by this app's own plan unless the area is grammar.
 
 - \[Maths: Number and place value\] Read, write, order and compare numbers to at least 1,000,000 and determine the value of each digit **N1**
 - \[Maths: Number and place value\] Count forwards or backwards in steps of powers of 10 for any given number up to 1,000,000 **N2**
@@ -605,21 +607,21 @@ Times tables that bring back the ones you miss
 
 Level 1
 
-- 3 × 10  
-  Answer: 30. Clue after the first mistake: Start from one you know: 3 × 5 = 15. Then add more 3s. Explanation after the second: 3 × 10 = 30.
-- 3 × 3  
-  Answer: 9. Clue after the first mistake: Start from one you know: 3 × 2 = 6. Then add more 3s. Explanation after the second: 3 × 3 = 9.
-- 2 × 4  
-  Answer: 8. Clue after the first mistake: Start from one you know: 2 × 2 = 4. Then add more 2s. Explanation after the second: 2 × 4 = 8.
+- 5 × 10  
+  Answer: 50. Clue after the first mistake: Start from one you know: 5 × 5 = 25. Then add more 5s. Explanation after the second: 5 × 10 = 50.
+- 9 × 10  
+  Answer: 90. Clue after the first mistake: Start from one you know: 9 × 5 = 45. Then add more 9s. Explanation after the second: 9 × 10 = 90.
+- 3 × 6  
+  Answer: 18. Clue after the first mistake: Start from one you know: 3 × 5 = 15. Then add more 3s. Explanation after the second: 3 × 6 = 18.
 
 Level 3
 
-- 120 × 9  
-  Answer: 1080. Clue after the first mistake: Do 12 × 9 first. Then make it ten times bigger. Explanation after the second: 120 × 9 = 1080.
-- 20 ÷ 2  
-  Answer: 10. Clue after the first mistake: Turn it round: 2 times what makes 20? Explanation after the second: 2 × 10 = 20, so 20 ÷ 2 = 10.
-- 110 × 11  
-  Answer: 1210. Clue after the first mistake: Do 11 × 11 first. Then make it ten times bigger. Explanation after the second: 110 × 11 = 1210.
+- 110 × 6  
+  Answer: 660. Clue after the first mistake: Do 11 × 6 first. Then make it ten times bigger. Explanation after the second: 110 × 6 = 660.
+- 40 ÷ 10  
+  Answer: 4. Clue after the first mistake: Turn it round: 10 times what makes 40? Explanation after the second: 10 × 4 = 40, so 40 ÷ 10 = 4.
+- 110 × 7  
+  Answer: 770. Clue after the first mistake: Do 11 × 7 first. Then make it ten times bigger. Explanation after the second: 110 × 7 = 770.
 
 ### Number line darts (F9 Read, write, order and compare up to 3 decimal places)
 
@@ -627,21 +629,21 @@ Throw each number to the right place on the line
 
 Level 1
 
-- Where does 0.6 go?  
-  Answer: 0.6. Clue after the first mistake: Cut the line into 10 equal jumps. 0.6 is 6 jumps from 0. Explanation after the second: Cut the line into 10 equal jumps. 0.6 is 6 jumps from 0. The yellow mark shows the right place.
-- Where does 3/5 go?  
-  Answer: 3/5. Clue after the first mistake: Cut the line into 5 equal jumps. Count 3. Explanation after the second: Cut the line into 5 equal jumps. Count 3. The yellow mark shows the right place.
-- Where does 1/2 go?  
-  Answer: 1/2. Clue after the first mistake: Cut the line into 2 equal jumps. Count 1. Explanation after the second: Cut the line into 2 equal jumps. Count 1. The yellow mark shows the right place.
+- Where does 4/5 go?  
+  Answer: 4/5. Clue after the first mistake: Cut the line into 5 equal jumps. Count 4. Explanation after the second: Cut the line into 5 equal jumps. Count 4. The yellow mark shows the right place.
+- Where does 2/5 go?  
+  Answer: 2/5. Clue after the first mistake: Cut the line into 5 equal jumps. Count 2. Explanation after the second: Cut the line into 5 equal jumps. Count 2. The yellow mark shows the right place.
+- Where does 2/5 go?  
+  Answer: 2/5. Clue after the first mistake: Cut the line into 5 equal jumps. Count 2. Explanation after the second: Cut the line into 5 equal jumps. Count 2. The yellow mark shows the right place.
 
 Level 3
 
-- Where does 620,000 go?  
-  Answer: 620,000. Clue after the first mistake: Halfway is 500,000. Is your number more or less than that? Explanation after the second: Halfway is 500,000. Is your number more or less than that? The yellow mark shows the right place.
-- Where does 0.441 go?  
-  Answer: 0.441. Clue after the first mistake: This line only goes from 0.4 to 0.5. Halfway is 0.45. Explanation after the second: This line only goes from 0.4 to 0.5. Halfway is 0.45. The yellow mark shows the right place.
-- Where does 0.461 go?  
-  Answer: 0.461. Clue after the first mistake: This line only goes from 0.4 to 0.5. Halfway is 0.45. Explanation after the second: This line only goes from 0.4 to 0.5. Halfway is 0.45. The yellow mark shows the right place.
+- Where does 370,000 go?  
+  Answer: 370,000. Clue after the first mistake: Halfway is 500,000. Is your number more or less than that? Explanation after the second: Halfway is 500,000. Is your number more or less than that? The yellow mark shows the right place.
+- Where does 0.485 go?  
+  Answer: 0.485. Clue after the first mistake: This line only goes from 0.4 to 0.5. Halfway is 0.45. Explanation after the second: This line only goes from 0.4 to 0.5. Halfway is 0.45. The yellow mark shows the right place.
+- Where does 0.452 go?  
+  Answer: 0.452. Clue after the first mistake: This line only goes from 0.4 to 0.5. Halfway is 0.45. Explanation after the second: This line only goes from 0.4 to 0.5. Halfway is 0.45. The yellow mark shows the right place.
 
 ### Twin hunt (F11 Understand per cent; write it as a fraction and a decimal)
 
@@ -649,21 +651,21 @@ Fractions, decimals and percentages that are secretly the same
 
 Level 1
 
-- Which one is the same as 10%? Options: 1/20 \| 3/5 \| 1/5 \| 1/10  
-  Answer: 1/10. Clue after the first mistake: Per cent means out of 100. Turn both into hundredths. Explanation after the second: 1/10 = 10/100 = 0.1 = 10%
-- Which one is the same as 50%? Options: 7/10 \| 1/10 \| 1/2 \| 9/10  
-  Answer: 1/2. Clue after the first mistake: Per cent means out of 100. Turn both into hundredths. Explanation after the second: 1/2 = 50/100 = 0.5 = 50%
-- Which one is the same as 60%? Options: 3/5 \| 1/2 \| 3/4 \| 1/4  
+- Which one is the same as 0.6? Options: 1/10 \| 1/5 \| 3/5 \| 7/100  
   Answer: 3/5. Clue after the first mistake: Per cent means out of 100. Turn both into hundredths. Explanation after the second: 3/5 = 60/100 = 0.6 = 60%
+- Which one is the same as 0.8? Options: 1/100 \| 1/5 \| 4/5 \| 1/10  
+  Answer: 4/5. Clue after the first mistake: Per cent means out of 100. Turn both into hundredths. Explanation after the second: 4/5 = 80/100 = 0.8 = 80%
+- Which one is the same as 0.2? Options: 75% \| 20% \| 50% \| 25%  
+  Answer: 20%. Clue after the first mistake: Per cent means out of 100. Turn both into hundredths. Explanation after the second: 1/5 = 20/100 = 0.2 = 20%
 
 Level 3
 
-- Which one is the same as 0.05? Options: 5% \| 10% \| 40% \| 60%  
-  Answer: 5%. Clue after the first mistake: Per cent means out of 100. Turn both into hundredths. Explanation after the second: 1/20 = 5/100 = 0.05 = 5%
-- Which one is the same as 9/10? Options: 0.2 \| 0.9 \| 0.7 \| 0.5  
+- Which one is the same as 90%? Options: 0.25 \| 0.9 \| 0.4 \| 0.01  
   Answer: 0.9. Clue after the first mistake: Per cent means out of 100. Turn both into hundredths. Explanation after the second: 9/10 = 90/100 = 0.9 = 90%
-- Which one is the same as 0.07? Options: 2/5 \| 7/100 \| 1/2 \| 1/4  
-  Answer: 7/100. Clue after the first mistake: Per cent means out of 100. Turn both into hundredths. Explanation after the second: 7/100 = 7/100 = 0.07 = 7%
+- Which one is the same as 60%? Options: 2/5 \| 3/5 \| 1/100 \| 1/4  
+  Answer: 3/5. Clue after the first mistake: Per cent means out of 100. Turn both into hundredths. Explanation after the second: 3/5 = 60/100 = 0.6 = 60%
+- Which one is the same as 0.2? Options: 1/20 \| 3/10 \| 1/5 \| 1/100  
+  Answer: 1/5. Clue after the first mistake: Per cent means out of 100. Turn both into hundredths. Explanation after the second: 1/5 = 20/100 = 0.2 = 20%
 
 ### Number detective (M1 Find multiples, factors, factor pairs and common factors)
 
@@ -671,21 +673,21 @@ Find every factor, multiple, prime or square
 
 Level 1
 
-- Tap all the multiples of 3. Items: 21 \| 7 \| 9 \| 15 \| 27 \| 3 \| 13 \| 19  
-  Answer: 21, 9, 15, 27, 3. Clue after the first mistake: Count in 3s. Explanation after the second: Multiples of 3 are the numbers you say when you count in 3s.
-- Tap all the prime numbers. Items: 11 \| 10 \| 13 \| 6 \| 3 \| 17 \| 5 \| 12 \| 4 \| 9  
-  Answer: 11, 13, 3, 17, 5. Clue after the first mistake: Try dividing by 2, 3, 5 and 7. Explanation after the second: A prime has exactly two factors: 1 and itself. 1 is not prime.
-- Tap all the prime numbers. Items: 9 \| 16 \| 3 \| 4 \| 5 \| 12 \| 8 \| 2 \| 11 \| 17  
-  Answer: 3, 5, 2, 11, 17. Clue after the first mistake: Try dividing by 2, 3, 5 and 7. Explanation after the second: A prime has exactly two factors: 1 and itself. 1 is not prime.
+- Tap all the multiples of 8. Items: 72 \| 17 \| 16 \| 33 \| 32 \| 8 \| 56 \| 49  
+  Answer: 72, 16, 32, 8, 56. Clue after the first mistake: Count in 8s. Explanation after the second: Multiples of 8 are the numbers you say when you count in 8s.
+- Tap all the factors of 12. Items: 12 \| 4 \| 9 \| 3 \| 15 \| 1 \| 10 \| 7 \| 2 \| 5  
+  Answer: 12, 4, 3, 1, 2. Clue after the first mistake: Can you share 12 equally by it? Explanation after the second: A factor divides 12 with nothing left over. Factors come in pairs.
+- Tap all the square numbers. Items: 25 \| 20 \| 50 \| 4 \| 27 \| 18 \| 40 \| 16 \| 1 \| 49  
+  Answer: 25, 4, 16, 1, 49. Clue after the first mistake: Think 1 × 1, 2 × 2, 3 × 3… Explanation after the second: A square number is a number times itself.
 
 Level 3
 
-- Tap all the multiples of 6. Items: 37 \| 42 \| 13 \| 25 \| 6 \| 54 \| 18 \| 24  
-  Answer: 42, 6, 54, 18, 24. Clue after the first mistake: Count in 6s. Explanation after the second: Multiples of 6 are the numbers you say when you count in 6s.
-- Tap all the prime numbers. Items: 24 \| 31 \| 47 \| 29 \| 28 \| 26 \| 17 \| 11 \| 18 \| 49  
-  Answer: 31, 47, 29, 17, 11. Clue after the first mistake: Try dividing by 2, 3, 5 and 7. Explanation after the second: A prime has exactly two factors: 1 and itself. 1 is not prime.
-- Tap all the prime numbers. Items: 44 \| 45 \| 11 \| 40 \| 39 \| 5 \| 18 \| 2 \| 43 \| 3  
-  Answer: 11, 5, 2, 43, 3. Clue after the first mistake: Try dividing by 2, 3, 5 and 7. Explanation after the second: A prime has exactly two factors: 1 and itself. 1 is not prime.
+- Tap all the factors of 72. Items: 3 \| 7 \| 5 \| 8 \| 10 \| 4 \| 1 \| 9 \| 15  
+  Answer: 3, 8, 4, 1, 9. Clue after the first mistake: Can you share 72 equally by it? Explanation after the second: A factor divides 72 with nothing left over. Factors come in pairs.
+- Tap all the factors of 60. Items: 10 \| 4 \| 15 \| 8 \| 6 \| 12 \| 9 \| 7  
+  Answer: 10, 4, 15, 6, 12. Clue after the first mistake: Can you share 60 equally by it? Explanation after the second: A factor divides 60 with nothing left over. Factors come in pairs.
+- Tap all the square numbers. Items: 60 \| 64 \| 9 \| 27 \| 50 \| 1 \| 16 \| 18 \| 36 \| 12  
+  Answer: 64, 9, 1, 16, 36. Clue after the first mistake: Think 1 × 1, 2 × 2, 3 × 3… Explanation after the second: A square number is a number times itself.
 
 ### Angle spy (S2 Estimate and compare acute, obtuse and reflex angles)
 
@@ -694,20 +696,20 @@ Look at an angle and guess its size
 Level 1
 
 - About how many degrees is this angle?  
-  Answer: 120. Clue after the first mistake: It is bigger than a right angle, so it is obtuse. Explanation after the second: It is 120°. A right angle is 90° and a straight line is 180°.
+  Answer: 60. Clue after the first mistake: It is smaller than a right angle, so it is acute. Explanation after the second: It is 60°. A right angle is 90° and a straight line is 180°.
 - About how many degrees is this angle?  
-  Answer: 90. Clue after the first mistake: Does the corner look like the corner of a page? Explanation after the second: It is 90°. A right angle is 90° and a straight line is 180°.
+  Answer: 165. Clue after the first mistake: It is bigger than a right angle, so it is obtuse. Explanation after the second: It is 165°. A right angle is 90° and a straight line is 180°.
 - About how many degrees is this angle?  
-  Answer: 105. Clue after the first mistake: It is bigger than a right angle, so it is obtuse. Explanation after the second: It is 105°. A right angle is 90° and a straight line is 180°.
+  Answer: 15. Clue after the first mistake: It is smaller than a right angle, so it is acute. Explanation after the second: It is 15°. A right angle is 90° and a straight line is 180°.
 
 Level 3
 
 - About how many degrees is this angle?  
-  Answer: 175. Clue after the first mistake: It is bigger than a right angle, so it is obtuse. Explanation after the second: It is 175°. A right angle is 90° and a straight line is 180°.
+  Answer: 165. Clue after the first mistake: It is bigger than a right angle, so it is obtuse. Explanation after the second: It is 165°. A right angle is 90° and a straight line is 180°.
 - About how many degrees is this angle?  
-  Answer: 320. Clue after the first mistake: It is more than a straight line, so it is reflex. Explanation after the second: It is 320°. A right angle is 90° and a straight line is 180°.
+  Answer: 250. Clue after the first mistake: It is more than a straight line, so it is reflex. Explanation after the second: It is 250°. A right angle is 90° and a straight line is 180°.
 - About how many degrees is this angle?  
-  Answer: 75. Clue after the first mistake: It is smaller than a right angle, so it is acute. Explanation after the second: It is 75°. A right angle is 90° and a straight line is 180°.
+  Answer: 65. Clue after the first mistake: It is smaller than a right angle, so it is acute. Explanation after the second: It is 65°. A right angle is 90° and a straight line is 180°.
 
 ### Make the number (M10 Combine all four operations; understand the equals sign)
 
@@ -715,21 +717,21 @@ Join number tiles to reach the target
 
 Level 1
 
-- Make 10 Numbers: 7, 2, 5  
-  Answer: 10. Clue after the first mistake: Is the target big? Try multiplying first. Then fix the difference. Explanation after the second: One way: 5 − 2 = 3, then 3 + 7 = 10
-- Make 45 Numbers: 6, 8, 3  
-  Answer: 45. Clue after the first mistake: Is the target big? Try multiplying first. Then fix the difference. Explanation after the second: One way: 6 × 8 = 48, then 48 − 3 = 45
-- Make 16 Numbers: 2, 3, 5  
-  Answer: 16. Clue after the first mistake: Is the target big? Try multiplying first. Then fix the difference. Explanation after the second: One way: 5 + 3 = 8, then 8 × 2 = 16
+- Make 52 Numbers: 7, 6, 4  
+  Answer: 52. Clue after the first mistake: Is the target big? Try multiplying first. Then fix the difference. Explanation after the second: One way: 6 + 7 = 13, then 13 × 4 = 52
+- Make 33 Numbers: 5, 6, 3  
+  Answer: 33. Clue after the first mistake: Is the target big? Try multiplying first. Then fix the difference. Explanation after the second: One way: 6 + 5 = 11, then 11 × 3 = 33
+- Make 78 Numbers: 5, 8, 6  
+  Answer: 78. Clue after the first mistake: Is the target big? Try multiplying first. Then fix the difference. Explanation after the second: One way: 8 + 5 = 13, then 13 × 6 = 78
 
 Level 3
 
-- Make 260 Numbers: 25, 10, 2, 3  
-  Answer: 260. Clue after the first mistake: Is the target big? Try multiplying first. Then fix the difference. Explanation after the second: One way: 3 − 2 = 1, then 1 + 25 = 26, then 26 × 10 = 260
-- Make 96 Numbers: 5, 4, 15, 10  
-  Answer: 96. Clue after the first mistake: Is the target big? Try multiplying first. Then fix the difference. Explanation after the second: One way: 15 − 5 = 10, then 10 × 10 = 100, then 100 − 4 = 96
-- Make 22 Numbers: 12, 6, 2, 8  
-  Answer: 22. Clue after the first mistake: Is the target big? Try multiplying first. Then fix the difference. Explanation after the second: One way: 2 × 12 = 24, then 24 + 6 = 30, then 30 − 8 = 22
+- Make 31 Numbers: 3, 15, 12, 25  
+  Answer: 31. Clue after the first mistake: Is the target big? Try multiplying first. Then fix the difference. Explanation after the second: One way: 15 − 12 = 3, then 3 + 3 = 6, then 6 + 25 = 31
+- Make 36 Numbers: 25, 8, 5, 2  
+  Answer: 36. Clue after the first mistake: Is the target big? Try multiplying first. Then fix the difference. Explanation after the second: One way: 25 + 8 = 33, then 33 − 2 = 31, then 31 + 5 = 36
+- Make 84 Numbers: 2, 4, 8, 6  
+  Answer: 84. Clue after the first mistake: Is the target big? Try multiplying first. Then fix the difference. Explanation after the second: One way: 2 + 8 = 10, then 10 + 4 = 14, then 14 × 6 = 84
 
 ### Word catcher (H2 Spell words with silent letters, and homophones)
 
@@ -738,20 +740,20 @@ Hear a tricky word, then spell it
 Level 1
 
 - Listen, or look for 3 seconds. Then spell the word.  
-  Answer: environment. Clue after the first mistake: There is iron in environment. Explanation after the second: environment. There is iron in environment.
+  Answer: necessary. Clue after the first mistake: One collar, two sleeves: one c, two s's. Explanation after the second: necessary. One collar, two sleeves: one c, two s's.
 - Listen, or look for 3 seconds. Then spell the word.  
-  Answer: definite. Clue after the first mistake: It has finite inside. Explanation after the second: definite. It has finite inside.
+  Answer: disastrous. Clue after the first mistake: The e of disaster has gone. Explanation after the second: disastrous. The e of disaster has gone.
 - Listen, or look for 3 seconds. Then spell the word.  
-  Answer: interrupt. Clue after the first mistake: inter + rupt: two r's. Explanation after the second: interrupt. inter + rupt: two r's.
+  Answer: stomach. Clue after the first mistake: It ends in ach. Explanation after the second: stomach. It ends in ach.
 
 Level 3
 
 - Listen, or look for 3 seconds. Then spell the word.  
-  Answer: committee. Clue after the first mistake: Two m's, two t's, two e's. Explanation after the second: committee. Two m's, two t's, two e's.
+  Answer: conscience. Clue after the first mistake: con + science. Explanation after the second: conscience. con + science.
 - Listen, or look for 3 seconds. Then spell the word.  
-  Answer: forty. Clue after the first mistake: Forty has no u. Explanation after the second: forty. Forty has no u.
+  Answer: government. Clue after the first mistake: govern + ment. Keep the n. Explanation after the second: government. govern + ment. Keep the n.
 - Listen, or look for 3 seconds. Then spell the word.  
-  Answer: environment. Clue after the first mistake: There is iron in environment. Explanation after the second: environment. There is iron in environment.
+  Answer: foreign. Clue after the first mistake: e before i here, and a silent g. Explanation after the second: foreign. e before i here, and a silent g.
 
 ### Right word (H2 Spell words with silent letters, and homophones)
 
@@ -759,21 +761,21 @@ Words that sound alike or look alike
 
 Level 1
 
-- The dog wagged \_\_\_ tail. Options: its \| it's  
-  Answer: its. Clue after the first mistake: Try saying “it is tail”. Explanation after the second: Its means belonging to it. It's is short for it is.
 - She walked straight \_\_\_ the shop. Options: passed \| past  
   Answer: past. Clue after the first mistake: The verb is already there: walked. Explanation after the second: Past shows direction here.
-- You must \_\_\_ the piano every day. Options: practise \| practice  
-  Answer: practise. Clue after the first mistake: Is it a thing or an action? Explanation after the second: Practise with s is the verb in British spelling. Practice with c is the noun.
+- Will the rain \_\_\_ our trip? Options: effect \| affect  
+  Answer: affect. Clue after the first mistake: Is it a thing or an action? Explanation after the second: Affect is usually the verb, to change something.
+- May I have a \_\_\_ of cake? Options: peace \| piece  
+  Answer: piece. Clue after the first mistake: Is it a part, or quiet? Explanation after the second: A piece of pie: both start with pie.
 
 Level 3
 
-- The doctor gave me some good \_\_\_. Options: advice \| advise  
-  Answer: advice. Clue after the first mistake: Is it a thing or an action? Explanation after the second: Advice is the noun, the thing you get. Advise is the verb.
 - The dog wagged \_\_\_ tail. Options: its \| it's  
   Answer: its. Clue after the first mistake: Try saying “it is tail”. Explanation after the second: Its means belonging to it. It's is short for it is.
-- The children left \_\_\_ coats in the hall. Options: there \| they're \| their  
-  Answer: their. Clue after the first mistake: Whose coats are they? Explanation after the second: Their means it belongs to them.
+- \_\_\_ going to win the match! Options: They're \| Their \| There  
+  Answer: They're. Clue after the first mistake: Can you say “They are” here? Explanation after the second: They're is short for they are.
+- We ate \_\_\_ after dinner. Options: desert \| dessert  
+  Answer: dessert. Clue after the first mistake: Which one would you like two helpings of? Explanation after the second: Dessert has two s's, because you want seconds.
 
 ### Word builder (H1 Add further prefixes and suffixes)
 
@@ -781,21 +783,21 @@ Choose the ending that finishes the word
 
 Level 1
 
-- infec\_\_\_ Family word: infection Options: cious \| tious  
-  Answer: tious. Clue after the first mistake: Look at the end of the family word: -tion or -ce? Explanation after the second: infectious. Infection ends in -tion, so use -tious.
-- consider\_\_\_ Family word: consideration Options: ible \| able  
-  Answer: able. Clue after the first mistake: Is there a family word with -ation? Is the start a whole word? Explanation after the second: considerable. The family word has -ation, so use -able.
-- ador\_\_\_ Family word: adoration Options: able \| ible  
-  Answer: able. Clue after the first mistake: Is there a family word with -ation? Is the start a whole word? Explanation after the second: adorable. The family word has -ation, so use -able.
+- vi\_\_\_ Family word: vice Options: tious \| cious  
+  Answer: cious. Clue after the first mistake: Look at the end of the family word: -tion or -ce? Explanation after the second: vicious. Vice ends in -ce, so use -cious.
+- gra\_\_\_ Family word: grace Options: tious \| cious  
+  Answer: cious. Clue after the first mistake: Look at the end of the family word: -tion or -ce? Explanation after the second: gracious. Grace ends in -ce, so use -cious.
+- mali\_\_\_ Family word: malice Options: cious \| tious  
+  Answer: cious. Clue after the first mistake: Look at the end of the family word: -tion or -ce? Explanation after the second: malicious. Malice ends in -ce, so use -cious.
 
 Level 3
 
-- vis\_\_\_ Family word: vision Options: ible \| able  
-  Answer: ible. Clue after the first mistake: Is there a family word with -ation? Is the start a whole word? Explanation after the second: visible. Vis is not a whole word by itself, so -ible is the better guess.
+- cau\_\_\_ Family word: caution Options: tious \| cious  
+  Answer: tious. Clue after the first mistake: Look at the end of the family word: -tion or -ce? Explanation after the second: cautious. Caution ends in -tion, so use -tious.
+- applic\_\_\_ Family word: application Options: able \| ible  
+  Answer: able. Clue after the first mistake: Is there a family word with -ation? Is the start a whole word? Explanation after the second: applicable. The family word has -ation, so use -able.
 - gra\_\_\_ Family word: grace Options: tious \| cious  
   Answer: cious. Clue after the first mistake: Look at the end of the family word: -tion or -ce? Explanation after the second: gracious. Grace ends in -ce, so use -cious.
-- poss\_\_\_ Family word: possibility Options: ible \| able  
-  Answer: ible. Clue after the first mistake: Is there a family word with -ation? Is the start a whole word? Explanation after the second: possible. Poss is not a whole word by itself, so -ible is the better guess.
 
 ### Sentence builder (G1 Use relative clauses: who, which, where, when, whose, that)
 
@@ -803,21 +805,21 @@ Put the word blocks in order
 
 Level 1
 
-- Build the sentence. Items: The house \| has gone. \| where I \| was born  
-  Answer: The house where I was born has gone.. Clue after the first mistake: Which house? Put “where I was born” next to it. Explanation after the second: The house where I was born has gone.
-- Build the sentence. Items: is my \| The boy \| the race \| cousin. \| who won  
-  Answer: The boy who won the race is my cousin.. Clue after the first mistake: Start with who we mean. The clause starting with “who” sits next to the boy. Explanation after the second: The boy who won the race is my cousin.
-- Build the sentence. Items: The book \| lent me \| was brilliant. \| that you  
+- Build the sentence. Items: hungry dog. \| by the \| was eaten \| The cake  
+  Answer: The cake was eaten by the hungry dog.. Clue after the first mistake: The cake comes first. This is a passive sentence. Explanation after the second: The cake was eaten by the hungry dog.
+- Build the sentence. Items: The book \| was brilliant. \| lent me \| that you  
   Answer: The book that you lent me was brilliant.. Clue after the first mistake: Which book? Put “that you lent me” next to it. Explanation after the second: The book that you lent me was brilliant.
+- Build the sentence. Items: went outside. \| passed, we \| storm had \| After the  
+  Answer: After the storm had passed, we went outside.. Clue after the first mistake: Start with when it happened. Explanation after the second: After the storm had passed, we went outside.
 
 Level 3
 
-- Build the sentence. Items: storm \| After \| had \| outside. \| we \| passed, \| went \| the  
-  Answer: After the storm had passed, we went outside.. Clue after the first mistake: Start with when it happened. Explanation after the second: After the storm had passed, we went outside.
-- Build the sentence. Items: my \| who \| race \| The \| won \| is \| cousin. \| boy \| the  
+- Build the sentence. Items: born \| was \| I \| where \| The \| gone. \| has \| house  
+  Answer: The house where I was born has gone.. Clue after the first mistake: Which house? Put “where I was born” next to it. Explanation after the second: The house where I was born has gone.
+- Build the sentence. Items: race \| who \| my \| The \| boy \| won \| is \| cousin. \| the  
   Answer: The boy who won the race is my cousin.. Clue after the first mistake: Start with who we mean. The clause starting with “who” sits next to the boy. Explanation after the second: The boy who won the race is my cousin.
-- Build the sentence. Items: by \| The \| was \| football. \| a \| broken \| window  
-  Answer: The window was broken by a football.. Clue after the first mistake: The window comes first. This is a passive sentence. Explanation after the second: The window was broken by a football.
+- Build the sentence. Items: we \| umbrella. \| an \| should \| Perhaps \| take  
+  Answer: Perhaps we should take an umbrella.. Clue after the first mistake: Start with the adverb that shows it is only possible. Explanation after the second: Perhaps we should take an umbrella.
 
 ### News editor (W10 Proofread for spelling and punctuation)
 
@@ -825,21 +827,21 @@ One word in each story is wrong. Find it before it is printed
 
 Level 1
 
-- Tap the word that is wrong. “The girl which won the prize is ten.”  
-  Answer: which. Clue after the first mistake: Is the girl a person or a thing? Explanation after the second: Use who for people.
-- Tap the word that is wrong. “The mayor could of stopped the plan.”  
-  Answer: of. Clue after the first mistake: Say it slowly. What two words make could've? Explanation after the second: It should be “could have”.
+- Tap the word that is wrong. “Each of the players have a new shirt.”  
+  Answer: have. Clue after the first mistake: Each means one at a time. Explanation after the second: Each of the players has a new shirt.
 - Tap the word that is wrong. “The team has went home after the match.”  
   Answer: went. Clue after the first mistake: What follows has? Explanation after the second: It should be “has gone”.
+- Tap the word that is wrong. “The mayor could of stopped the plan.”  
+  Answer: of. Clue after the first mistake: Say it slowly. What two words make could've? Explanation after the second: It should be “could have”.
 
 Level 3
 
-- Tap the word that is wrong. “Their is a new bridge over the river.”  
-  Answer: Their. Clue after the first mistake: Does it mean belonging, or a place? Explanation after the second: There is a new bridge.
-- Tap the word that is wrong. “Heavy rain will effect the harvest.”  
-  Answer: effect. Clue after the first mistake: Is it a thing or an action? Explanation after the second: Affect is the verb here.
-- Tap the word that is wrong. “A storm brakes windows along the coast.”  
-  Answer: brakes. Clue after the first mistake: Is it about stopping a car? Explanation after the second: Breaks means damages. Brakes stop a car.
+- Tap the word that is wrong. “Each of the players have a new shirt.”  
+  Answer: have. Clue after the first mistake: Each means one at a time. Explanation after the second: Each of the players has a new shirt.
+- Tap the word that is wrong. “The girl which won the prize is ten.”  
+  Answer: which. Clue after the first mistake: Is the girl a person or a thing? Explanation after the second: Use who for people.
+- Tap the word that is wrong. “The box of old coins were found in a field.”  
+  Answer: were. Clue after the first mistake: What was found: the box, or the coins? Explanation after the second: The box was found. The verb matches box, not coins.
 
 ### Comma rescue (G4 Use commas to make meaning clear)
 
@@ -847,21 +849,21 @@ Tap the gaps where commas belong
 
 Level 1
 
+- Tap between the words to add the missing commas. “We packed apples bread cheese and water.”  
+  Answer: We packed apples, bread, cheese and water.. Clue after the first mistake: Separate the things in the list, but not before “and”. Explanation after the second: We packed apples, bread, cheese and water.
+- Tap between the words to add the missing commas. “Before we ate we washed our hands.”  
+  Answer: Before we ate, we washed our hands.. Clue after the first mistake: Where does the opening part end? Explanation after the second: Before we ate, we washed our hands.
 - Tap between the words to add the missing commas. “Mrs Hill our teacher told us a story.”  
   Answer: Mrs Hill, our teacher, told us a story.. Clue after the first mistake: Which part could you lift out? Explanation after the second: Mrs Hill, our teacher, told us a story.
-- Tap between the words to add the missing commas. “If it rains we will play inside.”  
-  Answer: If it rains, we will play inside.. Clue after the first mistake: Where does the “if” part end? Explanation after the second: If it rains, we will play inside.
-- Tap between the words to add the missing commas. “In the middle of the night the phone rang.”  
-  Answer: In the middle of the night, the phone rang.. Clue after the first mistake: Where does the opening part end? Explanation after the second: In the middle of the night, the phone rang.
 
 Level 3
 
-- Tap between the words to add the missing commas. “The cat tired and wet curled up by the fire.”  
-  Answer: The cat, tired and wet, curled up by the fire.. Clue after the first mistake: Which part could you lift out? Explanation after the second: The cat, tired and wet, curled up by the fire.
-- Tap between the words to add the missing commas. “The old bridge built in 1850 was closed.”  
-  Answer: The old bridge, built in 1850, was closed.. Clue after the first mistake: Which part is extra information? Explanation after the second: The old bridge, built in 1850, was closed.
-- Tap between the words to add the missing commas. “Slowly the door opened.”  
-  Answer: Slowly, the door opened.. Clue after the first mistake: One word opens this sentence. Explanation after the second: Slowly, the door opened.
+- Tap between the words to add the missing commas. “Lunch is ready Grandad.”  
+  Answer: Lunch is ready, Grandad.. Clue after the first mistake: Who is being spoken to? Explanation after the second: Lunch is ready, Grandad.
+- Tap between the words to add the missing commas. “If it rains we will play inside.”  
+  Answer: If it rains, we will play inside.. Clue after the first mistake: Where does the “if” part end? Explanation after the second: If it rains, we will play inside.
+- Tap between the words to add the missing commas. “Before we ate we washed our hands.”  
+  Answer: Before we ate, we washed our hands.. Clue after the first mistake: Where does the opening part end? Explanation after the second: Before we ate, we washed our hands.
 
 ## Short animated stories
 
@@ -875,11 +877,11 @@ Level 3
 
 Questions after the story:
 
-- 4.2 × 10 Options: 42 \| 420 \| 0.42 \| 4.20  
+- 4.2 × 10 Options: 0.42 \| 42 \| 4.20 \| 420  
   Answer: 42. Clue after the first mistake: Every digit slides one place to the left. Explanation after the second: 4.2 × 10 = 42
-- 0.56 × 100 Options: 0.0056 \| 5.6 \| 56 \| 560  
+- 0.56 × 100 Options: 5.6 \| 56 \| 560 \| 0.0056  
   Answer: 56. Clue after the first mistake: Slide the digits two places to the left. Explanation after the second: 0.56 × 100 = 56
-- 83 ÷ 10 Options: 0.83 \| 830 \| 8.3 \| 83.0  
+- 83 ÷ 10 Options: 830 \| 0.83 \| 83.0 \| 8.3  
   Answer: 8.3. Clue after the first mistake: Dividing slides the digits to the right. Explanation after the second: 83 ÷ 10 = 8.3
 
 ### The garden fence (E4 Calculate the area of rectangles; estimate irregular areas)
@@ -892,11 +894,11 @@ Questions after the story:
 
 Questions after the story:
 
-- A room is 5 m by 3 m. How much carpet covers the floor? Options: 8 m \| 15 m² \| 15 m \| 16 m  
+- A room is 5 m by 3 m. How much carpet covers the floor? Options: 16 m \| 8 m \| 15 m² \| 15 m  
   Answer: 15 m². Clue after the first mistake: Is carpet the inside or the edge? Explanation after the second: 5 × 3 = 15 square metres.
-- A field is 5 m by 3 m. How long is the fence around it? Options: 15 m \| 15 m² \| 16 m \| 8 m  
+- A field is 5 m by 3 m. How long is the fence around it? Options: 15 m² \| 8 m \| 15 m \| 16 m  
   Answer: 16 m. Clue after the first mistake: Walk all the way round. Explanation after the second: 5 + 3 + 5 + 3 = 16 m.
-- Which has the same area as 6 cm by 4 cm? Options: 8 cm by 3 cm \| 7 cm by 3 cm \| 6 cm by 5 cm \| 5 cm by 5 cm  
+- Which has the same area as 6 cm by 4 cm? Options: 7 cm by 3 cm \| 5 cm by 5 cm \| 6 cm by 5 cm \| 8 cm by 3 cm  
   Answer: 8 cm by 3 cm. Clue after the first mistake: Find the area of each one. Explanation after the second: 6 × 4 = 24 and 8 × 3 = 24.
 
 ### Break the big sum (M4 Multiply up to 4 digits by 1 or 2 digits (long multiplication))
@@ -909,11 +911,11 @@ Questions after the story:
 
 Questions after the story:
 
-- Which four sums make 32 × 14? Options: 30×10, 2×4 \| 3×1, 2×4, 3×4, 2×1 \| 30×10, 2×10, 30×4, 2×4 \| 32×10, 32×14  
+- Which four sums make 32 × 14? Options: 30×10, 2×10, 30×4, 2×4 \| 30×10, 2×4 \| 32×10, 32×14 \| 3×1, 2×4, 3×4, 2×1  
   Answer: 30×10, 2×10, 30×4, 2×4. Clue after the first mistake: Split 32 into 30 and 2. Split 14 into 10 and 4. Explanation after the second: Every part must meet every other part.
-- 20 × 30 Options: 6,000 \| 60 \| 500 \| 600  
+- 20 × 30 Options: 60 \| 6,000 \| 600 \| 500  
   Answer: 600. Clue after the first mistake: Do 2 × 3. Then make it ten times bigger, twice. Explanation after the second: 2 × 3 = 6, so 20 × 30 = 600.
-- 15 × 12 Options: 180 \| 160 \| 170 \| 150  
+- 15 × 12 Options: 170 \| 150 \| 180 \| 160  
   Answer: 180. Clue after the first mistake: 10×10, 5×10, 10×2, 5×2. Explanation after the second: 100 + 50 + 20 + 10 = 180.
 
 ### Same cake, more slices (F2 Find equivalent fractions, including tenths and hundredths)
@@ -925,11 +927,11 @@ Questions after the story:
 
 Questions after the story:
 
-- Which is equal to 1/3? Options: 2/6 \| 3/6 \| 2/3 \| 1/6  
+- Which is equal to 1/3? Options: 3/6 \| 2/3 \| 1/6 \| 2/6  
   Answer: 2/6. Clue after the first mistake: Multiply the top and the bottom by the same number. Explanation after the second: 1/3 = 2/6: both were multiplied by 2.
-- 3/4 = ?/12 Options: 9 \| 3 \| 6 \| 11  
+- 3/4 = ?/12 Options: 3 \| 6 \| 9 \| 11  
   Answer: 9. Clue after the first mistake: 4 became 12. What was it multiplied by? Explanation after the second: Both are multiplied by 3, so the top is 9.
-- Which is not equal to 1/2? Options: 5/10 \| 4/6 \| 50/100 \| 3/6  
+- Which is not equal to 1/2? Options: 5/10 \| 4/6 \| 3/6 \| 50/100  
   Answer: 4/6. Clue after the first mistake: Half means the top is half of the bottom. Explanation after the second: Half of 6 is 3, so 4/6 is more than a half.
 
 ### Sentence glue (G1 Use relative clauses: who, which, where, when, whose, that)
@@ -941,11 +943,11 @@ Questions after the story:
 
 Questions after the story:
 
-- The man \_\_\_ fixed our car was kind. Options: where \| whose \| which \| who  
+- The man \_\_\_ fixed our car was kind. Options: which \| who \| where \| whose  
   Answer: who. Clue after the first mistake: Is the man a person, a thing or a place? Explanation after the second: Who is for people.
-- This is the park \_\_\_ we met. Options: where \| who \| whose \| which  
+- This is the park \_\_\_ we met. Options: which \| where \| who \| whose  
   Answer: where. Clue after the first mistake: Is it a person, a thing or a place? Explanation after the second: Where is for places.
-- I know a boy \_\_\_ father is a pilot. Options: which \| where \| whose \| who  
+- I know a boy \_\_\_ father is a pilot. Options: who \| whose \| which \| where  
   Answer: whose. Clue after the first mistake: The father belongs to the boy. Explanation after the second: Whose shows belonging.
 
 ### The comma that changed everything (G4 Use commas to make meaning clear)
@@ -959,9 +961,9 @@ Questions after the story:
 
 - Which sentence invites Ben to cook? Options: Can we cook Ben? \| Can we cook, Ben?  
   Answer: Can we cook, Ben?. Clue after the first mistake: Who is being spoken to? Explanation after the second: The comma shows we are speaking to Ben.
-- Which is punctuated correctly? Options: After lunch, we slept. \| After lunch we, slept. \| After, lunch we slept.  
+- Which is punctuated correctly? Options: After, lunch we slept. \| After lunch, we slept. \| After lunch we, slept.  
   Answer: After lunch, we slept.. Clue after the first mistake: Where does the opening part end? Explanation after the second: The comma comes after the opening part.
-- Which part is extra? “Mr Ali, our neighbour, is a baker.” Options: our neighbour \| Mr Ali \| is a baker  
+- Which part is extra? “Mr Ali, our neighbour, is a baker.” Options: is a baker \| our neighbour \| Mr Ali  
   Answer: our neighbour. Clue after the first mistake: Which part could you lift out? Explanation after the second: Two commas mark the extra part.
 
 ## Test the teacher: answers with known results

@@ -32,6 +32,12 @@ Give the exact page and objective, question or text for every problem.
 - A missing idea sends the lesson back to teaching. A slip or a misread question leads to short practice and does not erase earlier proof.
 - Revision comes after 1, 3, 7, 14, 30 and 60 days. Games and speaking practice never count as mastery.
 
+## Official years
+Maths is set year by year. English in Years 3 to 6 is set for two years together, and only the official grammar list names single years. The split inside each pair, the order and the prerequisites are this app's own plan, and the app says so.
+
+## When a mark counts
+The AI marks, but the program decides what counts. Sums that can be worked out exactly are checked by the program. A reply with a missing or unknown mark is asked for again, then rejected, and nothing is recorded. If the mark and the checked answer still disagree, the answer earns nothing and costs nothing. A new problem or an explanation counts only after three questions solved alone. The app has no server of its own: checked answers are kept in the owner's browser but never shown on the page.
+
 ## Not proven yet
 The software was tested with a simulated teacher and microphone. The tests of the real AI teacher, real speech and real handwriting marking have not been run yet.
 

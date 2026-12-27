@@ -4,6 +4,8 @@ This is the content of the running app, printed from its own files.
 
 ## Curriculum
 
+Official place: Maths is set for Year 3. English is set for Years 3 and 4 together, and only the official grammar list names single years. Spoken language is set for Years 1 to 6 together. The split inside those years, the order and the prerequisites are this app's own plan.
+
 ### Maths
 
 #### Place value
@@ -194,7 +196,7 @@ This is the content of the running app, printed from its own files.
 
 ## Official requirements and where each is taught and checked
 
-! also needs another person. ^ also needs paper or real things. ~ taught in Year 4.
+! also needs another person. ^ also needs paper or real things. ~ taught in Year 4, by this app's own plan unless the area is grammar.
 
 - \[Maths: Number and place value\] Count from 0 in multiples of 4, 8, 50 and 100; find 10 or 100 more or less than a given number **3N1**
 - \[Maths: Number and place value\] Recognise the place value of each digit in a 3-digit number (100s, 10s, 1s) **3N2**
@@ -509,25 +511,25 @@ Questions are made by rules. These are real examples from the easiest and the ha
 
 ### Table sprint (3M2 Know the 4 and 8 times tables)
 
-The 3, 4 and 8 times tables, with 2, 5 and 10 to help
+The 3, 4 and 8 times tables, mixed with 2, 5 and 10 so you do not forget them
 
 Level 1
 
-- 7 × 4  
-  Answer: 28. Clue after the first mistake: Do 7 × 2, then double it. Explanation after the second: 7 × 4 = 28.
-- 9 × 5  
-  Answer: 45. Clue after the first mistake: Count in 5s. Explanation after the second: 9 × 5 = 45.
-- 12 × 5  
-  Answer: 60. Clue after the first mistake: Count in 5s. Explanation after the second: 12 × 5 = 60.
+- 5 × 3  
+  Answer: 15. Clue after the first mistake: Count in 3s. Explanation after the second: 5 × 3 = 15.
+- 11 × 4  
+  Answer: 44. Clue after the first mistake: Do 11 × 2, then double it. Explanation after the second: 11 × 4 = 44.
+- 11 × 2  
+  Answer: 22. Clue after the first mistake: Count in 2s. Explanation after the second: 11 × 2 = 22.
 
 Level 3
 
-- 3 × 3  
-  Answer: 9. Clue after the first mistake: Count in 3s. Explanation after the second: 3 × 3 = 9.
-- 27 ÷ 3  
-  Answer: 9. Clue after the first mistake: 3 times what makes 27? Explanation after the second: 3 × 9 = 27, so 27 ÷ 3 = 9.
-- 11 × 3  
-  Answer: 33. Clue after the first mistake: Count in 3s. Explanation after the second: 11 × 3 = 33.
+- 5 × 5  
+  Answer: 25. Clue after the first mistake: Count in 5s. Explanation after the second: 5 × 5 = 25.
+- 72 ÷ 8  
+  Answer: 9. Clue after the first mistake: 8 times what makes 72? Explanation after the second: 8 × 9 = 72, so 72 ÷ 8 = 9.
+- 12 × 2  
+  Answer: 24. Clue after the first mistake: Count in 2s. Explanation after the second: 12 × 2 = 24.
 
 ### Digit detective (3N2 Know what each digit is worth in a 3-digit number)
 
@@ -535,21 +537,21 @@ Hundreds, tens and ones
 
 Level 1
 
-- What is the 8 worth in 386? Options: 86 \| 800 \| 8 \| 80  
-  Answer: 80. Clue after the first mistake: Which column is it in: hundreds, tens or ones? Explanation after the second: It is in the tens column, so it is worth 80.
-- What number is this? Options: 694 \| 64 \| 649 \| 659 *\[picture shown: {"type":"tens","number":649}\]*  
-  Answer: 649. Clue after the first mistake: Big squares are 100. Sticks are 10. Little cubes are 1. Explanation after the second: 6 hundreds, 4 tens and 9 ones make 649.
-- What number is this? Options: 115 \| 125 \| 151 \| 11 *\[picture shown: {"type":"tens","number":115}\]*  
-  Answer: 115. Clue after the first mistake: Big squares are 100. Sticks are 10. Little cubes are 1. Explanation after the second: 1 hundred, 1 ten and 5 ones make 115.
+- What is the 6 worth in 165? Options: 6 \| 60 \| 600 \| 65  
+  Answer: 60. Clue after the first mistake: Which column is it in: hundreds, tens or ones? Explanation after the second: It is in the tens column, so it is worth 60.
+- What number is this? Options: 41 \| 424 \| 441 \| 414 *\[picture shown: {"type":"tens","number":414}\]*  
+  Answer: 414. Clue after the first mistake: Big squares are 100. Sticks are 10. Little cubes are 1. Explanation after the second: 4 hundreds, 1 ten and 4 ones make 414.
+- What is the 6 worth in 968? Options: 68 \| 60 \| 600 \| 6  
+  Answer: 60. Clue after the first mistake: Which column is it in: hundreds, tens or ones? Explanation after the second: It is in the tens column, so it is worth 60.
 
 Level 3
 
-- What is the 7 worth in 175? Options: 70 \| 7 \| 75 \| 700  
-  Answer: 70. Clue after the first mistake: Which column is it in: hundreds, tens or ones? Explanation after the second: It is in the tens column, so it is worth 70.
-- What number is this? Options: 62 \| 629 \| 692 \| 639 *\[picture shown: {"type":"tens","number":629}\]*  
-  Answer: 629. Clue after the first mistake: Big squares are 100. Sticks are 10. Little cubes are 1. Explanation after the second: 6 hundreds, 2 tens and 9 ones make 629.
-- What is the 8 worth in 784? Options: 800 \| 80 \| 84 \| 8  
-  Answer: 80. Clue after the first mistake: Which column is it in: hundreds, tens or ones? Explanation after the second: It is in the tens column, so it is worth 80.
+- What number is this? Options: 17 \| 177 \| 187 *\[picture shown: {"type":"tens","number":177}\]*  
+  Answer: 177. Clue after the first mistake: Big squares are 100. Sticks are 10. Little cubes are 1. Explanation after the second: 1 hundred, 7 tens and 7 ones make 177.
+- What number is this? Options: 27 \| 217 \| 271 \| 281 *\[picture shown: {"type":"tens","number":271}\]*  
+  Answer: 271. Clue after the first mistake: Big squares are 100. Sticks are 10. Little cubes are 1. Explanation after the second: 2 hundreds, 7 tens and 1 one make 271.
+- What is the 3 worth in 639? Options: 39 \| 300 \| 30 \| 3  
+  Answer: 30. Clue after the first mistake: Which column is it in: hundreds, tens or ones? Explanation after the second: It is in the tens column, so it is worth 30.
 
 ### Quick leaps (3A2 Add and take away tens in your head)
 
@@ -557,21 +559,21 @@ Add and take away 1s, 10s and 100s in your head
 
 Level 1
 
-- 555 − 6  
-  Answer: 549. Clue after the first mistake: Go to the next ten first. Then finish the jump. Explanation after the second: 555 − 6 = 549.
-- 558 − 40  
-  Answer: 518. Clue after the first mistake: 40 is 4 tens. Count in tens. Do you cross a hundred? Explanation after the second: 558 − 40 = 518.
-- 594 + 9  
-  Answer: 603. Clue after the first mistake: Go to the next ten first. Then finish the jump. Explanation after the second: 594 + 9 = 603.
+- 556 + 6  
+  Answer: 562. Clue after the first mistake: Go to the next ten first. Then finish the jump. Explanation after the second: 556 + 6 = 562.
+- 676 + 70  
+  Answer: 746. Clue after the first mistake: 70 is 7 tens. Count in tens. Do you cross a hundred? Explanation after the second: 676 + 70 = 746.
+- 787 + 1  
+  Answer: 788. Clue after the first mistake: Go to the next ten first. Then finish the jump. Explanation after the second: 787 + 1 = 788.
 
 Level 3
 
-- 623 − 7  
-  Answer: 616. Clue after the first mistake: Go to the next ten first. Then finish the jump. Explanation after the second: 623 − 7 = 616.
-- 317 − 80  
-  Answer: 237. Clue after the first mistake: 80 is 8 tens. Count in tens. Do you cross a hundred? Explanation after the second: 317 − 80 = 237.
-- 523 + 300  
-  Answer: 823. Clue after the first mistake: Only the hundreds digit changes. Explanation after the second: 523 + 300 = 823.
+- 260 + 9  
+  Answer: 269. Clue after the first mistake: Go to the next ten first. Then finish the jump. Explanation after the second: 260 + 9 = 269.
+- 227 − 70  
+  Answer: 157. Clue after the first mistake: 70 is 7 tens. Count in tens. Do you cross a hundred? Explanation after the second: 227 − 70 = 157.
+- 540 − 200  
+  Answer: 340. Clue after the first mistake: Only the hundreds digit changes. Explanation after the second: 540 − 200 = 340.
 
 ### Column builder (3A4 Add in columns, up to 3 digits)
 
@@ -579,21 +581,21 @@ Add and subtract in columns, with paper
 
 Level 1
 
-- 313 + 304  
-  Answer: 617. Clue after the first mistake: Start with the ones. Did you carry a ten? Explanation after the second: 313 + 304 = 617. Check it: 617 − 304 = 313.
-- 410 + 171  
-  Answer: 581. Clue after the first mistake: Start with the ones. Did you carry a ten? Explanation after the second: 410 + 171 = 581. Check it: 581 − 171 = 410.
-- 488 + 231  
-  Answer: 719. Clue after the first mistake: Start with the ones. Did you carry a ten? Explanation after the second: 488 + 231 = 719. Check it: 719 − 231 = 488.
+- 416 + 132  
+  Answer: 548. Clue after the first mistake: Start with the ones. Did you carry a ten? Explanation after the second: 416 + 132 = 548. Check it: 548 − 132 = 416.
+- 280 + 178  
+  Answer: 458. Clue after the first mistake: Start with the ones. Did you carry a ten? Explanation after the second: 280 + 178 = 458. Check it: 458 − 178 = 280.
+- 484 + 191  
+  Answer: 675. Clue after the first mistake: Start with the ones. Did you carry a ten? Explanation after the second: 484 + 191 = 675. Check it: 675 − 191 = 484.
 
 Level 3
 
-- 703 + 178  
-  Answer: 881. Clue after the first mistake: Start with the ones. Did you carry a ten? Explanation after the second: 703 + 178 = 881. Check it: 881 − 178 = 703.
-- 492 − 149  
-  Answer: 343. Clue after the first mistake: Start with the ones. If you cannot take away, exchange a ten. Explanation after the second: 492 − 149 = 343. Check it: 343 + 149 = 492.
-- 266 + 194  
-  Answer: 460. Clue after the first mistake: Start with the ones. Did you carry a ten? Explanation after the second: 266 + 194 = 460. Check it: 460 − 194 = 266.
+- 527 + 171  
+  Answer: 698. Clue after the first mistake: Start with the ones. Did you carry a ten? Explanation after the second: 527 + 171 = 698. Check it: 698 − 171 = 527.
+- 757 − 326  
+  Answer: 431. Clue after the first mistake: Start with the ones. If you cannot take away, exchange a ten. Explanation after the second: 757 − 326 = 431. Check it: 431 + 326 = 757.
+- 404 + 350  
+  Answer: 754. Clue after the first mistake: Start with the ones. Did you carry a ten? Explanation after the second: 404 + 350 = 754. Check it: 754 − 350 = 404.
 
 ### Number line darts (3F3 Use fractions as numbers on a line)
 
@@ -601,21 +603,21 @@ Throw each number to the right place on the line
 
 Level 1
 
-- Where does 3/4 go?  
-  Answer: 3/4. Clue after the first mistake: Cut the line into 4 equal jumps. Count 3. Explanation after the second: Cut the line into 4 equal jumps. Count 3. The yellow mark shows the right place.
-- Where does 750 go?  
-  Answer: 750. Clue after the first mistake: 500 is half way. Is your number more or less than that? Explanation after the second: 500 is half way. Is your number more or less than that? The yellow mark shows the right place.
-- Where does 2/3 go?  
-  Answer: 2/3. Clue after the first mistake: Cut the line into 3 equal jumps. Count 2. Explanation after the second: Cut the line into 3 equal jumps. Count 2. The yellow mark shows the right place.
+- Where does 1/4 go?  
+  Answer: 1/4. Clue after the first mistake: Cut the line into 4 equal jumps. Count 1. Explanation after the second: Cut the line into 4 equal jumps. Count 1. The yellow mark shows the right place.
+- Where does 850 go?  
+  Answer: 850. Clue after the first mistake: 500 is half way. Is your number more or less than that? Explanation after the second: 500 is half way. Is your number more or less than that? The yellow mark shows the right place.
+- Where does 1/3 go?  
+  Answer: 1/3. Clue after the first mistake: Cut the line into 3 equal jumps. Count 1. Explanation after the second: Cut the line into 3 equal jumps. Count 1. The yellow mark shows the right place.
 
 Level 3
 
-- Where does 3/10 go?  
-  Answer: 3/10. Clue after the first mistake: Cut the line into 10 equal jumps. Count 3. Explanation after the second: Cut the line into 10 equal jumps. Count 3. The yellow mark shows the right place.
-- Where does 650 go?  
-  Answer: 650. Clue after the first mistake: 500 is half way. Is your number more or less than that? Explanation after the second: 500 is half way. Is your number more or less than that? The yellow mark shows the right place.
-- Where does 1/10 go?  
-  Answer: 1/10. Clue after the first mistake: Cut the line into 10 equal jumps. Count 1. Explanation after the second: Cut the line into 10 equal jumps. Count 1. The yellow mark shows the right place.
+- Where does 4/5 go?  
+  Answer: 4/5. Clue after the first mistake: Cut the line into 5 equal jumps. Count 4. Explanation after the second: Cut the line into 5 equal jumps. Count 4. The yellow mark shows the right place.
+- Where does 100 go?  
+  Answer: 100. Clue after the first mistake: 500 is half way. Is your number more or less than that? Explanation after the second: 500 is half way. Is your number more or less than that? The yellow mark shows the right place.
+- Where does 4/5 go?  
+  Answer: 4/5. Clue after the first mistake: Cut the line into 5 equal jumps. Count 4. Explanation after the second: Cut the line into 5 equal jumps. Count 4. The yellow mark shows the right place.
 
 ### Same amount (3F4 Find equal fractions with pictures)
 
@@ -623,21 +625,21 @@ Find the fraction that is equal
 
 Level 1
 
-- Which one is the same as 1/2? Options: 3/8 \| 4/6 \| 1/6 \| 3/6 *\[picture shown: {"type":"fraction","items":\[{"n":1,"d":2}\]}\]*  
-  Answer: 3/6. Clue after the first mistake: Cut every part into 3 equal pieces. How many are shaded now? Explanation after the second: The top and the bottom are both multiplied by 3, so 1/2 = 3/6.
-- Which one is the same as 1/4? Options: 1/8 \| 2/8 \| 2/12 \| 3/8 *\[picture shown: {"type":"fraction","items":\[{"n":1,"d":4}\]}\]*  
-  Answer: 2/8. Clue after the first mistake: Cut every part into 2 equal pieces. How many are shaded now? Explanation after the second: The top and the bottom are both multiplied by 2, so 1/4 = 2/8.
-- Which one is the same as 1/2? Options: 1/10 \| 5/12 \| 6/10 \| 5/10 *\[picture shown: {"type":"fraction","items":\[{"n":1,"d":2}\]}\]*  
-  Answer: 5/10. Clue after the first mistake: Cut every part into 5 equal pieces. How many are shaded now? Explanation after the second: The top and the bottom are both multiplied by 5, so 1/2 = 5/10.
+- Which one is the same as 1/2? Options: 2/6 \| 1/4 \| 3/4 \| 2/4 *\[picture shown: {"type":"fraction","items":\[{"n":1,"d":2}\]}\]*  
+  Answer: 2/4. Clue after the first mistake: Cut every part into 2 equal pieces. How many are shaded now? Explanation after the second: The top and the bottom are both multiplied by 2, so 1/2 = 2/4.
+- Which one is the same as 2/5? Options: 5/10 \| 4/15 \| 4/10 \| 2/10 *\[picture shown: {"type":"fraction","items":\[{"n":2,"d":5}\]}\]*  
+  Answer: 4/10. Clue after the first mistake: Cut every part into 2 equal pieces. How many are shaded now? Explanation after the second: The top and the bottom are both multiplied by 2, so 2/5 = 4/10.
+- Which one is the same as 2/3? Options: 4/9 \| 2/6 \| 4/6 \| 5/6 *\[picture shown: {"type":"fraction","items":\[{"n":2,"d":3}\]}\]*  
+  Answer: 4/6. Clue after the first mistake: Cut every part into 2 equal pieces. How many are shaded now? Explanation after the second: The top and the bottom are both multiplied by 2, so 2/3 = 4/6.
 
 Level 3
 
-- Which one is the same as 1/2? Options: 4/8 \| 4/10 \| 1/8 \| 5/8 *\[picture shown: {"type":"fraction","items":\[{"n":1,"d":2}\]}\]*  
-  Answer: 4/8. Clue after the first mistake: Cut every part into 4 equal pieces. How many are shaded now? Explanation after the second: The top and the bottom are both multiplied by 4, so 1/2 = 4/8.
-- Which one is the same as 1/2? Options: 2/4 \| 3/4 \| 2/6 \| 1/4 *\[picture shown: {"type":"fraction","items":\[{"n":1,"d":2}\]}\]*  
-  Answer: 2/4. Clue after the first mistake: Cut every part into 2 equal pieces. How many are shaded now? Explanation after the second: The top and the bottom are both multiplied by 2, so 1/2 = 2/4.
-- Which one is the same as 1/4? Options: 1/8 \| 3/8 \| 2/8 \| 2/12 *\[picture shown: {"type":"fraction","items":\[{"n":1,"d":4}\]}\]*  
-  Answer: 2/8. Clue after the first mistake: Cut every part into 2 equal pieces. How many are shaded now? Explanation after the second: The top and the bottom are both multiplied by 2, so 1/4 = 2/8.
+- Which one is the same as 1/5? Options: 1/10 \| 2/10 \| 2/15 \| 3/10 *\[picture shown: {"type":"fraction","items":\[{"n":1,"d":5}\]}\]*  
+  Answer: 2/10. Clue after the first mistake: Cut every part into 2 equal pieces. How many are shaded now? Explanation after the second: The top and the bottom are both multiplied by 2, so 1/5 = 2/10.
+- Which one is the same as 2/5? Options: 5/10 \| 4/15 \| 4/10 \| 2/10 *\[picture shown: {"type":"fraction","items":\[{"n":2,"d":5}\]}\]*  
+  Answer: 4/10. Clue after the first mistake: Cut every part into 2 equal pieces. How many are shaded now? Explanation after the second: The top and the bottom are both multiplied by 2, so 2/5 = 4/10.
+- Which one is the same as 2/3? Options: 2/6 \| 4/6 \| 5/6 \| 4/9 *\[picture shown: {"type":"fraction","items":\[{"n":2,"d":3}\]}\]*  
+  Answer: 4/6. Clue after the first mistake: Cut every part into 2 equal pieces. How many are shaded now? Explanation after the second: The top and the bottom are both multiplied by 2, so 2/3 = 4/6.
 
 ### Clock reader (3E6 Tell the time to the nearest minute, with Roman numerals too)
 
@@ -645,21 +647,21 @@ Read the time, past and to
 
 Level 1
 
-- What time is it? Options: quarter to 1 \| quarter past 1 \| quarter past 12 \| quarter to 2 *\[picture shown: {"type":"clock","h":12,"m":45}\]*  
-  Answer: quarter to 1. Clue after the first mistake: The long hand shows minutes. On the right side it is past. On the left side it is to the next hour. Explanation after the second: It is quarter to 1.
-- What time is it? Options: half past 5 \| 5 o'clock \| 6 o'clock \| 4 o'clock *\[picture shown: {"type":"clock","h":5,"m":0}\]*  
-  Answer: 5 o'clock. Clue after the first mistake: The long hand shows minutes. On the right side it is past. On the left side it is to the next hour. Explanation after the second: It is 5 o'clock.
-- What time is it? Options: quarter past 7 \| quarter to 8 \| quarter to 7 \| quarter past 6 *\[picture shown: {"type":"clock","h":6,"m":15}\]*  
-  Answer: quarter past 6. Clue after the first mistake: The long hand shows minutes. On the right side it is past. On the left side it is to the next hour. Explanation after the second: It is quarter past 6.
+- What time is it? Options: half past 12 \| half past 11 \| half past 1 \| 12 o'clock *\[picture shown: {"type":"clock","h":12,"m":30}\]*  
+  Answer: half past 12. Clue after the first mistake: The long hand shows minutes. On the right side it is past. On the left side it is to the next hour. Explanation after the second: It is half past 12.
+- What time is it? Options: quarter past 1 \| quarter past 2 \| quarter to 3 \| quarter to 2 *\[picture shown: {"type":"clock","h":1,"m":45}\]*  
+  Answer: quarter to 2. Clue after the first mistake: The long hand shows minutes. On the right side it is past. On the left side it is to the next hour. Explanation after the second: It is quarter to 2.
+- What time is it? Options: quarter to 4 \| quarter past 3 \| quarter to 5 \| quarter past 4 *\[picture shown: {"type":"clock","h":3,"m":45}\]*  
+  Answer: quarter to 4. Clue after the first mistake: The long hand shows minutes. On the right side it is past. On the left side it is to the next hour. Explanation after the second: It is quarter to 4.
 
 Level 3
 
-- What time is it? Options: 22 minutes to 5 \| 22 minutes to 4 \| 22 minutes past 3 \| 22 minutes past 4 *\[picture shown: {"type":"clock","h":3,"m":38}\]*  
-  Answer: 22 minutes to 4. Clue after the first mistake: The long hand shows minutes. On the right side it is past. On the left side it is to the next hour. Explanation after the second: It is 22 minutes to 4.
-- What time is it? Options: 24 minutes past 4 \| 24 minutes to 5 \| 24 minutes past 3 \| 24 minutes to 4 *\[picture shown: {"type":"clock","h":3,"m":36}\]*  
-  Answer: 24 minutes to 4. Clue after the first mistake: The long hand shows minutes. On the right side it is past. On the left side it is to the next hour. Explanation after the second: It is 24 minutes to 4.
-- What time is it? Options: 14 minutes past 10 \| 14 minutes to 10 \| 14 minutes to 11 \| 14 minutes past 9 *\[picture shown: {"type":"clock","h":9,"m":46}\]*  
-  Answer: 14 minutes to 10. Clue after the first mistake: The long hand shows minutes. On the right side it is past. On the left side it is to the next hour. Explanation after the second: It is 14 minutes to 10.
+- What time is it? Options: 12 minutes to 6 \| 12 minutes to 5 \| 12 minutes past 4 \| 12 minutes past 5 *\[picture shown: {"type":"clock","h":4,"m":12}\]*  
+  Answer: 12 minutes past 4. Clue after the first mistake: The long hand shows minutes. On the right side it is past. On the left side it is to the next hour. Explanation after the second: It is 12 minutes past 4.
+- What time is it? Options: 5 minutes past 10 \| 5 minutes to 11 \| 5 minutes to 10 \| 5 minutes past 9 *\[picture shown: {"type":"clock","h":9,"m":5}\]*  
+  Answer: 5 minutes past 9. Clue after the first mistake: The long hand shows minutes. On the right side it is past. On the left side it is to the next hour. Explanation after the second: It is 5 minutes past 9.
+- What time is it? Options: 2 minutes past 5 \| 2 minutes to 7 \| 2 minutes to 6 \| 2 minutes past 6 *\[picture shown: {"type":"clock","h":5,"m":2}\]*  
+  Answer: 2 minutes past 5. Clue after the first mistake: The long hand shows minutes. On the right side it is past. On the left side it is to the next hour. Explanation after the second: It is 2 minutes past 5.
 
 ### Corner check (3S3 Find right angles, and compare other angles with them)
 
@@ -667,21 +669,21 @@ Is it a right angle, smaller or bigger?
 
 Level 1
 
-- What kind of angle is this? Options: bigger than a right angle \| smaller than a right angle \| a right angle *\[picture shown: {"type":"angle","degrees":90}\]*  
-  Answer: a right angle. Clue after the first mistake: Hold the corner of a page against it. Explanation after the second: It matches the corner of a page.
-- What kind of angle is this? Options: a right angle \| smaller than a right angle \| bigger than a right angle *\[picture shown: {"type":"angle","degrees":45}\]*  
-  Answer: smaller than a right angle. Clue after the first mistake: Hold the corner of a page against it. Explanation after the second: The corner of a page covers it, so it is smaller.
-- What kind of angle is this? Options: bigger than a right angle \| a right angle \| smaller than a right angle *\[picture shown: {"type":"angle","degrees":125}\]*  
+- What kind of angle is this? Options: smaller than a right angle \| a right angle \| bigger than a right angle *\[picture shown: {"type":"angle","degrees":140}\]*  
   Answer: bigger than a right angle. Clue after the first mistake: Hold the corner of a page against it. Explanation after the second: It opens wider than the corner of a page.
+- What kind of angle is this? Options: smaller than a right angle \| bigger than a right angle \| a right angle *\[picture shown: {"type":"angle","degrees":160}\]*  
+  Answer: bigger than a right angle. Clue after the first mistake: Hold the corner of a page against it. Explanation after the second: It opens wider than the corner of a page.
+- What kind of angle is this? Options: smaller than a right angle \| a right angle \| bigger than a right angle *\[picture shown: {"type":"angle","degrees":90}\]*  
+  Answer: a right angle. Clue after the first mistake: Hold the corner of a page against it. Explanation after the second: It matches the corner of a page.
 
 Level 3
 
-- What kind of angle is this? Options: a right angle \| smaller than a right angle \| bigger than a right angle *\[picture shown: {"type":"angle","degrees":140}\]*  
-  Answer: bigger than a right angle. Clue after the first mistake: Hold the corner of a page against it. Explanation after the second: It opens wider than the corner of a page.
-- What kind of angle is this? Options: smaller than a right angle \| a right angle \| bigger than a right angle *\[picture shown: {"type":"angle","degrees":110}\]*  
-  Answer: bigger than a right angle. Clue after the first mistake: Hold the corner of a page against it. Explanation after the second: It opens wider than the corner of a page.
-- What kind of angle is this? Options: smaller than a right angle \| bigger than a right angle \| a right angle *\[picture shown: {"type":"angle","degrees":30}\]*  
+- What kind of angle is this? Options: a right angle \| smaller than a right angle \| bigger than a right angle *\[picture shown: {"type":"angle","degrees":90}\]*  
+  Answer: a right angle. Clue after the first mistake: Hold the corner of a page against it. Explanation after the second: It matches the corner of a page.
+- What kind of angle is this? Options: smaller than a right angle \| a right angle \| bigger than a right angle *\[picture shown: {"type":"angle","degrees":70}\]*  
   Answer: smaller than a right angle. Clue after the first mistake: Hold the corner of a page against it. Explanation after the second: The corner of a page covers it, so it is smaller.
+- What kind of angle is this? Options: a right angle \| bigger than a right angle \| smaller than a right angle *\[picture shown: {"type":"angle","degrees":90}\]*  
+  Answer: a right angle. Clue after the first mistake: Hold the corner of a page against it. Explanation after the second: It matches the corner of a page.
 
 ### Chart reporter (3D2 Answer “how many more” and “how many fewer”)
 
@@ -689,21 +691,21 @@ Read a bar chart and compare
 
 Level 1
 
-- How many plums? Options: 10 \| 12 \| 11 \| 5 *\[picture shown: {"type":"chart","items":\[{"label":"grapes","value":4},{"label":"pears","value":12},{"label":"plums","value":10}\],"step":2}\]*  
-  Answer: 10. Clue after the first mistake: Each line goes up by 2. Explanation after the second: The bar for plums reaches 10.
-- How many more grapes than apples? Options: 4 \| 8 \| 6 *\[picture shown: {"type":"chart","items":\[{"label":"apples","value":2},{"label":"grapes","value":6},{"label":"pears","value":10}\],"step":2}\]*  
-  Answer: 4. Clue after the first mistake: Read both bars. Then find the difference. Explanation after the second: 6 − 2 = 4.
-- How many fewer pears than grapes? Options: 10 \| 8 \| 6 *\[picture shown: {"type":"chart","items":\[{"label":"grapes","value":8},{"label":"pears","value":2},{"label":"apples","value":6}\],"step":2}\]*  
-  Answer: 6. Clue after the first mistake: Read both bars. Then find the difference. Explanation after the second: 8 − 2 = 6.
+- How many apples? Options: 12 \| 6 \| 13 \| 14 *\[picture shown: {"type":"chart","items":\[{"label":"grapes","value":2},{"label":"plums","value":10},{"label":"apples","value":12}\],"step":2}\]*  
+  Answer: 12. Clue after the first mistake: Each line goes up by 2. Explanation after the second: The bar for apples reaches 12.
+- How many more apples than pears? Options: 12 \| 8 \| 10 *\[picture shown: {"type":"chart","items":\[{"label":"apples","value":10},{"label":"pears","value":2},{"label":"plums","value":4}\],"step":2}\]*  
+  Answer: 8. Clue after the first mistake: Read both bars. Then find the difference. Explanation after the second: 10 − 2 = 8.
+- How many fewer plums than grapes? Options: 14 \| 2 \| 4 \| 8 *\[picture shown: {"type":"chart","items":\[{"label":"grapes","value":8},{"label":"plums","value":6},{"label":"pears","value":12}\],"step":2}\]*  
+  Answer: 2. Clue after the first mistake: Read both bars. Then find the difference. Explanation after the second: 8 − 6 = 2.
 
 Level 3
 
-- How many apples? Options: 40 \| 4 \| 50 \| 41 *\[picture shown: {"type":"chart","items":\[{"label":"plums","value":30},{"label":"grapes","value":60},{"label":"apples","value":40}\],"step":10}\]*  
-  Answer: 40. Clue after the first mistake: Each line goes up by 10. Explanation after the second: The bar for apples reaches 40.
-- How many more plums than apples? Options: 80 \| 60 \| 40 \| 50 *\[picture shown: {"type":"chart","items":\[{"label":"apples","value":20},{"label":"plums","value":60},{"label":"grapes","value":30}\],"step":10}\]*  
-  Answer: 40. Clue after the first mistake: Read both bars. Then find the difference. Explanation after the second: 60 − 20 = 40.
-- How many fewer plums than pears? Options: 60 \| 50 \| 70 *\[picture shown: {"type":"chart","items":\[{"label":"plums","value":10},{"label":"pears","value":60},{"label":"grapes","value":50}\],"step":10}\]*  
-  Answer: 50. Clue after the first mistake: Read both bars. Then find the difference. Explanation after the second: 60 − 10 = 50.
+- How many grapes? Options: 11 \| 1 \| 10 \| 20 *\[picture shown: {"type":"chart","items":\[{"label":"apples","value":20},{"label":"pears","value":50},{"label":"grapes","value":10}\],"step":10}\]*  
+  Answer: 10. Clue after the first mistake: Each line goes up by 10. Explanation after the second: The bar for grapes reaches 10.
+- How many more plums than apples? Options: 30 \| 50 \| 40 *\[picture shown: {"type":"chart","items":\[{"label":"plums","value":40},{"label":"apples","value":10},{"label":"grapes","value":20}\],"step":10}\]*  
+  Answer: 30. Clue after the first mistake: Read both bars. Then find the difference. Explanation after the second: 40 − 10 = 30.
+- How many fewer pears than plums? Options: 110 \| 10 \| 20 \| 60 *\[picture shown: {"type":"chart","items":\[{"label":"pears","value":50},{"label":"plums","value":60},{"label":"apples","value":20}\],"step":10}\]*  
+  Answer: 10. Clue after the first mistake: Read both bars. Then find the difference. Explanation after the second: 60 − 50 = 10.
 
 ### Word catcher (3H3 Spell words that are often wrong)
 
@@ -712,20 +714,20 @@ Hear a tricky word, then spell it
 Level 1
 
 - Listen, or look for 3 seconds. Then spell the word.  
-  Answer: strange. Clue after the first mistake: It has range in it. Explanation after the second: strange. It has range in it.
-- Listen, or look for 3 seconds. Then spell the word.  
-  Answer: minute. Clue after the first mistake: It ends in ute, not it. Explanation after the second: minute. It ends in ute, not it.
-- Listen, or look for 3 seconds. Then spell the word.  
   Answer: answer. Clue after the first mistake: There is a silent w. Explanation after the second: answer. There is a silent w.
+- Listen, or look for 3 seconds. Then spell the word.  
+  Answer: favourite. Clue after the first mistake: favour + ite. Keep the u. Explanation after the second: favourite. favour + ite. Keep the u.
+- Listen, or look for 3 seconds. Then spell the word.  
+  Answer: library. Clue after the first mistake: lib + rar + y. It has two r's. Explanation after the second: library. lib + rar + y. It has two r's.
 
 Level 3
 
 - Listen, or look for 3 seconds. Then spell the word.  
-  Answer: circle. Clue after the first mistake: It starts with c and has another c. Explanation after the second: circle. It starts with c and has another c.
+  Answer: people. Clue after the first mistake: There is an o you cannot hear. Explanation after the second: people. There is an o you cannot hear.
 - Listen, or look for 3 seconds. Then spell the word.  
-  Answer: enough. Clue after the first mistake: It ends in ough. Explanation after the second: enough. It ends in ough.
+  Answer: woman. Clue after the first mistake: wo + man. Explanation after the second: woman. wo + man.
 - Listen, or look for 3 seconds. Then spell the word.  
-  Answer: minute. Clue after the first mistake: It ends in ute, not it. Explanation after the second: minute. It ends in ute, not it.
+  Answer: friend. Clue after the first mistake: There is an end in friend. Explanation after the second: friend. There is an end in friend.
 
 ### Sounds the same (3H2 Spell words that sound the same)
 
@@ -733,21 +735,21 @@ Choose the word that fits the meaning
 
 Level 1
 
-- Let us \_\_\_ at noon. Options: meat \| meet  
-  Answer: meet. Clue after the first mistake: Is it food, or seeing someone? Explanation after the second: We meet people. We eat meat.
-- Please tie a \_\_\_ in the rope. Options: knot \| not  
+- I would like a \_\_\_ of cake. Options: piece \| peace  
+  Answer: piece. Clue after the first mistake: Is it a part, or quiet? Explanation after the second: A piece of pie: both start with pie.
+- Can you \_\_\_ that bird? Options: hear \| here  
+  Answer: hear. Clue after the first mistake: Do you use your ears? Explanation after the second: Hear has an ear in it.
+- Please tie a \_\_\_ in the rope. Options: not \| knot  
   Answer: knot. Clue after the first mistake: Is it a thing you tie? Explanation after the second: A knot is tied. It has a silent k.
-- He ate the \_\_\_ pizza. Options: hole \| whole  
-  Answer: whole. Clue after the first mistake: Is it all of it, or a gap? Explanation after the second: Whole means all of it.
 
 Level 3
 
-- The wind \_\_\_ the hat away. Options: blew \| blue  
-  Answer: blew. Clue after the first mistake: Is it a colour, or something the wind did? Explanation after the second: Blew is the past of blow.
-- Let us \_\_\_ at noon. Options: meet \| meat  
-  Answer: meet. Clue after the first mistake: Is it food, or seeing someone? Explanation after the second: We meet people. We eat meat.
 - I would like a \_\_\_ of cake. Options: piece \| peace  
   Answer: piece. Clue after the first mistake: Is it a part, or quiet? Explanation after the second: A piece of pie: both start with pie.
+- The knight rode a white horse, and his \_\_\_ was long. Options: soared \| sword  
+  Answer: sword. Clue after the first mistake: Which one can he carry? Explanation after the second: A sword is a thing. Soared means flew high.
+- \_\_\_ is my coat? Options: Wear \| Where  
+  Answer: Where. Clue after the first mistake: Are you asking about a place? Explanation after the second: Where has here inside it.
 
 ### Joining words (3G1 Join ideas with when, if, because and although)
 
@@ -755,21 +757,21 @@ Pick the word that joins the ideas
 
 Level 1
 
-- He kept running \_\_\_ he was tired. Options: so \| although \| because  
-  Answer: although. Clue after the first mistake: Would you expect him to run? Explanation after the second: Although shows a surprise.
-- I was hungry, \_\_\_ I made a sandwich. Options: so \| because \| if  
-  Answer: so. Clue after the first mistake: Is the second part the result? Explanation after the second: So gives the result.
-- You will be late \_\_\_ you do not hurry. Options: so \| if \| although  
-  Answer: if. Clue after the first mistake: Is it something that may happen? Explanation after the second: If shows what may happen.
+- We stayed in \_\_\_ it was raining. Options: so \| because \| although  
+  Answer: because. Clue after the first mistake: Does the second part give the reason? Explanation after the second: Because gives the reason.
+- The dog barked \_\_\_ the bell rang. Options: when \| so \| although  
+  Answer: when. Clue after the first mistake: Does it tell us the time? Explanation after the second: When tells us the time.
+- \_\_\_ it was cold, she had no coat. Options: Although \| Because \| If  
+  Answer: Although. Clue after the first mistake: Is the second part a surprise? Explanation after the second: Although shows a surprise.
 
 Level 3
 
-- We stayed in \_\_\_ it was raining. Options: although \| so \| because  
+- He kept running \_\_\_ he was tired. Options: although \| so \| because  
+  Answer: although. Clue after the first mistake: Would you expect him to run? Explanation after the second: Although shows a surprise.
+- I was hungry, \_\_\_ I made a sandwich. Options: so \| because \| if  
+  Answer: so. Clue after the first mistake: Is the second part the result? Explanation after the second: So gives the result.
+- We stayed in \_\_\_ it was raining. Options: because \| so \| although  
   Answer: because. Clue after the first mistake: Does the second part give the reason? Explanation after the second: Because gives the reason.
-- You will be late \_\_\_ you do not hurry. Options: if \| so \| although  
-  Answer: if. Clue after the first mistake: Is it something that may happen? Explanation after the second: If shows what may happen.
-- \_\_\_ it was cold, she had no coat. Options: Although \| Because \| If  
-  Answer: Although. Clue after the first mistake: Is the second part a surprise? Explanation after the second: Although shows a surprise.
 
 ### Speech marks (3G4 Use inverted commas for speech)
 
@@ -777,21 +779,21 @@ Find the sentence with the marks in the right place
 
 Level 1
 
-- Which one is right? Options: “I can swim, said Zoe.” \| “I can swim,” said Zoe. \| “I can swim” said Zoe \| I can swim, “said Zoe.”  
-  Answer: “I can swim,” said Zoe.. Clue after the first mistake: Which words came out of their mouth? Put the marks round those only. Explanation after the second: Only “I can swim” was spoken. The comma goes inside, and the sentence ends with a full stop.
-- Which one is right? Options: “We are lost” whispered Ann \| “We are lost, whispered Ann.” \| “We are lost,” whispered Ann. \| We are lost, “whispered Ann.”  
-  Answer: “We are lost,” whispered Ann.. Clue after the first mistake: Which words came out of their mouth? Put the marks round those only. Explanation after the second: Only “We are lost” was spoken. The comma goes inside, and the sentence ends with a full stop.
-- Which one is right? Options: “I found a coin, said Leo.” \| “I found a coin,” said Leo. \| “I found a coin” said Leo \| I found a coin, “said Leo.”  
+- Which one is right? Options: “Come here, said Mum.” \| “Come here,” said Mum. \| Come here, “said Mum.” \| “Come here” said Mum  
+  Answer: “Come here,” said Mum.. Clue after the first mistake: Which words came out of their mouth? Put the marks round those only. Explanation after the second: Only “Come here” was spoken. The comma goes inside, and the sentence ends with a full stop.
+- Which one is right? Options: “I found a coin,” said Leo. \| “I found a coin” said Leo \| “I found a coin, said Leo.” \| I found a coin, “said Leo.”  
   Answer: “I found a coin,” said Leo.. Clue after the first mistake: Which words came out of their mouth? Put the marks round those only. Explanation after the second: Only “I found a coin” was spoken. The comma goes inside, and the sentence ends with a full stop.
+- Which one is right? Options: I can swim, “said Zoe.” \| “I can swim, said Zoe.” \| “I can swim” said Zoe \| “I can swim,” said Zoe.  
+  Answer: “I can swim,” said Zoe.. Clue after the first mistake: Which words came out of their mouth? Put the marks round those only. Explanation after the second: Only “I can swim” was spoken. The comma goes inside, and the sentence ends with a full stop.
 
 Level 3
 
-- Which one is right? Options: I can swim, “said Zoe.” \| “I can swim, said Zoe.” \| “I can swim,” said Zoe. \| “I can swim” said Zoe  
-  Answer: “I can swim,” said Zoe.. Clue after the first mistake: Which words came out of their mouth? Put the marks round those only. Explanation after the second: Only “I can swim” was spoken. The comma goes inside, and the sentence ends with a full stop.
-- Which one is right? Options: “I found a coin,” said Leo. \| “I found a coin, said Leo.” \| “I found a coin” said Leo \| I found a coin, “said Leo.”  
+- Which one is right? Options: I found a coin, “said Leo.” \| “I found a coin,” said Leo. \| “I found a coin, said Leo.” \| “I found a coin” said Leo  
   Answer: “I found a coin,” said Leo.. Clue after the first mistake: Which words came out of their mouth? Put the marks round those only. Explanation after the second: Only “I found a coin” was spoken. The comma goes inside, and the sentence ends with a full stop.
-- Which one is right? Options: “We are lost” whispered Ann \| “We are lost,” whispered Ann. \| We are lost, “whispered Ann.” \| “We are lost, whispered Ann.”  
-  Answer: “We are lost,” whispered Ann.. Clue after the first mistake: Which words came out of their mouth? Put the marks round those only. Explanation after the second: Only “We are lost” was spoken. The comma goes inside, and the sentence ends with a full stop.
+- Which one is right? Options: Dinner is ready, “called Dad.” \| “Dinner is ready, called Dad.” \| “Dinner is ready,” called Dad. \| “Dinner is ready” called Dad  
+  Answer: “Dinner is ready,” called Dad.. Clue after the first mistake: Which words came out of their mouth? Put the marks round those only. Explanation after the second: Only “Dinner is ready” was spoken. The comma goes inside, and the sentence ends with a full stop.
+- Which one is right? Options: I can swim, “said Zoe.” \| “I can swim, said Zoe.” \| “I can swim” said Zoe \| “I can swim,” said Zoe.  
+  Answer: “I can swim,” said Zoe.. Clue after the first mistake: Which words came out of their mouth? Put the marks round those only. Explanation after the second: Only “I can swim” was spoken. The comma goes inside, and the sentence ends with a full stop.
 
 ### A or an? (3G5 Choose a or an)
 
@@ -799,21 +801,21 @@ Listen to the first sound
 
 Level 1
 
-- \_\_\_ old car Options: a \| an  
-  Answer: an. Clue after the first mistake: Say the word out loud. What is the very first sound? Explanation after the second: Old car starts with a vowel sound, so we say an old car.
+- \_\_\_ honest man Options: an \| a  
+  Answer: an. Clue after the first mistake: Say the word out loud. What is the very first sound? Explanation after the second: Honest man starts with a vowel sound, so we say an honest man.
 - \_\_\_ egg Options: an \| a  
   Answer: an. Clue after the first mistake: Say the word out loud. What is the very first sound? Explanation after the second: Egg starts with a vowel sound, so we say an egg.
-- \_\_\_ unicorn Options: an \| a  
-  Answer: a. Clue after the first mistake: Say the word out loud. What is the very first sound? Explanation after the second: Unicorn does not start with a vowel sound, so we say a unicorn.
+- \_\_\_ apple Options: an \| a  
+  Answer: an. Clue after the first mistake: Say the word out loud. What is the very first sound? Explanation after the second: Apple starts with a vowel sound, so we say an apple.
 
 Level 3
 
-- \_\_\_ dog Options: an \| a  
-  Answer: a. Clue after the first mistake: Say the word out loud. What is the very first sound? Explanation after the second: Dog does not start with a vowel sound, so we say a dog.
-- \_\_\_ unicorn Options: a \| an  
-  Answer: a. Clue after the first mistake: Say the word out loud. What is the very first sound? Explanation after the second: Unicorn does not start with a vowel sound, so we say a unicorn.
-- \_\_\_ hour Options: a \| an  
-  Answer: an. Clue after the first mistake: Say the word out loud. What is the very first sound? Explanation after the second: Hour starts with a vowel sound, so we say an hour.
+- \_\_\_ old car Options: a \| an  
+  Answer: an. Clue after the first mistake: Say the word out loud. What is the very first sound? Explanation after the second: Old car starts with a vowel sound, so we say an old car.
+- \_\_\_ uniform Options: a \| an  
+  Answer: a. Clue after the first mistake: Say the word out loud. What is the very first sound? Explanation after the second: Uniform does not start with a vowel sound, so we say a uniform.
+- \_\_\_ apple Options: a \| an  
+  Answer: an. Clue after the first mistake: Say the word out loud. What is the very first sound? Explanation after the second: Apple starts with a vowel sound, so we say an apple.
 
 ### Sentence builder (3G1 Join ideas with when, if, because and although)
 
@@ -821,21 +823,21 @@ Put the words in order
 
 Level 1
 
-- Build the sentence. Items: rained, \| we \| Although \| outside. \| played \| it  
-  Answer: Although it rained, we played outside.. Clue after the first mistake: Look for the capital and the comma. Explanation after the second: Although it rained, we played outside.
-- Build the sentence. Items: slept \| ate. \| dog \| we \| The \| while  
+- Build the sentence. Items: ate. \| while \| The \| slept \| we \| dog  
   Answer: The dog slept while we ate.. Clue after the first mistake: Start with the capital letter. While joins two things at the same time. Explanation after the second: The dog slept while we ate.
-- Build the sentence. Items: lost \| hat. \| her \| new \| has \| She  
+- Build the sentence. Items: hat. \| has \| new \| lost \| her \| She  
   Answer: She has lost her new hat.. Clue after the first mistake: Start with who. Has goes with lost. Explanation after the second: She has lost her new hat.
+- Build the sentence. Items: Soon \| bus \| the \| will \| come.  
+  Answer: Soon the bus will come.. Clue after the first mistake: Start with the word that says when. Explanation after the second: Soon the bus will come.
 
 Level 3
 
-- Build the sentence. Items: ate. \| while \| slept \| we \| dog \| The  
+- Build the sentence. Items: dog \| The \| slept \| ate. \| we \| while  
   Answer: The dog slept while we ate.. Clue after the first mistake: Start with the capital letter. While joins two things at the same time. Explanation after the second: The dog slept while we ate.
-- Build the sentence. Items: was \| home \| it \| late. \| We \| because \| went  
-  Answer: We went home because it was late.. Clue after the first mistake: Start with who. Because comes before the reason. Explanation after the second: We went home because it was late.
-- Build the sentence. Items: played \| rained, \| outside. \| we \| Although \| it  
-  Answer: Although it rained, we played outside.. Clue after the first mistake: Look for the capital and the comma. Explanation after the second: Although it rained, we played outside.
+- Build the sentence. Items: bus \| the \| Soon \| come. \| will  
+  Answer: Soon the bus will come.. Clue after the first mistake: Start with the word that says when. Explanation after the second: Soon the bus will come.
+- Build the sentence. Items: we \| me, \| will \| help \| If \| you \| finish.  
+  Answer: If you help me, we will finish.. Clue after the first mistake: Look for the capital and the comma. Explanation after the second: If you help me, we will finish.
 
 ### News editor (3W7 Check grammar, spelling and punctuation)
 
@@ -845,19 +847,19 @@ Level 1
 
 - Tap the word that is wrong. “She has went to the shop.”  
   Answer: went. Clue after the first mistake: What comes after has? Explanation after the second: She has gone to the shop.
-- Tap the word that is wrong. “The boys was playing in the park.”  
-  Answer: was. Clue after the first mistake: How many boys? Explanation after the second: The boys were playing.
 - Tap the word that is wrong. “He ran quick to the bus.”  
   Answer: quick. Clue after the first mistake: How did he run? Explanation after the second: Quickly tells us how.
+- Tap the word that is wrong. “I sleeped at my aunt's house.”  
+  Answer: sleeped. Clue after the first mistake: Is it a regular verb? Explanation after the second: The past of sleep is slept.
 
 Level 3
 
-- Tap the word that is wrong. “He ran quick to the bus.”  
-  Answer: quick. Clue after the first mistake: How did he run? Explanation after the second: Quickly tells us how.
-- Tap the word that is wrong. “She has went to the shop.”  
-  Answer: went. Clue after the first mistake: What comes after has? Explanation after the second: She has gone to the shop.
-- Tap the word that is wrong. “I sleeped at my aunt's house.”  
-  Answer: sleeped. Clue after the first mistake: Is it a regular verb? Explanation after the second: The past of sleep is slept.
+- Tap the word that is wrong. “The cat licked it's paw.”  
+  Answer: it's. Clue after the first mistake: Try saying “it is paw”. Explanation after the second: Its, with no apostrophe, shows belonging.
+- Tap the word that is wrong. “The boys was playing in the park.”  
+  Answer: was. Clue after the first mistake: How many boys? Explanation after the second: The boys were playing.
+- Tap the word that is wrong. “I ate a apple at lunch.”  
+  Answer: a. Clue after the first mistake: What sound does apple start with? Explanation after the second: An apple, because of the vowel sound.
 
 ## Short animated stories
 
@@ -873,9 +875,9 @@ Questions after the story:
 
 - Do you need an exchange for 63 − 8? Options: No \| Yes  
   Answer: Yes. Clue after the first mistake: Can you take 8 from 3? Explanation after the second: 3 is less than 8, so you exchange a ten.
-- 63 − 8 Options: 65 \| 71 \| 55  
+- 63 − 8 Options: 55 \| 65 \| 71  
   Answer: 55. Clue after the first mistake: Exchange a ten: 5 tens and 13 ones. Explanation after the second: 13 − 8 = 5, and 5 tens are left: 55.
-- After an exchange, 74 is 6 tens and … Options: 14 ones \| 4 ones \| 10 ones  
+- After an exchange, 74 is 6 tens and … Options: 14 ones \| 10 ones \| 4 ones  
   Answer: 14 ones. Clue after the first mistake: The ten became ten ones. Add them to the 4. Explanation after the second: 10 + 4 = 14 ones.
 
 ### Ten equal pieces (3F1 Count in tenths)
@@ -888,11 +890,11 @@ Questions after the story:
 
 Questions after the story:
 
-- How many tenths make one whole? Options: 1 \| 10 \| 100  
+- How many tenths make one whole? Options: 1 \| 100 \| 10  
   Answer: 10. Clue after the first mistake: How many pieces did we cut? Explanation after the second: 10/10 = 1.
-- How much is not shaded? Options: 3/10 \| 7/10 \| 3/7 *\[picture shown: {"type":"fraction","items":\[{"n":7,"d":10}\]}\]*  
+- How much is not shaded? Options: 7/10 \| 3/7 \| 3/10 *\[picture shown: {"type":"fraction","items":\[{"n":7,"d":10}\]}\]*  
   Answer: 3/10. Clue after the first mistake: Count the empty pieces. Explanation after the second: 10 − 7 = 3, so 3/10 is empty.
-- What comes next? 8/10, 9/10, … Options: 10/11 \| 9/11 \| 10/10  
+- What comes next? 8/10, 9/10, … Options: 9/11 \| 10/10 \| 10/11  
   Answer: 10/10. Clue after the first mistake: Count one more tenth. Explanation after the second: 9/10 and one more tenth make 10/10, which is 1.
 
 ### Past and to (3E6 Tell the time to the nearest minute, with Roman numerals too)
@@ -909,7 +911,7 @@ Questions after the story:
   Answer: quarter to 8. Clue after the first mistake: Which hour is coming next? Explanation after the second: 15 minutes are left before 8.
 - What time is it? Options: 20 minutes past 2 \| 20 minutes to 3 \| 20 minutes to 2 *\[picture shown: {"type":"clock","h":2,"m":20}\]*  
   Answer: 20 minutes past 2. Clue after the first mistake: Which side is the long hand on? Explanation after the second: It is on the right side, so it is past.
-- 8:50 is the same as … Options: 50 minutes to 9 \| 10 minutes to 8 \| 10 minutes to 9  
+- 8:50 is the same as … Options: 10 minutes to 9 \| 50 minutes to 9 \| 10 minutes to 8  
   Answer: 10 minutes to 9. Clue after the first mistake: How many minutes until the next hour? Explanation after the second: 60 − 50 = 10, and the next hour is 9.
 
 ### Catch the words (3G4 Use inverted commas for speech)
@@ -924,9 +926,9 @@ Questions after the story:
 
 - Which words did Tom speak? “Stop,” said Tom. Options: Stop \| said Tom \| Tom  
   Answer: Stop. Clue after the first mistake: Look inside the marks. Explanation after the second: The marks catch only the spoken words.
-- Which one is right? Options: “Run! shouted Eve.” \| Run! “shouted Eve.” \| “Run!” shouted Eve.  
+- Which one is right? Options: Run! “shouted Eve.” \| “Run!” shouted Eve. \| “Run! shouted Eve.”  
   Answer: “Run!” shouted Eve.. Clue after the first mistake: What did Eve say? Explanation after the second: Only Run! was spoken.
-- What is missing? “I am here” said Dad. Options: a question mark \| a capital letter \| a comma  
+- What is missing? “I am here” said Dad. Options: a capital letter \| a question mark \| a comma  
   Answer: a comma. Clue after the first mistake: Look just before the second mark. Explanation after the second: “I am here,” said Dad.
 
 ## Test the teacher: answers with known results

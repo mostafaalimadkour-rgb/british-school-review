@@ -4,6 +4,8 @@ This is the content of the running app, printed from its own files.
 
 ## Curriculum
 
+The official curriculum sets Year 1 on its own. Spoken language is set for Years 1 to 6 together.
+
 ### Maths
 
 #### Counting and numbers
@@ -172,7 +174,7 @@ This is the content of the running app, printed from its own files.
 
 ## Official requirements and where each is taught and checked
 
-! also needs another person. ^ also needs paper or real things. ~ taught in Year 2.
+! also needs another person. ^ also needs paper or real things. ~ taught in Year 2, by this app's own plan unless the area is grammar.
 
 - \[Maths: Number and place value\] Count to and across 100, forwards and backwards, beginning with 0 or 1, or from any given number **1N1**
 - \[Maths: Number and place value\] Count, read and write numbers to 100 in numerals; count in multiples of 2s, 5s and 10s **1N2,1N3**
@@ -591,20 +593,20 @@ Count carefully, then choose the number
 
 Level 1
 
-- How many dots? Options: 6 \| 8 \| 5 \| 7 *\[picture shown: {"type":"objects","n":6}\]*  
-  Answer: 6. Clue after the first mistake: Each full row has 10 dots, with a gap after 5. Count the full rows first. Explanation after the second: There are 6 dots. That makes 6.
-- How many dots? Options: 9 \| 7 \| 8 \| 6 *\[picture shown: {"type":"objects","n":7}\]*  
+- How many dots? Options: 7 \| 9 \| 6 \| 8 *\[picture shown: {"type":"objects","n":7}\]*  
   Answer: 7. Clue after the first mistake: Each full row has 10 dots, with a gap after 5. Count the full rows first. Explanation after the second: There are 7 dots. That makes 7.
-- How many dots? Options: 7 \| 6 \| 5 \| 8 *\[picture shown: {"type":"objects","n":6}\]*  
-  Answer: 6. Clue after the first mistake: Each full row has 10 dots, with a gap after 5. Count the full rows first. Explanation after the second: There are 6 dots. That makes 6.
+- How many dots? Options: 4 \| 6 \| 5 \| 7 *\[picture shown: {"type":"objects","n":5}\]*  
+  Answer: 5. Clue after the first mistake: Each full row has 10 dots, with a gap after 5. Count the full rows first. Explanation after the second: There are 5 dots. That makes 5.
+- How many dots? Options: 4 \| 5 \| 6 \| 7 *\[picture shown: {"type":"objects","n":5}\]*  
+  Answer: 5. Clue after the first mistake: Each full row has 10 dots, with a gap after 5. Count the full rows first. Explanation after the second: There are 5 dots. That makes 5.
 
 Level 3
 
-- How many dots? Options: 19 \| 18 \| 20 \| 17 *\[picture shown: {"type":"objects","n":18}\]*  
-  Answer: 18. Clue after the first mistake: Each full row has 10 dots, with a gap after 5. Count the full rows first. Explanation after the second: There are 1 full row of 10 and 8 more. That makes 18.
-- How many dots? Options: 21 \| 22 \| 19 \| 20 *\[picture shown: {"type":"objects","n":20}\]*  
-  Answer: 20. Clue after the first mistake: Each full row has 10 dots, with a gap after 5. Count the full rows first. Explanation after the second: There are 2 full rows of 10 and 0 more. That makes 20.
-- How many dots? Options: 16 \| 15 \| 14 \| 17 *\[picture shown: {"type":"objects","n":15}\]*  
+- How many dots? Options: 20 \| 18 \| 19 \| 21 *\[picture shown: {"type":"objects","n":19}\]*  
+  Answer: 19. Clue after the first mistake: Each full row has 10 dots, with a gap after 5. Count the full rows first. Explanation after the second: There are 1 full row of 10 and 9 more. That makes 19.
+- How many dots? Options: 22 \| 20 \| 23 \| 21 *\[picture shown: {"type":"objects","n":21}\]*  
+  Answer: 21. Clue after the first mistake: Each full row has 10 dots, with a gap after 5. Count the full rows first. Explanation after the second: There are 2 full rows of 10 and 1 more. That makes 21.
+- How many dots? Options: 16 \| 14 \| 15 \| 17 *\[picture shown: {"type":"objects","n":15}\]*  
   Answer: 15. Clue after the first mistake: Each full row has 10 dots, with a gap after 5. Count the full rows first. Explanation after the second: There are 1 full row of 10 and 5 more. That makes 15.
 
 ### Tens and ones (1N2 Read and write numbers to 100)
@@ -613,21 +615,21 @@ Sticks are tens. Little cubes are ones
 
 Level 1
 
-- What number is this? Options: 51 \| 25 \| 15 \| 6 *\[picture shown: {"type":"tens","number":15}\]*  
-  Answer: 15. Clue after the first mistake: Count the long sticks: 10, 20, 30. Then add the little cubes. Explanation after the second: 1 ten and 5 ones make 15.
-- What number is this? Options: 4 \| 22 \| 32 *\[picture shown: {"type":"tens","number":22}\]*  
-  Answer: 22. Clue after the first mistake: Count the long sticks: 10, 20, 30. Then add the little cubes. Explanation after the second: 2 tens and 2 ones make 22.
-- What number is this? Options: 9 \| 28 \| 18 \| 81 *\[picture shown: {"type":"tens","number":18}\]*  
+- What number is this? Options: 3 \| 21 \| 22 \| 12 *\[picture shown: {"type":"tens","number":12}\]*  
+  Answer: 12. Clue after the first mistake: Count the long sticks: 10, 20, 30. Then add the little cubes. Explanation after the second: 1 ten and 2 ones make 12.
+- What number is this? Options: 37 \| 73 \| 47 \| 10 *\[picture shown: {"type":"tens","number":37}\]*  
+  Answer: 37. Clue after the first mistake: Count the long sticks: 10, 20, 30. Then add the little cubes. Explanation after the second: 3 tens and 7 ones make 37.
+- What number is this? Options: 81 \| 18 \| 28 \| 9 *\[picture shown: {"type":"tens","number":18}\]*  
   Answer: 18. Clue after the first mistake: Count the long sticks: 10, 20, 30. Then add the little cubes. Explanation after the second: 1 ten and 8 ones make 18.
 
 Level 3
 
-- What number is this? Options: 56 \| 66 \| 65 \| 11 *\[picture shown: {"type":"tens","number":56}\]*  
-  Answer: 56. Clue after the first mistake: Count the long sticks: 10, 20, 30. Then add the little cubes. Explanation after the second: 5 tens and 6 ones make 56.
-- What number is this? Options: 39 \| 11 \| 92 \| 29 *\[picture shown: {"type":"tens","number":29}\]*  
-  Answer: 29. Clue after the first mistake: Count the long sticks: 10, 20, 30. Then add the little cubes. Explanation after the second: 2 tens and 9 ones make 29.
-- What number is this? Options: 67 \| 12 \| 57 \| 75 *\[picture shown: {"type":"tens","number":57}\]*  
-  Answer: 57. Clue after the first mistake: Count the long sticks: 10, 20, 30. Then add the little cubes. Explanation after the second: 5 tens and 7 ones make 57.
+- What number is this? Options: 26 \| 16 \| 7 \| 61 *\[picture shown: {"type":"tens","number":16}\]*  
+  Answer: 16. Clue after the first mistake: Count the long sticks: 10, 20, 30. Then add the little cubes. Explanation after the second: 1 ten and 6 ones make 16.
+- What number is this? Options: 39 \| 12 \| 103 \| 93 *\[picture shown: {"type":"tens","number":93}\]*  
+  Answer: 93. Clue after the first mistake: Count the long sticks: 10, 20, 30. Then add the little cubes. Explanation after the second: 9 tens and 3 ones make 93.
+- What number is this? Options: 59 \| 49 \| 13 \| 94 *\[picture shown: {"type":"tens","number":49}\]*  
+  Answer: 49. Clue after the first mistake: Count the long sticks: 10, 20, 30. Then add the little cubes. Explanation after the second: 4 tens and 9 ones make 49.
 
 ### Best friends (1A2 Know number bonds to 10 and 20)
 
@@ -635,19 +637,19 @@ Find the number friend that makes 10 or 20
 
 Level 1
 
-- 1 + ? = 10  
-  Answer: 9. Clue after the first mistake: Start at 1. How many jumps to 10? Explanation after the second: 1 and 9 make 10.
-- 6 + ? = 10  
-  Answer: 4. Clue after the first mistake: Start at 6. How many jumps to 10? Explanation after the second: 6 and 4 make 10.
-- 3 + ? = 10  
-  Answer: 7. Clue after the first mistake: Start at 3. How many jumps to 10? Explanation after the second: 3 and 7 make 10.
+- 8 + ? = 10  
+  Answer: 2. Clue after the first mistake: Start at 8. How many jumps to 10? Explanation after the second: 8 and 2 make 10.
+- 2 + ? = 10  
+  Answer: 8. Clue after the first mistake: Start at 2. How many jumps to 10? Explanation after the second: 2 and 8 make 10.
+- 0 + ? = 10  
+  Answer: 10. Clue after the first mistake: Start at 0. How many jumps to 10? Explanation after the second: 0 and 10 make 10.
 
 Level 3
 
-- 4 + ? = 10  
-  Answer: 6. Clue after the first mistake: Start at 4. How many jumps to 10? Explanation after the second: 4 and 6 make 10.
-- 20 − 16 = ?  
-  Answer: 4. Clue after the first mistake: Start at 16. How many jumps to 20? Explanation after the second: 16 and 4 make 20.
+- 10 + ? = 10  
+  Answer: 0. Clue after the first mistake: Start at 10. How many jumps to 10? Explanation after the second: 10 and 0 make 10.
+- 20 − 0 = ?  
+  Answer: 20. Clue after the first mistake: Start at 0. How many jumps to 20? Explanation after the second: 0 and 20 make 20.
 - 10 + ? = 10  
   Answer: 0. Clue after the first mistake: Start at 10. How many jumps to 10? Explanation after the second: 10 and 0 make 10.
 
@@ -657,21 +659,21 @@ Hop forward to add. Hop back to take away
 
 Level 1
 
-- 5 + 4 *\[picture shown: {"type":"line","min":0,"max":10,"marks":\[5\]}\]*  
-  Answer: 9. Clue after the first mistake: Put your finger on 5. Hop forward 4. Do not count 5 as a hop. Explanation after the second: 5 + 4 = 9.
-- 7 − 3 *\[picture shown: {"type":"line","min":0,"max":10,"marks":\[7\]}\]*  
-  Answer: 4. Clue after the first mistake: Put your finger on 7. Hop back 3. Do not count 7 as a hop. Explanation after the second: 7 − 3 = 4.
 - 5 + 1 *\[picture shown: {"type":"line","min":0,"max":10,"marks":\[5\]}\]*  
   Answer: 6. Clue after the first mistake: Put your finger on 5. Hop forward 1. Do not count 5 as a hop. Explanation after the second: 5 + 1 = 6.
+- 3 − 2 *\[picture shown: {"type":"line","min":0,"max":10,"marks":\[3\]}\]*  
+  Answer: 1. Clue after the first mistake: Put your finger on 3. Hop back 2. Do not count 3 as a hop. Explanation after the second: 3 − 2 = 1.
+- 3 + 2 *\[picture shown: {"type":"line","min":0,"max":10,"marks":\[3\]}\]*  
+  Answer: 5. Clue after the first mistake: Put your finger on 3. Hop forward 2. Do not count 3 as a hop. Explanation after the second: 3 + 2 = 5.
 
 Level 3
 
-- 10 + 1 *\[picture shown: {"type":"line","min":0,"max":20,"marks":\[10\]}\]*  
-  Answer: 11. Clue after the first mistake: Put your finger on 10. Hop forward 1. Do not count 10 as a hop. Explanation after the second: 10 + 1 = 11.
-- 15 − 13 *\[picture shown: {"type":"line","min":0,"max":20,"marks":\[15\]}\]*  
-  Answer: 2. Clue after the first mistake: Put your finger on 15. Hop back 13. Do not count 15 as a hop. Explanation after the second: 15 − 13 = 2.
-- 12 + 8 *\[picture shown: {"type":"line","min":0,"max":20,"marks":\[12\]}\]*  
-  Answer: 20. Clue after the first mistake: Put your finger on 12. Hop forward 8. Do not count 12 as a hop. Explanation after the second: 12 + 8 = 20.
+- 8 + 3 *\[picture shown: {"type":"line","min":0,"max":20,"marks":\[8\]}\]*  
+  Answer: 11. Clue after the first mistake: Put your finger on 8. Hop forward 3. Do not count 8 as a hop. Explanation after the second: 8 + 3 = 11.
+- 15 − 9 *\[picture shown: {"type":"line","min":0,"max":20,"marks":\[15\]}\]*  
+  Answer: 6. Clue after the first mistake: Put your finger on 15. Hop back 9. Do not count 15 as a hop. Explanation after the second: 15 − 9 = 6.
+- 3 + 8 *\[picture shown: {"type":"line","min":0,"max":20,"marks":\[3\]}\]*  
+  Answer: 11. Clue after the first mistake: Put your finger on 3. Hop forward 8. Do not count 3 as a hop. Explanation after the second: 3 + 8 = 11.
 
 ### Counting steps (1N3 Count in 2s, 5s and 10s)
 
@@ -679,21 +681,21 @@ Count in 2s, 5s and 10s
 
 Level 1
 
-- 10, 20, 30, ?  
-  Answer: 40. Clue after the first mistake: These are steps of 10. Explanation after the second: Counting in 10s: 10, 20, 30, 40.
+- 8, 10, 12, ?  
+  Answer: 14. Clue after the first mistake: These are steps of 2. Explanation after the second: Counting in 2s: 8, 10, 12, 14.
 - 6, 8, 10, ?  
   Answer: 12. Clue after the first mistake: These are steps of 2. Explanation after the second: Counting in 2s: 6, 8, 10, 12.
-- 4, 6, 8, ?  
-  Answer: 10. Clue after the first mistake: These are steps of 2. Explanation after the second: Counting in 2s: 4, 6, 8, 10.
+- 30, 40, 50, ?  
+  Answer: 60. Clue after the first mistake: These are steps of 10. Explanation after the second: Counting in 10s: 30, 40, 50, 60.
 
 Level 3
 
-- 40, 50, 60, ?  
-  Answer: 70. Clue after the first mistake: These are steps of 10. Explanation after the second: Counting in 10s: 40, 50, 60, 70.
-- ?, 14, 16, 18  
-  Answer: 12. Clue after the first mistake: These are steps of 2. Explanation after the second: Counting in 2s: 12, 14, 16, 18.
-- 5, ?, 15, 20  
-  Answer: 10. Clue after the first mistake: These are steps of 5. Explanation after the second: Counting in 5s: 5, 10, 15, 20.
+- 60, ?, 80, 90  
+  Answer: 70. Clue after the first mistake: These are steps of 10. Explanation after the second: Counting in 10s: 60, 70, 80, 90.
+- 20, 25, ?, 35  
+  Answer: 30. Clue after the first mistake: These are steps of 5. Explanation after the second: Counting in 5s: 20, 25, 30, 35.
+- 10, ?, 30, 40  
+  Answer: 20. Clue after the first mistake: These are steps of 10. Explanation after the second: Counting in 10s: 10, 20, 30, 40.
 
 ### What time is it? (1E10 Tell the time: o'clock and half past)
 
@@ -701,21 +703,21 @@ Read the clock: o'clock and half past
 
 Level 1
 
-- What time is it? Options: 9 o'clock \| half past 8 \| 8 o'clock \| half past 12 *\[picture shown: {"type":"clock","h":8,"m":0}\]*  
-  Answer: 8 o'clock. Clue after the first mistake: Look at the long hand first. On 12 it is o'clock. On 6 it is half past. Explanation after the second: The long hand is on 12, so it is o'clock. The short hand is on 8.
-- What time is it? Options: 6 o'clock \| half past 6 \| half past 12 \| 7 o'clock *\[picture shown: {"type":"clock","h":6,"m":0}\]*  
+- What time is it? Options: 12 o'clock \| 1 o'clock \| half past 11 \| half past 12 *\[picture shown: {"type":"clock","h":12,"m":0}\]*  
+  Answer: 12 o'clock. Clue after the first mistake: Look at the long hand first. On 12 it is o'clock. On 6 it is half past. Explanation after the second: The long hand is on 12, so it is o'clock. The short hand is on 12.
+- What time is it? Options: 7 o'clock \| half past 12 \| 6 o'clock \| half past 6 *\[picture shown: {"type":"clock","h":6,"m":0}\]*  
   Answer: 6 o'clock. Clue after the first mistake: Look at the long hand first. On 12 it is o'clock. On 6 it is half past. Explanation after the second: The long hand is on 12, so it is o'clock. The short hand is on 6.
-- What time is it? Options: half past 12 \| half past 10 \| 10 o'clock \| 11 o'clock *\[picture shown: {"type":"clock","h":10,"m":0}\]*  
-  Answer: 10 o'clock. Clue after the first mistake: Look at the long hand first. On 12 it is o'clock. On 6 it is half past. Explanation after the second: The long hand is on 12, so it is o'clock. The short hand is on 10.
+- What time is it? Options: 7 o'clock \| 6 o'clock \| half past 12 \| half past 6 *\[picture shown: {"type":"clock","h":6,"m":0}\]*  
+  Answer: 6 o'clock. Clue after the first mistake: Look at the long hand first. On 12 it is o'clock. On 6 it is half past. Explanation after the second: The long hand is on 12, so it is o'clock. The short hand is on 6.
 
 Level 3
 
-- What time is it? Options: half past 12 \| 6 o'clock \| half past 1 \| 12 o'clock *\[picture shown: {"type":"clock","h":12,"m":30}\]*  
-  Answer: half past 12. Clue after the first mistake: Look at the long hand first. On 12 it is o'clock. On 6 it is half past. Explanation after the second: The long hand is on 6, so it is half past. The short hand has just gone past 12.
-- What time is it? Options: 3 o'clock \| half past 3 \| half past 4 \| 6 o'clock *\[picture shown: {"type":"clock","h":3,"m":30}\]*  
+- What time is it? Options: 3 o'clock \| 6 o'clock \| half past 3 \| half past 4 *\[picture shown: {"type":"clock","h":3,"m":30}\]*  
   Answer: half past 3. Clue after the first mistake: Look at the long hand first. On 12 it is o'clock. On 6 it is half past. Explanation after the second: The long hand is on 6, so it is half past. The short hand has just gone past 3.
-- What time is it? Options: half past 9 \| 9 o'clock \| half past 12 \| 10 o'clock *\[picture shown: {"type":"clock","h":9,"m":0}\]*  
-  Answer: 9 o'clock. Clue after the first mistake: Look at the long hand first. On 12 it is o'clock. On 6 it is half past. Explanation after the second: The long hand is on 12, so it is o'clock. The short hand is on 9.
+- What time is it? Options: half past 12 \| half past 11 \| 12 o'clock \| 11 o'clock *\[picture shown: {"type":"clock","h":11,"m":0}\]*  
+  Answer: 11 o'clock. Clue after the first mistake: Look at the long hand first. On 12 it is o'clock. On 6 it is half past. Explanation after the second: The long hand is on 12, so it is o'clock. The short hand is on 11.
+- What time is it? Options: 6 o'clock \| half past 6 \| 7 o'clock \| half past 12 *\[picture shown: {"type":"clock","h":6,"m":0}\]*  
+  Answer: 6 o'clock. Clue after the first mistake: Look at the long hand first. On 12 it is o'clock. On 6 it is half past. Explanation after the second: The long hand is on 12, so it is o'clock. The short hand is on 6.
 
 ### Shape hunt (1S1 Name flat shapes)
 
@@ -723,21 +725,21 @@ Name flat and solid shapes
 
 Level 1
 
+- What is this shape called? Options: circle \| square \| rectangle \| triangle *\[picture shown: {"type":"shape","name":"circle"}\]*  
+  Answer: circle. Clue after the first mistake: Count the sides and the corners. Explanation after the second: It has one curved side and no corners.
+- What is this shape called? Options: square \| triangle \| circle \| rectangle *\[picture shown: {"type":"shape","name":"square"}\]*  
+  Answer: square. Clue after the first mistake: Count the sides and the corners. Explanation after the second: It has 4 sides, all the same length.
 - What is this shape called? Options: triangle \| circle \| square \| rectangle *\[picture shown: {"type":"shape","name":"rectangle"}\]*  
   Answer: rectangle. Clue after the first mistake: Count the sides and the corners. Explanation after the second: It has 4 sides: 2 long and 2 short here.
-- What is this shape called? Options: triangle \| square \| circle \| rectangle *\[picture shown: {"type":"shape","name":"square"}\]*  
-  Answer: square. Clue after the first mistake: Count the sides and the corners. Explanation after the second: It has 4 sides, all the same length.
-- What is this shape called? Options: triangle \| circle \| rectangle \| square *\[picture shown: {"type":"shape","name":"triangle"}\]*  
-  Answer: triangle. Clue after the first mistake: Count the sides and the corners. Explanation after the second: It has 3 sides and 3 corners.
 
 Level 3
 
-- What is this shape called? Options: pyramid \| cuboid \| cube \| sphere *\[picture shown: {"type":"shape","name":"pyramid"}\]*  
-  Answer: pyramid. Clue after the first mistake: It is a solid shape. You could pick it up. What does it look like? Explanation after the second: It is solid. Its sides meet at a point.
-- What is this shape called? Options: cube \| pyramid \| cuboid \| sphere *\[picture shown: {"type":"shape","name":"cube"}\]*  
-  Answer: cube. Clue after the first mistake: It is a solid shape. You could pick it up. What does it look like? Explanation after the second: It is solid. Every face is a square.
-- What is this shape called? Options: triangle \| circle \| square \| rectangle *\[picture shown: {"type":"shape","name":"circle"}\]*  
+- What is this shape called? Options: square \| rectangle \| triangle \| circle *\[picture shown: {"type":"shape","name":"circle"}\]*  
   Answer: circle. Clue after the first mistake: Count the sides and the corners. Explanation after the second: It has one curved side and no corners.
+- What is this shape called? Options: square \| triangle \| circle \| rectangle *\[picture shown: {"type":"shape","name":"triangle"}\]*  
+  Answer: triangle. Clue after the first mistake: Count the sides and the corners. Explanation after the second: It has 3 sides and 3 corners.
+- What is this shape called? Options: sphere \| cube \| pyramid \| cuboid *\[picture shown: {"type":"shape","name":"sphere"}\]*  
+  Answer: sphere. Clue after the first mistake: It is a solid shape. You could pick it up. What does it look like? Explanation after the second: It is solid and round, like a ball.
 
 ### Penny purse (1E7 Know coins and notes)
 
@@ -745,21 +747,21 @@ Add the coins
 
 Level 1
 
-- How much money is this? Options: 5p \| 3p \| 4p \| 2p *\[picture shown: {"type":"coins","items":\["2p","1p"\]}\]*  
-  Answer: 3p. Clue after the first mistake: Read the number on each coin. Start with the biggest one and count on. Explanation after the second: 2p + 1p = 3p.
-- How much money is this? Options: 11p \| 2p \| 9p \| 10p *\[picture shown: {"type":"coins","items":\["5p","5p"\]}\]*  
-  Answer: 10p. Clue after the first mistake: Read the number on each coin. Start with the biggest one and count on. Explanation after the second: 5p + 5p = 10p.
-- How much money is this? Options: 1p \| 2p \| 3p \| 4p *\[picture shown: {"type":"coins","items":\["1p","1p"\]}\]*  
-  Answer: 2p. Clue after the first mistake: Read the number on each coin. Start with the biggest one and count on. Explanation after the second: 1p + 1p = 2p.
+- How much money is this? Options: 5p \| 4p \| 3p \| 2p *\[picture shown: {"type":"coins","items":\["2p","2p"\]}\]*  
+  Answer: 4p. Clue after the first mistake: Read the number on each coin. Start with the biggest one and count on. Explanation after the second: 2p + 2p = 4p.
+- How much money is this? Options: 2p \| 8p \| 7p \| 6p *\[picture shown: {"type":"coins","items":\["5p","2p"\]}\]*  
+  Answer: 7p. Clue after the first mistake: Read the number on each coin. Start with the biggest one and count on. Explanation after the second: 5p + 2p = 7p.
+- How much money is this? Options: 8p \| 2p \| 6p \| 7p *\[picture shown: {"type":"coins","items":\["5p","2p"\]}\]*  
+  Answer: 7p. Clue after the first mistake: Read the number on each coin. Start with the biggest one and count on. Explanation after the second: 5p + 2p = 7p.
 
 Level 3
 
-- How much money is this? Options: 14p \| 3p \| 12p \| 13p *\[picture shown: {"type":"coins","items":\["10p","2p","1p"\]}\]*  
-  Answer: 13p. Clue after the first mistake: Read the number on each coin. Start with the biggest one and count on. Explanation after the second: 10p + 2p + 1p = 13p.
-- How much money is this? Options: 33p \| 3p \| 31p \| 32p *\[picture shown: {"type":"coins","items":\["20p","10p","2p"\]}\]*  
-  Answer: 32p. Clue after the first mistake: Read the number on each coin. Start with the biggest one and count on. Explanation after the second: 20p + 10p + 2p = 32p.
-- How much money is this? Options: 25p \| 24p \| 23p \| 3p *\[picture shown: {"type":"coins","items":\["20p","2p","2p"\]}\]*  
-  Answer: 24p. Clue after the first mistake: Read the number on each coin. Start with the biggest one and count on. Explanation after the second: 20p + 2p + 2p = 24p.
+- How much money is this? Options: 22p \| 24p \| 23p \| 3p *\[picture shown: {"type":"coins","items":\["20p","2p","1p"\]}\]*  
+  Answer: 23p. Clue after the first mistake: Read the number on each coin. Start with the biggest one and count on. Explanation after the second: 20p + 2p + 1p = 23p.
+- How much money is this? Options: 45p \| 46p \| 44p \| 3p *\[picture shown: {"type":"coins","items":\["20p","20p","5p"\]}\]*  
+  Answer: 45p. Clue after the first mistake: Read the number on each coin. Start with the biggest one and count on. Explanation after the second: 20p + 20p + 5p = 45p.
+- How much money is this? Options: 3p \| 28p \| 26p \| 27p *\[picture shown: {"type":"coins","items":\["20p","5p","2p"\]}\]*  
+  Answer: 27p. Clue after the first mistake: Read the number on each coin. Start with the biggest one and count on. Explanation after the second: 20p + 5p + 2p = 27p.
 
 ### Fair shares (1F1 Find one half)
 
@@ -767,21 +769,21 @@ Find halves and quarters
 
 Level 1
 
-- What is half of 2? Options: 1 \| 3 \| 11 \| 2 *\[picture shown: {"type":"objects","n":2}\]*  
-  Answer: 1. Clue after the first mistake: Share the dots into 2 equal groups. How many are in one group? Explanation after the second: 2 shared into 2 equal groups is 1 in each group.
-- What is half of 4? Options: 3 \| 4 \| 2 \| 1 *\[picture shown: {"type":"objects","n":4}\]*  
-  Answer: 2. Clue after the first mistake: Share the dots into 2 equal groups. How many are in one group? Explanation after the second: 4 shared into 2 equal groups is 2 in each group.
-- What is half of 6? Options: 5 \| 4 \| 3 \| 2 *\[picture shown: {"type":"objects","n":6}\]*  
+- What is half of 6? Options: 2 \| 4 \| 3 \| 5 *\[picture shown: {"type":"objects","n":6}\]*  
   Answer: 3. Clue after the first mistake: Share the dots into 2 equal groups. How many are in one group? Explanation after the second: 6 shared into 2 equal groups is 3 in each group.
+- What is half of 6? Options: 4 \| 3 \| 5 \| 2 *\[picture shown: {"type":"objects","n":6}\]*  
+  Answer: 3. Clue after the first mistake: Share the dots into 2 equal groups. How many are in one group? Explanation after the second: 6 shared into 2 equal groups is 3 in each group.
+- What is half of 8? Options: 4 \| 3 \| 6 \| 5 *\[picture shown: {"type":"objects","n":8}\]*  
+  Answer: 4. Clue after the first mistake: Share the dots into 2 equal groups. How many are in one group? Explanation after the second: 8 shared into 2 equal groups is 4 in each group.
 
 Level 3
 
-- What is half of 4? Options: 2 \| 4 \| 1 \| 3 *\[picture shown: {"type":"objects","n":4}\]*  
+- What is half of 6? Options: 3 \| 4 \| 2 \| 5 *\[picture shown: {"type":"objects","n":6}\]*  
+  Answer: 3. Clue after the first mistake: Share the dots into 2 equal groups. How many are in one group? Explanation after the second: 6 shared into 2 equal groups is 3 in each group.
+- What is a quarter of 4? Options: 11 \| 1 \| 3 \| 2 *\[picture shown: {"type":"objects","n":4}\]*  
+  Answer: 1. Clue after the first mistake: Share the dots into 4 equal groups. How many are in one group? Explanation after the second: 4 shared into 4 equal groups is 1 in each group.
+- What is half of 4? Options: 1 \| 2 \| 3 \| 4 *\[picture shown: {"type":"objects","n":4}\]*  
   Answer: 2. Clue after the first mistake: Share the dots into 2 equal groups. How many are in one group? Explanation after the second: 4 shared into 2 equal groups is 2 in each group.
-- What is a quarter of 8? Options: 2 \| 1 \| 3 \| 4 *\[picture shown: {"type":"objects","n":8}\]*  
-  Answer: 2. Clue after the first mistake: Share the dots into 4 equal groups. How many are in one group? Explanation after the second: 8 shared into 4 equal groups is 2 in each group.
-- What is half of 8? Options: 5 \| 6 \| 4 \| 3 *\[picture shown: {"type":"objects","n":8}\]*  
-  Answer: 4. Clue after the first mistake: Share the dots into 2 equal groups. How many are in one group? Explanation after the second: 8 shared into 2 equal groups is 4 in each group.
 
 ### Missing sounds (1H1 Spell words with the sounds you know)
 
@@ -789,21 +791,21 @@ Choose the letters that finish the word
 
 Level 1
 
-- It floats on water. b\_\_t Options: oa \| ai \| ee  
-  Answer: oa. Clue after the first mistake: Say the whole word slowly. Which sound is missing? Explanation after the second: boat: the letters oa make the missing sound.
-- It shines at night. st\_\_ Options: or \| er \| ar  
-  Answer: ar. Clue after the first mistake: Say the whole word slowly. Which sound is missing? Explanation after the second: star: the letters ar make the missing sound.
-- You wash in it. ba\_\_ Options: sh \| th \| ng  
+- It is dark then. n\_\_t Options: igh \| ai \| ee  
+  Answer: igh. Clue after the first mistake: Say the whole word slowly. Which sound is missing? Explanation after the second: night: the letters igh make the missing sound.
+- It is under your mouth. \_\_in Options: th \| sh \| ch  
+  Answer: ch. Clue after the first mistake: Say the whole word slowly. Which sound is missing? Explanation after the second: chin: the letters ch make the missing sound.
+- You wash in it. ba\_\_ Options: th \| sh \| ng  
   Answer: th. Clue after the first mistake: Say the whole word slowly. Which sound is missing? Explanation after the second: bath: the letters th make the missing sound.
 
 Level 3
 
-- It sails on the sea. \_\_ip Options: th \| ch \| sh  
-  Answer: sh. Clue after the first mistake: Say the whole word slowly. Which sound is missing? Explanation after the second: ship: the letters sh make the missing sound.
-- You wear it on a finger. ri\_\_ Options: ng \| nk \| sh  
-  Answer: ng. Clue after the first mistake: Say the whole word slowly. Which sound is missing? Explanation after the second: ring: the letters ng make the missing sound.
-- It is under your mouth. \_\_in Options: ch \| th \| sh  
-  Answer: ch. Clue after the first mistake: Say the whole word slowly. Which sound is missing? Explanation after the second: chin: the letters ch make the missing sound.
+- You eat with it. f\_\_k Options: or \| ir \| ar  
+  Answer: or. Clue after the first mistake: Say the whole word slowly. Which sound is missing? Explanation after the second: fork: the letters or make the missing sound.
+- Rain comes from it. cl\_\_d Options: oa \| ou \| oi  
+  Answer: ou. Clue after the first mistake: Say the whole word slowly. Which sound is missing? Explanation after the second: cloud: the letters ou make the missing sound.
+- You wash in it. ba\_\_ Options: sh \| ng \| th  
+  Answer: th. Clue after the first mistake: Say the whole word slowly. Which sound is missing? Explanation after the second: bath: the letters th make the missing sound.
 
 ### Tricky words (1H2 Spell tricky words)
 
@@ -812,20 +814,20 @@ Hear or see a tricky word, then spell it
 Level 1
 
 - Listen, or look for 3 seconds. Then spell the word.  
-  Answer: some. Clue after the first mistake: It ends with an e you cannot hear. Explanation after the second: some. It ends with an e you cannot hear.
-- Listen, or look for 3 seconds. Then spell the word.  
   Answer: love. Clue after the first mistake: The middle is o. Explanation after the second: love. The middle is o.
 - Listen, or look for 3 seconds. Then spell the word.  
-  Answer: school. Clue after the first mistake: s, then c, then h, then oo. Explanation after the second: school. s, then c, then h, then oo.
+  Answer: come. Clue after the first mistake: It ends with an e you cannot hear. Explanation after the second: come. It ends with an e you cannot hear.
+- Listen, or look for 3 seconds. Then spell the word.  
+  Answer: one. Clue after the first mistake: It starts with o, but you hear w. Explanation after the second: one. It starts with o, but you hear w.
 
 Level 3
 
 - Listen, or look for 3 seconds. Then spell the word.  
-  Answer: were. Clue after the first mistake: It has two e's. Explanation after the second: were. It has two e's.
+  Answer: where. Clue after the first mistake: You can see here inside it. Explanation after the second: where. You can see here inside it.
 - Listen, or look for 3 seconds. Then spell the word.  
-  Answer: some. Clue after the first mistake: It ends with an e you cannot hear. Explanation after the second: some. It ends with an e you cannot hear.
+  Answer: said. Clue after the first mistake: The middle is ai, not e. Explanation after the second: said. The middle is ai, not e.
 - Listen, or look for 3 seconds. Then spell the word.  
-  Answer: come. Clue after the first mistake: It ends with an e you cannot hear. Explanation after the second: come. It ends with an e you cannot hear.
+  Answer: they. Clue after the first mistake: It ends in ey. Explanation after the second: they. It ends in ey.
 
 ### Mend the sentence (1G3 Use a capital letter, full stop, ? and !)
 
@@ -833,21 +835,21 @@ Put the words in order
 
 Level 1
 
-- Build the sentence. Items: The \| on \| the \| sat \| cat \| mat.  
-  Answer: The cat sat on the mat.. Clue after the first mistake: Which word has a capital letter? It goes first. Explanation after the second: The cat sat on the mat.
-- Build the sentence. Items: frog! \| at \| big \| Look \| that  
-  Answer: Look at that big frog!. Clue after the first mistake: Start with the capital letter. Explanation after the second: Look at that big frog!
-- Build the sentence. Items: we \| Can \| go \| park? \| the \| to  
+- Build the sentence. Items: red \| like \| I \| jam.  
+  Answer: I like red jam.. Clue after the first mistake: Which word is always a capital? It goes first here. Explanation after the second: I like red jam.
+- Build the sentence. Items: The \| big \| fast. \| ran \| dog  
+  Answer: The big dog ran fast.. Clue after the first mistake: Start with the capital letter. Where is the full stop? Explanation after the second: The big dog ran fast.
+- Build the sentence. Items: park? \| the \| Can \| we \| to \| go  
   Answer: Can we go to the park?. Clue after the first mistake: It is a question. It starts with Can. Explanation after the second: Can we go to the park?
 
 Level 3
 
-- Build the sentence. Items: big \| frog! \| that \| at \| Look  
-  Answer: Look at that big frog!. Clue after the first mistake: Start with the capital letter. Explanation after the second: Look at that big frog!
-- Build the sentence. Items: had \| We \| fish \| chips. \| and  
-  Answer: We had fish and chips.. Clue after the first mistake: Start with the capital letter. Explanation after the second: We had fish and chips.
-- Build the sentence. Items: is \| bed. \| the \| on \| My \| hat  
+- Build the sentence. Items: go \| the \| to \| park? \| we \| Can  
+  Answer: Can we go to the park?. Clue after the first mistake: It is a question. It starts with Can. Explanation after the second: Can we go to the park?
+- Build the sentence. Items: the \| on \| hat \| My \| is \| bed.  
   Answer: My hat is on the bed.. Clue after the first mistake: Start with the capital letter. Where is the full stop? Explanation after the second: My hat is on the bed.
+- Build the sentence. Items: chips. \| had \| and \| We \| fish  
+  Answer: We had fish and chips.. Clue after the first mistake: Start with the capital letter. Explanation after the second: We had fish and chips.
 
 ### Capital letter spy (1G4 Use a capital for names, places, days and I)
 
@@ -864,10 +866,10 @@ Level 1
 
 Level 3
 
-- Tap the word that needs a capital letter. “Dad and anna are here.”  
-  Answer: anna. Clue after the first mistake: Look for a name, a place, a day, the word I, or the first word. Explanation after the second: It is a name.
 - Tap the word that needs a capital letter. “We swim on monday.”  
   Answer: monday.. Clue after the first mistake: Look for a name, a place, a day, the word I, or the first word. Explanation after the second: It is a day of the week.
+- Tap the word that needs a capital letter. “It is cold on friday.”  
+  Answer: friday.. Clue after the first mistake: Look for a name, a place, a day, the word I, or the first word. Explanation after the second: It is a day of the week.
 - Tap the word that needs a capital letter. “Can i have a cake?”  
   Answer: i. Clue after the first mistake: Look for a name, a place, a day, the word I, or the first word. Explanation after the second: I is always a capital when it means me.
 
@@ -877,21 +879,21 @@ Add -s or -es
 
 Level 1
 
-- One dog, two … Options: dog \| doges \| dogs  
-  Answer: dogs. Clue after the first mistake: Say it out loud. Do you hear an extra beat at the end? Explanation after the second: No extra beat, so add -s: dogs.
-- One frog, two … Options: frog \| froges \| frogs  
-  Answer: frogs. Clue after the first mistake: Say it out loud. Do you hear an extra beat at the end? Explanation after the second: No extra beat, so add -s: frogs.
-- One box, two … Options: boxs \| boxes \| box  
+- One dish, two … Options: dishs \| dishes \| dish  
+  Answer: dishes. Clue after the first mistake: Say it out loud. Do you hear an extra beat at the end? Explanation after the second: You hear an extra beat, so add -es: dishes.
+- One box, two … Options: boxes \| boxs \| box  
   Answer: boxes. Clue after the first mistake: Say it out loud. Do you hear an extra beat at the end? Explanation after the second: You hear an extra beat, so add -es: boxes.
+- One dog, two … Options: doges \| dog \| dogs  
+  Answer: dogs. Clue after the first mistake: Say it out loud. Do you hear an extra beat at the end? Explanation after the second: No extra beat, so add -s: dogs.
 
 Level 3
 
-- One glass, two … Options: glasss \| glasses \| glass  
-  Answer: glasses. Clue after the first mistake: Say it out loud. Do you hear an extra beat at the end? Explanation after the second: You hear an extra beat, so add -es: glasses.
-- One frog, two … Options: frog \| frogs \| froges  
+- One cat, two … Options: cats \| cates \| cat  
+  Answer: cats. Clue after the first mistake: Say it out loud. Do you hear an extra beat at the end? Explanation after the second: No extra beat, so add -s: cats.
+- One bench, two … Options: bench \| benchs \| benches  
+  Answer: benches. Clue after the first mistake: Say it out loud. Do you hear an extra beat at the end? Explanation after the second: You hear an extra beat, so add -es: benches.
+- One frog, two … Options: froges \| frogs \| frog  
   Answer: frogs. Clue after the first mistake: Say it out loud. Do you hear an extra beat at the end? Explanation after the second: No extra beat, so add -s: frogs.
-- One fox, two … Options: foxs \| fox \| foxes  
-  Answer: foxes. Clue after the first mistake: Say it out loud. Do you hear an extra beat at the end? Explanation after the second: You hear an extra beat, so add -es: foxes.
 
 ### Days train (1H3 Spell the days of the week)
 
@@ -899,21 +901,21 @@ Put the days in the right order
 
 Level 1
 
-- Which day comes after Wednesday? Options: Tuesday \| Saturday \| Thursday \| Friday  
-  Answer: Thursday. Clue after the first mistake: Say the days in order from Monday. Explanation after the second: Wednesday, then Thursday.
-- Which day comes before Sunday? Options: Thursday \| Saturday \| Tuesday \| Monday  
-  Answer: Saturday. Clue after the first mistake: Say the days in order from Monday. Explanation after the second: Saturday, then Sunday.
-- Which day comes after Thursday? Options: Sunday \| Friday \| Saturday \| Monday  
-  Answer: Friday. Clue after the first mistake: Say the days in order from Monday. Explanation after the second: Thursday, then Friday.
+- Which day comes after Monday? Options: Thursday \| Wednesday \| Saturday \| Tuesday  
+  Answer: Tuesday. Clue after the first mistake: Say the days in order from Monday. Explanation after the second: Monday, then Tuesday.
+- Which day comes before Wednesday? Options: Monday \| Friday \| Thursday \| Tuesday  
+  Answer: Tuesday. Clue after the first mistake: Say the days in order from Monday. Explanation after the second: Tuesday, then Wednesday.
+- Which day comes after Sunday? Options: Monday \| Tuesday \| Saturday \| Thursday  
+  Answer: Monday. Clue after the first mistake: Say the days in order from Monday. Explanation after the second: Sunday, then Monday.
 
 Level 3
 
-- Which day comes after Tuesday? Options: Friday \| Thursday \| Wednesday \| Monday  
+- Which day comes after Tuesday? Options: Saturday \| Monday \| Thursday \| Wednesday  
   Answer: Wednesday. Clue after the first mistake: Say the days in order from Monday. Explanation after the second: Tuesday, then Wednesday.
-- Which day comes before Wednesday? Options: Tuesday \| Saturday \| Thursday \| Sunday  
-  Answer: Tuesday. Clue after the first mistake: Say the days in order from Monday. Explanation after the second: Tuesday, then Wednesday.
-- Which day comes after Thursday? Options: Tuesday \| Monday \| Friday \| Sunday  
-  Answer: Friday. Clue after the first mistake: Say the days in order from Monday. Explanation after the second: Thursday, then Friday.
+- Which day comes before Saturday? Options: Thursday \| Sunday \| Monday \| Friday  
+  Answer: Friday. Clue after the first mistake: Say the days in order from Monday. Explanation after the second: Friday, then Saturday.
+- Which day comes after Sunday? Options: Tuesday \| Monday \| Wednesday \| Saturday  
+  Answer: Monday. Clue after the first mistake: Say the days in order from Monday. Explanation after the second: Sunday, then Monday.
 
 ## Short animated stories
 
@@ -927,11 +929,11 @@ Level 3
 
 Questions after the story:
 
-- What number is this? Options: 6 \| 42 \| 24 *\[picture shown: {"type":"tens","number":24}\]*  
+- What number is this? Options: 6 \| 24 \| 42 *\[picture shown: {"type":"tens","number":24}\]*  
   Answer: 24. Clue after the first mistake: Count the sticks first: 10, 20. Explanation after the second: 2 tens and 4 ones make 24.
-- How many tens are in 50? Options: 0 \| 5 \| 50  
+- How many tens are in 50? Options: 50 \| 0 \| 5  
   Answer: 5. Clue after the first mistake: 10, 20, 30, 40, 50. How many did you say? Explanation after the second: 50 is 5 tens.
-- Which is bigger? Options: 41 \| 14  
+- Which is bigger? Options: 14 \| 41  
   Answer: 41. Clue after the first mistake: Which one has more tens? Explanation after the second: 41 has 4 tens. 14 has only 1 ten.
 
 ### Is it fair? (1F1 Find one half)
@@ -944,9 +946,9 @@ Questions after the story:
 
 Questions after the story:
 
-- A half means the two parts are … Options: very big \| the same size \| any size  
+- A half means the two parts are … Options: the same size \| very big \| any size  
   Answer: the same size. Clue after the first mistake: Is it fair? Explanation after the second: Halves must be equal.
-- Which piece is bigger? Options: one half \| one quarter  
+- Which piece is bigger? Options: one quarter \| one half  
   Answer: one half. Clue after the first mistake: How many friends share it? Explanation after the second: 2 friends get bigger pieces than 4 friends.
 - What is half of 6? Options: 6 \| 2 \| 3 *\[picture shown: {"type":"objects","n":6}\]*  
   Answer: 3. Clue after the first mistake: Share the dots between 2 friends. Explanation after the second: 3 and 3 make 6.
@@ -961,9 +963,9 @@ Questions after the story:
 
 Questions after the story:
 
-- What time is it? Options: 12 o'clock \| half past 7 \| 7 o'clock *\[picture shown: {"type":"clock","h":7,"m":0}\]*  
+- What time is it? Options: 7 o'clock \| half past 7 \| 12 o'clock *\[picture shown: {"type":"clock","h":7,"m":0}\]*  
   Answer: 7 o'clock. Clue after the first mistake: Where is the long hand? Explanation after the second: The long hand is on 12 and the short hand is on 7.
-- What time is it? Options: 1 o'clock \| half past 1 \| half past 6 *\[picture shown: {"type":"clock","h":1,"m":30}\]*  
+- What time is it? Options: half past 6 \| half past 1 \| 1 o'clock *\[picture shown: {"type":"clock","h":1,"m":30}\]*  
   Answer: half past 1. Clue after the first mistake: Where is the long hand? Explanation after the second: The long hand is on 6, so it is half past. The short hand is just past 1.
 - Which hand shows the hour? Options: the short hand \| the long hand  
   Answer: the short hand. Clue after the first mistake: Think of 3 o'clock. Explanation after the second: The short hand shows the hour.
@@ -978,11 +980,11 @@ Questions after the story:
 
 Questions after the story:
 
-- Which one is right? Options: the sun is hot. \| The sun is hot. \| The sun is hot  
+- Which one is right? Options: The sun is hot \| the sun is hot. \| The sun is hot.  
   Answer: The sun is hot.. Clue after the first mistake: Look at the start. Then look at the end. Explanation after the second: It starts with a capital and ends with a full stop.
-- What goes at the end? Where is my hat Options: ! \| ? \| .  
+- What goes at the end? Where is my hat Options: ! \| . \| ?  
   Answer: ?. Clue after the first mistake: Is it asking something? Explanation after the second: It is a question.
-- How many sentences? I ran. I fell. Mum came. Options: 3 \| 1 \| 6  
+- How many sentences? I ran. I fell. Mum came. Options: 6 \| 3 \| 1  
   Answer: 3. Clue after the first mistake: Count the full stops. Explanation after the second: There are 3 full stops, so 3 sentences.
 
 ## Test the teacher: answers with known results
