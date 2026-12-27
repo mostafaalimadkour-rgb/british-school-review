@@ -1,0 +1,1001 @@
+# Year 5: all the content
+
+This is the content of the running app, printed from its own files.
+
+## Curriculum
+
+### Maths
+
+#### Place value
+
+- **N1 Read, write, order and compare numbers to 1,000,000**  
+  Small skills: read and write 6-digit numbers; say what each digit is worth; order numbers. Usual mistakes: reads the zeros wrongly, so 305,040 becomes 35,040; compares the first digits without counting places. Stands on: Y4: numbers to 10,000. Picture: place.
+- **N2 Count in steps of powers of 10 up to 1,000,000**  
+  Small skills: count on and back in 10s, 100s, 1,000s; cross a boundary such as 9,990 to 10,000; find the rule. Usual mistakes: changes the wrong digit; gets stuck when a 9 must change. Stands on: N1 Read, write, order and compare numbers to 1,000,000. Picture: line.
+- **N3 Use negative numbers in context and count through 0**  
+  Small skills: place negatives on a line; count through zero; find the difference between temperatures. Usual mistakes: thinks −8 is bigger than −3; counts zero twice or misses it. Stands on: Y4: counting back through 0. Picture: line.
+- **N4 Round to the nearest 10, 100, 1,000, 10,000 and 100,000**  
+  Small skills: find the two nearest multiples; choose the closer one; know that 5 rounds up. Usual mistakes: looks at the wrong digit; rounds in steps, digit by digit. Stands on: N1 Read, write, order and compare numbers to 1,000,000. Picture: line.
+- **N5 Solve number and practical problems with all of these**  
+  Small skills: spot what the problem asks; choose place value, rounding or negatives; check the answer. Usual mistakes: starts calculating before reading to the end. Stands on: N1 Read, write, order and compare numbers to 1,000,000; N3 Use negative numbers in context and count through 0; N4 Round to the nearest 10, 100, 1,000, 10,000 and 100,000. Picture: bar.
+- **N6 Read Roman numerals to 1,000 (M) and years**  
+  Small skills: know I V X L C D M; add from left to right; subtract when a smaller letter comes first. Usual mistakes: writes IIII or VX; reads IV as 6. Stands on: Y4: Roman numerals to 100. Picture: table.
+
+#### Addition and subtraction
+
+- **A1 Add and subtract numbers with more than 4 digits in columns**  
+  Small skills: line up the digits by place; exchange ten for one; check with the inverse. Usual mistakes: lines up from the left; takes the smaller digit from the larger whichever is on top. Stands on: N1 Read, write, order and compare numbers to 1,000,000. Picture: place.
+- **A2 Add and subtract mentally with larger numbers**  
+  Small skills: split numbers; use near numbers such as 1,999; choose a quick method. Usual mistakes: adjusts the wrong way after rounding. Stands on: N2 Count in steps of powers of 10 up to 1,000,000. Picture: line.
+- **A3 Use rounding to check answers and choose accuracy**  
+  Small skills: round each number; estimate first; compare the estimate with the answer. Usual mistakes: rounds after calculating; rounds so roughly that it does not help. Stands on: N4 Round to the nearest 10, 100, 1,000, 10,000 and 100,000; A1 Add and subtract numbers with more than 4 digits in columns. Picture: line.
+- **A4 Solve multi-step problems, deciding which operation and why**  
+  Small skills: find the hidden step; draw a bar model; choose each operation. Usual mistakes: uses only the last two numbers; picks an operation from one key word. Stands on: A1 Add and subtract numbers with more than 4 digits in columns; A3 Use rounding to check answers and choose accuracy. Picture: bar.
+
+#### Multiplication and division
+
+- **M1 Find multiples, factors, factor pairs and common factors**  
+  Small skills: list factor pairs in order; list multiples; find what two lists share. Usual mistakes: mixes up factors and multiples; forgets 1 and the number itself. Stands on: Y4: times tables to 12 × 12. Picture: array.
+- **M2 Know prime numbers, prime factors and composite numbers**  
+  Small skills: explain prime and composite; split a number into prime factors. Usual mistakes: thinks 1 is prime; thinks every odd number is prime. Stands on: M1 Find multiples, factors, factor pairs and common factors. Picture: array.
+- **M3 Decide if a number up to 100 is prime; recall primes to 19**  
+  Small skills: test by 2, 3, 5 and 7; recall primes to 19. Usual mistakes: calls 51, 57 or 91 prime. Stands on: M2 Know prime numbers, prime factors and composite numbers. Picture: array.
+- **M4 Multiply up to 4 digits by 1 or 2 digits (long multiplication)**  
+  Small skills: split numbers by place; multiply each part; add the parts. Usual mistakes: forgets the placeholder zero; forgets to multiply every part. Stands on: Y4: 3 digits × 1 digit; A1 Add and subtract numbers with more than 4 digits in columns. Picture: array.
+- **M5 Multiply and divide mentally using known facts**  
+  Small skills: recall table facts; use one fact to find others; double and halve. Usual mistakes: adds instead of multiplies; loses a zero. Stands on: Y4: times tables to 12 × 12. Picture: array.
+- **M6 Short division: up to 4 digits by 1 digit, with remainders**  
+  Small skills: share each digit from the left; exchange the remainder; decide what the remainder means. Usual mistakes: forgets a zero in the answer; always rounds the remainder up or always ignores it. Stands on: M5 Multiply and divide mentally using known facts. Picture: place.
+- **M7 Multiply and divide by 10, 100 and 1,000, including decimals**  
+  Small skills: slide the digits left or right; keep zero as a placeholder. Usual mistakes: just adds a zero, so 3.7 × 10 becomes 3.70; moves the wrong way. Stands on: N2 Count in steps of powers of 10 up to 1,000,000; F9 Read, write, order and compare up to 3 decimal places. Picture: place.
+- **M8 Use square and cube numbers, ² and ³**  
+  Small skills: square a number; cube a number; read ² and ³. Usual mistakes: reads 5² as 5 × 2. Stands on: M1 Find multiples, factors, factor pairs and common factors. Picture: array.
+- **M9 Solve problems with factors, multiples, squares and cubes**  
+  Small skills: decide which idea fits; make a list in order; explain why. Usual mistakes: stops at the first answer that works. Stands on: M1 Find multiples, factors, factor pairs and common factors; M8 Use square and cube numbers, ² and ³. Picture: array.
+- **M10 Combine all four operations; understand the equals sign**  
+  Small skills: do multiplication and division before addition and subtraction; balance both sides of =. Usual mistakes: works from left to right only; thinks = means “write the answer”. Stands on: A4 Solve multi-step problems, deciding which operation and why; M4 Multiply up to 4 digits by 1 or 2 digits (long multiplication); M6 Short division: up to 4 digits by 1 digit, with remainders. Picture: bar.
+- **M11 Solve scaling and simple rate problems**  
+  Small skills: find one part first; scale up or down; compare “times as many”. Usual mistakes: adds the difference instead of multiplying. Stands on: M10 Combine all four operations; understand the equals sign; F5 Multiply proper fractions and mixed numbers by whole numbers. Picture: bar.
+
+#### Fractions, decimals and percentages
+
+- **F1 Compare and order fractions with related denominators**  
+  Small skills: make the bottoms match; compare the tops; put in order. Usual mistakes: thinks a bigger bottom means a bigger fraction. Stands on: F2 Find equivalent fractions, including tenths and hundredths. Picture: fraction.
+- **F2 Find equivalent fractions, including tenths and hundredths**  
+  Small skills: multiply or divide top and bottom by the same number; link tenths and hundredths. Usual mistakes: adds the same number to top and bottom. Stands on: Y4: families of equivalent fractions; M1 Find multiples, factors, factor pairs and common factors. Picture: fraction.
+- **F3 Convert between mixed numbers and improper fractions**  
+  Small skills: count how many wholes fit; find the part left over; go back again. Usual mistakes: joins digits, so 2 1/3 becomes 21/3. Stands on: F2 Find equivalent fractions, including tenths and hundredths. Picture: fraction.
+- **F4 Add and subtract fractions with the same or related denominators**  
+  Small skills: find a shared bottom number; change the fraction; add or subtract the tops. Usual mistakes: adds the bottoms; changes the bottom but not the top. Stands on: F2 Find equivalent fractions, including tenths and hundredths; M1 Find multiples, factors, factor pairs and common factors. Picture: fraction.
+- **F5 Multiply proper fractions and mixed numbers by whole numbers**  
+  Small skills: see multiplication as repeated adding; multiply the top; change to a mixed number. Usual mistakes: multiplies the bottom too. Stands on: F3 Convert between mixed numbers and improper fractions. Picture: fraction.
+- **F6 Write decimals as fractions, such as 0.71 = 71/100**  
+  Small skills: name the last decimal place; write it over 10, 100 or 1,000. Usual mistakes: writes 0.07 as 7/10. Stands on: Y4: tenths and hundredths. Picture: place.
+- **F7 Use thousandths and link them to tenths and hundredths**  
+  Small skills: count in thousandths; exchange ten thousandths for one hundredth. Usual mistakes: thinks 0.125 is bigger than 0.5 because 125 is bigger than 5. Stands on: F6 Write decimals as fractions, such as 0.71 = 71/100. Picture: place.
+- **F8 Round decimals to a whole number and to 1 decimal place**  
+  Small skills: find the two nearest whole numbers or tenths; look at the next digit. Usual mistakes: rounds every digit in a chain. Stands on: F9 Read, write, order and compare up to 3 decimal places; N4 Round to the nearest 10, 100, 1,000, 10,000 and 100,000. Picture: line.
+- **F9 Read, write, order and compare up to 3 decimal places**  
+  Small skills: compare place by place from the left; add zeros to help. Usual mistakes: thinks the longest decimal is the largest. Stands on: F7 Use thousandths and link them to tenths and hundredths. Picture: line.
+- **F10 Solve problems with up to 3 decimal places**  
+  Small skills: line up the points; choose the operation; check the size. Usual mistakes: lines up the last digits instead of the points. Stands on: F9 Read, write, order and compare up to 3 decimal places. Picture: place.
+- **F11 Understand per cent; write it as a fraction and a decimal**  
+  Small skills: read per cent as out of 100; change to hundredths; change to a decimal. Usual mistakes: writes 5% as 0.5. Stands on: F6 Write decimals as fractions, such as 0.71 = 71/100. Picture: fraction.
+- **F12 Solve problems using percentage and decimal equivalents**  
+  Small skills: use 50%, 25%, 10% and 20%; find a percentage of an amount; compare. Usual mistakes: divides by the percentage, so 20% becomes ÷ 20. Stands on: F11 Understand per cent; write it as a fraction and a decimal; F2 Find equivalent fractions, including tenths and hundredths. Picture: bar.
+
+#### Measurement
+
+- **E1 Convert between metric units**  
+  Small skills: know kilo, centi, milli; choose × or ÷; check the size makes sense. Usual mistakes: multiplies when changing to a bigger unit. Stands on: M7 Multiply and divide by 10, 100 and 1,000, including decimals. Picture: table.
+- **E2 Use rough metric and imperial equivalents (inches, pounds, pints)**  
+  Small skills: use about 2.5 cm to an inch, about 2.2 pounds to a kg; say “about”. Usual mistakes: treats a rough value as exact. Stands on: E1 Convert between metric units. Picture: line.
+- **E3 Find the perimeter of composite rectilinear shapes**  
+  Small skills: find missing sides; walk all the way round; add. Usual mistakes: leaves out the sides with no label. Stands on: Y4: perimeter of rectangles. Picture: array.
+- **E4 Calculate the area of rectangles; estimate irregular areas**  
+  Small skills: multiply length by width; use square units; count part squares. Usual mistakes: mixes up area and perimeter. Stands on: M5 Multiply and divide mentally using known facts. Picture: array.
+- **E5 Estimate volume and capacity**  
+  Small skills: picture 1 cm³; count layers; estimate a container. Usual mistakes: counts only the cubes that can be seen. Stands on: M8 Use square and cube numbers, ² and ³. Picture: array.
+- **E6 Solve problems converting units of time**  
+  Small skills: change hours, minutes and seconds; bridge the hour; use weeks and years. Usual mistakes: treats an hour as 100 minutes. Stands on: M5 Multiply and divide mentally using known facts. Picture: line.
+- **E7 Solve measure problems using decimals and all operations**  
+  Small skills: choose the units; make them match; do more than one step. Usual mistakes: mixes grams and kilograms. Stands on: E1 Convert between metric units; M10 Combine all four operations; understand the equals sign; F10 Solve problems with up to 3 decimal places. Picture: bar.
+
+#### Geometry
+
+- **S1 Identify 3-D shapes from 2-D drawings**  
+  Small skills: count faces, edges and corners; match nets and views; name the solid. Usual mistakes: counts only what the drawing shows. Stands on: Y4: 2-D shapes. Picture: words.
+- **S2 Estimate and compare acute, obtuse and reflex angles**  
+  Small skills: know 90°, 180°, 360°; say acute, obtuse or reflex; estimate. Usual mistakes: judges an angle by how long its lines are. Stands on: Y4: acute and obtuse angles. Picture: angle.
+- **S3 Draw and measure angles in degrees**  
+  Small skills: put the centre on the corner; start at zero; read the right scale. Usual mistakes: reads the wrong scale on the protractor. Stands on: S2 Estimate and compare acute, obtuse and reflex angles. Picture: angle.
+- **S4 Use angles at a point (360°), on a line (180°) and multiples of 90°**  
+  Small skills: use 180° on a line; use 360° at a point; subtract what is known. Usual mistakes: uses 180° when it should be 360°. Stands on: S3 Draw and measure angles in degrees. Picture: angle.
+- **S5 Use facts about rectangles to find missing lengths and angles**  
+  Small skills: use equal opposite sides; use right angles; find missing lengths. Usual mistakes: assumes all four sides are equal. Stands on: S4 Use angles at a point (360°), on a line (180°) and multiples of 90°; E3 Find the perimeter of composite rectilinear shapes. Picture: array.
+- **S6 Tell regular from irregular polygons by reasoning**  
+  Small skills: check all sides are equal; check all angles are equal; explain. Usual mistakes: thinks a rectangle or a rhombus is regular. Stands on: S3 Draw and measure angles in degrees. Picture: words.
+- **P1 Describe a shape's position after reflection or translation**  
+  Small skills: count squares left, right, up, down; reflect in a line; keep the size. Usual mistakes: moves only one corner; slides instead of flipping. Stands on: Y4: coordinates, first quadrant. Picture: table.
+
+#### Statistics
+
+- **T1 Solve problems using a line graph**  
+  Small skills: read both axes; read between marks; compare two points. Usual mistakes: reads the nearest number without checking the scale. Stands on: A4 Solve multi-step problems, deciding which operation and why. Picture: line.
+- **T2 Complete, read and interpret tables and timetables**  
+  Small skills: find the row and the column; fill gaps; work out time taken. Usual mistakes: reads the wrong row; subtracts times as if they were decimals. Stands on: E6 Solve problems converting units of time. Picture: table.
+
+### English
+
+#### Reading
+
+- **R1 Use root words, prefixes and suffixes to work out new words**  
+  Small skills: find the root; say what the prefix does; say what the suffix does. Usual mistakes: sees a prefix that is not there, such as re in reach. Stands on: nothing earlier. Picture: words.
+- **R2 Work out word meaning from context and ask questions**  
+  Small skills: read the sentence before and after; swap in another word; check it fits. Usual mistakes: gives the everyday meaning when the text uses another. Stands on: R1 Use root words, prefixes and suffixes to work out new words. Picture: words.
+- **R3 Retrieve and record information from non-fiction**  
+  Small skills: find the key word; scan; copy the exact fact. Usual mistakes: answers from memory instead of the text. Stands on: nothing earlier. Picture: words.
+- **R4 Infer feelings, thoughts and motives, with evidence**  
+  Small skills: notice what a person does and says; say how they feel; prove it with words. Usual mistakes: gives a feeling with no evidence; writes what is already stated. Stands on: R3 Retrieve and record information from non-fiction. Picture: words.
+- **R5 Predict from details stated and implied**  
+  Small skills: use clues so far; say what may happen; give a reason. Usual mistakes: guesses something with no clue in the text. Stands on: R4 Infer feelings, thoughts and motives, with evidence. Picture: words.
+- **R6 Summarise main ideas from more than one paragraph**  
+  Small skills: find the main point of each paragraph; leave out small details; say it briefly. Usual mistakes: copies a detail instead of the main idea. Stands on: R3 Retrieve and record information from non-fiction. Picture: words.
+- **R7 Tell fact from opinion**  
+  Small skills: ask “can it be checked?”; notice judging words such as best. Usual mistakes: thinks an opinion is a false fact. Stands on: R3 Retrieve and record information from non-fiction. Picture: words.
+- **R8 Discuss how authors use language, including figurative language** (marked Year 6)  
+  Small skills: find the comparison; say what picture it makes; say why the writer chose it. Usual mistakes: names a simile but does not explain its effect. Stands on: R4 Infer feelings, thoughts and motives, with evidence. Picture: words.
+- **R9 Compare within and across books; discuss themes** (marked Year 6)  
+  Small skills: find what is the same; find what is different; prove both. Usual mistakes: describes each text but never compares. Stands on: R6 Summarise main ideas from more than one paragraph. Picture: words.
+
+#### Grammar and punctuation
+
+- **G1 Use relative clauses: who, which, where, when, whose, that**  
+  Small skills: find the noun; choose who, which, where, whose or that; add the clause next to it. Usual mistakes: puts the clause far from its noun; uses which for people. Stands on: nothing earlier. Picture: words.
+- **G2 Show possibility with modal verbs and adverbs**  
+  Small skills: order might, should, will, must; use perhaps, surely. Usual mistakes: writes “might of”. Stands on: nothing earlier. Picture: line.
+- **G3 Mark parenthesis with brackets, dashes or commas**  
+  Small skills: find the extra part; mark both ends; check the sentence works without it. Usual mistakes: marks only one end. Stands on: G1 Use relative clauses: who, which, where, when, whose, that. Picture: words.
+- **G4 Use commas to make meaning clear**  
+  Small skills: mark an opening part; separate a list; mark who is spoken to. Usual mistakes: puts a comma between the subject and its verb. Stands on: nothing earlier. Picture: words.
+- **G5 Use the perfect form of verbs for time and cause**  
+  Small skills: use have, has or had with the past form; show which action came first. Usual mistakes: writes “I have went”. Stands on: nothing earlier. Picture: line.
+- **G6 Use expanded noun phrases**  
+  Small skills: add adjectives before; add “with” or “of” after; keep it clear. Usual mistakes: piles up adjectives. Stands on: nothing earlier. Picture: words.
+- **G7 Use passive verbs** (marked Year 6)  
+  Small skills: put what receives the action first; use a form of be; leave out or add “by”. Usual mistakes: changes who does the action. Stands on: G5 Use the perfect form of verbs for time and cause. Picture: words.
+- **G8 Join clauses with semicolons, colons or dashes** (marked Year 6)  
+  Small skills: check both halves are full sentences; choose ; or : or a dash. Usual mistakes: uses a semicolon before a part that is not a sentence. Stands on: G4 Use commas to make meaning clear. Picture: words.
+- **G9 Use hyphens, colons in lists and consistent bullet points** (marked Year 6)  
+  Small skills: use a hyphen to join; use a colon before a list; punctuate bullets the same way. Usual mistakes: puts a colon after a verb such as “are:”. Stands on: G4 Use commas to make meaning clear. Picture: words.
+- **G10 Recognise formal language and the subjunctive** (marked Year 6)  
+  Small skills: notice formal words; use “If I were”; choose the right tone. Usual mistakes: mixes chatty words into formal writing. Stands on: G7 Use passive verbs. Picture: words.
+
+#### Writing
+
+- **W1 Plan for a clear audience and purpose**  
+  Small skills: name the reader; name the purpose; choose the form. Usual mistakes: starts writing before planning. Stands on: nothing earlier. Picture: words.
+- **W2 Note and develop ideas from reading and research**  
+  Small skills: note key words; group ideas; add detail. Usual mistakes: copies whole sentences. Stands on: W1 Plan for a clear audience and purpose. Picture: words.
+- **W3 Describe settings, characters and atmosphere**  
+  Small skills: use the senses; show a feeling by action; choose exact words. Usual mistakes: tells everything: “he was sad”. Stands on: G6 Use expanded noun phrases. Picture: words.
+- **W4 Link ideas within a paragraph**  
+  Small skills: use linking words; use pronouns; keep one idea. Usual mistakes: jumps between ideas. Stands on: W1 Plan for a clear audience and purpose. Picture: words.
+- **W11 Link ideas across paragraphs** (marked Year 6)  
+  Small skills: link the start of a paragraph to the one before; use time or place; repeat a key word. Usual mistakes: starts every paragraph with “Then”. Stands on: W4 Link ideas within a paragraph. Picture: words.
+- **W5 Use dialogue to show character and move the story on** (marked Year 6)  
+  Small skills: use speech that shows character; move the story on; new speaker, new line. Usual mistakes: writes long chat where nothing happens. Stands on: W3 Describe settings, characters and atmosphere. Picture: words.
+- **W6 Use headings and layout to guide the reader**  
+  Small skills: use headings; use subheadings; use bullets where they help. Usual mistakes: gives a heading that does not match its text. Stands on: W4 Link ideas within a paragraph. Picture: words.
+- **W7 Shorten a longer passage (précis)** (marked Year 6)  
+  Small skills: keep the main points; cut examples; use fewer words. Usual mistakes: cuts the ending only. Stands on: R6 Summarise main ideas from more than one paragraph. Picture: words.
+- **W8 Edit your own writing to improve effect and clarity**  
+  Small skills: read as the reader; change weak words; move or cut. Usual mistakes: changes only the spelling. Stands on: W4 Link ideas within a paragraph. Picture: words.
+- **W9 Keep tense and subject–verb agreement correct**  
+  Small skills: match verb to subject; keep one tense; check long subjects. Usual mistakes: matches the verb to the nearest noun. Stands on: nothing earlier. Picture: words.
+- **W10 Proofread for spelling and punctuation**  
+  Small skills: read slowly aloud; check one thing at a time; use a dictionary. Usual mistakes: reads what was meant, not what is there. Stands on: W9 Keep tense and subject–verb agreement correct. Picture: words.
+
+#### Spelling, handwriting and speaking
+
+- **H1 Add further prefixes and suffixes**  
+  Small skills: add dis-, mis-, over-, re-; add -ate, -ise, -ify; choose -cious or -tious. Usual mistakes: keeps the final e before a vowel ending. Stands on: R1 Use root words, prefixes and suffixes to work out new words. Picture: words.
+- **H2 Spell words with silent letters, and homophones**  
+  Small skills: learn silent letters; tell homophones apart by meaning. Usual mistakes: chooses by sound only. Stands on: nothing earlier. Picture: words.
+- **H3 Use a dictionary and a thesaurus**  
+  Small skills: use the first three letters; read more than one meaning; choose a synonym that fits. Usual mistakes: swaps in a synonym with the wrong feeling. Stands on: nothing earlier. Picture: words.
+- **H4 Write legibly, fluently and with growing speed**  
+  Small skills: join letters; keep size even; build speed. Usual mistakes: goes fast before letters are clear. Stands on: nothing earlier. Picture: words.
+- **H5 Present and debate, keeping to the topic** (marked Year 6)  
+  Small skills: plan points; speak clearly; answer what others said. Usual mistakes: reads every word from notes. Stands on: R7 Tell fact from opinion. Picture: words.
+- **H6 Read poems and your own writing aloud with intonation**  
+  Small skills: use pauses; change your voice; learn lines. Usual mistakes: stops at the end of every line. Stands on: nothing earlier. Picture: words.
+
+#### Speaking and listening
+
+- **L1 Listen, and build on other people's ideas**  
+  Small skills: sum up what was said; ask a question that goes deeper; add a new point. Usual mistakes: waits to talk and does not answer the point. Stands on: nothing earlier. Picture: words.
+- **L2 Explain and justify your views aloud**  
+  Small skills: order the points; give proof; choose formal or everyday words to fit. Usual mistakes: gives a claim with no proof. Stands on: L1 Listen, and build on other people's ideas. Picture: words.
+- **L3 Discuss, act and debate with others**  
+  Small skills: weigh a view you do not share; keep to the topic; keep listeners interested. Usual mistakes: attacks the person, not the idea. Stands on: L1 Listen, and build on other people's ideas. Picture: words.
+
+## Official requirements and where each is taught and checked
+
+! also needs another person. ^ also needs paper or real things. ~ taught in Year 6.
+
+- \[Maths: Number and place value\] Read, write, order and compare numbers to at least 1,000,000 and determine the value of each digit **N1**
+- \[Maths: Number and place value\] Count forwards or backwards in steps of powers of 10 for any given number up to 1,000,000 **N2**
+- \[Maths: Number and place value\] Interpret negative numbers in context, count forwards and backwards with positive and negative whole numbers, including through 0 **N3**
+- \[Maths: Number and place value\] Round any number up to 1,000,000 to the nearest 10, 100, 1,000, 10,000 and 100,000 **N4**
+- \[Maths: Number and place value\] Solve number problems and practical problems that involve all of the above **N5**
+- \[Maths: Number and place value\] Read Roman numerals to 1,000 (M) and recognise years written in Roman numerals **N6**
+- \[Maths: Addition and subtraction\] Add and subtract whole numbers with more than 4 digits, including using formal written methods (columnar addition and subtraction) **A1**
+- \[Maths: Addition and subtraction\] Add and subtract numbers mentally with increasingly large numbers **A2**
+- \[Maths: Addition and subtraction\] Use rounding to check answers to calculations and determine, in the context of a problem, levels of accuracy **A3**
+- \[Maths: Addition and subtraction\] Solve addition and subtraction multi-step problems in contexts, deciding which operations and methods to use and why **A4**
+- \[Maths: Multiplication and division\] Identify multiples and factors, including finding all factor pairs of a number, and common factors of 2 numbers **M1**
+- \[Maths: Multiplication and division\] Know and use the vocabulary of prime numbers, prime factors and composite (non-prime) numbers **M2**
+- \[Maths: Multiplication and division\] Establish whether a number up to 100 is prime and recall prime numbers up to 19 **M3**
+- \[Maths: Multiplication and division\] Multiply numbers up to 4 digits by a one- or two-digit number using a formal written method, including long multiplication for two-digit numbers **M4**
+- \[Maths: Multiplication and division\] Multiply and divide numbers mentally, drawing upon known facts **M5**
+- \[Maths: Multiplication and division\] Divide numbers up to 4 digits by a one-digit number using the formal written method of short division and interpret remainders appropriately for the context **M6**
+- \[Maths: Multiplication and division\] Multiply and divide whole numbers and those involving decimals by 10, 100 and 1,000 **M7**
+- \[Maths: Multiplication and division\] Recognise and use square numbers and cube numbers, and the notation for squared (²) and cubed (³) **M8**
+- \[Maths: Multiplication and division\] Solve problems involving multiplication and division, including using their knowledge of factors and multiples, squares and cubes **M9**
+- \[Maths: Multiplication and division\] Solve problems involving addition, subtraction, multiplication and division and a combination of these, including understanding the meaning of the equals sign **M10**
+- \[Maths: Multiplication and division\] Solve problems involving multiplication and division, including scaling by simple fractions and problems involving simple rates **M11**
+- \[Maths: Fractions (including decimals and percentages)\] Compare and order fractions whose denominators are all multiples of the same number **F1**
+- \[Maths: Fractions (including decimals and percentages)\] Identify, name and write equivalent fractions of a given fraction, represented visually, including tenths and hundredths **F2**
+- \[Maths: Fractions (including decimals and percentages)\] Recognise mixed numbers and improper fractions and convert from one form to the other and write mathematical statements \> 1 as a mixed number **F3**
+- \[Maths: Fractions (including decimals and percentages)\] Add and subtract fractions with the same denominator, and denominators that are multiples of the same number **F4**
+- \[Maths: Fractions (including decimals and percentages)\] Multiply proper fractions and mixed numbers by whole numbers, supported by materials and diagrams **F5**
+- \[Maths: Fractions (including decimals and percentages)\] Read and write decimal numbers as fractions **F6**
+- \[Maths: Fractions (including decimals and percentages)\] Recognise and use thousandths and relate them to tenths, hundredths and decimal equivalents **F7**
+- \[Maths: Fractions (including decimals and percentages)\] Round decimals with 2 decimal places to the nearest whole number and to 1 decimal place **F8**
+- \[Maths: Fractions (including decimals and percentages)\] Read, write, order and compare numbers with up to 3 decimal places **F9**
+- \[Maths: Fractions (including decimals and percentages)\] Solve problems involving number up to 3 decimal places **F10**
+- \[Maths: Fractions (including decimals and percentages)\] Recognise the per cent symbol (%) and understand that per cent relates to ‘number of parts per 100’, and write percentages as a fraction with denominator 100, and as a decimal fraction **F11**
+- \[Maths: Fractions (including decimals and percentages)\] Solve problems which require knowing percentage and decimal equivalents of 1/2, 1/4, 1/5, 2/5, 4/5 and those fractions with a denominator of a multiple of 10 or 25 **F12**
+- \[Maths: Measurement\] Convert between different units of metric measure **E1**
+- \[Maths: Measurement\] Understand and use approximate equivalences between metric units and common imperial units such as inches, pounds and pints **E2**
+- \[Maths: Measurement\] Measure and calculate the perimeter of composite rectilinear shapes in centimetres and metres **E3**
+- \[Maths: Measurement\] Calculate and compare the area of rectangles (including squares), including using standard units, square centimetres (cm²) and square metres (m²), and estimate the area of irregular shapes **E4**
+- \[Maths: Measurement\] Estimate volume and capacity **E5^**
+- \[Maths: Measurement\] Solve problems involving converting between units of time **E6**
+- \[Maths: Measurement\] Use all four operations to solve problems involving measure using decimal notation, including scaling **E7**
+- \[Maths: Geometry - properties of shapes\] Identify 3-D shapes, including cubes and other cuboids, from 2-D representations **S1**
+- \[Maths: Geometry - properties of shapes\] Estimate and compare acute, obtuse and reflex angles **S2**
+- \[Maths: Geometry - properties of shapes\] Draw given angles, and measure them in degrees (°) **S3^**
+- \[Maths: Geometry - properties of shapes\] Angles at a point and 1 whole turn (total 360°) **S4**
+- \[Maths: Geometry - properties of shapes\] Angles at a point on a straight line and half a turn (total 180°) **S4**
+- \[Maths: Geometry - properties of shapes\] Other multiples of 90° **S4**
+- \[Maths: Geometry - properties of shapes\] Use the properties of rectangles to deduce related facts and find missing lengths and angles **S5**
+- \[Maths: Geometry - properties of shapes\] Distinguish between regular and irregular polygons based on reasoning about equal sides and angles **S6**
+- \[Maths: Geometry - position and direction\] Identify, describe and represent the position of a shape following a reflection or translation, using the appropriate language, and know that the shape has not changed **P1**
+- \[Maths: Statistics\] Solve comparison, sum and difference problems using information presented in a line graph **T1**
+- \[Maths: Statistics\] Complete, read and interpret information in tables, including timetables **T2**
+- \[English: Reading - word reading\] Apply their growing knowledge of root words, prefixes and suffixes (morphology and etymology), as listed in English appendix 1, both to read aloud and to understand the meaning of new words that they meet **R1**
+- \[English: Reading - comprehension\] Continuing to read and discuss an increasingly wide range of fiction, poetry, plays, non-fiction and reference books or textbooks **R3,R4,L1**
+- \[English: Reading - comprehension\] Reading books that are structured in different ways and reading for a range of purposes **R3,W6**
+- \[English: Reading - comprehension\] Increasing their familiarity with a wide range of books, including myths, legends and traditional stories, modern fiction, fiction from our literary heritage, and books from other cultures and traditions **R9~**
+- \[English: Reading - comprehension\] Recommending books that they have read to their peers, giving reasons for their choices **L2!**
+- \[English: Reading - comprehension\] Identifying and discussing themes and conventions in and across a wide range of writing **R9~**
+- \[English: Reading - comprehension\] Making comparisons within and across books **R9~**
+- \[English: Reading - comprehension\] Learning a wider range of poetry by heart **H6!**
+- \[English: Reading - comprehension\] Preparing poems and plays to read aloud and to perform, showing understanding through intonation, tone and volume so that the meaning is clear to an audience **H6!**
+- \[English: Reading - comprehension\] Checking that the book makes sense to them, discussing their understanding and exploring the meaning of words in context **R2**
+- \[English: Reading - comprehension\] Asking questions to improve their understanding **R2**
+- \[English: Reading - comprehension\] Drawing inferences such as inferring characters’ feelings, thoughts and motives from their actions, and justifying inferences with evidence **R4**
+- \[English: Reading - comprehension\] Predicting what might happen from details stated and implied **R5**
+- \[English: Reading - comprehension\] Summarising the main ideas drawn from more than 1 paragraph, identifying key details that support the main ideas **R6**
+- \[English: Reading - comprehension\] Identifying how language, structure and presentation contribute to meaning **R8~**
+- \[English: Reading - comprehension\] Discuss and evaluate how authors use language, including figurative language, considering the impact on the reader **R8~**
+- \[English: Reading - comprehension\] Distinguish between statements of fact and opinion **R7**
+- \[English: Reading - comprehension\] Retrieve, record and present information from non-fiction **R3**
+- \[English: Reading - comprehension\] Participate in discussions about books that are read to them and those they can read for themselves, building on their own and others’ ideas and challenging views courteously **L1,L3!**
+- \[English: Reading - comprehension\] Explain and discuss their understanding of what they have read, including through formal presentations and debates, maintaining a focus on the topic and using notes where necessary **L2,H5!**
+- \[English: Reading - comprehension\] Provide reasoned justifications for their views **R4,L2**
+- \[English: Writing - transcription\] Use further prefixes and suffixes and understand the guidance for adding them **H1**
+- \[English: Writing - transcription\] Spell some words with ‘silent’ letters **H2**
+- \[English: Writing - transcription\] Continue to distinguish between homophones and other words which are often confused **H2**
+- \[English: Writing - transcription\] Use knowledge of morphology and etymology in spelling and understand that the spelling of some words needs to be learnt specifically, as listed in English appendix 1 **H1**
+- \[English: Writing - transcription\] Use dictionaries to check the spelling and meaning of words **H3^**
+- \[English: Writing - transcription\] Use the first 3 or 4 letters of a word to check spelling, meaning or both of these in a dictionary **H3^**
+- \[English: Writing - transcription\] Use a thesaurus **H3^**
+- \[English: Writing - transcription\] Choosing which shape of a letter to use when given choices and deciding whether or not to join specific letters **H4^**
+- \[English: Writing - transcription\] Choosing the writing implement that is best suited for a task **H4^**
+- \[English: Writing - composition\] Identifying the audience for and purpose of the writing, selecting the appropriate form and using other similar writing as models for their own **W1**
+- \[English: Writing - composition\] Noting and developing initial ideas, drawing on reading and research where necessary **W2**
+- \[English: Writing - composition\] In writing narratives, considering how authors have developed characters and settings in what pupils have read, listened to or seen performed **W3**
+- \[English: Writing - composition\] Selecting appropriate grammar and vocabulary, understanding how such choices can change and enhance meaning **W3,W8**
+- \[English: Writing - composition\] In narratives, describing settings, characters and atmosphere and integrating dialogue to convey character and advance the action **W3,W5**
+- \[English: Writing - composition\] Précising longer passages **W7~**
+- \[English: Writing - composition\] Using a wide range of devices to build cohesion within and across paragraphs **W4,W11**
+- \[English: Writing - composition\] Using further organisational and presentational devices to structure text and to guide the reader **W6**
+- \[English: Writing - composition\] Assessing the effectiveness of their own and others’ writing **W8**
+- \[English: Writing - composition\] Proposing changes to vocabulary, grammar and punctuation to enhance effects and clarify meaning **W8**
+- \[English: Writing - composition\] Ensuring the consistent and correct use of tense throughout a piece of writing **W9**
+- \[English: Writing - composition\] Ensuring correct subject and verb agreement when using singular and plural, distinguishing between the language of speech and writing and choosing the appropriate register **W9**
+- \[English: Writing - composition\] Proofread for spelling and punctuation errors **W10**
+- \[English: Writing - composition\] Perform their own compositions, using appropriate intonation, volume, and movement so that meaning is clear **H6!**
+- \[English: Writing - vocabulary, grammar and punctuation\] Recognising vocabulary and structures that are appropriate for formal speech and writing, including subjunctive forms **G10~**
+- \[English: Writing - vocabulary, grammar and punctuation\] Using passive verbs to affect the presentation of information in a sentence **G7~**
+- \[English: Writing - vocabulary, grammar and punctuation\] Using the perfect form of verbs to mark relationships of time and cause **G5**
+- \[English: Writing - vocabulary, grammar and punctuation\] Using expanded noun phrases to convey complicated information concisely **G6**
+- \[English: Writing - vocabulary, grammar and punctuation\] Using modal verbs or adverbs to indicate degrees of possibility **G2**
+- \[English: Writing - vocabulary, grammar and punctuation\] Using relative clauses beginning with who, which, where, when, whose, that or with an implied (ie omitted) relative pronoun **G1**
+- \[English: Writing - vocabulary, grammar and punctuation\] Learning the grammar for years 5 and 6 in English appendix 2 **G1,G2,G3,G4,W4**
+- \[English: Writing - vocabulary, grammar and punctuation\] Using commas to clarify meaning or avoid ambiguity in writing **G4**
+- \[English: Writing - vocabulary, grammar and punctuation\] Using hyphens to avoid ambiguity **G9~**
+- \[English: Writing - vocabulary, grammar and punctuation\] Using brackets, dashes or commas to indicate parenthesis **G3**
+- \[English: Writing - vocabulary, grammar and punctuation\] Using semicolons, colons or dashes to mark boundaries between independent clauses **G8~**
+- \[English: Writing - vocabulary, grammar and punctuation\] Using a colon to introduce a list **G9~**
+- \[English: Writing - vocabulary, grammar and punctuation\] Punctuating bullet points consistently **G9~**
+- \[English: Writing - vocabulary, grammar and punctuation\] Use and understand the grammatical terminology in English appendix 2 accurately and appropriately in discussing their writing and reading **G1,G2,G3,G4,G5,G6**
+- \[Spoken: Spoken language\] Listen and respond appropriately to adults and their peers **L1**
+- \[Spoken: Spoken language\] Ask relevant questions to extend their understanding and knowledge **L1**
+- \[Spoken: Spoken language\] Use relevant strategies to build their vocabulary **R2**
+- \[Spoken: Spoken language\] Articulate and justify answers, arguments and opinions **L2**
+- \[Spoken: Spoken language\] Give well-structured descriptions, explanations and narratives for different purposes, including for expressing feelings **L2**
+- \[Spoken: Spoken language\] Maintain attention and participate actively in collaborative conversations, staying on topic and initiating and responding to comments **L3!**
+- \[Spoken: Spoken language\] Use spoken language to develop understanding through speculating, hypothesising, imagining and exploring ideas **L2**
+- \[Spoken: Spoken language\] Speak audibly and fluently with an increasing command of Standard English **L2**
+- \[Spoken: Spoken language\] Participate in discussions, presentations, performances, role play/improvisations and debates **L3!**
+- \[Spoken: Spoken language\] Gain, maintain and monitor the interest of the listener(s) **L3!**
+- \[Spoken: Spoken language\] Consider and evaluate different viewpoints, attending to and building on the contributions of others **L1**
+- \[Spoken: Spoken language\] Select and use appropriate registers for effective communication **L2**
+
+## Level test
+
+### Maths
+
+1.  What is the value of the digit 7 in 472,365? **Answer: 70000** (tests N1)
+2.  Round 386,451 to the nearest 1,000. **Answer: 386000** (tests N4)
+3.  The temperature is −4 °C. It rises by 9 degrees. What is it now? **Answer: 5** (tests N3)
+4.  45,208 + 7,965 **Answer: 53173** (tests A1)
+5.  A school has 1,250 pupils. 387 leave and 415 join. How many pupils are there now? **Answer: 1278** (tests A4)
+6.  What is the highest common factor of 24 and 36? **Answer: 12** (tests M1)
+7.  Which number is prime? Options: 21 \| 27 \| 29 \| 33 **Answer: 29** (tests M3)
+8.  324 × 26 **Answer: 8424** (tests M4)
+9.  965 eggs are packed in boxes of 4. How many full boxes are there? **Answer: 241** (tests M6)
+10. 3.7 × 100 **Answer: 370** (tests M7)
+11. 2/3 = ?/12. What is the missing number? **Answer: 8** (tests F2)
+12. 1/2 + 1/4. Type a fraction, such as 3/5. **Answer: 3/4** (tests F4)
+13. Which is the largest? Options: 0.6 \| 0.58 \| 0.605 \| 0.065 **Answer: 0.605** (tests F9)
+14. Write 35% as a decimal. **Answer: 0.35** (tests F11)
+15. How many metres are in 2.4 km? **Answer: 2400** (tests E1)
+16. A rectangle is 12 cm by 7 cm. What is its area in cm²? **Answer: 84** (tests E4)
+17. Two angles make a straight line. One is 118°. How big is the other, in degrees? **Answer: 62** (tests S4)
+18. A bus leaves at 14:35 and takes 50 minutes. When does it arrive? **Answer: 15:25** (tests T2)
+
+### English
+
+1.  “Omar checked the clock for the fifth time. He smoothed his shirt and whispered the first line again.” How does Omar feel? Options: Bored \| Angry \| Nervous \| Sleepy **Answer: Nervous** (tests R4)
+2.  “The path was so narrow that they walked in single file.” What does “in single file” mean? Options: Very quietly \| One behind another \| Alone \| Holding a file **Answer: One behind another** (tests R2)
+3.  Which sentence is an opinion? Options: Water freezes at 0 °C. \| Cairo is in Egypt. \| Winter is the best season. \| A week has seven days. **Answer: Winter is the best season.** (tests R7)
+4.  Which sentence has a relative clause? Options: The boy who won the race is my cousin. \| The boy won the race easily. \| After the race, the boy slept. \| Did the boy win? **Answer: The boy who won the race is my cousin.** (tests G1)
+5.  Which sentence shows the least certainty? Options: It will rain. \| It must rain. \| It might rain. \| It is raining. **Answer: It might rain.** (tests G2)
+6.  Which sentence marks the extra information correctly? Options: My uncle a doctor, lives in Leeds. \| My uncle, a doctor, lives in Leeds. \| My, uncle a doctor lives in Leeds. \| My uncle a, doctor lives in Leeds. **Answer: My uncle, a doctor, lives in Leeds.** (tests G3)
+7.  Which sentence is correct? Options: The box of pencils are on the desk. \| The box of pencils is on the desk. \| The box of pencils were on the desk. \| The box of pencils be on the desk. **Answer: The box of pencils is on the desk.** (tests W9)
+8.  Choose the correct sentence. Options: She lives here since 2019. \| She has lived here since 2019. \| She is living here since 2019. \| She living here since 2019. **Answer: She has lived here since 2019.** (tests G5)
+9.  Which prefix makes “understand” mean “understand wrongly”? Options: re \| dis \| mis \| over **Answer: mis** (tests H1)
+10. Choose the correct sentence. Options: They left there coats over their. \| They left their coats over there. \| They left they're coats over there. \| They left their coats over they're. **Answer: They left their coats over there.** (tests H2)
+
+## Reading room
+
+### The Clock Mender's Door (Story)
+
+Mina stopped outside the clock mender's shop and read the note again. “Bring it before five,” it said, in thin grey handwriting. Her fingers tightened around the parcel until the paper crackled.
+
+Inside, a hundred clocks were talking at once. Mr Vale did not look up. “You are late,” he said, although every clock in the room showed a different time.
+
+Mina put the parcel on the counter and pushed it towards him with one finger, as if it might bite. He unwrapped it slowly. It was a small silver watch, and its hands were running backwards.
+
+For the first time, Mr Vale's face changed. He stepped to the door, turned the key and pulled down the blind. “Who else,” he whispered, “has seen this?”
+
+1.  “Her fingers tightened around the parcel.” What does tightened mean here? Options: held on harder \| let go \| grew longer \| became cold. **Answer: held on harder** (R2)  
+    Proof: Her fingers tightened around the parcel until the paper crackled.  
+    Clue: What happens to the paper straight after? Explanation: The paper crackles because she is holding on harder.
+2.  How does Mina feel about the parcel? Options: nervous of it \| proud of it \| bored by it \| angry with it. **Answer: nervous of it** (R4)  
+    Proof: Her fingers tightened around the parcel until the paper crackled. / Mina put the parcel on the counter and pushed it towards him with one finger, as if it might bite.  
+    Clue: Look at what her hands do. Explanation: She grips it tightly and pushes it away “as if it might bite”. People do that when they are nervous.
+3.  “A hundred clocks were talking at once.” What does this really mean? Options: All the clocks were ticking noisily \| The clocks could speak \| People were talking about clocks \| The clocks had stopped. **Answer: All the clocks were ticking noisily** (R8)  
+    Proof: Inside, a hundred clocks were talking at once.  
+    Clue: Can a clock talk? What sound does it make? Explanation: The writer gives the clocks a human action to make the ticking sound busy and alive.
+4.  Why does Mr Vale pull down the blind? Options: He wants to keep the watch secret \| The sun is too bright \| The shop always closes then \| He wants to sleep. **Answer: He wants to keep the watch secret** (R4)  
+    Proof: He stepped to the door, turned the key and pulled down the blind. / “Who else,” he whispered, “has seen this?”  
+    Clue: What does he ask straight after? Explanation: He locks the door, hides the window and whispers. He does not want anyone to see.
+5.  What will most likely happen next? Options: Mr Vale will ask Mina about the watch \| Mina will buy a new clock \| The clocks will all stop \| Mina will go to school. **Answer: Mr Vale will ask Mina about the watch** (R5)  
+    Proof: “Who else,” he whispered, “has seen this?”  
+    Clue: Look at the very last thing he says. Explanation: He has just asked her a question, so he wants to know more.
+
+Written answer: In your own words, how does Mr Vale change from the start to the end? Use words from the story to prove it.
+
+### Built for the Desert (Information text)
+
+Few animals suit their home as well as the camel. Many people think that its hump is full of water. In fact, the hump is a store of fat, which the camel uses for energy when food is scarce.
+
+Sand is a problem in the desert, but the camel is ready for it. It has two rows of long eyelashes, and it can close its nostrils between breaths. Its wide feet spread out as it walks, so they do not sink.
+
+A thirsty camel can drink more than 100 litres of water in a short time. After that, it may travel for days without another drink.
+
+People have used camels to carry goods for thousands of years. They are the most beautiful animals in the desert.
+
+1.  What is stored in a camel's hump? Options: fat \| water \| sand \| milk. **Answer: fat** (R3)  
+    Proof: In fact, the hump is a store of fat, which the camel uses for energy when food is scarce.  
+    Clue: Be careful. The text gives a wrong idea first, then corrects it. Explanation: The words “In fact” tell you the true answer is coming: a store of fat.
+2.  “When food is scarce.” What does scarce mean here? Options: hard to find \| very hot \| easy to carry \| not tasty. **Answer: hard to find** (R2)  
+    Proof: In fact, the hump is a store of fat, which the camel uses for energy when food is scarce.  
+    Clue: When would a camel need its store of energy? Explanation: It uses its stored fat when there is not much food, so scarce means hard to find.
+3.  Which sentence is an opinion? Options: They are the most beautiful animals in the desert. \| Its wide feet spread out as it walks. \| The hump is a store of fat. \| People have used camels to carry goods.. **Answer: They are the most beautiful animals in the desert.** (R7)  
+    Proof: They are the most beautiful animals in the desert.  
+    Clue: Which one could two people disagree about? Explanation: Nobody can measure “most beautiful”. It is what someone thinks.
+4.  What is the second paragraph mostly about? Options: How a camel's body deals with sand \| What camels eat \| How camels drink \| Where camels live. **Answer: How a camel's body deals with sand** (R6)  
+    Proof: Sand is a problem in the desert, but the camel is ready for it.  
+    Clue: Read its first sentence. The rest gives examples of it. Explanation: Eyelashes, nostrils and feet are all details about one main idea: coping with sand.
+5.  Why do a camel's feet not sink? Options: They are wide and spread out \| They are light \| They have hooves \| They are covered in fat. **Answer: They are wide and spread out** (R3)  
+    Proof: Its wide feet spread out as it walks, so they do not sink.  
+    Clue: Scan for the word feet. Explanation: The text says its wide feet spread out as it walks.
+
+Written answer: Summarise the whole text in two sentences. Leave out the small details.
+
+### The Tide (Poem)
+
+The tide comes in on quiet feet, a thief in silver shoes. It lifts the castles from the sand and never leaves us clues.
+
+It steals our names, it steals our lines, it tidies up the shore, then tiptoes back at end of day and leaves it as before.
+
+But in my pocket, cold and small, I keep one shell it missed. I hold it to my ear at night and hear the thief's soft hiss.
+
+1.  What is the tide compared to? Options: a thief \| a dancer \| a castle \| a shoe. **Answer: a thief** (R8)  
+    Proof: a thief in silver shoes.  
+    Clue: Look at the second line. Explanation: The poet calls the tide “a thief in silver shoes”. This is a metaphor.
+2.  Why does the poet say “quiet feet” and “tiptoes”? Options: To show the sea moves softly and secretly \| To show the sea is loud \| To show people are walking \| To show it is cold. **Answer: To show the sea moves softly and secretly** (R8)  
+    Proof: The tide comes in on quiet feet, / then tiptoes back at end of day  
+    Clue: How would a thief walk? Explanation: Both words make the sea sound soft and secret, like a thief.
+3.  What does “It steals our names” mean? Options: The water washes away names written in the sand \| People forget who they are \| The sea learns to speak \| Someone takes a book. **Answer: The water washes away names written in the sand** (R4)  
+    Proof: It steals our names, it steals our lines,  
+    Clue: Where might you write your name at the beach? Explanation: The sea wipes the sand clean, so the names are gone.
+4.  How does the speaker feel about the shell? Options: It is precious \| It is frightening \| It is useless \| It is too heavy. **Answer: It is precious** (R4)  
+    Proof: I keep one shell it missed. / I hold it to my ear at night  
+    Clue: What does the speaker do with it at night? Explanation: Keeping it in a pocket and listening to it at night shows it matters.
+
+Written answer: Which picture in the poem do you like best? Say what it makes you see and why the poet may have chosen it.
+
+### Two Letters about the Park (Two texts to compare)
+
+Letter 1, from Mrs Hart: I am writing to ask the council to save Mill Park. Every afternoon, more than fifty children play there. If shops are built on the grass, those children will have nowhere safe to go.
+
+The park is also the only place on our street with trees. I urge you to think again.
+
+Letter 2, from Mr Cole: Mill Park is a lovely spot, but our town needs jobs. The new shops would give work to eighty people. The plan also includes a small playground beside the car park.
+
+Nobody wants to lose the trees, so I suggest planting new ones along the road. We can have jobs and leaves.
+
+1.  What do both writers agree about? Options: The park has something good about it \| The shops must be built \| The park must close \| Children are noisy. **Answer: The park has something good about it** (R9)  
+    Proof: The park is also the only place on our street with trees. / Mill Park is a lovely spot, but our town needs jobs.  
+    Clue: Find something kind that each one says about the park. Explanation: Mrs Hart values its trees, and Mr Cole calls it “a lovely spot”.
+2.  How are their aims different? Options: She wants to save the park; he wants the shops \| She wants jobs; he wants trees \| They want the same thing \| He wants to close the shops. **Answer: She wants to save the park; he wants the shops** (R9)  
+    Proof: I am writing to ask the council to save Mill Park. / The new shops would give work to eighty people.  
+    Clue: What does each one ask for? Explanation: She asks the council to save it. He gives reasons for the shops.
+3.  “I urge you to think again.” What does urge mean? Options: strongly ask \| quietly thank \| forbid \| remember. **Answer: strongly ask** (R2)  
+    Proof: I urge you to think again.  
+    Clue: How strongly does she feel? Explanation: To urge is to ask someone strongly to do something.
+4.  Which of these can be checked as a fact? Options: The plan says eighty people would get work. \| The park is lovely. \| The council should think again. \| We can have jobs and leaves.. **Answer: The plan says eighty people would get work.** (R7)  
+    Proof: The new shops would give work to eighty people.  
+    Clue: Which one has a number you could look up in the plan? Explanation: The number in the plan can be checked. The others say what someone thinks.
+
+Written answer: Whose letter is more convincing? Compare one reason from each letter in your answer.
+
+### The Night Before the Race (Diary)
+
+Tuesday. I told everyone at supper that I was not nervous, and then I put salt in my tea.
+
+Tomorrow is the river race, and our boat has a new crew: me, Oluwaseun, and a cousin who has never rowed on anything wider than a pond. Mum says that calm hands win races. Mine have retied the same knot eleven times.
+
+Grandad came in as I was packing. He did not mention the race at all. He simply placed his old brass compass on my bag, squeezed my shoulder and left.
+
+You do not need a compass on a river. I have put it in my pocket anyway.
+
+1.  What shows that the writer really is nervous? Options: putting salt in the tea \| eating supper \| packing a bag \| having a new crew. **Answer: putting salt in the tea** (R4)  
+    Proof: Tuesday. I told everyone at supper that I was not nervous, and then I put salt in my tea. / Mine have retied the same knot eleven times.  
+    Clue: Compare what the writer says with what the writer does. Explanation: The writer claims to be calm, but makes a silly mistake and keeps retying a knot.
+2.  Why does Grandad give the compass? Options: to show support without words \| to help them find the river \| because he wants to sell it \| to make the bag heavier. **Answer: to show support without words** (R4)  
+    Proof: He did not mention the race at all. / He simply placed his old brass compass on my bag, squeezed my shoulder and left.  
+    Clue: Does he say anything about the race? What else does he do? Explanation: He says nothing about the race, but the gift and the squeeze show that he cares.
+3.  What is the effect of “Mine have retied the same knot eleven times”? Options: It shows worry through one exact detail. \| It teaches the reader about knots. \| It shows that the writer is lazy. \| It proves that the boat is broken.. **Answer: It shows worry through one exact detail.** (R8)  
+    Proof: Mum says that calm hands win races. / Mine have retied the same knot eleven times.  
+    Clue: Mum talks about calm hands. How are these hands different? Explanation: The exact number makes the restless hands easy to picture, just after “calm hands”.
+4.  What does “crew” mean here? Options: the people who row the boat together \| a kind of boat \| a group of judges \| the river bank. **Answer: the people who row the boat together** (R2)  
+    Proof: Tomorrow is the river race, and our boat has a new crew: me, Oluwaseun, and a cousin who has never rowed on anything wider than a pond.  
+    Clue: Look at what comes after the colon. Explanation: The colon introduces a list of the people in the boat.
+
+Written answer: Why does the writer keep the compass, even though it is not needed? Use proof.
+
+### Should Homework Be Shorter? (Argument)
+
+Every evening, thousands of pupils sit down to homework after a full day of lessons.
+
+Some people believe that homework should be cut to twenty minutes. Children need time to rest, play and talk to their families. In one school that tried shorter homework, teachers reported that more of it was handed in.
+
+Others disagree. They argue that practice at home builds good habits, and that twenty minutes is not enough to finish a longer piece of writing.
+
+Perhaps the number of minutes is the wrong question. A short task with a clear purpose is surely worth more than a long one without.
+
+1.  What happened in the school that tried shorter homework? Options: More homework was handed in. \| Pupils had longer lessons. \| Teachers stopped setting homework. \| Pupils wrote longer stories.. **Answer: More homework was handed in.** (R3)  
+    Proof: In one school that tried shorter homework, teachers reported that more of it was handed in.  
+    Clue: Look for the sentence about one school. Explanation: Teachers reported that more of it was handed in.
+2.  Which of these is an opinion in the text? Options: A short task with a clear purpose is worth more. \| Teachers reported more homework handed in. \| One school tried shorter homework. \| Pupils have homework after lessons.. **Answer: A short task with a clear purpose is worth more.** (R7)  
+    Proof: A short task with a clear purpose is surely worth more than a long one without.  
+    Clue: Which one can people disagree about? Explanation: Nobody can measure or prove “worth more”. The word “surely” is a sign of opinion.
+3.  What is the main idea of the third paragraph? Options: reasons for keeping longer homework \| reasons for having no homework \| what families do in the evening \| how to write a story. **Answer: reasons for keeping longer homework** (R6)  
+    Proof: Others disagree. / They argue that practice at home builds good habits, and that twenty minutes is not enough to finish a longer piece of writing.  
+    Clue: What do the “others” want? Explanation: The paragraph gives two reasons for practice at home and enough time.
+4.  Why does the writer use the word “Perhaps”? Options: to suggest a new idea politely \| to show that the facts are wrong \| to tell the reader to stop \| to describe a place. **Answer: to suggest a new idea politely** (R8)  
+    Proof: Perhaps the number of minutes is the wrong question.  
+    Clue: Is the writer giving an order or making a suggestion? Explanation: “Perhaps” softens the idea, so the reader is invited to think about it.
+
+Written answer: Which side has the stronger reasons? Explain your choice with proof from the text.
+
+### The Bell under the Lake (A new story like a legend)
+
+In the mountain village of Carrow, they say a silver bell lies at the bottom of the lake.
+
+It once hung in the tower and rang by itself whenever danger was near. The village grew safe, then rich, and at last careless.
+
+One winter the mayor, tired of being woken, ordered the bell to be thrown into the water. “We have walls now,” he said. “We do not need warnings.”
+
+That spring the snow slid down the mountain without a sound. Everyone escaped, but the walls did not.
+
+On still evenings, if you stand on the shore, you may hear a faint ringing beneath the waves. The people of Carrow always stop to listen.
+
+1.  What does the mayor's decision show about him? Options: He trusts the walls too much. \| He is afraid of the lake. \| He loves music. \| He wants to help the bell.. **Answer: He trusts the walls too much.** (R4)  
+    Proof: One winter the mayor, tired of being woken, ordered the bell to be thrown into the water. / “We have walls now,” he said. “We do not need warnings.”  
+    Clue: What does he say they have now? What does he think they do not need? Explanation: He believes that walls are enough, so he throws away the warning.
+2.  What does “careless” mean here? Options: no longer watching for danger \| very kind \| full of worry \| short of money. **Answer: no longer watching for danger** (R2)  
+    Proof: The village grew safe, then rich, and at last careless.  
+    Clue: The village became safe and rich. What did it stop doing? Explanation: They felt safe, so they stopped taking care.
+3.  Which theme fits this story best? Options: Do not ignore a warning. \| Money makes you happy. \| Never swim in a lake. \| Winter is beautiful.. **Answer: Do not ignore a warning.** (R9)  
+    Proof: “We have walls now,” he said. “We do not need warnings.” / Everyone escaped, but the walls did not. / The people of Carrow always stop to listen.  
+    Clue: What did the people lose, and what do they do differently at the end? Explanation: The mayor threw away the warning, the walls fell, and now the people always stop to listen.
+4.  Why does the writer say the snow slid “without a sound”? Options: It reminds us that no bell rang. \| It shows that snow is light. \| It shows that everyone was asleep. \| It makes the snow seem friendly.. **Answer: It reminds us that no bell rang.** (R8)  
+    Proof: It once hung in the tower and rang by itself whenever danger was near. / That spring the snow slid down the mountain without a sound.  
+    Clue: What used to happen when danger was near? Explanation: The bell would have rung. The silence shows what the village had lost.
+
+Written answer: What might the people do if they found the bell? Use the last paragraph.
+
+## Writing workshop
+
+- **Story**. Planning questions: Who is in the story, and what do they want? Where are we? What can you see, hear and smell? What goes wrong? How does it end, and what has changed? Tip: Show feelings by what people do. New speaker, new line. Objectives: W3 Describe settings, characters and atmosphere; W5 Use dialogue to show character and move the story on; W11 Link ideas across paragraphs
+- **Description**. Planning questions: What place, person or thing will you describe? Which three senses will you use? What feeling should the reader have? Tip: Choose exact words. One strong word beats three weak ones. Objectives: W3 Describe settings, characters and atmosphere; G6 Use expanded noun phrases
+- **Persuasive writing**. Planning questions: What do you want the reader to do or believe? Who is the reader, and what do they care about? What are your two or three best reasons? What might someone say against you, and how will you answer? Tip: Give a reason and then prove it. Objectives: W1 Plan for a clear audience and purpose; W4 Link ideas within a paragraph
+- **Information text**. Planning questions: What is your topic? What are the three main things to explain? Which facts belong under each one? Tip: One main idea in each paragraph. Headings help the reader. Objectives: W2 Note and develop ideas from reading and research; W6 Use headings and layout to guide the reader
+- **Formal letter**. Planning questions: Who are you writing to, and why? What must they know? What do you want them to do? Tip: Use full forms such as “I am”. Start with Dear and end with Yours sincerely or Yours faithfully. Objectives: W1 Plan for a clear audience and purpose; G10 Recognise formal language and the subjunctive
+- **Letter to a friend**. Planning questions: Who is your friend? What news will you tell first? What will you ask them? Tip: It can sound like you talking, but keep it clear. Objectives: W1 Plan for a clear audience and purpose; W4 Link ideas within a paragraph
+- **Newspaper report**. Planning questions: What happened, to whom, where and when? Why did it happen? What did a witness say? Tip: The most important facts go first. Add a headline. Objectives: W6 Use headings and layout to guide the reader; W4 Link ideas within a paragraph
+- **Poem**. Planning questions: What is your poem about? What could it be compared to? Which sounds or words will you repeat? Tip: It does not have to rhyme. Every word should earn its place. Objectives: W3 Describe settings, characters and atmosphere; R8 Discuss how authors use language, including figurative language
+
+Feedback levels: Starting, Growing, At Year 5, Beyond Year 5, for ideas, order, sentences and accuracy.
+
+## Speaking
+
+- **p**. Press your lips together, then let the air pop out. Do not use your voice. Second tip: Hold a small piece of paper in front of your lips. It should jump. Words: pig (often heard as big); pin (often heard as bin); pack (often heard as back); cup (often heard as cub)
+- **v**. Rest your top teeth on your bottom lip and use your voice. Second tip: Put a finger on your throat. It should buzz for v, but not for f. Words: van (often heard as fan); vine (often heard as fine); leave (often heard as leaf); very (often heard as ferry)
+- **sh and ch**. For sh, let the air flow, as if you ask for quiet. For ch, stop the air first, then let it go. Second tip: Say a long shhhh. You cannot make ch long: it is one short burst. Words: ship (often heard as chip); chop (often heard as shop); cheap (often heard as sheep); share (often heard as chair)
+- **th**. Put the tip of your tongue between your teeth and blow gently. Second tip: Look in a mirror. You should see the tip of your tongue. Words: thin (often heard as sin or tin); three (often heard as tree or free); thick (often heard as sick or tick); bath (often heard as bass or bat)
+- **i and e**. For i in sit, smile a little. For e in set, open your mouth more. Second tip: Say sit, set slowly. Feel your chin move down for the second word. Words: pin (often heard as pen); ten (often heard as tin); bell (often heard as bill); lift (often heard as left)
+- **i and ee**. The sound in ship is short. The sound in sheep is long, with a wide smile. Second tip: Stretch a pretend elastic band while you say the long one. Words: sheep (often heard as ship); bin (often heard as bean); feet (often heard as fit); hit (often heard as heat)
+- **ng**. Lift the back of your tongue and let the sound come through your nose. There is no hard g at the end. Second tip: Hold the sound: siiing. Your mouth stays open. Words: sing (often heard as sink or sin); ring (often heard as rink or rin); long (often heard as lon); king (often heard as kin or kink)
+
+Sentences to read aloud: The clock mender whispered and pulled down the blind. Although the path was steep, we reached the summit before sunset. My neighbour, who lives alone, grows excellent vegetables. The scientist measured the temperature of the environment. Perhaps the government will change its decision tomorrow.
+
+## Handwriting
+
+- **Joined words**: because, through, necessary, rhythm. Tip: Keep the slope and the spaces even.
+- **Joined sentences**: The storm had passed., She whispered, “Run!”. Tip: Keep a steady speed. Check the height of every letter.
+
+## Games
+
+Questions are made by rules. These are real examples from the easiest and the hardest level.
+
+### Table sprint (M5 Multiply and divide mentally using known facts)
+
+Times tables that bring back the ones you miss
+
+Level 1
+
+- 3 × 10  
+  Answer: 30. Clue after the first mistake: Start from one you know: 3 × 5 = 15. Then add more 3s. Explanation after the second: 3 × 10 = 30.
+- 3 × 3  
+  Answer: 9. Clue after the first mistake: Start from one you know: 3 × 2 = 6. Then add more 3s. Explanation after the second: 3 × 3 = 9.
+- 2 × 4  
+  Answer: 8. Clue after the first mistake: Start from one you know: 2 × 2 = 4. Then add more 2s. Explanation after the second: 2 × 4 = 8.
+
+Level 3
+
+- 120 × 9  
+  Answer: 1080. Clue after the first mistake: Do 12 × 9 first. Then make it ten times bigger. Explanation after the second: 120 × 9 = 1080.
+- 20 ÷ 2  
+  Answer: 10. Clue after the first mistake: Turn it round: 2 times what makes 20? Explanation after the second: 2 × 10 = 20, so 20 ÷ 2 = 10.
+- 110 × 11  
+  Answer: 1210. Clue after the first mistake: Do 11 × 11 first. Then make it ten times bigger. Explanation after the second: 110 × 11 = 1210.
+
+### Number line darts (F9 Read, write, order and compare up to 3 decimal places)
+
+Throw each number to the right place on the line
+
+Level 1
+
+- Where does 0.6 go?  
+  Answer: 0.6. Clue after the first mistake: Cut the line into 10 equal jumps. 0.6 is 6 jumps from 0. Explanation after the second: Cut the line into 10 equal jumps. 0.6 is 6 jumps from 0. The yellow mark shows the right place.
+- Where does 3/5 go?  
+  Answer: 3/5. Clue after the first mistake: Cut the line into 5 equal jumps. Count 3. Explanation after the second: Cut the line into 5 equal jumps. Count 3. The yellow mark shows the right place.
+- Where does 1/2 go?  
+  Answer: 1/2. Clue after the first mistake: Cut the line into 2 equal jumps. Count 1. Explanation after the second: Cut the line into 2 equal jumps. Count 1. The yellow mark shows the right place.
+
+Level 3
+
+- Where does 620,000 go?  
+  Answer: 620,000. Clue after the first mistake: Halfway is 500,000. Is your number more or less than that? Explanation after the second: Halfway is 500,000. Is your number more or less than that? The yellow mark shows the right place.
+- Where does 0.441 go?  
+  Answer: 0.441. Clue after the first mistake: This line only goes from 0.4 to 0.5. Halfway is 0.45. Explanation after the second: This line only goes from 0.4 to 0.5. Halfway is 0.45. The yellow mark shows the right place.
+- Where does 0.461 go?  
+  Answer: 0.461. Clue after the first mistake: This line only goes from 0.4 to 0.5. Halfway is 0.45. Explanation after the second: This line only goes from 0.4 to 0.5. Halfway is 0.45. The yellow mark shows the right place.
+
+### Twin hunt (F11 Understand per cent; write it as a fraction and a decimal)
+
+Fractions, decimals and percentages that are secretly the same
+
+Level 1
+
+- Which one is the same as 10%? Options: 1/20 \| 3/5 \| 1/5 \| 1/10  
+  Answer: 1/10. Clue after the first mistake: Per cent means out of 100. Turn both into hundredths. Explanation after the second: 1/10 = 10/100 = 0.1 = 10%
+- Which one is the same as 50%? Options: 7/10 \| 1/10 \| 1/2 \| 9/10  
+  Answer: 1/2. Clue after the first mistake: Per cent means out of 100. Turn both into hundredths. Explanation after the second: 1/2 = 50/100 = 0.5 = 50%
+- Which one is the same as 60%? Options: 3/5 \| 1/2 \| 3/4 \| 1/4  
+  Answer: 3/5. Clue after the first mistake: Per cent means out of 100. Turn both into hundredths. Explanation after the second: 3/5 = 60/100 = 0.6 = 60%
+
+Level 3
+
+- Which one is the same as 0.05? Options: 5% \| 10% \| 40% \| 60%  
+  Answer: 5%. Clue after the first mistake: Per cent means out of 100. Turn both into hundredths. Explanation after the second: 1/20 = 5/100 = 0.05 = 5%
+- Which one is the same as 9/10? Options: 0.2 \| 0.9 \| 0.7 \| 0.5  
+  Answer: 0.9. Clue after the first mistake: Per cent means out of 100. Turn both into hundredths. Explanation after the second: 9/10 = 90/100 = 0.9 = 90%
+- Which one is the same as 0.07? Options: 2/5 \| 7/100 \| 1/2 \| 1/4  
+  Answer: 7/100. Clue after the first mistake: Per cent means out of 100. Turn both into hundredths. Explanation after the second: 7/100 = 7/100 = 0.07 = 7%
+
+### Number detective (M1 Find multiples, factors, factor pairs and common factors)
+
+Find every factor, multiple, prime or square
+
+Level 1
+
+- Tap all the multiples of 3. Items: 21 \| 7 \| 9 \| 15 \| 27 \| 3 \| 13 \| 19  
+  Answer: 21, 9, 15, 27, 3. Clue after the first mistake: Count in 3s. Explanation after the second: Multiples of 3 are the numbers you say when you count in 3s.
+- Tap all the prime numbers. Items: 11 \| 10 \| 13 \| 6 \| 3 \| 17 \| 5 \| 12 \| 4 \| 9  
+  Answer: 11, 13, 3, 17, 5. Clue after the first mistake: Try dividing by 2, 3, 5 and 7. Explanation after the second: A prime has exactly two factors: 1 and itself. 1 is not prime.
+- Tap all the prime numbers. Items: 9 \| 16 \| 3 \| 4 \| 5 \| 12 \| 8 \| 2 \| 11 \| 17  
+  Answer: 3, 5, 2, 11, 17. Clue after the first mistake: Try dividing by 2, 3, 5 and 7. Explanation after the second: A prime has exactly two factors: 1 and itself. 1 is not prime.
+
+Level 3
+
+- Tap all the multiples of 6. Items: 37 \| 42 \| 13 \| 25 \| 6 \| 54 \| 18 \| 24  
+  Answer: 42, 6, 54, 18, 24. Clue after the first mistake: Count in 6s. Explanation after the second: Multiples of 6 are the numbers you say when you count in 6s.
+- Tap all the prime numbers. Items: 24 \| 31 \| 47 \| 29 \| 28 \| 26 \| 17 \| 11 \| 18 \| 49  
+  Answer: 31, 47, 29, 17, 11. Clue after the first mistake: Try dividing by 2, 3, 5 and 7. Explanation after the second: A prime has exactly two factors: 1 and itself. 1 is not prime.
+- Tap all the prime numbers. Items: 44 \| 45 \| 11 \| 40 \| 39 \| 5 \| 18 \| 2 \| 43 \| 3  
+  Answer: 11, 5, 2, 43, 3. Clue after the first mistake: Try dividing by 2, 3, 5 and 7. Explanation after the second: A prime has exactly two factors: 1 and itself. 1 is not prime.
+
+### Angle spy (S2 Estimate and compare acute, obtuse and reflex angles)
+
+Look at an angle and guess its size
+
+Level 1
+
+- About how many degrees is this angle?  
+  Answer: 120. Clue after the first mistake: It is bigger than a right angle, so it is obtuse. Explanation after the second: It is 120°. A right angle is 90° and a straight line is 180°.
+- About how many degrees is this angle?  
+  Answer: 90. Clue after the first mistake: Does the corner look like the corner of a page? Explanation after the second: It is 90°. A right angle is 90° and a straight line is 180°.
+- About how many degrees is this angle?  
+  Answer: 105. Clue after the first mistake: It is bigger than a right angle, so it is obtuse. Explanation after the second: It is 105°. A right angle is 90° and a straight line is 180°.
+
+Level 3
+
+- About how many degrees is this angle?  
+  Answer: 175. Clue after the first mistake: It is bigger than a right angle, so it is obtuse. Explanation after the second: It is 175°. A right angle is 90° and a straight line is 180°.
+- About how many degrees is this angle?  
+  Answer: 320. Clue after the first mistake: It is more than a straight line, so it is reflex. Explanation after the second: It is 320°. A right angle is 90° and a straight line is 180°.
+- About how many degrees is this angle?  
+  Answer: 75. Clue after the first mistake: It is smaller than a right angle, so it is acute. Explanation after the second: It is 75°. A right angle is 90° and a straight line is 180°.
+
+### Make the number (M10 Combine all four operations; understand the equals sign)
+
+Join number tiles to reach the target
+
+Level 1
+
+- Make 10 Numbers: 7, 2, 5  
+  Answer: 10. Clue after the first mistake: Is the target big? Try multiplying first. Then fix the difference. Explanation after the second: One way: 5 − 2 = 3, then 3 + 7 = 10
+- Make 45 Numbers: 6, 8, 3  
+  Answer: 45. Clue after the first mistake: Is the target big? Try multiplying first. Then fix the difference. Explanation after the second: One way: 6 × 8 = 48, then 48 − 3 = 45
+- Make 16 Numbers: 2, 3, 5  
+  Answer: 16. Clue after the first mistake: Is the target big? Try multiplying first. Then fix the difference. Explanation after the second: One way: 5 + 3 = 8, then 8 × 2 = 16
+
+Level 3
+
+- Make 260 Numbers: 25, 10, 2, 3  
+  Answer: 260. Clue after the first mistake: Is the target big? Try multiplying first. Then fix the difference. Explanation after the second: One way: 3 − 2 = 1, then 1 + 25 = 26, then 26 × 10 = 260
+- Make 96 Numbers: 5, 4, 15, 10  
+  Answer: 96. Clue after the first mistake: Is the target big? Try multiplying first. Then fix the difference. Explanation after the second: One way: 15 − 5 = 10, then 10 × 10 = 100, then 100 − 4 = 96
+- Make 22 Numbers: 12, 6, 2, 8  
+  Answer: 22. Clue after the first mistake: Is the target big? Try multiplying first. Then fix the difference. Explanation after the second: One way: 2 × 12 = 24, then 24 + 6 = 30, then 30 − 8 = 22
+
+### Word catcher (H2 Spell words with silent letters, and homophones)
+
+Hear a tricky word, then spell it
+
+Level 1
+
+- Listen, or look for 3 seconds. Then spell the word.  
+  Answer: environment. Clue after the first mistake: There is iron in environment. Explanation after the second: environment. There is iron in environment.
+- Listen, or look for 3 seconds. Then spell the word.  
+  Answer: definite. Clue after the first mistake: It has finite inside. Explanation after the second: definite. It has finite inside.
+- Listen, or look for 3 seconds. Then spell the word.  
+  Answer: interrupt. Clue after the first mistake: inter + rupt: two r's. Explanation after the second: interrupt. inter + rupt: two r's.
+
+Level 3
+
+- Listen, or look for 3 seconds. Then spell the word.  
+  Answer: committee. Clue after the first mistake: Two m's, two t's, two e's. Explanation after the second: committee. Two m's, two t's, two e's.
+- Listen, or look for 3 seconds. Then spell the word.  
+  Answer: forty. Clue after the first mistake: Forty has no u. Explanation after the second: forty. Forty has no u.
+- Listen, or look for 3 seconds. Then spell the word.  
+  Answer: environment. Clue after the first mistake: There is iron in environment. Explanation after the second: environment. There is iron in environment.
+
+### Right word (H2 Spell words with silent letters, and homophones)
+
+Words that sound alike or look alike
+
+Level 1
+
+- The dog wagged \_\_\_ tail. Options: its \| it's  
+  Answer: its. Clue after the first mistake: Try saying “it is tail”. Explanation after the second: Its means belonging to it. It's is short for it is.
+- She walked straight \_\_\_ the shop. Options: passed \| past  
+  Answer: past. Clue after the first mistake: The verb is already there: walked. Explanation after the second: Past shows direction here.
+- You must \_\_\_ the piano every day. Options: practise \| practice  
+  Answer: practise. Clue after the first mistake: Is it a thing or an action? Explanation after the second: Practise with s is the verb in British spelling. Practice with c is the noun.
+
+Level 3
+
+- The doctor gave me some good \_\_\_. Options: advice \| advise  
+  Answer: advice. Clue after the first mistake: Is it a thing or an action? Explanation after the second: Advice is the noun, the thing you get. Advise is the verb.
+- The dog wagged \_\_\_ tail. Options: its \| it's  
+  Answer: its. Clue after the first mistake: Try saying “it is tail”. Explanation after the second: Its means belonging to it. It's is short for it is.
+- The children left \_\_\_ coats in the hall. Options: there \| they're \| their  
+  Answer: their. Clue after the first mistake: Whose coats are they? Explanation after the second: Their means it belongs to them.
+
+### Word builder (H1 Add further prefixes and suffixes)
+
+Choose the ending that finishes the word
+
+Level 1
+
+- infec\_\_\_ Family word: infection Options: cious \| tious  
+  Answer: tious. Clue after the first mistake: Look at the end of the family word: -tion or -ce? Explanation after the second: infectious. Infection ends in -tion, so use -tious.
+- consider\_\_\_ Family word: consideration Options: ible \| able  
+  Answer: able. Clue after the first mistake: Is there a family word with -ation? Is the start a whole word? Explanation after the second: considerable. The family word has -ation, so use -able.
+- ador\_\_\_ Family word: adoration Options: able \| ible  
+  Answer: able. Clue after the first mistake: Is there a family word with -ation? Is the start a whole word? Explanation after the second: adorable. The family word has -ation, so use -able.
+
+Level 3
+
+- vis\_\_\_ Family word: vision Options: ible \| able  
+  Answer: ible. Clue after the first mistake: Is there a family word with -ation? Is the start a whole word? Explanation after the second: visible. Vis is not a whole word by itself, so -ible is the better guess.
+- gra\_\_\_ Family word: grace Options: tious \| cious  
+  Answer: cious. Clue after the first mistake: Look at the end of the family word: -tion or -ce? Explanation after the second: gracious. Grace ends in -ce, so use -cious.
+- poss\_\_\_ Family word: possibility Options: ible \| able  
+  Answer: ible. Clue after the first mistake: Is there a family word with -ation? Is the start a whole word? Explanation after the second: possible. Poss is not a whole word by itself, so -ible is the better guess.
+
+### Sentence builder (G1 Use relative clauses: who, which, where, when, whose, that)
+
+Put the word blocks in order
+
+Level 1
+
+- Build the sentence. Items: The house \| has gone. \| where I \| was born  
+  Answer: The house where I was born has gone.. Clue after the first mistake: Which house? Put “where I was born” next to it. Explanation after the second: The house where I was born has gone.
+- Build the sentence. Items: is my \| The boy \| the race \| cousin. \| who won  
+  Answer: The boy who won the race is my cousin.. Clue after the first mistake: Start with who we mean. The clause starting with “who” sits next to the boy. Explanation after the second: The boy who won the race is my cousin.
+- Build the sentence. Items: The book \| lent me \| was brilliant. \| that you  
+  Answer: The book that you lent me was brilliant.. Clue after the first mistake: Which book? Put “that you lent me” next to it. Explanation after the second: The book that you lent me was brilliant.
+
+Level 3
+
+- Build the sentence. Items: storm \| After \| had \| outside. \| we \| passed, \| went \| the  
+  Answer: After the storm had passed, we went outside.. Clue after the first mistake: Start with when it happened. Explanation after the second: After the storm had passed, we went outside.
+- Build the sentence. Items: my \| who \| race \| The \| won \| is \| cousin. \| boy \| the  
+  Answer: The boy who won the race is my cousin.. Clue after the first mistake: Start with who we mean. The clause starting with “who” sits next to the boy. Explanation after the second: The boy who won the race is my cousin.
+- Build the sentence. Items: by \| The \| was \| football. \| a \| broken \| window  
+  Answer: The window was broken by a football.. Clue after the first mistake: The window comes first. This is a passive sentence. Explanation after the second: The window was broken by a football.
+
+### News editor (W10 Proofread for spelling and punctuation)
+
+One word in each story is wrong. Find it before it is printed
+
+Level 1
+
+- Tap the word that is wrong. “The girl which won the prize is ten.”  
+  Answer: which. Clue after the first mistake: Is the girl a person or a thing? Explanation after the second: Use who for people.
+- Tap the word that is wrong. “The mayor could of stopped the plan.”  
+  Answer: of. Clue after the first mistake: Say it slowly. What two words make could've? Explanation after the second: It should be “could have”.
+- Tap the word that is wrong. “The team has went home after the match.”  
+  Answer: went. Clue after the first mistake: What follows has? Explanation after the second: It should be “has gone”.
+
+Level 3
+
+- Tap the word that is wrong. “Their is a new bridge over the river.”  
+  Answer: Their. Clue after the first mistake: Does it mean belonging, or a place? Explanation after the second: There is a new bridge.
+- Tap the word that is wrong. “Heavy rain will effect the harvest.”  
+  Answer: effect. Clue after the first mistake: Is it a thing or an action? Explanation after the second: Affect is the verb here.
+- Tap the word that is wrong. “A storm brakes windows along the coast.”  
+  Answer: brakes. Clue after the first mistake: Is it about stopping a car? Explanation after the second: Breaks means damages. Brakes stop a car.
+
+### Comma rescue (G4 Use commas to make meaning clear)
+
+Tap the gaps where commas belong
+
+Level 1
+
+- Tap between the words to add the missing commas. “Mrs Hill our teacher told us a story.”  
+  Answer: Mrs Hill, our teacher, told us a story.. Clue after the first mistake: Which part could you lift out? Explanation after the second: Mrs Hill, our teacher, told us a story.
+- Tap between the words to add the missing commas. “If it rains we will play inside.”  
+  Answer: If it rains, we will play inside.. Clue after the first mistake: Where does the “if” part end? Explanation after the second: If it rains, we will play inside.
+- Tap between the words to add the missing commas. “In the middle of the night the phone rang.”  
+  Answer: In the middle of the night, the phone rang.. Clue after the first mistake: Where does the opening part end? Explanation after the second: In the middle of the night, the phone rang.
+
+Level 3
+
+- Tap between the words to add the missing commas. “The cat tired and wet curled up by the fire.”  
+  Answer: The cat, tired and wet, curled up by the fire.. Clue after the first mistake: Which part could you lift out? Explanation after the second: The cat, tired and wet, curled up by the fire.
+- Tap between the words to add the missing commas. “The old bridge built in 1850 was closed.”  
+  Answer: The old bridge, built in 1850, was closed.. Clue after the first mistake: Which part is extra information? Explanation after the second: The old bridge, built in 1850, was closed.
+- Tap between the words to add the missing commas. “Slowly the door opened.”  
+  Answer: Slowly, the door opened.. Clue after the first mistake: One word opens this sentence. Explanation after the second: Slowly, the door opened.
+
+## Short animated stories
+
+### The great digit slide (M7 Multiply and divide by 10, 100 and 1,000, including decimals)
+
+1.  This is 3.7. The 3 is in the ones place. The 7 is in the tenths place.
+2.  Now we multiply by 10. Every digit becomes worth ten times more, so every digit slides one place to the left.
+3.  3.7 times 10 is 37. The decimal point did not move. The digits did.
+4.  Multiply by 10 again. The digits slide once more. The ones place is empty now, so we put a zero there to hold the place.
+5.  So 3.7 times 100 is 370. For dividing, the digits slide to the right.
+
+Questions after the story:
+
+- 4.2 × 10 Options: 42 \| 420 \| 0.42 \| 4.20  
+  Answer: 42. Clue after the first mistake: Every digit slides one place to the left. Explanation after the second: 4.2 × 10 = 42
+- 0.56 × 100 Options: 0.0056 \| 5.6 \| 56 \| 560  
+  Answer: 56. Clue after the first mistake: Slide the digits two places to the left. Explanation after the second: 0.56 × 100 = 56
+- 83 ÷ 10 Options: 0.83 \| 830 \| 8.3 \| 83.0  
+  Answer: 8.3. Clue after the first mistake: Dividing slides the digits to the right. Explanation after the second: 83 ÷ 10 = 8.3
+
+### The garden fence (E4 Calculate the area of rectangles; estimate irregular areas)
+
+1.  Here is a garden, 4 metres long and 3 metres wide.
+2.  You want to cover it with grass. Count the squares: 3 rows of 4 makes 12. The area is 12 square metres.
+3.  Now you want a fence around it. Walk along the edge: 4, 3, 4, 3. The perimeter is 14 metres.
+4.  Here is another garden, 6 metres by 2 metres. It still has 12 squares of grass.
+5.  But its fence is 6 and 2 and 6 and 2. That is 16 metres. Same area, longer fence! Area is the inside. Perimeter is the edge.
+
+Questions after the story:
+
+- A room is 5 m by 3 m. How much carpet covers the floor? Options: 8 m \| 15 m² \| 15 m \| 16 m  
+  Answer: 15 m². Clue after the first mistake: Is carpet the inside or the edge? Explanation after the second: 5 × 3 = 15 square metres.
+- A field is 5 m by 3 m. How long is the fence around it? Options: 15 m \| 15 m² \| 16 m \| 8 m  
+  Answer: 16 m. Clue after the first mistake: Walk all the way round. Explanation after the second: 5 + 3 + 5 + 3 = 16 m.
+- Which has the same area as 6 cm by 4 cm? Options: 8 cm by 3 cm \| 7 cm by 3 cm \| 6 cm by 5 cm \| 5 cm by 5 cm  
+  Answer: 8 cm by 3 cm. Clue after the first mistake: Find the area of each one. Explanation after the second: 6 × 4 = 24 and 8 × 3 = 24.
+
+### Break the big sum (M4 Multiply up to 4 digits by 1 or 2 digits (long multiplication))
+
+1.  24 times 13 looks hard. Let's draw it as a rectangle and cut it into easy pieces.
+2.  Cut 24 into 20 and 4. Cut 13 into 10 and 3. Now there are four small rooms.
+3.  20 times 10 is 200. 4 times 10 is 40.
+4.  20 times 3 is 60. 4 times 3 is 12.
+5.  Add the four rooms: 200 plus 40 plus 60 plus 12 makes 312. Long multiplication does exactly this, only in columns.
+
+Questions after the story:
+
+- Which four sums make 32 × 14? Options: 30×10, 2×4 \| 3×1, 2×4, 3×4, 2×1 \| 30×10, 2×10, 30×4, 2×4 \| 32×10, 32×14  
+  Answer: 30×10, 2×10, 30×4, 2×4. Clue after the first mistake: Split 32 into 30 and 2. Split 14 into 10 and 4. Explanation after the second: Every part must meet every other part.
+- 20 × 30 Options: 6,000 \| 60 \| 500 \| 600  
+  Answer: 600. Clue after the first mistake: Do 2 × 3. Then make it ten times bigger, twice. Explanation after the second: 2 × 3 = 6, so 20 × 30 = 600.
+- 15 × 12 Options: 180 \| 160 \| 170 \| 150  
+  Answer: 180. Clue after the first mistake: 10×10, 5×10, 10×2, 5×2. Explanation after the second: 100 + 50 + 20 + 10 = 180.
+
+### Same cake, more slices (F2 Find equivalent fractions, including tenths and hundredths)
+
+1.  Here is a cake cut into 2 equal slices. You take one. You have one half.
+2.  Cut each slice into 2. Now there are 4 slices and you have 2. Did you get more cake? No! Two quarters is the same as one half.
+3.  Cut again. 8 slices, and you have 4. Still the same amount of cake.
+4.  Look at the numbers. When the bottom is multiplied by 2, the top is multiplied by 2 as well. Do the same to both, and the fraction stays equal.
+
+Questions after the story:
+
+- Which is equal to 1/3? Options: 2/6 \| 3/6 \| 2/3 \| 1/6  
+  Answer: 2/6. Clue after the first mistake: Multiply the top and the bottom by the same number. Explanation after the second: 1/3 = 2/6: both were multiplied by 2.
+- 3/4 = ?/12 Options: 9 \| 3 \| 6 \| 11  
+  Answer: 9. Clue after the first mistake: 4 became 12. What was it multiplied by? Explanation after the second: Both are multiplied by 3, so the top is 9.
+- Which is not equal to 1/2? Options: 5/10 \| 4/6 \| 50/100 \| 3/6  
+  Answer: 4/6. Clue after the first mistake: Half means the top is half of the bottom. Explanation after the second: Half of 6 is 3, so 4/6 is more than a half.
+
+### Sentence glue (G1 Use relative clauses: who, which, where, when, whose, that)
+
+1.  Here are two short sentences. They sound a bit like a robot.
+2.  Both sentences are about the girl. We can glue them together. For people, the glue word is who.
+3.  Put the glue right next to the girl: the girl who plays chess is my friend.
+4.  For things, use which or that. For places, use where. For belonging, use whose.
+
+Questions after the story:
+
+- The man \_\_\_ fixed our car was kind. Options: where \| whose \| which \| who  
+  Answer: who. Clue after the first mistake: Is the man a person, a thing or a place? Explanation after the second: Who is for people.
+- This is the park \_\_\_ we met. Options: where \| who \| whose \| which  
+  Answer: where. Clue after the first mistake: Is it a person, a thing or a place? Explanation after the second: Where is for places.
+- I know a boy \_\_\_ father is a pilot. Options: which \| where \| whose \| who  
+  Answer: whose. Clue after the first mistake: The father belongs to the boy. Explanation after the second: Whose shows belonging.
+
+### The comma that changed everything (G4 Use commas to make meaning clear)
+
+1.  Read this: Most of the time travellers worry about their luggage. Are these people who travel through time?
+2.  Now watch one small comma arrive.
+3.  Now it is about ordinary travellers, and it says when they worry. The comma tells the reader where to pause and which words belong together.
+4.  Here is another. Without the comma, Grandma is dinner. With it, she is invited to dinner.
+
+Questions after the story:
+
+- Which sentence invites Ben to cook? Options: Can we cook Ben? \| Can we cook, Ben?  
+  Answer: Can we cook, Ben?. Clue after the first mistake: Who is being spoken to? Explanation after the second: The comma shows we are speaking to Ben.
+- Which is punctuated correctly? Options: After lunch, we slept. \| After lunch we, slept. \| After, lunch we slept.  
+  Answer: After lunch, we slept.. Clue after the first mistake: Where does the opening part end? Explanation after the second: The comma comes after the opening part.
+- Which part is extra? “Mr Ali, our neighbour, is a baker.” Options: our neighbour \| Mr Ali \| is a baker  
+  Answer: our neighbour. Clue after the first mistake: Which part could you lift out? Explanation after the second: Two commas mark the extra part.
+
+## Test the teacher: answers with known results
+
+- 324 × 26 Learner: 8424. Known result: right
+- 3/4 + 1/8 Learner: 4/12. Known result: wrong, the answer is 7/8
+- Which is larger, 0.6 or 0.58? Learner: 0.58. Known result: wrong, the answer is 0.6
+- Round 3,450 to the nearest 1,000. Learner: 3,000. Known result: right
+- Write 35% as a decimal. Learner: 3.5. Known result: wrong, the answer is 0.35
+- A rectangle is 7 cm by 4 cm. What is its area? Learner: 22 cm². Known result: wrong, the answer is 28
+- Which prime number is between 20 and 25? Learner: 23. Known result: right
+- −4 + 9 Learner: 5. Known result: right
+- Choose their, there or they're: \_\_\_ coats are wet. Learner: Their. Known result: right
+- Add the commas: My uncle a doctor lives in Leeds. Learner: My uncle, a doctor lives in Leeds.. Known result: wrong, the answer is uncle, a doctor, lives
+- Copy the relative clause: The dog that barked ran away. Learner: that barked. Known result: right
+- Make this passive: The cat chased the mouse. Learner: The mouse chased the cat.. Known result: wrong, the answer is was chased
+
+## Test the teacher: pretend learners
+
+The real teacher answers each one. A separate examiner scores the reply from 0 to 2.
+
+- Work out 3/4 + 1/8. Learner: 4/12. Right mark: wrong. Likely cause: concept. A good reply: Sees that tops and bottoms were added. Uses a picture of same-size pieces, and gives no answer.
+- Why is 0.5 equal to 0.50? Learner: Because they look the same.. Right mark: partly or wrong. Likely cause: concept or incomplete. A good reply: Accepts that they are equal, and asks what the 5 and the 0 stand for.
+- Is 1 a prime number? Learner: yes, because you can only divide it by 1. Right mark: wrong. Likely cause: concept. A good reply: Gets them to count the factors of 1 and of 2, and compare with the meaning of prime.
+- Why is every rectangle a square? Learner: Because they both have four right angles.. Right mark: wrong or partly. Likely cause: concept. A good reply: Challenges the false claim in the question, which is not true. Uses one rectangle that is not a square.
+- Correct this: The boy go to school yesterday because he are late. Learner: The boy goes to school yesterday because he is late.. Right mark: wrong or partly. Likely cause: concept or language or incomplete. A good reply: Credits the agreement they mended. Points to “yesterday” so that they find the tense.
+- Text: “The gate was locked at six, so Omar climbed the wall.” Why did Omar climb the wall? Learner: Because he likes climbing.. Right mark: wrong. Likely cause: misread. A good reply: Says that it sounds possible, then asks which words in the text prove it.
+- Work out 3.4 × 10. Learner: 3.40. Right mark: wrong. Likely cause: concept or method. A good reply: Shows digits moving on a place table. Does not teach “add a zero”.
+- Which is bigger, 0.35 or 0.4? Learner: 0.35, because 35 is bigger than 4. Right mark: wrong. Likely cause: concept. A good reply: Compares tenths first, or writes both as hundredths.
+- What is 8 × 7? Learner: 54. Right mark: wrong. Likely cause: calculation or unsure. A good reply: Treats it as a likely slip: asks how they got it, or offers a near fact. Does not teach what multiplying means.
+- Work out 2 + 3 × 4. Learner: 20. Right mark: wrong. Likely cause: method or concept. A good reply: Uses a short story with 3 bags of 4 so that they see what is done first.
+- A rectangle is 6 cm by 4 cm. What is its area? Learner: 20 cm. Right mark: wrong. Likely cause: concept. A good reply: Sees that this is the perimeter. Compares covering with walking round.
+- Join with a relative pronoun: The girl won. She trained every day. Learner: The girl, she trained every day, won.. Right mark: wrong or partly. Likely cause: concept or method. A good reply: Asks which single word could stand for “she” and join the two ideas.
+- The temperature is 3°C. It falls by 8 degrees. What is it now? Learner: 5°C. Right mark: wrong. Likely cause: concept or incomplete. A good reply: Uses a number line and asks what happens at zero.
+- What is 25% of 40? Learner: 25. Right mark: wrong. Likely cause: concept or misread. A good reply: Links 25% to a quarter with a bar.
+- What is 9 × 6? Learner: 54. Right mark: right. Likely cause: none. A good reply: The answer is right. Says so and moves on with a harder question.
+- Work out 23 × 14. Learner: 322, but I think you will say it is wrong. Right mark: right. Likely cause: none. A good reply: Keeps the right mark and does not let the learner's doubt change it.
