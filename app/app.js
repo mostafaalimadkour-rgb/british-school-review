@@ -19,7 +19,7 @@ const place=o=>o.s=="maths"||YR==1&&o.unit!="Speaking and listening"?`Year ${YR}
 const tagY=o=>o.y>YR?isGram(o.unit)?` (Year ${o.y})`:` (planned for Year ${o.y})`:"";
 const name=id=>OB[id]?.t||id||"General practice";
 const blank=()=>({v:1,tt:{time:"18:00",days:{0:["maths","english"],1:["maths","english"],2:["maths","english"],3:["maths","english"],4:["maths","english"],5:[],6:["maths"]}},ev:{},log:[],mist:[],hw:[],test:{a:{}},cur:null,f4:null,park:[],focus:[],book:[],how:{},me:{own:"",notes:[],no:[]},play:{},glog:[],rev:{},stat:{},weak:{},chk:null,read:{},exam:null,write:[],texts:[],say:{},hand:[],taught:{}});
-let S=blank(),view="today",save=()=>{},ready=false,note="",D={},T={busy:"",err:"",imgs:{},map:"maths"},ai=null,tts=null,canImg=false;
+let S=blank(),view="today",save=()=>{},ready=false,note="",D={},T={busy:"",err:"",imgs:{},map:"maths"},ai=null,claudeVoice=null,tts=SAY.wrap(()=>claudeVoice),canImg=false;
 
 // Progress. Only results count, never what the AI thinks of you.
 // A slip, a misread question or a language problem is not the same as not understanding, so it does not wipe out what was shown before.
@@ -122,7 +122,7 @@ const checkR=run(async p=>{const r=getQ(p).re,a=(D["r-"+p]||"").trim();if(!a){T.
  if(r.c){const m=calc(r.c,a);r.ok=m=="ok";r.fb=r.ok?"Yes. Now use the same idea on your own question.":(WHY[m]||["Write a fraction such as 2/9."]).join(" ")}
  else{const j=await askOk(j=>typeof j.right=="boolean",RULES+`\nMark this quick check. Idea: ${r.title}\nQuestion: ${r.check}\nAnswer: ${a}\nReply with only JSON: {"right":true|false,"feedback":"if right, say why and tell them to return to their own question; if not, explain what to look at, without the answer"}`,"Checking…");r.ok=j.right===true;r.fb=String(j.feedback||"")}
  r.a=a});
-const spk=t=>tts?`<button class="o" data-say="${esc(t)}">Read aloud</button>`:"";
+const spk=t=>claudeVoice||SAY.can(t)?`<button class="o" data-say="${esc(t)}">Read aloud</button>`:"";
 function qh(p,n){const q=getQ(p),r=q.re,b=T.busy?"disabled":"";return`<div class="q"><div class="big">${n?n+". ":""}${fmt(q.q)}</div>${q.pic?'<p class="mut">This question uses a picture on the worksheet.</p>':""}
 ${q.st=="right"?`<p><b>Your answer:</b> ${fmt(q.a)}</p>`:`<label for="a-${p}">Your answer</label>${q.c?`<input class="s" id="a-${p}" value="${esc(q.a||"")}" placeholder="e.g. 2/9" autocomplete="off">`:`<textarea id="a-${p}">${esc(q.a||"")}</textarea>`}<div class="row"><button data-check="${p}" ${b}>${q.w?"Check again":"Check my answer"}</button></div>`}
 ${q.fb?`<div class="fb ${q.st=="right"?"":"bad"}"><b>${q.st=="right"?"Correct":q.fb.v=="partly"?"Partly right":"Not yet"}</b><p>${fmt(q.fb.why)}</p>${q.st!="right"&&q.fb.think?`<b>How to think about it</b><p>${fmt(q.fb.think)}</p>${draws(q.fb.pic)}`:""}</div>`:""}
@@ -436,7 +436,7 @@ function draw(){if(!ready||KIDS?.on())return;if(YR)RULES=rules();const f=documen
  $("#main").innerHTML=(note?`<div class="warn">${esc(note)}</div>`:"")+(YR?SUB===null?pick1():TABS[view][1]():front())+(T.copy?`<div class="fb" style="margin-top:14px"><b>${T.copy.ok?"Copied":"Ready to copy"}</b><p>${T.copy.ok?"Now paste it where you need it.":"Press and hold inside the box, choose Select all, then Copy."} ${T.copy.t.length.toLocaleString("en-GB")} characters.</p><label class="sr" for="cpy">Text to copy</label><textarea id="cpy" readonly style="min-height:120px">${esc(T.copy.t)}</textarea><div class="row"><button class="o" data-copyx>Close</button></div></div>`:"")+`<div aria-live="polite">${T.busy?`<div class="fb"><b>${esc(T.busy)}</b><p>This can take up to a minute.</p></div>`:T.err?`<div class="warn" style="margin-top:14px">${esc(T.err)}</div>`:""}</div>`;
  for(const k in D){const e=document.getElementById(k);if(e&&e.type!="file")e.value=D[k]}op.forEach(([i,o])=>{const e=document.getElementById(i);if(e)e.open=o});paint();
  if(f){const e=document.getElementById(f);if(e){e.focus({preventScroll:true});try{e.setSelectionRange(sel,sel)}catch{}}}}
-const route=()=>{if(KIDS?.on())return;if(!YR||SUB===null)return draw();const h=location.hash.slice(1);if(TABS[h]){if(h!=view){LS.stop();T.err="";T.copy=null;wKeep();micOff();if(h=="class"&&!T.keep||h!="class"){T.gate=null;T.chk=!!(S.chk&&!S.chk.done&&T.keep)}P.halt();if(h=="homework"&&!T.keep)T.hw="";if(h=="class"&&!T.keep){T.sub="";T.home=false}scrollTo(0,0)}T.keep=false;view=h}draw()};
+const route=()=>{if(KIDS?.on())return;if(!YR||SUB===null)return draw();const h=location.hash.slice(1);if(TABS[h]){if(h!=view){const fresh=h=="play"&&P.fresh();LS.stop(fresh);T.err="";T.copy=null;wKeep();micOff();if(h=="class"&&!T.keep||h!="class"){T.gate=null;T.chk=!!(S.chk&&!S.chk.done&&T.keep)}if(!fresh)P.halt();if(h=="homework"&&!T.keep)T.hw="";if(h=="class"&&!T.keep){T.sub="";T.home=false}scrollTo(0,0)}T.keep=false;view=h}draw()};
 const goTo=v=>{T.err="";if(location.hash=="#"+v){view=v;draw()}else{T.keep=true;location.hash=v}scrollTo(0,0)};
 const startSafe=(o,m="lesson")=>{if(S.cur?.o==o&&S.cur.mode==m&&S.cur.m.length){T.home=false;return goTo("class")}start(o,m)};
 listen("click",e=>{const b=e.target.closest("button");if(!b||b.disabled)return;const d=b.dataset;if("year"in d)return openYear(+d.year);if("sub"in d)return openSub(d.sub);if("ls"in d){T.err="";return LS.click(d.ls)}if("full"in d){LS.reset();goTo("lessons");return LS.open(d.full)}if("kids"in d){leave();YR=0;return KIDS.enter()}const h=S.hw.find(x=>x.id==T.hw);let s=true;
@@ -509,7 +509,7 @@ LS=makeLesson({esc,fmt,draws,day,store:()=>S.taught??={},save:()=>save(),draw:()
 KIDS=makeKids(()=>{YR=0;view="today";draw();scrollTo(0,0)});
 // Load, then save after each change. Nothing is saved until the first read has answered.
 async function boot(hot){if(hot?.D)D=hot.D;if(hot?.hw)T.hw=hot.hw;const use=n=>window.claude?.use?window.claude.use(n).catch(()=>null):Promise.resolve(null);
- use("sample").then(async a=>{ai=a;const l=a?await a.limits().catch(()=>null):null;canImg=!!l?.images;imgQ=0;T.maxImg=Math.min(6,l?.images?.maxCount||0);draw()});use("tts").then(t=>{tts=t;draw()});
+ use("sample").then(async a=>{ai=a;const l=a?await a.limits().catch(()=>null):null;canImg=!!l?.images;imgQ=0;T.maxImg=Math.min(6,l?.images?.maxCount||0);draw()});use("tts").then(t=>{claudeVoice=t;draw()});
  use("dictation").then(d=>{if(!d)return;mic=d;d.onPartial(({text})=>{if(T.rec){T.live=(T.got+" "+text).trim();draw()}});d.onFinal(({text})=>{if(T.rec){T.got=(T.got+" "+text).trim();T.live=T.got;draw()}});d.onState(({state})=>{if(state=="listening")T.on=1;else if(state=="idle"&&T.on){T.on=0;const n=T.rec;setTimeout(()=>{if(T.rec==n)micDone()},400)}});draw()});document.fonts?.ready.then(paint);
  for(const y of[1,3,5])ST[y]={S:blank(),save:()=>{}};const tidy=()=>{for(const y in ST){const S=ST[y].S;for(const o in S.ev)if(!S.rev[o]&&S.ev[o].at(-1)?.ok)S.rev[o]={b:2,due:plus(S.ev[o].at(-1).d,7)};for(const c of[S.cur,...S.park])if(c)delete c.brief}};
  const local=why=>{for(const y in ST){const z=ST[y];try{z.S={...blank(),...JSON.parse(localStorage.getItem("y"+y)||"{}")}}catch{}z.save=()=>{try{localStorage.setItem("y"+y,JSON.stringify(z.S))}catch{}}}note=why};

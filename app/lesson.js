@@ -26,11 +26,11 @@ function makeLesson(x){let sub="",s=null,au=null,url={},run=0,seg=null,mic=null,
  const stopMic=()=>{if(!rec)return;rec=0;try{Promise.resolve(mic.stop()).catch(()=>{})}catch{}};
  // Sound. One player only, so that a phone lets it go on after the first tap
  const mark=k=>{for(const e of document.querySelectorAll("[data-cue]"))e.classList.toggle("now",e.dataset.cue==k)},btn=()=>{const e=document.getElementById("lsp");if(e)e.textContent=seg?"Stop the voice":"Read it to me"};
- function stop(){run++;seg=null;clearInterval(tm);try{au?.pause()}catch{}x.hush?.();mark();btn()}
+ function stop(keep){run++;seg=null;clearInterval(tm);try{au?.pause()}catch{}if(keep!==true)x.hush?.();mark();btn()}
  async function play(keys,force){stop();if(quiet()&&!force)return;const me=run,y=x.year(),id=s.id,l=L()[id];if(!l)return;const c=l.cue;
   if(!c){const t=keys.map(k=>line(l,k)).filter(Boolean).join(" ");seg=1;btn();Promise.resolve(x.say?.(t)).catch(()=>{}).then(()=>{if(me==run){seg=null;btn()}});return}
   au??=new Audio();if(!au.src){au.src=SILENT;au.play().catch(()=>{})}
-  seg=1;btn();try{const k=y+"-"+id;if(!url[k]){const r=await fetch("voice/"+k+".mp3");if(!r.ok)throw 0;for(const z in url){URL.revokeObjectURL(url[z]);delete url[z]}url[k]=URL.createObjectURL(new Blob([await r.arrayBuffer()],{type:"audio/mpeg"}))}if(me!=run)return;if(au.dataset.k!=k||!au.src.startsWith("blob:")){au.src=url[k];au.dataset.k=k}
+  seg=1;btn();try{const k=y+"-"+id;if(!url[k]){const r=await fetch("voice/"+k+".mp3",{cache:"no-cache"});if(!r.ok)throw 0;for(const z in url){URL.revokeObjectURL(url[z]);delete url[z]}url[k]=URL.createObjectURL(new Blob([await r.arrayBuffer()],{type:"audio/mpeg"}))}if(me!=run)return;if(au.dataset.k!=k||!au.src.startsWith("blob:")){au.src=url[k];au.dataset.k=k}
    const q=keys.filter(z=>c[z]).map(z=>[...c[z],z]);if(!q.length)return stop();let i=0;const go=()=>{au.currentTime=Math.max(0,q[i][0]-.05);mark(q[i][2])};
    if(au.readyState<1)await new Promise((ok,no)=>{au.onloadedmetadata=ok;au.onerror=no});if(me!=run)return;go();await au.play();
    tm=setInterval(()=>{if(me!=run)return;const t=au.currentTime;if(t<q[i][1]+.12&&!au.ended)return;if(++i>=q.length)return stop();const gap=q[i][0]-q[i-1][1];if(gap>=0&&gap<1.2&&!au.ended)mark(q[i][2]);else go()},50)}
@@ -67,5 +67,5 @@ function makeLesson(x){let sub="",s=null,au=null,url={},run=0,seg=null,mic=null,
   else if(c=="next"){const l=L()[s.id];if(s.step==1&&s.e<l.ex.length-1){s.e++;x.draw();return play(keys())}if(s.step==1&&s.back){s.step=s.back;s.back=0;s.fb=null;x.draw();scrollTo(0,0);return play(keys())}s.step++;if(s.step==1)s.e=0;if(s.step==3||s.step==4)shuffle();if(s.step==5){done()[s.id]={d:x.day(),r:s.r};x.save()}x.draw();scrollTo(0,0);return s.step<5?play(keys()):stop()}
   else if(c=="back"){if(s.step==1&&s.e)s.e--;else{s.step=Math.max(0,s.step-1);s.back=0;if(s.step==1)s.e=L()[s.id].ex.length-1;if(s.step>=3){s.r=0;shuffle()}}x.draw();return play(keys())}
   x.draw();scrollTo(0,0)}
- return{view:()=>!sub&&!x.fixed?.()?`<h2>What would you like to learn?</h2><p>Choose a subject. You can change at any time.</p><div class="years">${Object.keys(x.maps()).map(card).join("")}</div>`:s&&L()[s.id]?lesson():list(),click,open,stop(){stop();stopMic()},reset(k=""){stop();stopMic();s=null;sub=k;live=msg=""},card,next,has:id=>!!L()[id],name,busy:()=>!!s&&s.step<5,sub:()=>s?"":sub,open1:()=>!!s,typed,voice,quiet(v){if(v)done()._q=1;else delete done()._q;x.save();if(v)stop()},count:k=>[all(k).filter(o=>done()[o[0]]).length,all(k).length]}}
+ return{view:()=>!sub&&!x.fixed?.()?`<h2>What would you like to learn?</h2><p>Choose a subject. You can change at any time.</p><div class="years">${Object.keys(x.maps()).map(card).join("")}</div>`:s&&L()[s.id]?lesson():list(),click,open,stop(keep){stop(keep);stopMic()},reset(k=""){stop();stopMic();s=null;sub=k;live=msg=""},card,next,has:id=>!!L()[id],name,busy:()=>!!s&&s.step<5,sub:()=>s?"":sub,open1:()=>!!s,typed,voice,quiet(v){if(v)done()._q=1;else delete done()._q;x.save();if(v)stop()},count:k=>[all(k).filter(o=>done()[o[0]]).length,all(k).length]}}
 if(typeof module!="undefined")module.exports={LSN,heard,pickHeard};

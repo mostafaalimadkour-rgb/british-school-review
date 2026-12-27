@@ -13,7 +13,7 @@ Each year page has the full written lessons, the objectives, the official requir
 ## Program code
 [app.js](app/app.js) (lessons, mastery, reports), [lesson.js](app/lesson.js) and [lessons1.js](app/lessons1.js), [lessons3.js](app/lessons3.js), [lessons5.js](app/lessons5.js) (the written lessons), [kids.js](app/kids.js) (the children's part), [games.js](app/games.js), [years.js](app/years.js), [data.js](app/data.js), [skills.js](app/skills.js), [english.js](app/english.js), [phonics.js](app/phonics.js), [cover.js](app/cover.js) (official requirements), [trials.js](app/trials.js) (teacher tests)
 
-Real screens are in the [screens](screens) folder. The recorded lesson voice is not in this copy. AI teaching, AI marking and the microphone work only in the owner's signed-in copy.
+Real screens are in the [screens](screens) folder. The recorded voice files are not in this copy, so lessons, stories and games are silent or use the browser voice here. AI teaching, AI marking and the microphone work only in the owner's signed-in copy.
 
 ## What to review
 1. Every question: is the answer right, is the question clear, and is there only one right answer?
