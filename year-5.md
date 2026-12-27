@@ -348,6 +348,2086 @@ Official place: Maths is set for Year 5. English is set for Years 5 and 6 togeth
 - \[Spoken: Spoken language\] Consider and evaluate different viewpoints, attending to and building on the contributions of others **L1**
 - \[Spoken: Spoken language\] Select and use appropriate registers for effective communication **L2**
 
+## Written lessons
+
+Every objective has one. It is shown in this order: explanation, new words, worked example, common mistake, what to remember, then two questions.
+
+### N1 Read, write, order and compare numbers to 1,000,000
+
+Big numbers are read in groups of three digits. The comma shows where the thousands end. In 305,040 you read 305 thousand, and then 40.
+
+Each place is worth ten times the place on its right. The places are ones, tens, hundreds, thousands, ten thousands, hundred thousands and one million.
+
+To compare, first count the digits. If there are the same number of digits, compare from the left, one place at a time.
+
+Worked example:
+
+1.  Which is bigger, 305,040 or 350,400?
+2.  Both have 6 digits, so I start on the left. Hundred thousands: 3 and 3. The same.
+3.  Ten thousands: 0 and 5. 5 is more, so I can stop.
+4.  350,400 is bigger. I write 305,040 \< 350,400.
+
+Be careful: Zeros keep the places. 305,040 is not the same as 35,040.
+
+Remember: Read the group before the comma, say thousand, then read the rest.
+
+- How do you write four hundred and six thousand and twenty? Options: 406,020 \| 46,020 \| 406,200. **Answer: 406,020**. Why: 406 thousands, then 0 hundreds, 2 tens and 0 ones.
+- Which number is the biggest? Options: 98,100 \| 89,999 \| 9,999. **Answer: 98,100**. Why: 98,100 and 89,999 have 5 digits, and 9 ten thousands is more than 8.
+
+### N2 Count in steps of powers of 10 up to 1,000,000
+
+The powers of 10 are 10, 100, 1,000, 10,000 and 100,000. When you count in one of these steps, only one place goes up each time.
+
+If you count in 10,000s from 23,500, the ten thousands digit changes: 33,500, 43,500, 53,500.
+
+When that digit is 9, it becomes 0 and the next place on the left goes up by 1.
+
+Worked example:
+
+1.  Count on in 1,000s from 38,250.
+2.  I find the thousands digit. It is 8.
+3.  One more: 39,250.
+4.  Now it is 9. One more makes ten thousands, so the 3 becomes 4: 40,250.
+
+Be careful: Do not change the wrong digit. Put your finger on the place that you are counting in.
+
+Remember: Find the place. Change only that digit, unless it is a 9.
+
+- What is 10,000 more than 294,000? Options: 304,000 \| 295,000 \| 394,000. **Answer: 304,000**. Why: 29 ten thousands and one more is 30 ten thousands.
+- 500,000, 400,000, 300,000. What comes next? Options: 200,000 \| 290,000 \| 299,000. **Answer: 200,000**. Why: We are counting back in hundred thousands.
+
+### N3 Use negative numbers in context and count through 0
+
+Think of a thermometer. Zero is in the middle. Above it, the numbers are positive. Below it, they are negative, and it is colder.
+
+The further you go below zero, the smaller the number. So −8 is less than −3.
+
+To find the gap between a negative and a positive number, go to zero first and then go on.
+
+- **negative number**: a number less than zero
+
+Worked example:
+
+1.  It is −4 degrees in the morning. By noon it is 6 degrees warmer. What is the temperature?
+2.  From −4 up to 0 is 4 steps.
+3.  I have used 4 of the 6 steps, so 2 are left.
+4.  0 and 2 more is 2. It is 2 degrees.
+
+Be careful: 8 is bigger than 3, but −8 is smaller than −3. Look at where they are on the line.
+
+Remember: Count zero once, and use it as a stepping stone.
+
+- Which is the coldest? Options: −9 degrees \| −2 degrees \| 1 degree. **Answer: −9 degrees**. Why: −9 is the furthest below zero.
+- What is the difference between −3 and 5? Options: 8 \| 2 \| 5. **Answer: 8**. Why: 3 steps up to zero and 5 more make 8.
+
+### N4 Round to the nearest 10, 100, 1,000, 10,000 and 100,000
+
+Rounding gives you a simpler number that is close. The number of people at a match may be 47,312. We can say about 47,000.
+
+Find the place that you are rounding to. Then look at the digit on its right.
+
+If that digit is 0, 1, 2, 3 or 4, the place stays the same. If it is 5 or more, the place goes up by 1. All the digits after it become 0.
+
+Worked example:
+
+1.  Round 47,312 to the nearest 10,000.
+2.  The ten thousands digit is 4. The digit on its right is 7.
+3.  7 is 5 or more, so the 4 goes up to 5.
+4.  The answer is 50,000.
+
+Be careful: Look at one digit only. Do not round in steps from the end. 3,449 to the nearest 1,000 is 3,000.
+
+Remember: Find the place, look right, 5 or more goes up.
+
+- Round 236,480 to the nearest 1,000. Options: 236,000 \| 237,000 \| 236,500. **Answer: 236,000**. Why: The digit on the right of the thousands is 4, so it stays.
+- Round 78,650 to the nearest 100. Options: 78,700 \| 78,600 \| 79,000. **Answer: 78,700**. Why: The tens digit is 5, so the hundreds go up.
+
+### N5 Solve number and practical problems with all of these
+
+A number problem can mix ideas: place value, ordering, rounding and negative numbers. Read all the way to the end before you do anything.
+
+Underline the question. Write what you know. Decide which idea will help you.
+
+Then check that your answer fits every clue.
+
+Worked example:
+
+1.  I am a 5-digit number. Rounded to the nearest 1,000, I am 50,000. My hundreds digit is 7. All my other digits after it are 0. What am I?
+2.  To round to 50,000, I must be from 49,500 up to 50,499.
+3.  The hundreds digit is 7. 50,700 is too big. 49,700 fits.
+4.  I check: 49,700 rounds to 50,000. Yes.
+
+Be careful: Do not start calculating after the first sentence. The important clue may be the last one.
+
+Remember: Read to the end, choose the idea, check every clue.
+
+- Look at the table. Which town has the most people? Options: Marley \| Ashby \| Tilton. **Answer: Marley**. Why: 51,900 has 5 ten thousands. The others have 4.
+- The temperature was 3 degrees. It fell by 7 degrees. What is it now? Options: −4 degrees \| 4 degrees \| −10 degrees. **Answer: −4 degrees**. Why: 3 steps down to zero, and then 4 more.
+
+### N6 Read Roman numerals to 1,000 (M) and years
+
+The Romans used letters for numbers. I is 1, V is 5, X is 10, L is 50, C is 100, D is 500 and M is 1,000.
+
+When a smaller letter comes after a bigger one, add it: VI is 6. When a smaller letter comes before a bigger one, take it away: IV is 4.
+
+You never write the same letter four times in a row. So 4 is IV, 9 is IX, 40 is XL, 90 is XC, 400 is CD and 900 is CM.
+
+Worked example:
+
+1.  What year is MCMXCVI?
+2.  I split it into parts: M, CM, XC, VI.
+3.  M is 1,000. CM is 900. XC is 90. VI is 6.
+4.  1,000 + 900 + 90 + 6 = 1996.
+
+Be careful: IV is 4, not 6. Look at which letter comes first.
+
+Remember: Small after big: add. Small before big: take away.
+
+- What is XL? Options: 40 \| 60 \| 50. **Answer: 40**. Why: X is before L, so it is 50 take away 10.
+- How do you write 29? Options: XXIX \| XXVIIII \| XXXI. **Answer: XXIX**. Why: 20 is XX and 9 is IX.
+
+### A1 Add and subtract numbers with more than 4 digits in columns
+
+Column methods work for numbers of any size. The rule is the same: ones under ones, tens under tens, and so on.
+
+Work from the right to the left. In addition, carry when a column makes 10 or more. In subtraction, exchange when the top digit is too small.
+
+Before you start, make an estimate. It will tell you if the answer makes sense.
+
+Worked example:
+
+1.  46,307 − 28,546. Estimate: 46,000 − 29,000 is about 17,000.
+2.  Ones: 7 − 6 = 1. Tens: 0 − 4 will not go. I exchange 1 hundred: 10 − 4 = 6.
+3.  Hundreds: 2 − 5 will not go. I exchange 1 thousand: 12 − 5 = 7.
+4.  Thousands: 5 − 8 will not go. I exchange: 15 − 8 = 7. Ten thousands: 3 − 2 = 1.
+5.  The answer is 17,761. It is close to my estimate.
+
+Be careful: If the numbers have different lengths, line them up on the right, not on the left.
+
+Remember: Estimate, line up, work from the right, check.
+
+- 24,580 + 7,645 = ? Options: 32,225 \| 31,225 \| 101,030. **Answer: 32,225**. Why: Line up the ones. The carried ones make 32 thousands.
+- 50,000 − 12,300 = ? Options: 37,700 \| 42,300 \| 38,700. **Answer: 37,700**. Why: 12,300 + 37,700 = 50,000.
+
+### A2 Add and subtract mentally with larger numbers
+
+Not every sum needs columns. Look at the numbers first. If one is near a round number, use it.
+
+To add 1,999, add 2,000 and take away 1. To take away 1,999, take away 2,000 and put 1 back.
+
+You can also count thousands: 12,462 − 2,300 is 12,462 − 2,000 − 300.
+
+Worked example:
+
+1.  8,450 − 2,998
+2.  2,998 is 2 less than 3,000.
+3.  8,450 − 3,000 = 5,450.
+4.  I took away 2 too many, so I give them back: 5,452.
+
+Be careful: Think about which way to adjust. If you took away too much, add the extra back.
+
+Remember: Round, do the easy sum, put it right.
+
+- 6,300 + 1,998 = ? Options: 8,298 \| 8,302 \| 8,300. **Answer: 8,298**. Why: 6,300 + 2,000 = 8,300. I added 2 too many.
+- 12,462 − 2,300 = ? Options: 10,162 \| 12,232 \| 10,462. **Answer: 10,162**. Why: Take away 2,000, and then 300.
+
+### A3 Use rounding to check answers and choose accuracy
+
+An estimate tells you what size the answer should be. It catches big mistakes.
+
+Round the numbers before you work it out, not after.
+
+Choose how closely to round. For money in a shop, the nearest pound is enough. For a rocket, it is not.
+
+- **accurate**: close to the exact answer
+
+Worked example:
+
+1.  38,912 + 21,075. I got 50,987.
+2.  I round each number to the nearest 1,000: 39,000 + 21,000 = 60,000.
+3.  My answer is about 10,000 too small. Something is wrong.
+4.  I check the columns. I forgot a carried 1. The right answer is 59,987.
+
+Be careful: Do not round so much that the estimate tells you nothing. 38,912 is not usefully rounded to 0 or to 100,000.
+
+Remember: Round, estimate, work it out, compare.
+
+- What is the best estimate for 4,985 + 3,020? Options: 8,000 \| 7,000 \| 9,000. **Answer: 8,000**. Why: 5,000 + 3,000 = 8,000.
+- 6,012 − 1,987 is about what? Options: 4,000 \| 5,000 \| 8,000. **Answer: 4,000**. Why: 6,000 − 2,000 = 4,000.
+
+### A4 Solve multi-step problems, deciding which operation and why
+
+A multi-step problem has a hidden question inside it. You must answer that one first.
+
+Draw a bar. Ask what each number means, and what is missing.
+
+At each step, say which operation you use and why.
+
+Worked example:
+
+1.  A stadium has 15,000 seats. 6,250 are sold on Monday and 4,800 on Tuesday. How many are left?
+2.  Hidden question: how many are sold in all? 6,250 + 4,800 = 11,050. I add because I am joining two parts.
+3.  Now I find the missing part: 15,000 − 11,050 = 3,950.
+4.  3,950 seats are left.
+
+Be careful: Do not use only the last two numbers. Ask what each number is for.
+
+Remember: What is the hidden question? Answer that first.
+
+- A farm has 2,400 hens. It buys 850 and sells 1,200. What is a good first step? Options: 2,400 + 850 \| 850 × 1,200 \| 2,400 ÷ 850. **Answer: 2,400 + 850**. Why: First the hens that are bought join the farm.
+- Ann saves £340. Bob saves £120 less. How much do they save together? Options: £560 \| £460 \| £220. **Answer: £560**. Why: Bob saves £220. Then 340 + 220 = 560.
+
+### M1 Find multiples, factors, factor pairs and common factors
+
+A multiple of 4 is a number in the 4 times table: 4, 8, 12, 16. Multiples go on for ever.
+
+A factor of 12 is a number that goes into 12 with nothing left over: 1, 2, 3, 4, 6 and 12.
+
+Factors come in pairs that multiply to make the number: 1 × 12, 2 × 6, 3 × 4.
+
+A common factor is a factor of two numbers.
+
+- **multiple**: a number you get when you multiply
+- **factor**: a number that divides another number exactly
+
+Worked example:
+
+1.  Find the common factors of 12 and 18.
+2.  Factors of 12: 1, 2, 3, 4, 6, 12.
+3.  Factors of 18: 1, 2, 3, 6, 9, 18.
+4.  In both lists: 1, 2, 3 and 6.
+
+Be careful: Factors are few and fit inside the number. Multiples are many, and they get bigger.
+
+Remember: Work in pairs from 1, so that you do not miss any.
+
+- Which is a factor of 20? Options: 5 \| 40 \| 6. **Answer: 5**. Why: 20 ÷ 5 = 4, with nothing left over.
+- Which is a common factor of 15 and 25? Options: 5 \| 3 \| 75. **Answer: 5**. Why: 5 goes into both of them.
+
+### M2 Know prime numbers, prime factors and composite numbers
+
+A prime number has exactly two factors: 1 and itself. 7 is prime, because only 1 × 7 makes 7.
+
+A composite number has more than two factors. 6 is composite: 1, 2, 3 and 6.
+
+The number 1 is special. It has only one factor, so it is not prime and not composite.
+
+Every composite number can be made by multiplying primes. These are its prime factors.
+
+- **prime number**: a number with exactly two factors
+- **composite number**: a number with more than two factors
+
+Worked example:
+
+1.  Find the prime factors of 20.
+2.  20 = 2 × 10. 2 is prime.
+3.  10 = 2 × 5. Both are prime, so I stop.
+4.  20 = 2 × 2 × 5.
+
+Be careful: Not every odd number is prime. 9 is odd, but 3 × 3 = 9.
+
+Remember: Exactly two factors: prime.
+
+- Which number is prime? Options: 13 \| 15 \| 21. **Answer: 13**. Why: Only 1 × 13 makes 13.
+- Why is 1 not a prime number? Options: It has only one factor \| It is too small \| It is odd. **Answer: It has only one factor**. Why: A prime needs exactly two factors.
+
+### M3 Decide if a number up to 100 is prime; recall primes to 19
+
+The primes up to 19 are 2, 3, 5, 7, 11, 13, 17 and 19. Learn them by heart.
+
+To test a bigger number, try to divide it by small primes: 2, 3, 5 and 7. For numbers up to 100, that is enough.
+
+Quick checks help. Even numbers divide by 2. Numbers ending in 5 or 0 divide by 5. If the digits add up to a multiple of 3, the number divides by 3.
+
+Worked example:
+
+1.  Is 57 prime?
+2.  It is not even, and it does not end in 5 or 0.
+3.  5 + 7 = 12, and 12 is a multiple of 3. So 57 divides by 3.
+4.  57 = 3 × 19. It is not prime.
+
+Be careful: 51, 57 and 91 look prime, but they are not. 91 = 7 × 13.
+
+Remember: Try 2, 3, 5 and 7.
+
+- Is 51 prime? Options: No, 3 × 17 = 51 \| Yes, it is odd \| Yes, it ends in 1. **Answer: No, 3 × 17 = 51**. Why: 5 + 1 = 6, so it divides by 3.
+- Which number is prime? Options: 47 \| 49 \| 45. **Answer: 47**. Why: 2, 3, 5 and 7 do not go into 47.
+
+### M4 Multiply up to 4 digits by 1 or 2 digits (long multiplication)
+
+Long multiplication splits the second number into tens and ones. You multiply by each part, and then add.
+
+For 236 × 24, first multiply 236 by 4. Then multiply 236 by 20.
+
+When you multiply by the tens, write a 0 in the ones place first. It is there because you are multiplying by 20 and not by 2.
+
+Worked example:
+
+1.  236 × 24
+2.  236 × 4 = 944.
+3.  For the 20, I write 0 first. 236 × 2 = 472, so the row is 4,720.
+4.  944 + 4,720 = 5,664.
+5.  Estimate: 240 × 25 = 6,000. That is close.
+
+Be careful: Do not forget the zero. Without it you add 472 in place of 4,720.
+
+Remember: Ones row, zero, tens row, add.
+
+- What is the second row of 143 × 32? Options: 4,290 \| 429 \| 286. **Answer: 4,290**. Why: The 3 means 30: 143 × 30 = 4,290.
+- 52 × 13 = ? Options: 676 \| 208 \| 156. **Answer: 676**. Why: 52 × 3 = 156, 52 × 10 = 520, and 156 + 520 = 676.
+
+### M5 Multiply and divide mentally using known facts
+
+Known facts help you with bigger numbers. If 6 × 7 = 42, then 6 × 70 = 420 and 60 × 70 = 4,200.
+
+You can also split a number: 4 × 53 is 4 × 50 and 4 × 3.
+
+Doubling and halving helps too. 5 × 48 is half of 10 × 48.
+
+Worked example:
+
+1.  40 × 600
+2.  I know 4 × 6 = 24.
+3.  40 is ten times bigger than 4. 600 is a hundred times bigger than 6.
+4.  So the answer is 1,000 times bigger than 24: 24,000.
+
+Be careful: Count the zeros with care. 40 has one and 600 has two. That is three in all.
+
+Remember: Find the small fact, then make it bigger.
+
+- 70 × 80 = ? Options: 5,600 \| 560 \| 150. **Answer: 5,600**. Why: 7 × 8 = 56, and 10 × 10 is 100 times bigger.
+- 4,500 ÷ 9 = ? Options: 500 \| 50 \| 5,000. **Answer: 500**. Why: 45 ÷ 9 = 5, so 45 hundreds ÷ 9 is 5 hundreds.
+
+### M6 Short division: up to 4 digits by 1 digit, with remainders
+
+In short division, start with the biggest place. Ask how many groups you can make there, and carry what is left to the next place.
+
+If a digit is too small to make a group, write 0 above it and carry it on.
+
+At the end there may be a remainder. The story tells you what to do with it: ignore it, round up, or share it.
+
+- **remainder**: what is left over after dividing
+
+Worked example:
+
+1.  410 ÷ 8
+2.  4 hundreds: 8 does not go into 4. I carry it, which makes 41 tens.
+3.  41 ÷ 8 = 5, with 1 left. I carry it, which makes 10 ones.
+4.  10 ÷ 8 = 1, with 2 left. The answer is 51 remainder 2.
+5.  If 410 children sit at tables of 8, I need 52 tables, because the last 2 need a table too.
+
+Be careful: Do not leave out a zero in the middle. 618 ÷ 6 is 103, not 13.
+
+Remember: Biggest place first. Carry what is left. Then read the story.
+
+- 924 ÷ 3 = ? Options: 308 \| 38 \| 380. **Answer: 308**. Why: 9 ÷ 3 = 3, then 2 is too small so write 0, then 24 ÷ 3 = 8.
+- Eggs go into boxes of 6. How many full boxes can you make from 45 eggs? Options: 7 \| 8 \| 6. **Answer: 7**. Why: 45 ÷ 6 = 7 remainder 3, and 3 eggs do not fill a box.
+
+### M7 Multiply and divide by 10, 100 and 1,000, including decimals
+
+When you multiply by 10, every digit moves one place to the left. It is worth ten times more.
+
+When you divide by 10, every digit moves one place to the right. For 100, it is two places. For 1,000, it is three.
+
+The point does not move. The digits move past it. Put a 0 in any empty place.
+
+Worked example:
+
+1.  3.7 × 100
+2.  The digits move two places to the left.
+3.  The 3 ones become 3 hundreds. The 7 tenths become 7 tens.
+4.  The ones place is empty, so I write 0. The answer is 370.
+
+Be careful: Do not just add a zero. 3.7 × 10 is 37. 3.70 is the same as 3.7.
+
+Remember: Times: digits go left. Divide: digits go right.
+
+- 0.45 × 10 = ? Options: 4.5 \| 0.450 \| 45. **Answer: 4.5**. Why: Each digit moves one place to the left.
+- 62 ÷ 100 = ? Options: 0.62 \| 6.2 \| 6,200. **Answer: 0.62**. Why: Each digit moves two places to the right.
+
+### M8 Use square and cube numbers, ² and ³
+
+Put 5 rows of 5 counters down, and you get a square. That is why 5 × 5 is called 5 squared. We write 5².
+
+Build a cube that is 2 long, 2 wide and 2 high, and you use 8 small cubes. 2 × 2 × 2 is 2 cubed. We write 2³.
+
+The small number tells you how many times to use the big number.
+
+- **square number**: a number multiplied by itself
+- **cube number**: a number used three times in a multiplication
+
+Worked example:
+
+1.  What is 4³?
+2.  The small 3 tells me to use 4 three times: 4 × 4 × 4.
+3.  4 × 4 = 16.
+4.  16 × 4 = 64.
+
+Be careful: 5² is not 5 × 2. It is 5 × 5 = 25.
+
+Remember: Squared: twice. Cubed: three times.
+
+- What is 7²? Options: 49 \| 14 \| 72. **Answer: 49**. Why: 7 × 7 = 49.
+- What is 3³? Options: 27 \| 9 \| 6. **Answer: 27**. Why: 3 × 3 = 9, and 9 × 3 = 27.
+
+### M9 Solve problems with factors, multiples, squares and cubes
+
+Some problems give you clues about a number. It may be a multiple, a factor, a prime, a square or a cube.
+
+Start with the clue that leaves the fewest numbers. Make a list, and cross out the ones that break another clue.
+
+Do not stop at the first number that seems to work. Test it with every clue.
+
+Worked example:
+
+1.  I am a square number less than 50. I am a multiple of 3. My digits add up to 9. What am I?
+2.  Squares less than 50: 1, 4, 9, 16, 25, 36, 49.
+3.  Multiples of 3: 9 and 36.
+4.  Digits that add up to 9: 9, and 3 + 6. Both fit! The clues allow two answers: 9 and 36.
+5.  If it must have two digits, it is 36.
+
+Be careful: Check if there is more than one answer.
+
+Remember: Shortest list first. Then test every clue.
+
+- Which number is both a square and a cube? Options: 64 \| 16 \| 27. **Answer: 64**. Why: 8 × 8 = 64 and 4 × 4 × 4 = 64.
+- Which prime number is a factor of 21 and of 14? Options: 7 \| 3 \| 2. **Answer: 7**. Why: 7 × 3 = 21 and 7 × 2 = 14.
+
+### M10 Combine all four operations; understand the equals sign
+
+When a sum has more than one operation, there is an order. Do what is in brackets first. Then multiply and divide. Then add and subtract.
+
+So 3 + 4 × 2 is 3 + 8 = 11.
+
+The equals sign means that both sides have the same value. You can have a sum on each side.
+
+Worked example:
+
+1.  5 × 6 = 40 − ?
+2.  The left side: 5 × 6 = 30.
+3.  So the right side must be 30 too.
+4.  40 − 10 = 30. The missing number is 10.
+
+Be careful: Do not only work from left to right. And = does not mean “write the answer next”.
+
+Remember: Brackets, times and divide, plus and minus. Both sides must balance.
+
+- 20 − 3 × 4 = ? Options: 8 \| 68 \| 12. **Answer: 8**. Why: 3 × 4 = 12 first, and then 20 − 12 = 8.
+- 7 + 5 = ? + 4 Options: 8 \| 12 \| 16. **Answer: 8**. Why: The left side is 12, and 8 + 4 = 12.
+
+### M11 Solve scaling and simple rate problems
+
+Scaling means making everything bigger or smaller by the same number of times. If a recipe is for 2 people and you need it for 6, everything is 3 times as much.
+
+A rate tells you how much for each one: £4 for each ticket, or 60 km in each hour.
+
+Find the amount for one, or find how many times bigger. Then multiply.
+
+- **rate**: an amount for each one, such as £3 for each kilogram
+
+Worked example:
+
+1.  3 pens cost £1.20. How much do 5 pens cost?
+2.  First I find one pen: 120p ÷ 3 = 40p.
+3.  Then five pens: 5 × 40p = 200p.
+4.  5 pens cost £2.
+
+Be careful: Do not add the difference. 5 pens are 2 more than 3 pens, but the price does not go up by 2.
+
+Remember: Find one, then multiply.
+
+- 4 cakes need 200 g of flour. How much do 12 cakes need? Options: 600 g \| 208 g \| 400 g. **Answer: 600 g**. Why: 12 is 3 times 4, and 3 × 200 = 600.
+- A car goes 50 km in 1 hour. How far does it go in 3 hours at the same speed? Options: 150 km \| 53 km \| 100 km. **Answer: 150 km**. Why: 3 × 50 = 150.
+
+### F1 Compare and order fractions with related denominators
+
+You can compare fractions easily when the pieces are the same size, that is, when the bottoms are the same.
+
+If the bottoms are different but related, change one. For thirds and sixths, change the thirds to sixths.
+
+Multiply the top and the bottom by the same number.
+
+Worked example:
+
+1.  Which is bigger, 2/3 or 5/6?
+2.  3 goes into 6 two times. So I multiply the top and the bottom of 2/3 by 2: 4/6.
+3.  Now I compare 4/6 and 5/6.
+4.  5/6 is bigger.
+
+Be careful: A bigger bottom does not mean a bigger fraction. It means smaller pieces.
+
+Remember: Same bottoms first. Then compare the tops.
+
+- Which is bigger, 3/4 or 5/8? Options: 3/4 \| 5/8 \| they are equal. **Answer: 3/4**. Why: 3/4 = 6/8, and 6 is more than 5.
+- Put 1/2, 3/10 and 2/5 in order, smallest first. Options: 3/10, 2/5, 1/2 \| 1/2, 2/5, 3/10 \| 2/5, 3/10, 1/2. **Answer: 3/10, 2/5, 1/2**. Why: In tenths they are 3, 4 and 5.
+
+### F2 Find equivalent fractions, including tenths and hundredths
+
+Equivalent fractions are different names for the same amount: 3/5, 6/10 and 60/100.
+
+To find one, multiply the top and the bottom by the same number. Or divide both by the same number.
+
+It works because you cut every piece in the same way.
+
+Worked example:
+
+1.  3/5 = ?/100
+2.  How do I get from 5 to 100? 5 × 20 = 100.
+3.  I do the same to the top: 3 × 20 = 60.
+4.  3/5 = 60/100.
+
+Be careful: Do not add the same number to the top and the bottom. 3/5 is not 8/10.
+
+Remember: Whatever you multiply the bottom by, multiply the top by it too.
+
+- 7/10 = ?/100 Options: 70 \| 7 \| 97. **Answer: 70**. Why: 10 × 10 = 100, so 7 × 10 = 70.
+- Which is the same as 8/12? Options: 2/3 \| 4/8 \| 3/4. **Answer: 2/3**. Why: Divide the top and the bottom by 4.
+
+### F3 Convert between mixed numbers and improper fractions
+
+A mixed number has a whole part and a fraction: 2 1/3. An improper fraction has a top that is as big as the bottom, or bigger: 7/3.
+
+They can name the same amount. Each whole is 3 thirds. So 2 wholes are 6 thirds, and 1 more makes 7 thirds.
+
+To go back, ask how many wholes you can make: 7 ÷ 3 = 2, with 1 third left.
+
+- **mixed number**: a whole number and a fraction together
+- **improper fraction**: a fraction where the top is not smaller than the bottom
+
+Worked example:
+
+1.  Change 3 2/5 to an improper fraction.
+2.  Each whole is 5 fifths. 3 × 5 = 15 fifths.
+3.  I add the 2 fifths: 15 + 2 = 17.
+4.  3 2/5 = 17/5.
+
+Be careful: Do not push the digits together. 2 1/3 is not 21/3.
+
+Remember: Wholes times the bottom, plus the top.
+
+- 11/4 = ? Options: 2 3/4 \| 1 1/4 \| 3 1/4. **Answer: 2 3/4**. Why: 11 ÷ 4 = 2 remainder 3.
+- 1 5/6 = ? Options: 11/6 \| 15/6 \| 6/6. **Answer: 11/6**. Why: 1 whole is 6 sixths, and 6 + 5 = 11.
+
+### F4 Add and subtract fractions with the same or related denominators
+
+You can only add pieces that are the same size. So first give both fractions the same bottom.
+
+For quarters and eighths, change the quarters to eighths.
+
+Then add or subtract the tops, and keep the bottom. If the answer is more than 1, you can write it as a mixed number.
+
+Worked example:
+
+1.  3/4 + 5/8
+2.  3/4 = 6/8.
+3.  6/8 + 5/8 = 11/8.
+4.  11/8 is 1 whole and 3/8. So the answer is 1 3/8.
+
+Be careful: When you change the bottom, change the top as well. And never add the bottoms.
+
+Remember: Same bottom, add the tops, tidy up.
+
+- 1/3 + 1/6 = ? Options: 3/6 \| 2/9 \| 2/6. **Answer: 3/6**. Why: 1/3 = 2/6, and 2/6 + 1/6 = 3/6.
+- 9/10 − 2/5 = ? Options: 5/10 \| 7/5 \| 7/10. **Answer: 5/10**. Why: 2/5 = 4/10, and 9 − 4 = 5.
+
+### F5 Multiply proper fractions and mixed numbers by whole numbers
+
+3 × 2/5 means three lots of 2 fifths. 2 fifths and 2 fifths and 2 fifths are 6 fifths.
+
+So multiply the top by the whole number. The bottom stays the same, because the pieces are still fifths.
+
+For a mixed number, multiply the whole part and the fraction part, and then add them.
+
+Worked example:
+
+1.  4 × 2 1/3
+2.  4 × 2 = 8.
+3.  4 × 1/3 = 4/3, and that is 1 1/3.
+4.  8 + 1 1/3 = 9 1/3.
+
+Be careful: Do not multiply the bottom as well. 3 × 2/5 is not 6/15. That is the same as 2/5.
+
+Remember: Top times the whole number. Bottom stays.
+
+- 5 × 2/9 = ? Options: 10/9 \| 10/45 \| 7/9. **Answer: 10/9**. Why: 5 lots of 2 ninths is 10 ninths.
+- 2 × 3 1/4 = ? Options: 6 2/4 \| 6 1/4 \| 5 1/4. **Answer: 6 2/4**. Why: 2 × 3 = 6 and 2 × 1/4 = 2/4.
+
+### F6 Write decimals as fractions, such as 0.71 = 71/100
+
+The first place after the point is tenths. The second place is hundredths.
+
+0.7 is 7 tenths, or 7/10. 0.71 is 7 tenths and 1 hundredth. That is 71 hundredths, or 71/100.
+
+Look at the last digit. Its place tells you the bottom number.
+
+Worked example:
+
+1.  Write 0.09 as a fraction.
+2.  The last digit is 9. It is in the hundredths place.
+3.  So the bottom is 100 and the top is 9.
+4.  0.09 = 9/100.
+
+Be careful: 0.07 is not 7/10. The zero keeps the tenths place, so it is 7/100.
+
+Remember: Last digit's place: the bottom number.
+
+- 0.3 = ? Options: 3/10 \| 3/100 \| 1/3. **Answer: 3/10**. Why: The 3 is in the tenths place.
+- Which decimal is 45/100? Options: 0.45 \| 4.5 \| 0.045. **Answer: 0.45**. Why: 45 hundredths is 4 tenths and 5 hundredths.
+
+### F7 Use thousandths and link them to tenths and hundredths
+
+Cut 1 into 10 pieces to get tenths. Cut each tenth into 10 to get hundredths. Cut each hundredth into 10 to get thousandths.
+
+So 1/1000 is written 0.001. The third place after the point is thousandths.
+
+0.125 is 1 tenth, 2 hundredths and 5 thousandths. It is also 125/1000.
+
+- **thousandth**: one of 1,000 equal parts
+
+Worked example:
+
+1.  Which is bigger, 0.125 or 0.5?
+2.  I write 0.5 with three places: 0.500.
+3.  500 thousandths is more than 125 thousandths.
+4.  0.5 is bigger.
+
+Be careful: 125 is bigger than 5, but 0.125 is smaller than 0.5. The places matter, not the length.
+
+Remember: Tenths, hundredths, thousandths: each one is ten times smaller.
+
+- 0.007 = ? Options: 7/1000 \| 7/100 \| 7/10. **Answer: 7/1000**. Why: The 7 is in the thousandths place.
+- How many thousandths are in 1 hundredth? Options: 10 \| 100 \| 1. **Answer: 10**. Why: Each hundredth is cut into 10.
+
+### F8 Round decimals to a whole number and to 1 decimal place
+
+Rounding decimals works like rounding whole numbers. Find the place, and look at the one digit on its right.
+
+For the nearest whole number, look at the tenths. For one decimal place, look at the hundredths.
+
+5 or more goes up. Less than 5 stays.
+
+Worked example:
+
+1.  Round 4.63 to one decimal place.
+2.  One decimal place means tenths. The tenths digit is 6.
+3.  The digit on its right is 3, so the 6 stays.
+4.  The answer is 4.6. To the nearest whole number, I look at the 6, and it is 5.
+
+Be careful: Do not round in a chain. 4.46 to the nearest whole number is 4, because the tenths digit is 4.
+
+Remember: One place. One digit on the right.
+
+- Round 7.38 to one decimal place. Options: 7.4 \| 7.3 \| 7. **Answer: 7.4**. Why: The hundredths digit is 8, so 3 goes up to 4.
+- Round 12.49 to the nearest whole number. Options: 12 \| 13 \| 12.5. **Answer: 12**. Why: The tenths digit is 4, so it stays 12.
+
+### F9 Read, write, order and compare up to 3 decimal places
+
+To compare decimals, line up the points. Then compare from the left: ones, tenths, hundredths, thousandths.
+
+You can write zeros at the end to make them the same length. 0.4 is the same as 0.400.
+
+Stop at the first place where the digits are different.
+
+Worked example:
+
+1.  Put 0.4, 0.352 and 0.36 in order, smallest first.
+2.  With three places: 0.400, 0.352, 0.360.
+3.  Tenths: 4, 3, 3. So 0.4 is the biggest.
+4.  Hundredths of the other two: 5 and 6. So 0.352 is smaller than 0.36.
+5.  The order is 0.352, 0.36, 0.4.
+
+Be careful: The longest decimal is not always the biggest.
+
+Remember: Line up the points and compare from the left.
+
+- Which is the biggest? Options: 2.5 \| 2.45 \| 2.399. **Answer: 2.5**. Why: All have 2 ones. Then 5 tenths is the most.
+- Which sign goes here: 0.09 ? 0.1 Options: \< \| \> \| =. **Answer: \<**. Why: 0 tenths is less than 1 tenth.
+
+### F10 Solve problems with up to 3 decimal places
+
+When you add or subtract decimals, put the points in one line. Then every digit is under its own place.
+
+Fill the empty places with zeros, so that you do not get lost.
+
+Then work as you do with whole numbers. Draw a bar if it is a story.
+
+Worked example:
+
+1.  A plank is 3.5 m long. I cut off 1.275 m. How much is left?
+2.  I write 3.500 and 1.275 with the points in line.
+3.  3.500 − 1.275 = 2.225.
+4.  2.225 m are left. Check: 2.225 + 1.275 = 3.5.
+
+Be careful: Do not line up the last digits. Line up the points.
+
+Remember: Points in line. Zeros in the gaps.
+
+- 0.6 + 0.25 = ? Options: 0.85 \| 0.31 \| 0.8. **Answer: 0.85**. Why: 0.60 + 0.25 = 0.85.
+- 5 − 0.75 = ? Options: 4.25 \| 5.25 \| 4.75. **Answer: 4.25**. Why: 5.00 − 0.75 = 4.25.
+
+### F11 Understand per cent; write it as a fraction and a decimal
+
+Per cent means out of 100. The sign is %. If 25 of 100 squares are blue, 25% are blue.
+
+You can write it in three ways: 25% = 25/100 = 0.25.
+
+The whole of something is 100%.
+
+- **per cent**: out of every hundred
+
+Worked example:
+
+1.  Write 5% as a fraction and as a decimal.
+2.  5% means 5 out of 100. The fraction is 5/100.
+3.  5 hundredths as a decimal: no tenths, 5 hundredths.
+4.  5% = 0.05.
+
+Be careful: 5% is not 0.5. 0.5 is 50 hundredths, so it is 50%.
+
+Remember: Per cent means hundredths.
+
+- 0.4 = ? Options: 40% \| 4% \| 0.4%. **Answer: 40%**. Why: 0.4 is 40 hundredths.
+- 9% = ? Options: 9/100 \| 9/10 \| 90/100. **Answer: 9/100**. Why: 9 out of 100.
+
+### F12 Solve problems using percentage and decimal equivalents
+
+Some percentages are easy fractions. 50% is 1/2. 25% is 1/4. 10% is 1/10. 20% is 1/5.
+
+To find a percentage of an amount, change it to a fraction and divide.
+
+You can build others: 30% is three lots of 10%, and 75% is three quarters.
+
+Worked example:
+
+1.  A coat costs £60. It is 25% off. What is the new price?
+2.  25% is 1/4. 60 ÷ 4 = 15.
+3.  £15 is what comes off.
+4.  60 − 15 = 45. The new price is £45.
+
+Be careful: 20% does not mean divide by 20. 20% is 1/5, so divide by 5.
+
+Remember: Percentage to fraction, divide, read the question again.
+
+- What is 10% of 250? Options: 25 \| 10 \| 2.5. **Answer: 25**. Why: 10% is one tenth: 250 ÷ 10 = 25.
+- What is 20% of 40? Options: 8 \| 2 \| 20. **Answer: 8**. Why: 20% is 1/5, and 40 ÷ 5 = 8.
+
+### E1 Convert between metric units
+
+Metric units go up in tens, hundreds and thousands. Kilo means a thousand. Centi means a hundredth. Milli means a thousandth.
+
+When you change to a smaller unit, you need more of them, so multiply.
+
+When you change to a bigger unit, you need fewer of them, so divide.
+
+Worked example:
+
+1.  Change 2.4 km to metres.
+2.  Metres are smaller, so I need more. I multiply by 1,000.
+3.  2.4 × 1,000 = 2,400.
+4.  2.4 km = 2,400 m.
+
+Be careful: Ask: should the number get bigger or smaller? 350 cm cannot be 35,000 m.
+
+Remember: To smaller units: multiply. To bigger units: divide.
+
+- 350 cm = ? Options: 3.5 m \| 35 m \| 35,000 m. **Answer: 3.5 m**. Why: Metres are bigger, so divide by 100.
+- 0.75 kg = ? Options: 750 g \| 75 g \| 7,500 g. **Answer: 750 g**. Why: Grams are smaller, so multiply by 1,000.
+
+### E2 Use rough metric and imperial equivalents (inches, pounds, pints)
+
+In Britain people still use some old units called imperial units: inches, feet, miles, pounds and pints.
+
+We can change them to metric, but only roughly. 1 inch is about 2.5 cm. 1 kg is about 2.2 pounds. 1 litre is a bit less than 2 pints.
+
+The sign ≈ means about the same as.
+
+- **imperial units**: old units such as inches, pounds and pints
+
+Worked example:
+
+1.  A ruler is 12 inches long. About how many centimetres is it?
+2.  Each inch is about 2.5 cm.
+3.  12 × 2.5 = 30.
+4.  It is about 30 cm.
+
+Be careful: These values are rough. Say about, and do not say that they are exactly equal.
+
+Remember: 1 inch is about 2.5 cm. 1 kg is about 2.2 pounds. 1 litre is about 1.75 pints.
+
+- About how long is 4 inches? Options: 10 cm \| 4 cm \| 25 cm. **Answer: 10 cm**. Why: 4 × 2.5 = 10.
+- Which is heavier? Options: 1 kg of apples \| 1 pound of apples \| they are the same. **Answer: 1 kg of apples**. Why: 1 kg is about 2.2 pounds.
+
+### E3 Find the perimeter of composite rectilinear shapes
+
+A composite shape is made of simple shapes joined together, such as an L shape. All its corners are square corners.
+
+The perimeter goes round the outside. Some sides may have no number, but you can work them out.
+
+All the sides that go across the top add up to the bottom. All the sides that go down on one side add up to the other.
+
+- **composite**: made of two or more parts
+
+Worked example:
+
+1.  An L shape is 10 cm along the bottom and 8 cm up the left. The top is 6 cm. The step goes down 3 cm.
+2.  Step across: 10 − 6 = 4 cm.
+3.  Right side: 8 − 3 = 5 cm.
+4.  8 + 6 + 3 + 4 + 5 + 10 = 36 cm.
+
+Be careful: Do not leave out the sides with no label. Count the corners. There are as many sides as corners.
+
+Remember: Find the missing sides first. Then go all the way round.
+
+- An L shape has 6 corners. How many sides do you add? Options: 6 \| 4 \| 5. **Answer: 6**. Why: There is one side for each corner.
+- The bottom of an L shape is 12 cm and the top is 7 cm. How long is the step across? Options: 5 cm \| 19 cm \| 7 cm. **Answer: 5 cm**. Why: 7 + 5 = 12.
+
+### E4 Calculate the area of rectangles; estimate irregular areas
+
+Area is how much flat space a shape covers. We count it in squares: square centimetres or square metres.
+
+A rectangle that is 6 cm by 3 cm has 3 rows of 6 squares. That is 18 square centimetres. So area is length times width.
+
+For a shape with curved edges, put it on a grid. Count the whole squares. Then count the parts that are half or more as one.
+
+- **area**: the space inside a flat shape
+
+Worked example:
+
+1.  A room is 5 m long and 4 m wide. How much carpet does it need?
+2.  Carpet covers the floor, so I need the area.
+3.  5 × 4 = 20.
+4.  It needs 20 m².
+
+Be careful: Area is inside. Perimeter is round the edge. For this room, the perimeter is 18 m.
+
+Remember: Area: length × width, in squares.
+
+- What is the area of a rectangle that is 9 cm by 4 cm? Options: 36 cm² \| 26 cm² \| 13 cm². **Answer: 36 cm²**. Why: 9 × 4 = 36.
+- You want to put a fence round a garden. What do you need to know? Options: the perimeter \| the area \| the weight. **Answer: the perimeter**. Why: A fence goes round the edge.
+
+### E5 Estimate volume and capacity
+
+Volume is how much space a solid shape takes up. We measure it in small cubes. A cube that is 1 cm each way is one cubic centimetre.
+
+To find the volume of a box, count the cubes in one layer. Then multiply by the number of layers.
+
+Capacity is how much a container can hold.
+
+- **volume**: the space that a solid takes up
+
+Worked example:
+
+1.  A box is 4 cubes long, 3 cubes wide and 2 cubes high.
+2.  One layer: 4 × 3 = 12 cubes.
+3.  There are 2 layers: 12 × 2 = 24.
+4.  The volume is 24 cm³.
+
+Be careful: Do not count only the cubes that you can see. Some are hidden inside or behind.
+
+Remember: One layer, times the number of layers.
+
+- A layer has 10 cubes, and there are 3 layers. What is the volume? Options: 30 cubes \| 13 cubes \| 10 cubes. **Answer: 30 cubes**. Why: 10 × 3 = 30.
+- About how much does a mug hold? Options: 300 ml \| 30 litres \| 3 ml. **Answer: 300 ml**. Why: A mug holds about a third of a litre.
+
+### E6 Solve problems converting units of time
+
+Units of time do not go up in tens. 60 seconds make a minute, 60 minutes make an hour, 24 hours make a day and 7 days make a week.
+
+Change to the same unit before you add or compare.
+
+To go to a smaller unit, multiply. To go to a bigger unit, divide, and keep the remainder.
+
+Worked example:
+
+1.  How long is 200 minutes in hours and minutes?
+2.  60 minutes make an hour. 3 × 60 = 180.
+3.  200 − 180 = 20.
+4.  It is 3 hours and 20 minutes.
+
+Be careful: 1.5 hours is not 1 hour and 5 minutes. Half an hour is 30 minutes.
+
+Remember: 60, 60, 24, 7.
+
+- How many minutes are in 2 and a half hours? Options: 150 \| 250 \| 125. **Answer: 150**. Why: 2 × 60 = 120, and half an hour is 30 more.
+- How many hours are in 3 days? Options: 72 \| 36 \| 300. **Answer: 72**. Why: 3 × 24 = 72.
+
+### E7 Solve measure problems using decimals and all operations
+
+Measure problems often mix units and have more than one step.
+
+First change everything to the same unit. Then draw a bar, decide on the steps, and work them out.
+
+At the end, write the unit, and ask if the answer makes sense.
+
+Worked example:
+
+1.  I have 2 kg of rice. I use 0.75 kg on Monday and 500 g on Tuesday. How much is left?
+2.  I change to grams: 2,000 g, 750 g, 500 g.
+3.  Used: 750 + 500 = 1,250 g.
+4.  Left: 2,000 − 1,250 = 750 g.
+
+Be careful: Do not mix grams and kilograms in one sum. 2 − 500 has no meaning here.
+
+Remember: Same unit, bar, steps, unit in the answer.
+
+- A bottle holds 1.5 litres. How many 250 ml cups can you fill? Options: 6 \| 5 \| 60. **Answer: 6**. Why: 1,500 ÷ 250 = 6.
+- 3 ribbons are 0.4 m each. How long are they together? Options: 1.2 m \| 0.12 m \| 3.4 m. **Answer: 1.2 m**. Why: 3 × 0.4 = 1.2.
+
+### S1 Identify 3-D shapes from 2-D drawings
+
+A drawing on paper is flat. A solid shape has parts that you cannot see in the drawing.
+
+A net is a flat shape that folds up to make a solid. A cube has a net of 6 squares.
+
+You can also draw a solid from the front, from the side and from above. Each view is a flat shape.
+
+- **net**: a flat shape that folds to make a solid shape
+
+Worked example:
+
+1.  From above I see a circle. From the side I see a rectangle. What is it?
+2.  A sphere looks like a circle from every side, so it is not that.
+3.  A cone looks like a triangle from the side, so it is not that.
+4.  It is a cylinder, like a tin.
+
+Be careful: Do not count only the faces in the drawing. Think of the back, the bottom and the far side.
+
+Remember: Imagine that you pick it up and turn it.
+
+- A net has 2 triangles and 3 rectangles. What does it make? Options: a triangular prism \| a cube \| a pyramid. **Answer: a triangular prism**. Why: The triangles are the ends, and the rectangles go round.
+- From above I see a square. From the side I see a triangle. What is it? Options: a square-based pyramid \| a cube \| a cylinder. **Answer: a square-based pyramid**. Why: The sides lean in to a point.
+
+### S2 Estimate and compare acute, obtuse and reflex angles
+
+An acute angle is less than 90 degrees. It is sharp. A right angle is 90 degrees.
+
+An obtuse angle is between 90 and 180 degrees. A straight line is 180 degrees.
+
+A reflex angle is more than 180 degrees. It goes the long way round.
+
+To estimate, compare with 90 and 180.
+
+- **acute**: less than 90 degrees
+- **obtuse**: between 90 and 180 degrees
+- **reflex**: more than 180 degrees
+
+Worked example:
+
+1.  I see an angle that is wider than a square corner.
+2.  So it is more than 90. It is less than a straight line, so it is less than 180.
+3.  It is obtuse. It is a little less than halfway between 90 and 180, which is 135.
+4.  I estimate 130 degrees.
+
+Be careful: Do not judge by how long the lines are. Look at the opening.
+
+Remember: Compare with a square corner and with a straight line.
+
+- What kind of angle is 75 degrees? Options: acute \| obtuse \| reflex. **Answer: acute**. Why: 75 is less than 90.
+- What kind of angle is 200 degrees? Options: reflex \| obtuse \| acute. **Answer: reflex**. Why: 200 is more than 180.
+
+### S3 Draw and measure angles in degrees
+
+We measure angles with a protractor. A full turn is 360 degrees.
+
+Put the centre of the protractor on the corner. Put the zero line on one arm of the angle.
+
+A protractor has two scales. Use the one that starts at 0 on your line.
+
+Before you measure, decide if the angle is acute or obtuse. That tells you which number to believe.
+
+- **protractor**: a tool for measuring angles
+
+Worked example:
+
+1.  I look at an angle. It is sharper than a square corner, so it is acute.
+2.  I put the centre on the corner and the zero on one line.
+3.  The other line passes through 50 on one scale and 130 on the other.
+4.  It is acute, so it is 50 degrees.
+
+Be careful: If the angle is acute and you read 130, you used the wrong scale.
+
+Remember: Centre on the corner, zero on the line, count up from 0.
+
+- An obtuse angle passes through 65 and 115. Which is right? Options: 115 degrees \| 65 degrees \| 180 degrees. **Answer: 115 degrees**. Why: Obtuse is more than 90.
+- Where does the centre of the protractor go? Options: on the corner of the angle \| at the end of a line \| above the angle. **Answer: on the corner of the angle**. Why: It must sit where the two lines meet.
+
+### S4 Use angles at a point (360°), on a line (180°) and multiples of 90°
+
+Angles on a straight line add up to 180 degrees. That is half a turn.
+
+Angles round a point add up to 360 degrees. That is a whole turn.
+
+A quarter turn is 90. Three quarters of a turn is 270.
+
+To find a missing angle, add the ones that you know and take them away from the total.
+
+Worked example:
+
+1.  Three angles meet at a point. Two of them are 120 and 90 degrees. What is the third?
+2.  Round a point, the total is 360.
+3.  120 + 90 = 210.
+4.  360 − 210 = 150 degrees.
+
+Be careful: First decide: is it a line or a point? If you use the wrong total, the answer is wrong.
+
+Remember: Line: 180. Point: 360.
+
+- Two angles are on a straight line. One is 65 degrees. What is the other? Options: 115 degrees \| 295 degrees \| 25 degrees. **Answer: 115 degrees**. Why: 180 − 65 = 115.
+- How many degrees are in three quarters of a turn? Options: 270 \| 180 \| 75. **Answer: 270**. Why: 3 × 90 = 270.
+
+### S5 Use facts about rectangles to find missing lengths and angles
+
+A rectangle has 4 right angles, and its opposite sides are equal.
+
+These facts help you find lengths and angles that are not marked.
+
+If you know the perimeter and one side, take away the two sides that you know. Then halve what is left.
+
+A diagonal goes from corner to corner. It cuts a right angle into two parts that add up to 90 degrees.
+
+Worked example:
+
+1.  A rectangle has a perimeter of 26 cm. One side is 8 cm. How long is the other?
+2.  There are two sides of 8: 16 cm.
+3.  26 − 16 = 10 cm for the other two sides.
+4.  10 ÷ 2 = 5. The other side is 5 cm.
+
+Be careful: Only a square has four equal sides. In a rectangle, only the opposite ones have to be equal.
+
+Remember: Opposite sides equal. Every corner is 90 degrees.
+
+- A diagonal makes an angle of 35 degrees with one side of a rectangle. What is the other part of that corner? Options: 55 degrees \| 145 degrees \| 35 degrees. **Answer: 55 degrees**. Why: 90 − 35 = 55.
+- The top of a rectangle is 9 cm. How long is the bottom? Options: 9 cm \| 18 cm \| We cannot know. **Answer: 9 cm**. Why: Opposite sides are equal.
+
+### S6 Tell regular from irregular polygons by reasoning
+
+A polygon is a flat, closed shape with straight sides.
+
+In a regular polygon, all the sides are equal and all the angles are equal. Both must be true.
+
+If only one is true, or neither, it is irregular.
+
+- **polygon**: a flat, closed shape with straight sides
+- **regular**: with all sides equal and all angles equal
+
+Worked example:
+
+1.  Is a rectangle regular?
+2.  Angles: all of them are 90 degrees. They are equal.
+3.  Sides: the long ones and the short ones are different.
+4.  So it is irregular, unless it is a square.
+
+Be careful: One test is not enough. A rhombus has equal sides, but its angles can be different.
+
+Remember: All sides equal, and all angles equal.
+
+- Which shape is always regular? Options: a square \| a rhombus \| a rectangle. **Answer: a square**. Why: All its sides and all its angles are equal.
+- A triangle has angles of 60, 60 and 60 degrees and three equal sides. What is it? Options: regular \| irregular \| not a polygon. **Answer: regular**. Why: Both tests are true.
+
+### P1 Describe a shape's position after reflection or translation
+
+Translation means sliding. Every point of the shape moves the same distance in the same direction. The shape does not turn.
+
+Reflection means flipping over a mirror line. Every point is as far behind the line as it was in front.
+
+After both, the shape has the same size. It has only changed its place.
+
+- **translation**: sliding a shape without turning it
+- **reflection**: flipping a shape over a mirror line
+
+Worked example:
+
+1.  A corner is at (2, 5). I translate it 4 right and 3 down.
+2.  Right changes the first number: 2 + 4 = 6.
+3.  Down changes the second number: 5 − 3 = 2.
+4.  The new corner is at (6, 2). I do the same with every other corner.
+
+Be careful: Move every corner, not only one. And do not slide when the question asks you to flip.
+
+Remember: Slide: same move for each corner. Flip: same distance from the mirror.
+
+- A point is 3 squares to the left of the mirror line. Where is its reflection? Options: 3 squares to the right \| 6 squares to the right \| on the line. **Answer: 3 squares to the right**. Why: It is the same distance on the other side.
+- (4, 1) moves 2 left. Where is it now? Options: (2, 1) \| (4, 3) \| (6, 1). **Answer: (2, 1)**. Why: Left makes the first number smaller.
+
+### T1 Solve problems using a line graph
+
+A line graph shows how something changes over time. Time goes along the bottom, and the amount goes up the side.
+
+Before you read it, check the scale. Work out what each small jump is worth.
+
+Go up from the time to the line, and then across to the side. A steep line means a fast change. A flat line means no change.
+
+- **scale**: the numbers along the side of a graph
+
+Worked example:
+
+1.  The temperature is 9 degrees at 10:00 and 14 degrees at 11:00. How much did it rise?
+2.  I read both points on the line.
+3.  14 − 9 = 5.
+4.  It rose by 5 degrees. This is the steepest part of the graph.
+
+Be careful: Do not read the nearest number. If the point is between two numbers, use the scale to work it out.
+
+Remember: Scale, up, across, then compare.
+
+- The line is flat from 2 pm to 4 pm. What happened? Options: The amount stayed the same \| The amount fell \| The amount doubled. **Answer: The amount stayed the same**. Why: A flat line shows no change.
+- Look at the table. Between which times did it change the least? Options: 11:00 and 12:00 \| 9:00 and 10:00 \| 10:00 and 11:00. **Answer: 11:00 and 12:00**. Why: It went from 14 to 15, only 1 degree.
+
+### T2 Complete, read and interpret tables and timetables
+
+In a table, each number belongs to a row and a column. Use two fingers: one goes along the row, one goes down the column.
+
+In a timetable, each column is often one bus or train. Read down to follow its journey.
+
+To find how long it takes, count on from the start time to the end time.
+
+- **timetable**: a table that shows when things happen
+
+Worked example:
+
+1.  I must be at the station by 9:00. Which bus can I take from the school?
+2.  I go along the station row: 08:50 and 09:20.
+3.  Only 08:50 is before 9:00. That is bus 1.
+4.  I go up to the school row: it leaves at 08:15. The journey takes 35 minutes.
+
+Be careful: Times are not decimals. From 08:45 to 09:20 is 35 minutes, not 75.
+
+Remember: Row and column. Then count on.
+
+- Look at the table. When does bus 2 get to the park? Options: 09:02 \| 08:32 \| 09:20. **Answer: 09:02**. Why: Go down the bus 2 column to the park row.
+- How long does bus 1 take from the park to the station? Options: 18 minutes \| 22 minutes \| 82 minutes. **Answer: 18 minutes**. Why: From 08:32 to 08:50 is 18 minutes.
+
+### R1 Use root words, prefixes and suffixes to work out new words
+
+Long words can be taken apart. Find the root, then look at the start and the end.
+
+Prefixes change the meaning: inter means between, mis means wrongly, trans means across.
+
+Suffixes often change the job of the word: decide is a verb, decision is a noun, decisive is an adjective.
+
+- **root word**: the main part of a word that other parts are added to
+
+Worked example:
+
+1.  The word is international.
+2.  The root is nation, a country.
+3.  Inter means between. The ending al makes an adjective.
+4.  So international means between countries.
+
+Be careful: Not every beginning is a prefix. The re in reach does not mean again.
+
+Remember: Take it apart, find each meaning, and test it in the sentence.
+
+- What does misunderstand mean? Options: understand wrongly \| understand again \| understand well. **Answer: understand wrongly**. Why: Mis means wrongly.
+- Which word is the noun from invade? Options: invasion \| invasive \| invaded. **Answer: invasion**. Why: An invasion is the thing that happens.
+
+### R2 Work out word meaning from context and ask questions
+
+When you meet a new word, look at the sentence round it, and at the sentences before and after.
+
+A word you know may have another meaning in this text. A draft can be cold air, or a first try at writing.
+
+Ask questions as you read: Who is this about? Why did that happen? Does my meaning still fit?
+
+- **context**: the words and sentences round a word
+
+Worked example:
+
+1.  “The explorers were famished. They ate every crumb in the bag.”
+2.  I do not know famished.
+3.  The next sentence gives a clue: they ate every crumb.
+4.  Famished must mean very hungry. I test it: “The explorers were very hungry.” It fits.
+
+Be careful: Do not use the everyday meaning without testing it. “A novel idea” is not about a book. Here novel means new.
+
+Remember: Clue, idea, test.
+
+- “The path was treacherous. Two climbers had already slipped.” What does treacherous mean? Options: dangerous \| beautiful \| short. **Answer: dangerous**. Why: People slipping shows that there is danger.
+- “She had a grave expression as she gave the bad news.” What does grave mean here? Options: serious \| a place for the dead \| cheerful. **Answer: serious**. Why: Bad news makes a face serious.
+
+### R3 Retrieve and record information from non-fiction
+
+To retrieve is to find something in the text. The answer is on the page. You do not need to guess.
+
+Choose key words from the question, scan for them, and then read that part closely.
+
+The text may use a different word from the question. Look for words with the same meaning.
+
+Record it in short notes, a table or a list.
+
+- **retrieve**: find and take out information
+
+Worked example:
+
+1.  Question: What did Roman soldiers carry?
+2.  Key words: soldiers, carry. I scan, and find: “Each legionary marched with a shield, a sword and two spears.”
+3.  A legionary is a Roman soldier.
+4.  My answer: a shield, a sword and two spears.
+
+Be careful: Do not answer from what you already know. Check what this text says.
+
+Remember: Key word, scan, read, note.
+
+- “The volcano last erupted in 1902.” The question asks when it last exploded. What is the answer? Options: 1902 \| The text does not say \| a volcano. **Answer: 1902**. Why: Erupted means the same as exploded here.
+- What are good notes like? Options: short, with only key words \| the whole paragraph copied \| long sentences. **Answer: short, with only key words**. Why: Notes keep only what you need.
+
+### R4 Infer feelings, thoughts and motives, with evidence
+
+Writers show feelings through what people do, say and think. You must work out what is not said. This is inference.
+
+Give your idea, then give evidence. Use a few exact words from the text.
+
+Then explain how the words show it.
+
+- **evidence**: words from the text that prove your idea
+
+Worked example:
+
+1.  “Marcus laughed with the others, but his hands were clenched under the table.”
+2.  He laughs, but clenched hands show anger or worry.
+3.  My idea: Marcus is upset, but he is hiding it.
+4.  Evidence: his hands were “clenched under the table”, where nobody could see them.
+
+Be careful: Do not repeat what the text already says. “Marcus laughed” is not an inference.
+
+Remember: Point, evidence, explain.
+
+- “Priya read the letter twice, folded it with care, and put it next to her heart.” How does she feel about it? Options: It is precious to her \| It is boring \| It makes her angry. **Answer: It is precious to her**. Why: She is careful with it and keeps it close.
+- Which one is evidence? Options: exact words from the text \| my own opinion \| the title of the book. **Answer: exact words from the text**. Why: Evidence comes from the page.
+
+### R5 Predict from details stated and implied
+
+A prediction says what may happen, and why. Some clues are stated. That means that the text says them. Others are implied. That means that the text only hints at them.
+
+Think about the kind of text too. In a mystery, small details often matter later.
+
+- **implied**: hinted at, but not said
+
+Worked example:
+
+1.  “The key was still in the old man's pocket when the boat left without him.”
+2.  Stated: the key is in his pocket, and the boat has gone.
+3.  Implied: the people on the boat may need the key.
+4.  I predict that they will find something locked, because the writer made sure that we know where the key is.
+
+Be careful: A prediction with no clue is a guess. Show the words that led you there.
+
+Remember: I predict, because the text says or hints.
+
+- “Grandpa checked the sky, and then he tied down the boats.” What does this imply? Options: A storm is coming \| He wants to go sailing \| It is his birthday. **Answer: A storm is coming**. Why: People tie down boats before strong wind.
+- Which is stated in “Mia locked the door with shaking hands”? Options: She locked the door \| She was afraid \| Someone was following her. **Answer: She locked the door**. Why: The text says that. The others are only hints.
+
+### R6 Summarise main ideas from more than one paragraph
+
+To summarise more than one paragraph, find the main idea of each. Then join them.
+
+For each paragraph ask: what is this mostly about? Write a few words next to it.
+
+Leave out examples, repeated points and small details. Use your own words.
+
+- **summarise**: tell the main points in a short way
+
+Worked example:
+
+1.  Paragraph 1: how plastic gets into the sea. Paragraph 2: how it harms animals. Paragraph 3: what people do to stop it.
+2.  I write one short idea for each.
+3.  I join them: Plastic that reaches the sea harms animals, but people are finding ways to stop it.
+4.  Three paragraphs are now one sentence.
+
+Be careful: Do not copy one interesting detail. A turtle's name is not the main idea.
+
+Remember: One idea for each paragraph, then join them.
+
+- What do you leave out of a summary? Options: small details and examples \| the main ideas \| the topic. **Answer: small details and examples**. Why: They support the main idea, but they are not it.
+- Paragraph 1: camels store fat. Paragraph 2: camels can close their noses. What is the best summary? Options: Camels' bodies are made for the desert \| Camels have noses \| Fat is stored in humps. **Answer: Camels' bodies are made for the desert**. Why: Both paragraphs show how camels live in the desert.
+
+### R7 Tell fact from opinion
+
+A fact can be checked and proved. An opinion is what somebody thinks or feels.
+
+Some words show an opinion: best, beautiful, should, I believe.
+
+Writers can mix them. “The tower, built in 1889, is the most beautiful in Europe.” The date is a fact. The rest is an opinion.
+
+- **fact**: something that can be proved
+- **opinion**: something a person thinks or feels
+
+Worked example:
+
+1.  “Cats sleep for many hours a day, so they are lazy.”
+2.  Can I check how long cats sleep? Yes. That is a fact.
+3.  Can I prove that they are lazy? No. That is what the writer thinks.
+4.  So there is a fact, and then an opinion.
+
+Be careful: An opinion is not a false fact. It may be a good one, but it cannot be proved.
+
+Remember: Can I check it? Fact. Can people disagree? Opinion.
+
+- Which is an opinion? Options: Winter is the worst season \| Winter has short days in Britain \| January is in winter in Britain. **Answer: Winter is the worst season**. Why: Worst shows what a person feels.
+- Which is a fact? Options: The match ended 2 to 1 \| It was a boring match \| The goalkeeper should retire. **Answer: The match ended 2 to 1**. Why: You can check the score.
+
+### R8 Discuss how authors use language, including figurative language
+
+Writers use figurative language to make pictures. A simile compares with like or as: as quiet as snow. A metaphor says that one thing is another: the classroom was a zoo.
+
+Personification gives human actions to a thing: the wind whispered.
+
+Say which one it is, what picture it makes, and why it fits.
+
+- **simile**: a comparison with like or as
+- **metaphor**: a comparison that says one thing is another
+- **personification**: giving human actions to something that is not human
+
+Worked example:
+
+1.  “The old house groaned in the storm.”
+2.  Houses do not groan. People do. It is personification.
+3.  It makes me hear the wood moving, as if the house is in pain.
+4.  The effect: the house feels alive, weak and a little frightening.
+
+Be careful: Naming it is only the start. You must say what it does to the reader.
+
+Remember: Name it, picture it, say the effect.
+
+- “Her smile was a lamp in the dark room.” What is it? Options: a metaphor \| a simile \| personification. **Answer: a metaphor**. Why: It says that the smile is a lamp, with no like or as.
+- What is the effect of “The waves clawed at the rocks”? Options: The sea seems wild and dangerous \| The sea seems calm \| The rocks seem soft. **Answer: The sea seems wild and dangerous**. Why: Claws make us think of an attacking animal.
+
+### R9 Compare within and across books; discuss themes
+
+To compare is to say how things are the same and how they are different.
+
+You can compare characters, settings, themes or the way two texts are written. A theme is a big idea, such as courage or friendship.
+
+Use comparing words: both, similarly, whereas, but, on the other hand.
+
+- **theme**: a big idea that runs through a text
+
+Worked example:
+
+1.  Story A: a girl crosses a river to save her dog. Story B: a boy tells the truth, although his friends will be angry.
+2.  Same: both need courage.
+3.  Different: she faces danger to her body, whereas he may lose his friends.
+4.  So the theme is the same, but the kind of courage is different.
+
+Be careful: Do not describe one text and then the other. Put them side by side in one sentence.
+
+Remember: Both... whereas...
+
+- Which sentence compares? Options: Both boys are lonely, but only Tom asks for help. \| Tom is lonely. \| Tom lives in a small town.. **Answer: Both boys are lonely, but only Tom asks for help.**. Why: It says what is the same and what is different.
+- Which one is a theme? Options: friendship \| a red bicycle \| chapter 4. **Answer: friendship**. Why: It is a big idea that can run through a whole story.
+
+### G1 Use relative clauses: who, which, where, when, whose, that
+
+A relative clause tells you more about a noun. It starts with who, which, that, whose, where or when.
+
+Use who for people, which for things, whose for belonging, and where for places.
+
+Put it right after the noun that it describes. If it is extra information, put commas round it.
+
+- **relative clause**: a part of a sentence that tells you more about a noun
+
+Worked example:
+
+1.  Two ideas: My aunt lives in Leeds. My aunt is a doctor.
+2.  The noun is my aunt. She is a person, so I use who.
+3.  I put the clause right after the noun: My aunt, who is a doctor, lives in Leeds.
+4.  I check: if I take out the clause, the sentence still works.
+
+Be careful: Keep it next to its noun. “The dog bit the man that had no lead” sounds as if the man had no lead.
+
+Remember: Noun, then who, which, whose or where.
+
+- “The boy ? bike was stolen was upset.” Which word fits? Options: whose \| who \| which. **Answer: whose**. Why: The bike belongs to the boy.
+- Which one is right? Options: The cake, which was still warm, smelt wonderful. \| The cake, who was still warm, smelt wonderful. \| The cake smelt wonderful, which it was warm.. **Answer: The cake, which was still warm, smelt wonderful.**. Why: A cake is a thing, and the clause sits next to it.
+
+### G2 Show possibility with modal verbs and adverbs
+
+Modal verbs show how sure we are, or if something is allowed or needed: must, will, should, can, could, may, might.
+
+Will is sure. Should is likely, or good advice. Might is only possible.
+
+Adverbs do this too: certainly, probably, perhaps.
+
+- **modal verb**: a verb such as might or must that goes with another verb
+
+Worked example:
+
+1.  I look at the sky. It is black, and I hear thunder.
+2.  “It might rain” is too weak.
+3.  “It will rain” is very sure. “It will probably rain” is a little less sure.
+4.  I choose: It will probably rain.
+
+Be careful: We say might have, not might of. It only sounds like of when we speak fast.
+
+Remember: Must and will are strong. Should is in the middle. May and might are weak.
+
+- Which shows the least certainty? Options: She might come. \| She will come. \| She must come.. **Answer: She might come.**. Why: Might means that it is only possible.
+- Which one is right? Options: You could have told me. \| You could of told me. \| You could told me.. **Answer: You could have told me.**. Why: Could goes with have.
+
+### G3 Mark parenthesis with brackets, dashes or commas
+
+Parenthesis is extra information that you drop into a sentence. The sentence still works without it.
+
+You can mark it with commas, dashes or brackets. Commas are the quietest. Dashes make it stand out. Brackets are good for facts, such as dates.
+
+You need a mark at both ends.
+
+- **parenthesis**: extra information put into a sentence
+
+Worked example:
+
+1.  My brother won the race.
+2.  I want to add: the slowest boy in our house.
+3.  That is a surprise, so I choose dashes.
+4.  My brother – the slowest boy in our house – won the race.
+
+Be careful: Do not forget the second mark. “My brother, the slowest boy won the race” is hard to read.
+
+Remember: Two marks. Take it out, and the sentence still works.
+
+- Where do the brackets go? “Mount Everest 8,849 m is the highest mountain.” Options: round 8,849 m \| round Mount Everest \| round the highest mountain. **Answer: round 8,849 m**. Why: The height is extra information.
+- Which one is right? Options: Lily, my cousin, is ten. \| Lily, my cousin is ten. \| Lily my cousin, is ten.. **Answer: Lily, my cousin, is ten.**. Why: There is a comma at both ends of the extra part.
+
+### G4 Use commas to make meaning clear
+
+A comma can change the meaning. “Let's eat, Grandma” is an invitation. “Let's eat Grandma” is something else!
+
+Use commas in a list, after an opening phrase or clause, and round extra information.
+
+If you can read a sentence in two ways, a comma can make it clear.
+
+Worked example:
+
+1.  “After cooking the children ate lunch.”
+2.  Who was cooked? At first it reads as if they cooked the children.
+3.  I put a comma after cooking.
+4.  After cooking, the children ate lunch. Now it is clear.
+
+Be careful: Do not put a comma between the subject and its verb. “My best friend, lives here” is wrong.
+
+Remember: Read it aloud. Would the reader get lost?
+
+- Which one invites Ben to shoot? Options: Shoot, Ben! \| Shoot Ben! \| Shoot Ben,. **Answer: Shoot, Ben!**. Why: The comma shows that you are talking to Ben.
+- Where does the comma go? “When it rains we stay inside.” Options: after rains \| after when \| after we. **Answer: after rains**. Why: It comes after the opening clause.
+
+### G5 Use the perfect form of verbs for time and cause
+
+The perfect form links two times. “I have lost my key” means that it is still lost now.
+
+“I had lost my key” means that it happened before another time in the past: I had lost my key, so I waited outside.
+
+Use have or has for now, and had for before the past. Then use the past participle: gone, eaten, written.
+
+- **past perfect**: had with a verb, for something that happened before another past time
+
+Worked example:
+
+1.  Two past events: The train left. We arrived.
+2.  Which came first? The train left first.
+3.  So the first one takes had: When we arrived, the train had left.
+4.  Now the reader knows the order, and knows why we missed it.
+
+Be careful: Use the right form: have gone, not have went. Had written, not had wrote.
+
+Remember: Have or has: linked to now. Had: earlier than the past.
+
+- “She was tired because she ? all day.” Which one fits? Options: had worked \| has worked \| works. **Answer: had worked**. Why: The work came before being tired in the past.
+- “I have ? three letters.” Which word fits? Options: written \| wrote \| write. **Answer: written**. Why: With have we use the past participle.
+
+### G6 Use expanded noun phrases
+
+A noun phrase is a noun with the words that go with it: the house. You can expand it: the crooked house at the end of the lane.
+
+You can add words before the noun, and you can add a phrase after it.
+
+Choose a few exact words. Each one must tell the reader something new.
+
+- **noun phrase**: a noun and the words that describe it
+
+Worked example:
+
+1.  My noun is a boat.
+2.  Before it: a small, rusty boat.
+3.  After it: a small, rusty boat with one torn sail.
+4.  Now you can see it, in only a few words.
+
+Be careful: Do not pile up adjectives. “A big, large, huge, old, ancient boat” says the same thing again and again.
+
+Remember: One or two exact words before, one phrase after.
+
+- Which is the best expanded noun phrase? Options: the narrow stairs behind the kitchen \| the stairs \| the nice good big stairs. **Answer: the narrow stairs behind the kitchen**. Why: It adds two useful details.
+- What is the noun in “the frightened horse in the field”? Options: horse \| frightened \| in. **Answer: horse**. Why: The other words describe the horse.
+
+### G7 Use passive verbs
+
+In an active sentence, the subject does the action: The cat broke the vase. In a passive sentence, the subject receives the action: The vase was broken by the cat.
+
+To make it passive, put the thing first. Then use a form of be and the past participle.
+
+We use the passive when we do not know who did it, when it does not matter, or when we want to hide it.
+
+- **passive**: a form in which the subject receives the action
+
+Worked example:
+
+1.  Active: A thief stole the painting.
+2.  I put the painting first.
+3.  The time is past, so I use was. The participle of steal is stolen.
+4.  Passive: The painting was stolen by a thief. I can also leave out the thief.
+
+Be careful: Keep the same person doing the action. “The thief was stolen by the painting” is nonsense.
+
+Remember: Thing first, form of be, past participle.
+
+- Which one is passive? Options: The window was broken. \| Sam broke the window. \| The window is big.. **Answer: The window was broken.**. Why: The window receives the action.
+- Make it passive: “The chef cooked the soup.” Options: The soup was cooked by the chef. \| The chef was cooked by the soup. \| The soup cooked the chef.. **Answer: The soup was cooked by the chef.**. Why: The soup comes first, and the chef is still the one who cooks.
+
+### G8 Join clauses with semicolons, colons or dashes
+
+Two main clauses can stand together with a semicolon if they are closely linked: The sea was calm; the boats were still.
+
+A colon says: here is the reason, or here is what I mean. She had one dream: she wanted to fly.
+
+A dash does the same work in a more relaxed way.
+
+- **semicolon**: the mark ; that joins two closely linked main clauses
+- **colon**: the mark : that introduces an explanation or a list
+
+Worked example:
+
+1.  The lights went out. Everyone screamed.
+2.  Both parts are complete sentences, and they are closely linked.
+3.  I join them: The lights went out; everyone screamed.
+4.  If the second part explains the first, I use a colon: I was late: the bus had broken down.
+
+Be careful: With a semicolon, both sides must be complete. “I like dogs; because they are loyal” is wrong.
+
+Remember: Test: can each side stand alone?
+
+- Which one is right? Options: It was late; we went home. \| It was late; and tired. \| Late; we went home.. **Answer: It was late; we went home.**. Why: Both sides are complete sentences.
+- “He had a secret ? he could not swim.” Which mark is best? Options: : \| , \| ?. **Answer: :**. Why: The second part tells us what the secret is.
+
+### G9 Use hyphens, colons in lists and consistent bullet points
+
+A hyphen joins words so that they work as one: a man-eating shark. Without it, a man eating shark is a man who is eating shark!
+
+A colon can introduce a list, but the words before it must be a complete idea: You need three things: a pen, a ruler and glue.
+
+Bullet points must match. Start them all in the same way, and end them all in the same way.
+
+- **hyphen**: the short line - that joins words together
+
+Worked example:
+
+1.  I write: You will need: warm socks, to bring a torch, water.
+2.  “You will need” is not complete, so the colon does not fit well.
+3.  I change it: You will need three things: warm socks, a torch and water.
+4.  Now each thing in the list is a noun. They match.
+
+Be careful: Do not put a colon after are or need when the sentence just runs on.
+
+Remember: Hyphen: one idea. Colon: a complete idea, and then a list. Bullets: all the same shape.
+
+- Which one means a bus with two levels? Options: a double-decker bus \| a double, decker bus \| a double: decker bus. **Answer: a double-decker bus**. Why: The hyphen joins the two words into one idea.
+- Which one is right? Options: We saw three animals: a fox, a deer and an owl. \| We saw: a fox, a deer and an owl. \| We: saw a fox, a deer and an owl.. **Answer: We saw three animals: a fox, a deer and an owl.**. Why: The words before the colon are complete.
+
+### G10 Recognise formal language and the subjunctive
+
+Formal language is for letters to people you do not know, reports and speeches. Informal language is for friends.
+
+Formal writing uses full forms, exact words and no slang: I would be grateful if you could reply. Informal: Can you get back to me?
+
+The subjunctive is a very formal form: If I were you. I request that he be told.
+
+- **formal**: careful and polite, for serious writing
+- **subjunctive**: a formal verb form, such as “if I were”
+
+Worked example:
+
+1.  I am writing to a museum. My first try: Hey, can we come and check out the mummies?
+2.  Hey and check out are chatty.
+3.  I change it: I am writing to ask if our class could visit the Egyptian collection.
+4.  I start with Dear and end with Yours faithfully.
+
+Be careful: Do not mix the two. One chatty word in a formal letter stands out.
+
+Remember: Who will read it? Choose the language for them.
+
+- Which one is formal? Options: We regret that the visit is cancelled. \| Sorry, the trip's off! \| No trip, guys.. **Answer: We regret that the visit is cancelled.**. Why: It uses full forms and polite words.
+- Which one uses the subjunctive? Options: If I were taller, I could reach it. \| If I am tall, I reach it. \| I was tall.. **Answer: If I were taller, I could reach it.**. Why: Were with I shows something that is imagined.
+
+### W1 Plan for a clear audience and purpose
+
+Before you write, ask two questions: Who will read it? What do I want it to do?
+
+A letter to persuade a head teacher is not like a story to scare a friend. The audience and the purpose change your words, your layout and your facts.
+
+Then look at a good example, and plan each part in a few words.
+
+- **audience**: the people who will read or hear your work
+- **purpose**: the reason for writing
+
+Worked example:
+
+1.  Task: write a leaflet to get families to visit a farm.
+2.  Audience: parents and children. Purpose: to persuade.
+3.  So I need short parts, headings, exciting words and the facts that parents want, such as opening times and prices.
+4.  Plan: title, what you can see, what you can do, times and price.
+
+Be careful: Do not start before you know who it is for. You may write the wrong kind of text.
+
+Remember: Who for? What for? Then plan.
+
+- You write a guide for 5-year-olds. What suits them best? Options: short sentences and pictures \| long words \| small print. **Answer: short sentences and pictures**. Why: They are just learning to read.
+- What is the purpose of an advert? Options: to persuade \| to tell a secret \| to give a test. **Answer: to persuade**. Why: It wants you to buy or to do something.
+
+### W2 Note and develop ideas from reading and research
+
+Good writers collect ideas. They read, they research, and they make notes.
+
+Take notes in your own words. Write only key words, and keep facts under headings.
+
+For a story, notice how a writer you like builds a character or a place. Then try the same thing with your own idea.
+
+- **research**: finding out facts from good sources
+
+Worked example:
+
+1.  I read: “Emperor penguins huddle together to survive winds of up to 200 km per hour.”
+2.  My note under “Keeping warm”: huddle, winds up to 200 km an hour.
+3.  Later I write: When the wind roars at up to 200 km an hour, the penguins press close together.
+4.  The fact is the same, but the sentence is mine.
+
+Be careful: Do not copy whole sentences. Close the book, and then write what you remember.
+
+Remember: Read, close, note, use.
+
+- Which is a good note? Options: bees: 5 eyes \| Bees, as we all know, have a total of five eyes on their heads. \| I like bees.. **Answer: bees: 5 eyes**. Why: It is short, and it keeps the fact.
+- Two books give different facts. What do you do? Options: check a third good source \| choose the nicer one \| leave out the topic. **Answer: check a third good source**. Why: Another source helps you to find out which is right.
+
+### W3 Describe settings, characters and atmosphere
+
+Show, do not just tell. “He was scared” tells. “His fingers would not turn the key” shows.
+
+For a setting, use the senses: what can you see, hear, smell and feel?
+
+Atmosphere is the feeling of a place. Choose details that all give the same feeling.
+
+- **atmosphere**: the feeling of a place or a scene
+
+Worked example:
+
+1.  I want a lonely station at night.
+2.  See: one lamp, an empty bench. Hear: a loose sign, tapping. Feel: cold air.
+3.  A single lamp flickered above the empty bench. Somewhere, a loose sign tapped and tapped.
+4.  I never said lonely, but you can feel it.
+
+Be careful: Do not name every feeling. Let the reader work it out.
+
+Remember: Choose a feeling, and then pick details that fit it.
+
+- Which one shows that Ella is angry? Options: Ella slammed her book shut. \| Ella was angry. \| Ella had a book.. **Answer: Ella slammed her book shut.**. Why: Her action lets us see it.
+- Which detail fits a cheerful market? Options: laughter and bright fruit \| a cold, empty street \| a slow, dripping tap. **Answer: laughter and bright fruit**. Why: It gives a happy feeling.
+
+### W4 Link ideas within a paragraph
+
+In a good paragraph, each sentence leads to the next. The reader never has to jump.
+
+You can link with adverbs: first, then, after that, therefore, however. You can link with pronouns: it, they, this.
+
+You can also repeat a key word, or use another word for it.
+
+- **cohesion**: the way sentences link together
+
+Worked example:
+
+1.  The volcano erupted. People ran. The ash was hot.
+2.  These are three separate facts. How are they linked?
+3.  The volcano erupted without warning. Soon after that, hot ash began to fall. Because of this, people ran from their homes.
+4.  Now each sentence grows out of the one before.
+
+Be careful: Do not jump from one idea to another. If two sentences are not linked, one of them may belong somewhere else.
+
+Remember: Time words, pronouns, reasons.
+
+- “It rained for a week. ?, the river flooded.” Which one fits? Options: As a result \| However \| For example. **Answer: As a result**. Why: The rain caused the flood.
+- “Maya found a coin. ? was very old.” Which word links back to the coin? Options: It \| She \| They. **Answer: It**. Why: It takes the place of the coin.
+
+### W11 Link ideas across paragraphs
+
+Paragraphs need links too. The first sentence of a new paragraph should help the reader to step across.
+
+You can link by time: The next morning. By place: On the other side of the island. By number: Another reason. Or by contrast: On the other hand.
+
+You can also pick up an idea from the paragraph before.
+
+Worked example:
+
+1.  Paragraph 1 ends: The bridge was the only way out of the village.
+2.  Paragraph 2 could start: Then they went there.
+3.  A better link: But when they reached the bridge, it had gone.
+4.  The word bridge joins the two, and but shows a surprise.
+
+Be careful: Do not start every paragraph with Then. Use time, place, number and contrast.
+
+Remember: Look back, and then step forward.
+
+- Which one links to a paragraph with an opposite view? Options: On the other hand \| The next day \| Firstly. **Answer: On the other hand**. Why: It shows a contrast.
+- Which is the best start for a paragraph about a second reason? Options: Another reason is \| Then \| Once upon a time. **Answer: Another reason is**. Why: It tells the reader that you are adding a reason.
+
+### W5 Use dialogue to show character and move the story on
+
+Speech in a story must do a job. It can show what a person is like, or it can make something happen.
+
+Mix speech with action. How does the person move or look while speaking?
+
+Follow the rules: inverted commas, punctuation inside, and a new line for each speaker.
+
+- **dialogue**: talk between people in a story
+
+Worked example:
+
+1.  Weak: “Hi.” “Hi.” “How are you?” “Fine.” Nothing happens.
+2.  What do I need? Joe is hiding something, and Kit finds out.
+3.  “Where is the map?” asked Kit. Joe looked at his shoes. “What map?”
+4.  Now we know that Joe is not telling the truth, and we want to read on.
+
+Be careful: Do not write a long chat. Cut every line that does nothing.
+
+Remember: Does it show a person or move the story?
+
+- Which line shows that Tess is bossy? Options: “Move! That is my chair,” said Tess. \| “Hello,” said Tess. \| “It is Tuesday,” said Tess.. **Answer: “Move! That is my chair,” said Tess.**. Why: Her words show how she treats people.
+- A new person starts to speak. What do you do? Options: start a new line \| use a smaller letter \| leave out the marks. **Answer: start a new line**. Why: It helps the reader to see who is talking.
+
+### W6 Use headings and layout to guide the reader
+
+Headings, subheadings, bullet points, bold words and pictures guide the reader through information.
+
+Each heading must match what is under it. It can be a question, a phrase or a few key words.
+
+Use a table for facts to compare, bullet points for a list, and numbers for steps.
+
+- **subheading**: a smaller heading for part of a section
+
+Worked example:
+
+1.  My text about sharks has facts about teeth, food and dangers.
+2.  Heading: Sharks. Subheadings: A mouth full of teeth. What is for dinner? Sharks in danger.
+3.  I put the sizes of three sharks in a table.
+4.  A reader can now find any fact quickly.
+
+Be careful: Do not write a heading that tricks the reader. Look under each one, and check it.
+
+Remember: Heading, match, and the best shape for the facts.
+
+- You want to compare the speed and size of 4 animals. What is best? Options: a table \| a long paragraph \| bold words. **Answer: a table**. Why: You can look along the rows and down the columns.
+- “They sleep hanging upside down in caves.” Which subheading fits? Options: Where bats sleep \| What bats eat \| Bats and people. **Answer: Where bats sleep**. Why: The fact is about sleeping.
+
+### W7 Shorten a longer passage (précis)
+
+A précis is a much shorter version of a longer text. It keeps the main points and the order.
+
+Read it all. Mark the key point in each part. Cross out examples, repeats and descriptions.
+
+Then write it in your own words, and count them.
+
+- **précis**: a short version that keeps the main points
+
+Worked example:
+
+1.  “Long ago, in a time before electric light, people all over the country used candles, which were often expensive, to light their homes in the evening.”
+2.  Key points: before electric light, people used candles.
+3.  I cross out: all over the country, often expensive.
+4.  Précis: Before electric light, people lit their homes with candles. That is 9 words.
+
+Be careful: Do not just cut off the end. The last part may hold the most important point.
+
+Remember: Keep the main points, in order, in your own words.
+
+- What do you cross out first? Options: extra details \| the main point \| the topic. **Answer: extra details**. Why: They are not needed in a short version.
+- Which is the best précis of “The tired, hungry, wet and muddy team walked slowly back to the bus”? Options: The exhausted team returned to the bus. \| The team was muddy. \| The bus was there.. **Answer: The exhausted team returned to the bus.**. Why: It keeps the main action, and one word does the work of four.
+
+### W8 Edit your own writing to improve effect and clarity
+
+Editing makes your writing do its job better. Look at the effect on the reader.
+
+Try four things. Add something that is missing. Take out something that is not needed. Move something to a better place. Swap a weak word for a strong one.
+
+Read it aloud, or ask a friend: Where did you get lost? Which part did you like?
+
+Worked example:
+
+1.  I wrote: The dragon was big and scary and it was in the cave and it was asleep.
+2.  It is one long line of ands.
+3.  I move the surprise to the end, and I swap the weak words.
+4.  In the cave, curled round a hill of bones, a dragon slept.
+
+Be careful: Correcting the spelling is not editing. Ask if each sentence works.
+
+Remember: Add, take out, move, swap.
+
+- “She walked slowly and quietly along the corridor.” What is a good swap for “walked slowly and quietly”? Options: crept \| went \| ran. **Answer: crept**. Why: One strong word does the work of four.
+- What is the best question to ask a friend? Options: Which part was not clear? \| Is it long enough? \| Do you like my pen?. **Answer: Which part was not clear?**. Why: The answer helps you to improve it.
+
+### W9 Keep tense and subject–verb agreement correct
+
+Choose a tense, and stay in it. If you start in the past, do not jump to the present with no reason.
+
+The verb must match its subject. One thing is. Many things are. The box of toys is heavy: the subject is box, not toys.
+
+Find the subject by asking who or what does it.
+
+- **tense**: the form of a verb that shows when something happens
+
+Worked example:
+
+1.  “The bag of apples were on the table, and Dad picks it up.”
+2.  Subject: the bag. It is one thing, so I use was.
+3.  Tense: was is past, but picks is present. I change it to picked.
+4.  The bag of apples was on the table, and Dad picked it up.
+
+Be careful: Do not match the verb to the nearest noun. Find the real subject.
+
+Remember: One time. One subject. One matching verb.
+
+- “The teacher and the children ? ready.” Which word fits? Options: are \| is \| was. **Answer: are**. Why: There is more than one, so we use are.
+- “He opened the door and ? inside.” Which word fits? Options: stepped \| steps \| step. **Answer: stepped**. Why: Opened is past, so the next verb is past too.
+
+### W10 Proofread for spelling and punctuation
+
+Proofreading is the last step. You look only for mistakes, and not for ideas.
+
+Read it three times. First for punctuation, then for grammar, then for spelling.
+
+Look out for the words that often trick you. Use a dictionary when you are not sure.
+
+Worked example:
+
+1.  “its a shame that there house was distroyed”
+2.  Punctuation: a capital I, a full stop, and It's needs an apostrophe because it means it is.
+3.  Spelling: there should be their, because the house belongs to them.
+4.  Distroyed should be destroyed. Now: It's a shame that their house was destroyed.
+
+Be careful: Read what is on the page. Your brain likes to correct mistakes without telling you.
+
+Remember: Three reads: punctuation, grammar, spelling.
+
+- “The dog wagged it's tail.” What is wrong? Options: it's should be its \| tail should be tale \| wagged should be waged. **Answer: it's should be its**. Why: It's means it is. The tail belongs to the dog, so it is its.
+- What helps you to find spelling mistakes? Options: reading slowly from the end \| reading very fast \| closing your eyes. **Answer: reading slowly from the end**. Why: It stops you from reading what you expect.
+
+### H1 Add further prefixes and suffixes
+
+Endings can change the word. If the word ends in e and the ending starts with a vowel, drop the e: adore, adorable.
+
+Some endings come in pairs that sound alike: able and ible, ant and ent, cious and tious. Look for a related word to help you.
+
+If you can say the whole root word, the ending is often able: depend, dependable. If you cannot, it is often ible: horrible.
+
+Worked example:
+
+1.  I want to spell the adjective from ambition.
+2.  The word has a t: ambition.
+3.  So I keep the t and write tious.
+4.  Ambitious.
+
+Be careful: Drop the e before a vowel, but keep it in words such as noticeable, where it keeps the c soft.
+
+Remember: Root word, then the ending, then check for a change.
+
+- Which spelling is right? Options: believable \| believeable \| believible. **Answer: believable**. Why: The e goes before able.
+- Which spelling is right? Options: possible \| possable \| posible. **Answer: possible**. Why: You cannot say the root alone, so it is often ible.
+
+### H2 Spell words with silent letters, and homophones
+
+Many words have letters that we no longer hear: the k in knight, the b in doubt, the w in answer.
+
+Homophones sound the same but have different meanings: principal and principle, stationary and stationery.
+
+Learn a trick for each. Stationery with an e is for envelopes. The principal is your pal.
+
+- **homophones**: words that sound the same but have different meanings
+
+Worked example:
+
+1.  “The car was ? at the lights.” Is it stationary or stationery?
+2.  Does it mean paper and pens? No.
+3.  It means not moving. That is the one with a: ary.
+4.  The car was stationary at the lights.
+
+Be careful: Do not choose by the sound. Both sound right. Think of the meaning.
+
+Remember: Say the silent letter in your head. Link the homophone to its meaning.
+
+- Which spelling is right? Options: doubt \| dout \| doute. **Answer: doubt**. Why: There is a silent b.
+- “We had chocolate cake for ?.” Which spelling? Options: dessert \| desert \| dezert. **Answer: dessert**. Why: The sweet one has two s letters, because you want more.
+
+### H3 Use a dictionary and a thesaurus
+
+A dictionary tells you what a word means and how to spell it. A thesaurus gives you words with a similar meaning, called synonyms.
+
+Synonyms are not all the same. Slim, thin and skinny are close, but they do not feel the same.
+
+Use the thesaurus to find a word. Then use the dictionary to check it.
+
+- **synonym**: a word with a similar meaning
+- **antonym**: a word with the opposite meaning
+
+Worked example:
+
+1.  I want a stronger word for said in: “I will find you,” said the pirate.
+2.  The thesaurus gives me: replied, mumbled, growled, announced.
+3.  The pirate is angry. Growled fits that feeling.
+4.  “I will find you,” growled the pirate.
+
+Be careful: Do not choose the longest word. Choose the one that fits the feeling.
+
+Remember: Thesaurus to find. Dictionary to check.
+
+- Which synonym of old is kindest for a building you love? Options: historic \| rotten \| worn out. **Answer: historic**. Why: It makes the building sound important.
+- Where do you look to find the meaning of a word? Options: a dictionary \| an atlas \| a timetable. **Answer: a dictionary**. Why: A dictionary gives meanings and spellings.
+
+### H4 Write legibly, fluently and with growing speed
+
+Good handwriting is clear first and fast second. The reader should never have to guess.
+
+Keep small letters the same height, tall letters taller, and all the letters sitting on the line. Lean them all the same way.
+
+Decide which letters you will join. Choose the right style for the job: neat for a final copy, quick for notes, capitals for a form.
+
+- **legible**: easy to read
+
+Worked example:
+
+1.  I write the same sentence three times.
+2.  First slowly. I look at the heights and the spaces.
+3.  Then a little faster. Are the letters still clear?
+4.  I find the first letter that breaks down when I speed up. That is the one to practise.
+
+Be careful: Do not go fast before your letters are clear.
+
+Remember: Clear, even, then quick.
+
+- You are filling in a form. What is often best? Options: capital letters \| joined writing \| very small writing. **Answer: capital letters**. Why: Clear capitals are easy to read.
+- What does legible mean? Options: easy to read \| very fast \| colourful. **Answer: easy to read**. Why: Legible writing can be read by anybody.
+
+### H5 Present and debate, keeping to the topic
+
+A good talk has a clear start, two or three main points, and a strong end.
+
+Use notes with key words only. Then you can look at the people and not at the paper.
+
+In a debate, there are two sides. Give your reasons, and answer the reasons of the other side.
+
+- **debate**: a talk in which two sides give reasons for different views
+
+Worked example:
+
+1.  Topic: Homework should be banned.
+2.  My notes: tired, family time, play. Three words for three points.
+3.  I say: Firstly, children are tired after school.
+4.  The other side says that practice helps. I answer: That is true, but we can practise in class.
+
+Be careful: Do not read every word from a page. People stop listening.
+
+Remember: Point, reason, example, and an answer to the other side.
+
+- What should be on your note card? Options: a few key words \| your whole speech \| nothing. **Answer: a few key words**. Why: Key words remind you of each point.
+- In a debate, somebody gives a good reason against you. What do you do? Options: answer it politely with a reason \| change the topic \| speak louder. **Answer: answer it politely with a reason**. Why: You must meet the point.
+
+### H6 Read poems and your own writing aloud with intonation
+
+When you read a poem aloud, let the meaning lead your voice.
+
+Look at the punctuation. If there is no mark at the end of the line, do not stop. Read on to the next line.
+
+Change your speed, your volume and your tone. Practise the difficult words first.
+
+- **intonation**: how your voice goes up and down
+
+Worked example:
+
+1.  “The moon was a thief, creeping / over the sleeping town.”
+2.  The first line has no mark at the end, so I read on.
+3.  I slow down on creeping, because it is slow and secret.
+4.  I let my voice fall at town, because there is a full stop.
+
+Be careful: Do not stop at the end of every line, and do not sing the rhyme.
+
+Remember: Follow the punctuation, not the line.
+
+- A line ends with no punctuation. What do you do? Options: read on to the next line \| stop for a long time \| shout the last word. **Answer: read on to the next line**. Why: The sentence has not finished.
+- How would you read a line about a storm? Options: strong and fast \| sleepy and soft \| flat. **Answer: strong and fast**. Why: The voice should fit the meaning.
+
+### L1 Listen, and build on other people's ideas
+
+A good listener does more than hear. They think about the idea, and then they build on it.
+
+To build on an idea, first show that you heard it. Then add something: a reason, an example or a question.
+
+Useful starts are: I agree with, and also. That makes me think of. What do you mean by?
+
+Worked example:
+
+1.  Amir says: We should have a school garden, because we could grow food.
+2.  I do not start with my own topic.
+3.  I say: I like the idea of growing food. We could also use it in science, to see how plants grow.
+4.  His idea is now bigger.
+
+Be careful: Do not just wait for your turn. Answer the point that was made.
+
+Remember: Hear it, say it back, add to it.
+
+- Zoe says, “The library should open earlier.” Which one builds on her idea? Options: Yes, then we could finish homework before school. \| I had toast today. \| No.. **Answer: Yes, then we could finish homework before school.**. Why: It adds a reason to her idea.
+- You did not follow somebody's point. What do you say? Options: Could you explain what you mean by that? \| You are confusing. \| nothing. **Answer: Could you explain what you mean by that?**. Why: A polite question helps everybody.
+
+### L2 Explain and justify your views aloud
+
+When you give a view, people will ask why. To justify is to give good reasons and proof.
+
+Build it like this: say your point, give a reason, and add proof. Proof can be a fact, an example or something that happened.
+
+Then say why it matters.
+
+- **justify**: give good reasons for what you think
+
+Worked example:
+
+1.  Point: I think that our town needs a cycle path.
+2.  Reason: Many children want to ride to school, but the road is busy.
+3.  Proof: On our street, I counted 40 cars in ten minutes.
+4.  Why it matters: With a path, more of us could ride safely.
+
+Be careful: A claim with no proof is weak. “Everybody knows that” is not proof.
+
+Remember: Point, reason, proof, so what.
+
+- Which one gives proof? Options: We asked 30 pupils, and 25 said yes. \| Everybody wants it. \| I just know.. **Answer: We asked 30 pupils, and 25 said yes.**. Why: It uses numbers that can be checked.
+- What does justify mean? Options: give good reasons \| speak quickly \| change your mind. **Answer: give good reasons**. Why: You show why your view makes sense.
+
+### L3 Discuss, act and debate with others
+
+In a discussion you look at an idea from many sides. In a debate you argue for one side.
+
+You can disagree strongly with an idea and still be polite to the person.
+
+In role play, you speak as somebody else. Think of what that person knows, wants and fears.
+
+- **role play**: acting as another person
+
+Worked example:
+
+1.  Debate: Zoos should be closed. I am against it.
+2.  The other side says: Animals need space.
+3.  I say: I understand that worry. But some animals would have died out without zoos.
+4.  I spoke about the idea. I did not say anything bad about the person.
+
+Be careful: Do not attack the person. “You are silly” is not a reason.
+
+Remember: Respect the person. Test the idea.
+
+- Which one is polite disagreement? Options: I see your point, but I think the cost is too high. \| That is a stupid idea. \| Be quiet!. **Answer: I see your point, but I think the cost is too high.**. Why: It speaks about the idea and gives a reason.
+- You act as a king who has lost a war. What do you think of first? Options: what he feels and wants \| the colour of the room \| your own lunch. **Answer: what he feels and wants**. Why: That tells you how to speak and move.
+
 ## Level test
 
 ### Maths
@@ -607,21 +2687,21 @@ Times tables that bring back the ones you miss
 
 Level 1
 
-- 5 × 10  
-  Answer: 50. Clue after the first mistake: Start from one you know: 5 × 5 = 25. Then add more 5s. Explanation after the second: 5 × 10 = 50.
-- 9 × 10  
-  Answer: 90. Clue after the first mistake: Start from one you know: 9 × 5 = 45. Then add more 9s. Explanation after the second: 9 × 10 = 90.
-- 3 × 6  
-  Answer: 18. Clue after the first mistake: Start from one you know: 3 × 5 = 15. Then add more 3s. Explanation after the second: 3 × 6 = 18.
+- 5 × 5  
+  Answer: 25. Clue after the first mistake: Start from one you know: 5 × 2 = 10. Then add more 5s. Explanation after the second: 5 × 5 = 25.
+- 12 × 10  
+  Answer: 120. Clue after the first mistake: Start from one you know: 12 × 5 = 60. Then add more 12s. Explanation after the second: 12 × 10 = 120.
+- 11 × 12  
+  Answer: 132. Clue after the first mistake: Start from one you know: 11 × 5 = 55. Then add more 11s. Explanation after the second: 11 × 12 = 132.
 
 Level 3
 
-- 110 × 6  
-  Answer: 660. Clue after the first mistake: Do 11 × 6 first. Then make it ten times bigger. Explanation after the second: 110 × 6 = 660.
-- 40 ÷ 10  
-  Answer: 4. Clue after the first mistake: Turn it round: 10 times what makes 40? Explanation after the second: 10 × 4 = 40, so 40 ÷ 10 = 4.
-- 110 × 7  
-  Answer: 770. Clue after the first mistake: Do 11 × 7 first. Then make it ten times bigger. Explanation after the second: 110 × 7 = 770.
+- 70 × 11  
+  Answer: 770. Clue after the first mistake: Do 7 × 11 first. Then make it ten times bigger. Explanation after the second: 70 × 11 = 770.
+- 81 ÷ 9  
+  Answer: 9. Clue after the first mistake: Turn it round: 9 times what makes 81? Explanation after the second: 9 × 9 = 81, so 81 ÷ 9 = 9.
+- 120 × 3  
+  Answer: 360. Clue after the first mistake: Do 12 × 3 first. Then make it ten times bigger. Explanation after the second: 120 × 3 = 360.
 
 ### Number line darts (F9 Read, write, order and compare up to 3 decimal places)
 
@@ -629,21 +2709,21 @@ Throw each number to the right place on the line
 
 Level 1
 
-- Where does 4/5 go?  
-  Answer: 4/5. Clue after the first mistake: Cut the line into 5 equal jumps. Count 4. Explanation after the second: Cut the line into 5 equal jumps. Count 4. The yellow mark shows the right place.
-- Where does 2/5 go?  
-  Answer: 2/5. Clue after the first mistake: Cut the line into 5 equal jumps. Count 2. Explanation after the second: Cut the line into 5 equal jumps. Count 2. The yellow mark shows the right place.
-- Where does 2/5 go?  
-  Answer: 2/5. Clue after the first mistake: Cut the line into 5 equal jumps. Count 2. Explanation after the second: Cut the line into 5 equal jumps. Count 2. The yellow mark shows the right place.
+- Where does 0.3 go?  
+  Answer: 0.3. Clue after the first mistake: Cut the line into 10 equal jumps. 0.3 is 3 jumps from 0. Explanation after the second: Cut the line into 10 equal jumps. 0.3 is 3 jumps from 0. The yellow mark shows the right place.
+- Where does 0.2 go?  
+  Answer: 0.2. Clue after the first mistake: Cut the line into 10 equal jumps. 0.2 is 2 jumps from 0. Explanation after the second: Cut the line into 10 equal jumps. 0.2 is 2 jumps from 0. The yellow mark shows the right place.
+- Where does 1/2 go?  
+  Answer: 1/2. Clue after the first mistake: Cut the line into 2 equal jumps. Count 1. Explanation after the second: Cut the line into 2 equal jumps. Count 1. The yellow mark shows the right place.
 
 Level 3
 
-- Where does 370,000 go?  
-  Answer: 370,000. Clue after the first mistake: Halfway is 500,000. Is your number more or less than that? Explanation after the second: Halfway is 500,000. Is your number more or less than that? The yellow mark shows the right place.
-- Where does 0.485 go?  
-  Answer: 0.485. Clue after the first mistake: This line only goes from 0.4 to 0.5. Halfway is 0.45. Explanation after the second: This line only goes from 0.4 to 0.5. Halfway is 0.45. The yellow mark shows the right place.
-- Where does 0.452 go?  
-  Answer: 0.452. Clue after the first mistake: This line only goes from 0.4 to 0.5. Halfway is 0.45. Explanation after the second: This line only goes from 0.4 to 0.5. Halfway is 0.45. The yellow mark shows the right place.
+- Where does 0.458 go?  
+  Answer: 0.458. Clue after the first mistake: This line only goes from 0.4 to 0.5. Halfway is 0.45. Explanation after the second: This line only goes from 0.4 to 0.5. Halfway is 0.45. The yellow mark shows the right place.
+- Where does 810,000 go?  
+  Answer: 810,000. Clue after the first mistake: Halfway is 500,000. Is your number more or less than that? Explanation after the second: Halfway is 500,000. Is your number more or less than that? The yellow mark shows the right place.
+- Where does 80,000 go?  
+  Answer: 80,000. Clue after the first mistake: Halfway is 500,000. Is your number more or less than that? Explanation after the second: Halfway is 500,000. Is your number more or less than that? The yellow mark shows the right place.
 
 ### Twin hunt (F11 Understand per cent; write it as a fraction and a decimal)
 
@@ -651,21 +2731,21 @@ Fractions, decimals and percentages that are secretly the same
 
 Level 1
 
-- Which one is the same as 0.6? Options: 1/10 \| 1/5 \| 3/5 \| 7/100  
-  Answer: 3/5. Clue after the first mistake: Per cent means out of 100. Turn both into hundredths. Explanation after the second: 3/5 = 60/100 = 0.6 = 60%
-- Which one is the same as 0.8? Options: 1/100 \| 1/5 \| 4/5 \| 1/10  
-  Answer: 4/5. Clue after the first mistake: Per cent means out of 100. Turn both into hundredths. Explanation after the second: 4/5 = 80/100 = 0.8 = 80%
-- Which one is the same as 0.2? Options: 75% \| 20% \| 50% \| 25%  
-  Answer: 20%. Clue after the first mistake: Per cent means out of 100. Turn both into hundredths. Explanation after the second: 1/5 = 20/100 = 0.2 = 20%
+- Which one is the same as 2/5? Options: 30% \| 40% \| 80% \| 5%  
+  Answer: 40%. Clue after the first mistake: Per cent means out of 100. Turn both into hundredths. Explanation after the second: 2/5 = 40/100 = 0.4 = 40%
+- Which one is the same as 75%? Options: 0.2 \| 0.6 \| 0.4 \| 0.75  
+  Answer: 0.75. Clue after the first mistake: Per cent means out of 100. Turn both into hundredths. Explanation after the second: 3/4 = 75/100 = 0.75 = 75%
+- Which one is the same as 3/10? Options: 30% \| 25% \| 40% \| 75%  
+  Answer: 30%. Clue after the first mistake: Per cent means out of 100. Turn both into hundredths. Explanation after the second: 3/10 = 30/100 = 0.3 = 30%
 
 Level 3
 
-- Which one is the same as 90%? Options: 0.25 \| 0.9 \| 0.4 \| 0.01  
-  Answer: 0.9. Clue after the first mistake: Per cent means out of 100. Turn both into hundredths. Explanation after the second: 9/10 = 90/100 = 0.9 = 90%
-- Which one is the same as 60%? Options: 2/5 \| 3/5 \| 1/100 \| 1/4  
-  Answer: 3/5. Clue after the first mistake: Per cent means out of 100. Turn both into hundredths. Explanation after the second: 3/5 = 60/100 = 0.6 = 60%
-- Which one is the same as 0.2? Options: 1/20 \| 3/10 \| 1/5 \| 1/100  
-  Answer: 1/5. Clue after the first mistake: Per cent means out of 100. Turn both into hundredths. Explanation after the second: 1/5 = 20/100 = 0.2 = 20%
+- Which one is the same as 0.9? Options: 9/10 \| 3/4 \| 1/5 \| 1/2  
+  Answer: 9/10. Clue after the first mistake: Per cent means out of 100. Turn both into hundredths. Explanation after the second: 9/10 = 90/100 = 0.9 = 90%
+- Which one is the same as 0.05? Options: 9/10 \| 2/5 \| 1/20 \| 3/5  
+  Answer: 1/20. Clue after the first mistake: Per cent means out of 100. Turn both into hundredths. Explanation after the second: 1/20 = 5/100 = 0.05 = 5%
+- Which one is the same as 0.6? Options: 5% \| 60% \| 90% \| 80%  
+  Answer: 60%. Clue after the first mistake: Per cent means out of 100. Turn both into hundredths. Explanation after the second: 3/5 = 60/100 = 0.6 = 60%
 
 ### Number detective (M1 Find multiples, factors, factor pairs and common factors)
 
@@ -673,21 +2753,21 @@ Find every factor, multiple, prime or square
 
 Level 1
 
-- Tap all the multiples of 8. Items: 72 \| 17 \| 16 \| 33 \| 32 \| 8 \| 56 \| 49  
-  Answer: 72, 16, 32, 8, 56. Clue after the first mistake: Count in 8s. Explanation after the second: Multiples of 8 are the numbers you say when you count in 8s.
-- Tap all the factors of 12. Items: 12 \| 4 \| 9 \| 3 \| 15 \| 1 \| 10 \| 7 \| 2 \| 5  
-  Answer: 12, 4, 3, 1, 2. Clue after the first mistake: Can you share 12 equally by it? Explanation after the second: A factor divides 12 with nothing left over. Factors come in pairs.
-- Tap all the square numbers. Items: 25 \| 20 \| 50 \| 4 \| 27 \| 18 \| 40 \| 16 \| 1 \| 49  
-  Answer: 25, 4, 16, 1, 49. Clue after the first mistake: Think 1 × 1, 2 × 2, 3 × 3… Explanation after the second: A square number is a number times itself.
+- Tap all the multiples of 6. Items: 30 \| 54 \| 42 \| 18 \| 13 \| 37 \| 24 \| 25  
+  Answer: 30, 54, 42, 18, 24. Clue after the first mistake: Count in 6s. Explanation after the second: Multiples of 6 are the numbers you say when you count in 6s.
+- Tap all the prime numbers. Items: 4 \| 18 \| 9 \| 2 \| 8 \| 11 \| 13 \| 5 \| 12 \| 17  
+  Answer: 2, 11, 13, 5, 17. Clue after the first mistake: Try dividing by 2, 3, 5 and 7. Explanation after the second: A prime has exactly two factors: 1 and itself. 1 is not prime.
+- Tap all the prime numbers. Items: 3 \| 18 \| 16 \| 2 \| 6 \| 11 \| 15 \| 7 \| 8 \| 19  
+  Answer: 3, 2, 11, 7, 19. Clue after the first mistake: Try dividing by 2, 3, 5 and 7. Explanation after the second: A prime has exactly two factors: 1 and itself. 1 is not prime.
 
 Level 3
 
-- Tap all the factors of 72. Items: 3 \| 7 \| 5 \| 8 \| 10 \| 4 \| 1 \| 9 \| 15  
-  Answer: 3, 8, 4, 1, 9. Clue after the first mistake: Can you share 72 equally by it? Explanation after the second: A factor divides 72 with nothing left over. Factors come in pairs.
-- Tap all the factors of 60. Items: 10 \| 4 \| 15 \| 8 \| 6 \| 12 \| 9 \| 7  
-  Answer: 10, 4, 15, 6, 12. Clue after the first mistake: Can you share 60 equally by it? Explanation after the second: A factor divides 60 with nothing left over. Factors come in pairs.
-- Tap all the square numbers. Items: 60 \| 64 \| 9 \| 27 \| 50 \| 1 \| 16 \| 18 \| 36 \| 12  
-  Answer: 64, 9, 1, 16, 36. Clue after the first mistake: Think 1 × 1, 2 × 2, 3 × 3… Explanation after the second: A square number is a number times itself.
+- Tap all the factors of 48. Items: 4 \| 15 \| 5 \| 2 \| 7 \| 9 \| 6 \| 10 \| 1 \| 8  
+  Answer: 4, 2, 6, 1, 8. Clue after the first mistake: Can you share 48 equally by it? Explanation after the second: A factor divides 48 with nothing left over. Factors come in pairs.
+- Tap all the factors of 60. Items: 9 \| 15 \| 4 \| 8 \| 3 \| 60 \| 10 \| 7  
+  Answer: 15, 4, 3, 60, 10. Clue after the first mistake: Can you share 60 equally by it? Explanation after the second: A factor divides 60 with nothing left over. Factors come in pairs.
+- Tap all the square numbers. Items: 40 \| 4 \| 60 \| 1 \| 9 \| 64 \| 12 \| 36 \| 50 \| 8  
+  Answer: 4, 1, 9, 64, 36. Clue after the first mistake: Think 1 × 1, 2 × 2, 3 × 3… Explanation after the second: A square number is a number times itself.
 
 ### Angle spy (S2 Estimate and compare acute, obtuse and reflex angles)
 
@@ -700,16 +2780,16 @@ Level 1
 - About how many degrees is this angle?  
   Answer: 165. Clue after the first mistake: It is bigger than a right angle, so it is obtuse. Explanation after the second: It is 165°. A right angle is 90° and a straight line is 180°.
 - About how many degrees is this angle?  
-  Answer: 15. Clue after the first mistake: It is smaller than a right angle, so it is acute. Explanation after the second: It is 15°. A right angle is 90° and a straight line is 180°.
+  Answer: 90. Clue after the first mistake: Does the corner look like the corner of a page? Explanation after the second: It is 90°. A right angle is 90° and a straight line is 180°.
 
 Level 3
 
 - About how many degrees is this angle?  
-  Answer: 165. Clue after the first mistake: It is bigger than a right angle, so it is obtuse. Explanation after the second: It is 165°. A right angle is 90° and a straight line is 180°.
+  Answer: 175. Clue after the first mistake: It is bigger than a right angle, so it is obtuse. Explanation after the second: It is 175°. A right angle is 90° and a straight line is 180°.
 - About how many degrees is this angle?  
-  Answer: 250. Clue after the first mistake: It is more than a straight line, so it is reflex. Explanation after the second: It is 250°. A right angle is 90° and a straight line is 180°.
+  Answer: 230. Clue after the first mistake: It is more than a straight line, so it is reflex. Explanation after the second: It is 230°. A right angle is 90° and a straight line is 180°.
 - About how many degrees is this angle?  
-  Answer: 65. Clue after the first mistake: It is smaller than a right angle, so it is acute. Explanation after the second: It is 65°. A right angle is 90° and a straight line is 180°.
+  Answer: 145. Clue after the first mistake: It is bigger than a right angle, so it is obtuse. Explanation after the second: It is 145°. A right angle is 90° and a straight line is 180°.
 
 ### Make the number (M10 Combine all four operations; understand the equals sign)
 
@@ -717,21 +2797,21 @@ Join number tiles to reach the target
 
 Level 1
 
-- Make 52 Numbers: 7, 6, 4  
-  Answer: 52. Clue after the first mistake: Is the target big? Try multiplying first. Then fix the difference. Explanation after the second: One way: 6 + 7 = 13, then 13 × 4 = 52
-- Make 33 Numbers: 5, 6, 3  
-  Answer: 33. Clue after the first mistake: Is the target big? Try multiplying first. Then fix the difference. Explanation after the second: One way: 6 + 5 = 11, then 11 × 3 = 33
-- Make 78 Numbers: 5, 8, 6  
-  Answer: 78. Clue after the first mistake: Is the target big? Try multiplying first. Then fix the difference. Explanation after the second: One way: 8 + 5 = 13, then 13 × 6 = 78
+- Make 20 Numbers: 6, 5, 10  
+  Answer: 20. Clue after the first mistake: Is the target big? Try multiplying first. Then fix the difference. Explanation after the second: One way: 6 × 5 = 30, then 30 − 10 = 20
+- Make 12 Numbers: 7, 10, 5  
+  Answer: 12. Clue after the first mistake: Is the target big? Try multiplying first. Then fix the difference. Explanation after the second: One way: 10 − 5 = 5, then 5 + 7 = 12
+- Make 32 Numbers: 2, 8, 6  
+  Answer: 32. Clue after the first mistake: Is the target big? Try multiplying first. Then fix the difference. Explanation after the second: One way: 6 − 2 = 4, then 4 × 8 = 32
 
 Level 3
 
-- Make 31 Numbers: 3, 15, 12, 25  
-  Answer: 31. Clue after the first mistake: Is the target big? Try multiplying first. Then fix the difference. Explanation after the second: One way: 15 − 12 = 3, then 3 + 3 = 6, then 6 + 25 = 31
-- Make 36 Numbers: 25, 8, 5, 2  
-  Answer: 36. Clue after the first mistake: Is the target big? Try multiplying first. Then fix the difference. Explanation after the second: One way: 25 + 8 = 33, then 33 − 2 = 31, then 31 + 5 = 36
-- Make 84 Numbers: 2, 4, 8, 6  
-  Answer: 84. Clue after the first mistake: Is the target big? Try multiplying first. Then fix the difference. Explanation after the second: One way: 2 + 8 = 10, then 10 + 4 = 14, then 14 × 6 = 84
+- Make 62 Numbers: 25, 7, 15, 2  
+  Answer: 62. Clue after the first mistake: Is the target big? Try multiplying first. Then fix the difference. Explanation after the second: One way: 15 × 2 = 30, then 30 + 7 = 37, then 37 + 25 = 62
+- Make 52 Numbers: 9, 3, 12, 25  
+  Answer: 52. Clue after the first mistake: Is the target big? Try multiplying first. Then fix the difference. Explanation after the second: One way: 12 × 3 = 36, then 36 + 25 = 61, then 61 − 9 = 52
+- Make 62 Numbers: 6, 8, 4, 10  
+  Answer: 62. Clue after the first mistake: Is the target big? Try multiplying first. Then fix the difference. Explanation after the second: One way: 8 × 6 = 48, then 48 + 4 = 52, then 52 + 10 = 62
 
 ### Word catcher (H2 Spell words with silent letters, and homophones)
 
@@ -742,18 +2822,18 @@ Level 1
 - Listen, or look for 3 seconds. Then spell the word.  
   Answer: necessary. Clue after the first mistake: One collar, two sleeves: one c, two s's. Explanation after the second: necessary. One collar, two sleeves: one c, two s's.
 - Listen, or look for 3 seconds. Then spell the word.  
-  Answer: disastrous. Clue after the first mistake: The e of disaster has gone. Explanation after the second: disastrous. The e of disaster has gone.
+  Answer: separate. Clue after the first mistake: There is a rat in separate. Explanation after the second: separate. There is a rat in separate.
 - Listen, or look for 3 seconds. Then spell the word.  
-  Answer: stomach. Clue after the first mistake: It ends in ach. Explanation after the second: stomach. It ends in ach.
+  Answer: forty. Clue after the first mistake: Forty has no u. Explanation after the second: forty. Forty has no u.
 
 Level 3
 
 - Listen, or look for 3 seconds. Then spell the word.  
-  Answer: conscience. Clue after the first mistake: con + science. Explanation after the second: conscience. con + science.
+  Answer: twelfth. Clue after the first mistake: Keep the f from twelve: twelf + th. Explanation after the second: twelfth. Keep the f from twelve: twelf + th.
 - Listen, or look for 3 seconds. Then spell the word.  
-  Answer: government. Clue after the first mistake: govern + ment. Keep the n. Explanation after the second: government. govern + ment. Keep the n.
+  Answer: achieve. Clue after the first mistake: i before e. Explanation after the second: achieve. i before e.
 - Listen, or look for 3 seconds. Then spell the word.  
-  Answer: foreign. Clue after the first mistake: e before i here, and a silent g. Explanation after the second: foreign. e before i here, and a silent g.
+  Answer: temperature. Clue after the first mistake: temper + a + ture. Explanation after the second: temperature. temper + a + ture.
 
 ### Right word (H2 Spell words with silent letters, and homophones)
 
@@ -761,21 +2841,21 @@ Words that sound alike or look alike
 
 Level 1
 
-- She walked straight \_\_\_ the shop. Options: passed \| past  
-  Answer: past. Clue after the first mistake: The verb is already there: walked. Explanation after the second: Past shows direction here.
-- Will the rain \_\_\_ our trip? Options: effect \| affect  
-  Answer: affect. Clue after the first mistake: Is it a thing or an action? Explanation after the second: Affect is usually the verb, to change something.
+- Nobody \_\_\_ the answer. Options: knew \| new  
+  Answer: knew. Clue after the first mistake: Is it from the verb know? Explanation after the second: Knew is the past of know, so it keeps the silent k.
 - May I have a \_\_\_ of cake? Options: peace \| piece  
   Answer: piece. Clue after the first mistake: Is it a part, or quiet? Explanation after the second: A piece of pie: both start with pie.
+- I can \_\_\_ music from next door. Options: here \| hear  
+  Answer: hear. Clue after the first mistake: What do you do it with? Explanation after the second: You hear with your ear. The word ear is inside.
 
 Level 3
 
-- The dog wagged \_\_\_ tail. Options: its \| it's  
-  Answer: its. Clue after the first mistake: Try saying “it is tail”. Explanation after the second: Its means belonging to it. It's is short for it is.
-- \_\_\_ going to win the match! Options: They're \| Their \| There  
+- She walked straight \_\_\_ the shop. Options: past \| passed  
+  Answer: past. Clue after the first mistake: The verb is already there: walked. Explanation after the second: Past shows direction here.
+- The children left \_\_\_ coats in the hall. Options: there \| their \| they're  
+  Answer: their. Clue after the first mistake: Whose coats are they? Explanation after the second: Their means it belongs to them.
+- \_\_\_ going to win the match! Options: They're \| There \| Their  
   Answer: They're. Clue after the first mistake: Can you say “They are” here? Explanation after the second: They're is short for they are.
-- We ate \_\_\_ after dinner. Options: desert \| dessert  
-  Answer: dessert. Clue after the first mistake: Which one would you like two helpings of? Explanation after the second: Dessert has two s's, because you want seconds.
 
 ### Word builder (H1 Add further prefixes and suffixes)
 
@@ -783,21 +2863,21 @@ Choose the ending that finishes the word
 
 Level 1
 
-- vi\_\_\_ Family word: vice Options: tious \| cious  
-  Answer: cious. Clue after the first mistake: Look at the end of the family word: -tion or -ce? Explanation after the second: vicious. Vice ends in -ce, so use -cious.
-- gra\_\_\_ Family word: grace Options: tious \| cious  
-  Answer: cious. Clue after the first mistake: Look at the end of the family word: -tion or -ce? Explanation after the second: gracious. Grace ends in -ce, so use -cious.
-- mali\_\_\_ Family word: malice Options: cious \| tious  
-  Answer: cious. Clue after the first mistake: Look at the end of the family word: -tion or -ce? Explanation after the second: malicious. Malice ends in -ce, so use -cious.
+- poss\_\_\_ Family word: possibility Options: able \| ible  
+  Answer: ible. Clue after the first mistake: Is there a family word with -ation? Is the start a whole word? Explanation after the second: possible. Poss is not a whole word by itself, so -ible is the better guess.
+- infec\_\_\_ Family word: infection Options: tious \| cious  
+  Answer: tious. Clue after the first mistake: Look at the end of the family word: -tion or -ce? Explanation after the second: infectious. Infection ends in -tion, so use -tious.
+- vis\_\_\_ Family word: vision Options: able \| ible  
+  Answer: ible. Clue after the first mistake: Is there a family word with -ation? Is the start a whole word? Explanation after the second: visible. Vis is not a whole word by itself, so -ible is the better guess.
 
 Level 3
 
-- cau\_\_\_ Family word: caution Options: tious \| cious  
-  Answer: tious. Clue after the first mistake: Look at the end of the family word: -tion or -ce? Explanation after the second: cautious. Caution ends in -tion, so use -tious.
-- applic\_\_\_ Family word: application Options: able \| ible  
-  Answer: able. Clue after the first mistake: Is there a family word with -ation? Is the start a whole word? Explanation after the second: applicable. The family word has -ation, so use -able.
-- gra\_\_\_ Family word: grace Options: tious \| cious  
-  Answer: cious. Clue after the first mistake: Look at the end of the family word: -tion or -ce? Explanation after the second: gracious. Grace ends in -ce, so use -cious.
+- poss\_\_\_ Family word: possibility Options: ible \| able  
+  Answer: ible. Clue after the first mistake: Is there a family word with -ation? Is the start a whole word? Explanation after the second: possible. Poss is not a whole word by itself, so -ible is the better guess.
+- nutri\_\_\_ Family word: nutrition Options: cious \| tious  
+  Answer: tious. Clue after the first mistake: Look at the end of the family word: -tion or -ce? Explanation after the second: nutritious. Nutrition ends in -tion, so use -tious.
+- horr\_\_\_ Family word: horror Options: ible \| able  
+  Answer: ible. Clue after the first mistake: Is there a family word with -ation? Is the start a whole word? Explanation after the second: horrible. Horr is not a whole word by itself, so -ible is the better guess.
 
 ### Sentence builder (G1 Use relative clauses: who, which, where, when, whose, that)
 
@@ -805,21 +2885,21 @@ Put the word blocks in order
 
 Level 1
 
-- Build the sentence. Items: hungry dog. \| by the \| was eaten \| The cake  
-  Answer: The cake was eaten by the hungry dog.. Clue after the first mistake: The cake comes first. This is a passive sentence. Explanation after the second: The cake was eaten by the hungry dog.
-- Build the sentence. Items: The book \| was brilliant. \| lent me \| that you  
+- Build the sentence. Items: The book \| that you \| lent me \| was brilliant.  
   Answer: The book that you lent me was brilliant.. Clue after the first mistake: Which book? Put “that you lent me” next to it. Explanation after the second: The book that you lent me was brilliant.
-- Build the sentence. Items: went outside. \| passed, we \| storm had \| After the  
-  Answer: After the storm had passed, we went outside.. Clue after the first mistake: Start with when it happened. Explanation after the second: After the storm had passed, we went outside.
+- Build the sentence. Items: hungry dog. \| was eaten \| The cake \| by the  
+  Answer: The cake was eaten by the hungry dog.. Clue after the first mistake: The cake comes first. This is a passive sentence. Explanation after the second: The cake was eaten by the hungry dog.
+- Build the sentence. Items: The window \| by a \| was broken \| football.  
+  Answer: The window was broken by a football.. Clue after the first mistake: The window comes first. This is a passive sentence. Explanation after the second: The window was broken by a football.
 
 Level 3
 
-- Build the sentence. Items: born \| was \| I \| where \| The \| gone. \| has \| house  
-  Answer: The house where I was born has gone.. Clue after the first mistake: Which house? Put “where I was born” next to it. Explanation after the second: The house where I was born has gone.
-- Build the sentence. Items: race \| who \| my \| The \| boy \| won \| is \| cousin. \| the  
-  Answer: The boy who won the race is my cousin.. Clue after the first mistake: Start with who we mean. The clause starting with “who” sits next to the boy. Explanation after the second: The boy who won the race is my cousin.
-- Build the sentence. Items: we \| umbrella. \| an \| should \| Perhaps \| take  
+- Build the sentence. Items: since \| She \| she \| was \| here \| lived \| five. \| has  
+  Answer: She has lived here since she was five.. Clue after the first mistake: Start with who. “Since” starts the time part. Explanation after the second: She has lived here since she was five.
+- Build the sentence. Items: an \| should \| umbrella. \| we \| take \| Perhaps  
   Answer: Perhaps we should take an umbrella.. Clue after the first mistake: Start with the adverb that shows it is only possible. Explanation after the second: Perhaps we should take an umbrella.
+- Build the sentence. Items: storm \| we \| had \| went \| passed, \| outside. \| After \| the  
+  Answer: After the storm had passed, we went outside.. Clue after the first mistake: Start with when it happened. Explanation after the second: After the storm had passed, we went outside.
 
 ### News editor (W10 Proofread for spelling and punctuation)
 
@@ -827,21 +2907,21 @@ One word in each story is wrong. Find it before it is printed
 
 Level 1
 
+- Tap the word that is wrong. “The dog lost it's collar on the beach.”  
+  Answer: it's. Clue after the first mistake: Try saying “it is collar”. Explanation after the second: Its, with no apostrophe, means belonging to it.
+- Tap the word that is wrong. “A storm brakes windows along the coast.”  
+  Answer: brakes. Clue after the first mistake: Is it about stopping a car? Explanation after the second: Breaks means damages. Brakes stop a car.
 - Tap the word that is wrong. “Each of the players have a new shirt.”  
   Answer: have. Clue after the first mistake: Each means one at a time. Explanation after the second: Each of the players has a new shirt.
-- Tap the word that is wrong. “The team has went home after the match.”  
-  Answer: went. Clue after the first mistake: What follows has? Explanation after the second: It should be “has gone”.
-- Tap the word that is wrong. “The mayor could of stopped the plan.”  
-  Answer: of. Clue after the first mistake: Say it slowly. What two words make could've? Explanation after the second: It should be “could have”.
 
 Level 3
 
-- Tap the word that is wrong. “Each of the players have a new shirt.”  
-  Answer: have. Clue after the first mistake: Each means one at a time. Explanation after the second: Each of the players has a new shirt.
-- Tap the word that is wrong. “The girl which won the prize is ten.”  
-  Answer: which. Clue after the first mistake: Is the girl a person or a thing? Explanation after the second: Use who for people.
-- Tap the word that is wrong. “The box of old coins were found in a field.”  
-  Answer: were. Clue after the first mistake: What was found: the box, or the coins? Explanation after the second: The box was found. The verb matches box, not coins.
+- Tap the word that is wrong. “The children ran quick across the road.”  
+  Answer: quick. Clue after the first mistake: How did they run? Explanation after the second: Quickly tells us how. It is an adverb.
+- Tap the word that is wrong. “The mayor could of stopped the plan.”  
+  Answer: of. Clue after the first mistake: Say it slowly. What two words make could've? Explanation after the second: It should be “could have”.
+- Tap the word that is wrong. “Their is a new bridge over the river.”  
+  Answer: Their. Clue after the first mistake: Does it mean belonging, or a place? Explanation after the second: There is a new bridge.
 
 ### Comma rescue (G4 Use commas to make meaning clear)
 
@@ -849,21 +2929,21 @@ Tap the gaps where commas belong
 
 Level 1
 
-- Tap between the words to add the missing commas. “We packed apples bread cheese and water.”  
-  Answer: We packed apples, bread, cheese and water.. Clue after the first mistake: Separate the things in the list, but not before “and”. Explanation after the second: We packed apples, bread, cheese and water.
-- Tap between the words to add the missing commas. “Before we ate we washed our hands.”  
-  Answer: Before we ate, we washed our hands.. Clue after the first mistake: Where does the opening part end? Explanation after the second: Before we ate, we washed our hands.
-- Tap between the words to add the missing commas. “Mrs Hill our teacher told us a story.”  
-  Answer: Mrs Hill, our teacher, told us a story.. Clue after the first mistake: Which part could you lift out? Explanation after the second: Mrs Hill, our teacher, told us a story.
+- Tap between the words to add the missing commas. “The old bridge built in 1850 was closed.”  
+  Answer: The old bridge, built in 1850, was closed.. Clue after the first mistake: Which part is extra information? Explanation after the second: The old bridge, built in 1850, was closed.
+- Tap between the words to add the missing commas. “Lunch is ready Grandad.”  
+  Answer: Lunch is ready, Grandad.. Clue after the first mistake: Who is being spoken to? Explanation after the second: Lunch is ready, Grandad.
+- Tap between the words to add the missing commas. “The cat tired and wet curled up by the fire.”  
+  Answer: The cat, tired and wet, curled up by the fire.. Clue after the first mistake: Which part could you lift out? Explanation after the second: The cat, tired and wet, curled up by the fire.
 
 Level 3
 
-- Tap between the words to add the missing commas. “Lunch is ready Grandad.”  
-  Answer: Lunch is ready, Grandad.. Clue after the first mistake: Who is being spoken to? Explanation after the second: Lunch is ready, Grandad.
-- Tap between the words to add the missing commas. “If it rains we will play inside.”  
-  Answer: If it rains, we will play inside.. Clue after the first mistake: Where does the “if” part end? Explanation after the second: If it rains, we will play inside.
-- Tap between the words to add the missing commas. “Before we ate we washed our hands.”  
-  Answer: Before we ate, we washed our hands.. Clue after the first mistake: Where does the opening part end? Explanation after the second: Before we ate, we washed our hands.
+- Tap between the words to add the missing commas. “Mrs Hill our teacher told us a story.”  
+  Answer: Mrs Hill, our teacher, told us a story.. Clue after the first mistake: Which part could you lift out? Explanation after the second: Mrs Hill, our teacher, told us a story.
+- Tap between the words to add the missing commas. “We packed apples bread cheese and water.”  
+  Answer: We packed apples, bread, cheese and water.. Clue after the first mistake: Separate the things in the list, but not before “and”. Explanation after the second: We packed apples, bread, cheese and water.
+- Tap between the words to add the missing commas. “The old bridge built in 1850 was closed.”  
+  Answer: The old bridge, built in 1850, was closed.. Clue after the first mistake: Which part is extra information? Explanation after the second: The old bridge, built in 1850, was closed.
 
 ## Short animated stories
 
@@ -877,11 +2957,11 @@ Level 3
 
 Questions after the story:
 
-- 4.2 × 10 Options: 0.42 \| 42 \| 4.20 \| 420  
+- 4.2 × 10 Options: 0.42 \| 4.20 \| 420 \| 42  
   Answer: 42. Clue after the first mistake: Every digit slides one place to the left. Explanation after the second: 4.2 × 10 = 42
-- 0.56 × 100 Options: 5.6 \| 56 \| 560 \| 0.0056  
+- 0.56 × 100 Options: 56 \| 560 \| 0.0056 \| 5.6  
   Answer: 56. Clue after the first mistake: Slide the digits two places to the left. Explanation after the second: 0.56 × 100 = 56
-- 83 ÷ 10 Options: 830 \| 0.83 \| 83.0 \| 8.3  
+- 83 ÷ 10 Options: 83.0 \| 0.83 \| 830 \| 8.3  
   Answer: 8.3. Clue after the first mistake: Dividing slides the digits to the right. Explanation after the second: 83 ÷ 10 = 8.3
 
 ### The garden fence (E4 Calculate the area of rectangles; estimate irregular areas)
@@ -894,11 +2974,11 @@ Questions after the story:
 
 Questions after the story:
 
-- A room is 5 m by 3 m. How much carpet covers the floor? Options: 16 m \| 8 m \| 15 m² \| 15 m  
+- A room is 5 m by 3 m. How much carpet covers the floor? Options: 8 m \| 15 m² \| 15 m \| 16 m  
   Answer: 15 m². Clue after the first mistake: Is carpet the inside or the edge? Explanation after the second: 5 × 3 = 15 square metres.
-- A field is 5 m by 3 m. How long is the fence around it? Options: 15 m² \| 8 m \| 15 m \| 16 m  
+- A field is 5 m by 3 m. How long is the fence around it? Options: 8 m \| 15 m \| 16 m \| 15 m²  
   Answer: 16 m. Clue after the first mistake: Walk all the way round. Explanation after the second: 5 + 3 + 5 + 3 = 16 m.
-- Which has the same area as 6 cm by 4 cm? Options: 7 cm by 3 cm \| 5 cm by 5 cm \| 6 cm by 5 cm \| 8 cm by 3 cm  
+- Which has the same area as 6 cm by 4 cm? Options: 8 cm by 3 cm \| 7 cm by 3 cm \| 6 cm by 5 cm \| 5 cm by 5 cm  
   Answer: 8 cm by 3 cm. Clue after the first mistake: Find the area of each one. Explanation after the second: 6 × 4 = 24 and 8 × 3 = 24.
 
 ### Break the big sum (M4 Multiply up to 4 digits by 1 or 2 digits (long multiplication))
@@ -911,11 +2991,11 @@ Questions after the story:
 
 Questions after the story:
 
-- Which four sums make 32 × 14? Options: 30×10, 2×10, 30×4, 2×4 \| 30×10, 2×4 \| 32×10, 32×14 \| 3×1, 2×4, 3×4, 2×1  
+- Which four sums make 32 × 14? Options: 30×10, 2×10, 30×4, 2×4 \| 32×10, 32×14 \| 30×10, 2×4 \| 3×1, 2×4, 3×4, 2×1  
   Answer: 30×10, 2×10, 30×4, 2×4. Clue after the first mistake: Split 32 into 30 and 2. Split 14 into 10 and 4. Explanation after the second: Every part must meet every other part.
-- 20 × 30 Options: 60 \| 6,000 \| 600 \| 500  
+- 20 × 30 Options: 60 \| 600 \| 500 \| 6,000  
   Answer: 600. Clue after the first mistake: Do 2 × 3. Then make it ten times bigger, twice. Explanation after the second: 2 × 3 = 6, so 20 × 30 = 600.
-- 15 × 12 Options: 170 \| 150 \| 180 \| 160  
+- 15 × 12 Options: 160 \| 150 \| 180 \| 170  
   Answer: 180. Clue after the first mistake: 10×10, 5×10, 10×2, 5×2. Explanation after the second: 100 + 50 + 20 + 10 = 180.
 
 ### Same cake, more slices (F2 Find equivalent fractions, including tenths and hundredths)
@@ -927,11 +3007,11 @@ Questions after the story:
 
 Questions after the story:
 
-- Which is equal to 1/3? Options: 3/6 \| 2/3 \| 1/6 \| 2/6  
+- Which is equal to 1/3? Options: 1/6 \| 2/3 \| 2/6 \| 3/6  
   Answer: 2/6. Clue after the first mistake: Multiply the top and the bottom by the same number. Explanation after the second: 1/3 = 2/6: both were multiplied by 2.
-- 3/4 = ?/12 Options: 3 \| 6 \| 9 \| 11  
+- 3/4 = ?/12 Options: 6 \| 9 \| 3 \| 11  
   Answer: 9. Clue after the first mistake: 4 became 12. What was it multiplied by? Explanation after the second: Both are multiplied by 3, so the top is 9.
-- Which is not equal to 1/2? Options: 5/10 \| 4/6 \| 3/6 \| 50/100  
+- Which is not equal to 1/2? Options: 4/6 \| 50/100 \| 5/10 \| 3/6  
   Answer: 4/6. Clue after the first mistake: Half means the top is half of the bottom. Explanation after the second: Half of 6 is 3, so 4/6 is more than a half.
 
 ### Sentence glue (G1 Use relative clauses: who, which, where, when, whose, that)
@@ -945,9 +3025,9 @@ Questions after the story:
 
 - The man \_\_\_ fixed our car was kind. Options: which \| who \| where \| whose  
   Answer: who. Clue after the first mistake: Is the man a person, a thing or a place? Explanation after the second: Who is for people.
-- This is the park \_\_\_ we met. Options: which \| where \| who \| whose  
+- This is the park \_\_\_ we met. Options: where \| whose \| which \| who  
   Answer: where. Clue after the first mistake: Is it a person, a thing or a place? Explanation after the second: Where is for places.
-- I know a boy \_\_\_ father is a pilot. Options: who \| whose \| which \| where  
+- I know a boy \_\_\_ father is a pilot. Options: who \| whose \| where \| which  
   Answer: whose. Clue after the first mistake: The father belongs to the boy. Explanation after the second: Whose shows belonging.
 
 ### The comma that changed everything (G4 Use commas to make meaning clear)
@@ -959,11 +3039,11 @@ Questions after the story:
 
 Questions after the story:
 
-- Which sentence invites Ben to cook? Options: Can we cook Ben? \| Can we cook, Ben?  
+- Which sentence invites Ben to cook? Options: Can we cook, Ben? \| Can we cook Ben?  
   Answer: Can we cook, Ben?. Clue after the first mistake: Who is being spoken to? Explanation after the second: The comma shows we are speaking to Ben.
-- Which is punctuated correctly? Options: After, lunch we slept. \| After lunch, we slept. \| After lunch we, slept.  
+- Which is punctuated correctly? Options: After lunch we, slept. \| After, lunch we slept. \| After lunch, we slept.  
   Answer: After lunch, we slept.. Clue after the first mistake: Where does the opening part end? Explanation after the second: The comma comes after the opening part.
-- Which part is extra? “Mr Ali, our neighbour, is a baker.” Options: is a baker \| our neighbour \| Mr Ali  
+- Which part is extra? “Mr Ali, our neighbour, is a baker.” Options: Mr Ali \| our neighbour \| is a baker  
   Answer: our neighbour. Clue after the first mistake: Which part could you lift out? Explanation after the second: Two commas mark the extra part.
 
 ## Test the teacher: answers with known results

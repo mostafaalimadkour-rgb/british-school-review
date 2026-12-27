@@ -340,6 +340,1503 @@ The official curriculum sets Year 1 on its own. Spoken language is set for Years
     Words to blend: jumping (j · u · m · p · ing), jumped (j · u · m · p · ed), helping (h · e · l · p · ing), helped (h · e · l · p · ed), fishing (f · i · sh · ing), wished (w · i · sh · ed), looking (l · oo · k · ing), looked (l · oo · k · ed), landing (l · a · n · d · ing), landed (l · a · n · d · ed).  
     Sentences, one is spoken and must be found: He jumped. / He helped. / He looked. ; She is jumping. / She is helping. / She is fishing.
 
+## Written lessons
+
+Every objective has one. It is shown in this order: explanation, new words, worked example, common mistake, what to remember, then two questions.
+
+### 1N1 Count to 100 and past it, forwards and backwards
+
+Counting is like walking along a path. Each number is one step. You say each number once, in order.
+
+Numbers come in tens. After 9 comes 10. After 19 comes 20. After 29 comes 30.
+
+A 9 at the end tells you: a new ten is coming next.
+
+You can walk back along the path too. That is counting backwards.
+
+- **backwards**: going the other way, so the numbers get smaller
+
+Worked example:
+
+1.  Let me count on from 27.
+2.  27, 28, 29. Stop! I see a 9 at the end.
+3.  The next ten after twenty is thirty. So I say 30.
+4.  31, 32. Now back again: 32, 31, 30, 29.
+5.  After 99 comes 100, and then 101, 102, 103.
+
+Be careful: Do not jump from 29 to 40. The tens go twenty, thirty, forty, fifty.
+
+Remember: A 9 at the end means a new ten comes next.
+
+- What comes after 49? Options: 50 \| 40 \| 60. **Answer: 50**. Why: 49 ends in 9, so the next ten comes: 50.
+- Count backwards: 62, 61, 60. What is next? Options: 59 \| 61 \| 50. **Answer: 59**. Why: One less than 60 is 59.
+
+### 1N2 Read and write numbers to 100
+
+Think of straws. We tie ten straws into a bundle. Straws left over are ones.
+
+A number such as 34 has two digits. The first digit tells you how many tens. The second digit tells you how many ones.
+
+So 34 is 3 tens and 4 ones. We say thirty-four.
+
+The place of a digit matters. 34 and 43 use the same digits, but they are not the same number.
+
+- **digit**: one of the signs 0, 1, 2, 3, 4, 5, 6, 7, 8 and 9
+
+Worked example:
+
+1.  I hear “twenty-three”.
+2.  Twenty is 2 tens, so I write 2 first.
+3.  Three is 3 ones, so I write 3 next.
+4.  The number is 23.
+
+Be careful: Fourteen is 14, not 41. We hear the four first, but the ten is written first.
+
+Remember: Tens first, then ones.
+
+- How do you write forty-six? Options: 46 \| 64 \| 406. **Answer: 46**. Why: Forty is 4 tens. Six is 6 ones. So 46.
+- How many tens are in 72? Options: 7 \| 2 \| 9. **Answer: 7**. Why: The first digit shows the tens: 7.
+
+### 1N3 Count in 2s, 5s and 10s
+
+Socks come in twos. Fingers on a hand come in fives. Toes come in tens. We can count them fast.
+
+When you count in 2s, you say one number and miss one: 2, 4, 6, 8, 10.
+
+When you count in 5s, the last digit goes 5, 0, 5, 0.
+
+When you count in 10s, the last digit is always 0.
+
+Worked example:
+
+1.  How many fingers are on 4 hands?
+2.  Each hand has 5 fingers, so I count in 5s.
+3.  One hand 5, two hands 10, three hands 15, four hands 20.
+4.  There are 20 fingers.
+
+Be careful: Do not go back to counting in ones. Jump the same size every time.
+
+Remember: 2s end in 2, 4, 6, 8, 0. 5s end in 5 or 0. 10s end in 0.
+
+- 2, 4, 6, 8. What is next? Options: 10 \| 9 \| 12. **Answer: 10**. Why: Two more than 8 is 10.
+- 10, 15, 20. What is next? Options: 25 \| 21 \| 30. **Answer: 25**. Why: We are counting in 5s. 20 and 5 more is 25.
+
+### 1N4 Say one more and one less
+
+You have 15 stickers. A friend gives you one. Now you have one more: 16.
+
+One more is the next number when you count on.
+
+One less is the number just before. If you lose one sticker from 15, you have 14.
+
+Worked example:
+
+1.  What is one more than 39?
+2.  I count on one step: 39, and then a new ten.
+3.  After thirty-nine comes forty.
+4.  One more than 39 is 40.
+5.  And one less than 40? One step back: 39.
+
+Be careful: At a 9, one more takes you to a new ten. At a 0, one less takes you back to a 9.
+
+Remember: More: one step on. Less: one step back.
+
+- What is one more than 69? Options: 70 \| 68 \| 79. **Answer: 70**. Why: After 69 comes 70.
+- What is one less than 30? Options: 29 \| 31 \| 20. **Answer: 29**. Why: One step back from 30 is 29.
+
+### 1N5 Show numbers with objects and compare them
+
+We can show a number with things: buttons, cubes, dots or jumps on a line.
+
+To compare two groups, match them one to one. The group with some left over has more.
+
+A spread-out line can look longer and still have fewer things. So count. Do not guess from the length.
+
+- **fewer**: not as many
+- **equal**: the same amount
+
+Worked example:
+
+1.  Tom has 6 cars in a long line. Mia has 8 cars close together.
+2.  Tom's line looks longer. But I count them.
+3.  Tom: 6. Mia: 8.
+4.  8 is more than 6, so Mia has more cars.
+
+Be careful: Longer does not always mean more. Count first.
+
+Remember: Match or count. Then say more, fewer or equal.
+
+- Which is more? Options: 14 \| 11 \| 9. **Answer: 14**. Why: 14 comes later than 11 and 9 when we count.
+- There are 5 cups and 5 plates. What can we say? Options: They are equal \| There are more cups \| There are fewer cups. **Answer: They are equal**. Why: 5 and 5 are the same amount.
+
+### 1N6 Read and write 1 to 20 in words
+
+Every number has a word. 1 is one, 2 is two, 3 is three.
+
+From 13 to 19 the words end in teen. Teen means and ten. Fourteen is four and ten.
+
+Eleven and twelve are special. They have no teen.
+
+The tens end in ty: twenty, thirty, forty.
+
+Worked example:
+
+1.  I want to write 16 in words.
+2.  16 is six and ten.
+3.  I write six, and then teen: sixteen.
+4.  Watch the odd ones: thirteen, fifteen and eighteen change a little.
+
+Be careful: Thirteen is 13. Thirty is 30. Listen to the end of the word.
+
+Remember: Teen means and ten.
+
+- Which number is fifteen? Options: 15 \| 50 \| 5. **Answer: 15**. Why: Fifteen is five and ten: 15.
+- How do you write 12 in words? Options: twelve \| twenty \| two. **Answer: twelve**. Why: 12 is a special word: twelve.
+
+### 1A1 Read and write +, − and =
+
+Signs are like tiny words. The sign + means add. The sign − means take away.
+
+The sign = means is the same as. Think of a balance. Both sides must weigh the same.
+
+So 3 + 4 = 7 says: 3 and 4 is the same as 7.
+
+We can also write 7 = 3 + 4. It says the same thing.
+
+- **add**: put together
+- **take away**: remove some
+
+Worked example:
+
+1.  There are 5 birds. 2 more birds come.
+2.  I write 5. More birds come, so I write +. Then I write 2.
+3.  5 + 2 is the same as 7.
+4.  I write 5 + 2 = 7.
+
+Be careful: The sign = does not mean “write the answer here”. It means both sides are the same.
+
+Remember: + add, − take away, = is the same as.
+
+- Which sign goes here: 9 ? 4 = 5 Options: − \| + \| =. **Answer: −**. Why: Take 4 away from 9 and 5 are left.
+- Which one is true? Options: 8 = 6 + 2 \| 8 = 6 + 1 \| 8 = 5 + 2. **Answer: 8 = 6 + 2**. Why: 6 and 2 make 8, so both sides are the same.
+
+### 1A2 Know number bonds to 10 and 20
+
+Two numbers that make 10 are like best friends. We call them number bonds.
+
+Hold up 10 fingers. Fold down 3. You can see 7. So 7 and 3 make 10.
+
+One bond gives you four sums: 7 + 3 = 10, 3 + 7 = 10, 10 − 3 = 7 and 10 − 7 = 3.
+
+Bonds to 20 are nearly the same. 7 + 3 = 10, so 17 + 3 = 20.
+
+- **number bond**: two numbers that make another number
+
+Worked example:
+
+1.  What goes with 6 to make 10?
+2.  I start at 6 and count on: 7, 8, 9, 10.
+3.  That is 4 jumps.
+4.  So 6 + 4 = 10. And 16 + 4 = 20.
+
+Be careful: When you count on, do not count the first number again. Start with the next one.
+
+Remember: 1 and 9, 2 and 8, 3 and 7, 4 and 6, 5 and 5.
+
+- 8 and what make 10? Options: 2 \| 3 \| 1. **Answer: 2**. Why: 8, then 9, 10. That is 2 jumps.
+- 14 and what make 20? Options: 6 \| 4 \| 16. **Answer: 6**. Why: 4 and 6 make 10, so 14 and 6 make 20.
+
+### 1A3 Add and take away to 20, with zero
+
+To add, hop forward on a number line. To take away, hop back.
+
+Start with the bigger number in your head. It is quicker.
+
+Adding zero changes nothing, because zero is no hops at all.
+
+- **zero**: nothing, written 0
+
+Worked example:
+
+1.  8 + 5. I put 8 in my head.
+2.  I hop 5 times: 9, 10, 11, 12, 13.
+3.  So 8 + 5 = 13.
+4.  Now 13 − 5. I hop back 5 times: 12, 11, 10, 9, 8.
+5.  So 13 − 5 = 8.
+
+Be careful: The number you start on is not a hop. The first hop lands on the next number.
+
+Remember: Add: hop on. Take away: hop back. Zero: stay still.
+
+- 9 + 4 = ? Options: 13 \| 12 \| 14. **Answer: 13**. Why: From 9 hop four times: 10, 11, 12, 13.
+- 12 − 0 = ? Options: 12 \| 0 \| 11. **Answer: 12**. Why: Take away nothing and nothing changes.
+
+### 1A4 Solve one-step problems and find missing numbers
+
+A story problem is a little story with a number missing. First ask: what do I want to find?
+
+Draw a bar. The whole goes on top. The parts go under it.
+
+If you know both parts, add them. If you know the whole and one part, take away.
+
+Worked example:
+
+1.  Sam has 12 grapes. He eats some. 7 are left. How many did he eat?
+2.  The whole is 12. One part is 7. The other part is missing.
+3.  12 − 7 = 5.
+4.  Sam ate 5 grapes. Check: 7 + 5 = 12.
+
+Be careful: Do not add every time you see two numbers. Think about the story first.
+
+Remember: Find the whole. Find the parts. Then choose + or −.
+
+- There are 9 ducks. 3 swim away. How many stay? Options: 6 \| 12 \| 5. **Answer: 6**. Why: Some leave, so take away: 9 − 3 = 6.
+- 6 + ? = 11 Options: 5 \| 17 \| 6. **Answer: 5**. Why: Count on from 6 to 11. That is 5 hops.
+
+### 1M1 Share, group and double with objects
+
+Equal groups have the same number in each group. Three bags with 4 apples in each are equal groups.
+
+Sharing means giving everyone the same. You give one each, again and again, until they are gone.
+
+Doubling means two lots of the same number. Double 4 is 4 + 4.
+
+- **double**: two of the same number together
+
+Worked example:
+
+1.  Share 12 sweets between 3 friends.
+2.  One for you, one for you, one for you. I go round again and again.
+3.  When the sweets are gone, each friend has 4.
+4.  3 groups of 4 make 12.
+
+Be careful: Check that every group is the same size. If one has more, it is not fair sharing.
+
+Remember: Equal groups: the same in each one.
+
+- There are 5 pairs of socks. How many socks? Options: 10 \| 7 \| 5. **Answer: 10**. Why: Count in 2s five times: 2, 4, 6, 8, 10.
+- What is double 6? Options: 12 \| 8 \| 66. **Answer: 12**. Why: 6 + 6 = 12.
+
+### 1F1 Find one half
+
+Cut a sandwich into 2 parts that are the same size. Each part is one half.
+
+The two parts must be equal. A big part and a small part are not halves.
+
+You can find half of a group too. Share it into 2 equal groups.
+
+- **half**: one of 2 equal parts, written 1/2
+
+Worked example:
+
+1.  Find half of 8 strawberries.
+2.  I make 2 plates. One here, one there, until they are all gone.
+3.  Each plate has 4.
+4.  Half of 8 is 4.
+
+Be careful: Two parts are only halves when they are equal.
+
+Remember: Half means 2 equal parts, and you take 1.
+
+- What is half of 10? Options: 5 \| 2 \| 20. **Answer: 5**. Why: 10 shared into 2 equal groups is 5 in each.
+- A pizza is cut into a big part and a small part. Are they halves? Options: No, they are not equal \| Yes, there are 2 parts \| Yes, pizza is always halves. **Answer: No, they are not equal**. Why: Halves must be the same size.
+
+### 1F2 Find one quarter
+
+Cut a cake into 4 parts that are the same size. Each part is one quarter.
+
+More parts means smaller parts. So a quarter is smaller than a half.
+
+To find a quarter of a group, share it into 4 equal groups and look at one.
+
+- **quarter**: one of 4 equal parts, written 1/4
+
+Worked example:
+
+1.  Find a quarter of 12 crayons.
+2.  I make 4 pots and share one by one.
+3.  Each pot gets 3 crayons.
+4.  A quarter of 12 is 3.
+
+Be careful: 4 is bigger than 2, but a quarter is smaller than a half. The cake is cut into more parts.
+
+Remember: Quarter means 4 equal parts, and you take 1.
+
+- What is a quarter of 8? Options: 2 \| 4 \| 3. **Answer: 2**. Why: 8 shared into 4 equal groups is 2 in each.
+- Which piece of the same cake is bigger? Options: one half \| one quarter \| they are the same. **Answer: one half**. Why: 2 parts are bigger than 4 parts of the same cake.
+
+### 1E1 Compare length and height
+
+To see which thing is longer, put them side by side. Start them both at the same line.
+
+We say long, longer and longest. For people and trees we say tall, taller and tallest.
+
+Double means two times as long. Half means it fits two times.
+
+Worked example:
+
+1.  I have a red pencil and a blue pencil.
+2.  I put one end of each at the edge of the table.
+3.  The red one reaches further.
+4.  So the red pencil is longer, and the blue one is shorter.
+
+Be careful: If one starts ahead of the other, it is not a fair test.
+
+Remember: Same start line. Then look at the other end.
+
+- Which word do we use for two people? Options: taller \| longest \| heavier. **Answer: taller**. Why: To compare two people's height we say taller.
+- Before you compare two ribbons, what do you do? Options: Line up one end of each \| Fold one of them \| Count them. **Answer: Line up one end of each**. Why: They must start from the same line.
+
+### 1E2 Compare weight
+
+Heavy things pull down hard in your hand. Light things do not.
+
+Use a balance scale. The heavier side goes down.
+
+Big is not the same as heavy. A big balloon is light. A small stone can be heavy.
+
+- **balance scale**: a tool with two pans that shows which side is heavier
+
+Worked example:
+
+1.  I put an apple in one pan and a feather in the other.
+2.  The apple side goes down.
+3.  So the apple is heavier than the feather.
+4.  The feather is lighter than the apple.
+
+Be careful: Do not choose the bigger thing. Feel it or weigh it.
+
+Remember: Down is heavier. Up is lighter.
+
+- Which is heavier? Options: a brick \| a big balloon \| a feather. **Answer: a brick**. Why: A brick pulls down hard. A balloon is big but light.
+- On the balance scale the cup side goes up. What does it tell you? Options: The cup is lighter \| The cup is heavier \| They are the same. **Answer: The cup is lighter**. Why: The lighter side goes up.
+
+### 1E3 Compare how much a container holds
+
+Capacity is how much a cup, jug or box can hold.
+
+A full cup has no space left. An empty cup has nothing in it. In the middle it is half full.
+
+A tall thin glass can hold less than a short wide bowl. Pour to find out.
+
+- **capacity**: how much something can hold
+
+Worked example:
+
+1.  I fill a mug with water and pour it into a jug.
+2.  The jug is not full yet. I pour in one more mug.
+3.  Now the jug is full. The jug holds 2 mugs.
+4.  So the jug holds more than the mug.
+
+Be careful: Taller does not always mean it holds more.
+
+Remember: Pour and count the cups.
+
+- A bucket holds 5 jugs. A pan holds 3 jugs. Which holds more? Options: the bucket \| the pan \| they are the same. **Answer: the bucket**. Why: 5 jugs is more than 3 jugs.
+- A glass has no water in it. What is it? Options: empty \| full \| half full. **Answer: empty**. Why: Empty means nothing is inside.
+
+### 1E4 Compare times: quicker, slower, earlier, later
+
+Quicker means it takes less time. Slower means it takes more time.
+
+Earlier means before. Later means after.
+
+In a race the quickest runner has the smallest number of seconds.
+
+Worked example:
+
+1.  Ann runs in 9 seconds. Ben runs in 12 seconds.
+2.  Ann needed less time.
+3.  So Ann is quicker, and Ben is slower.
+4.  Breakfast is earlier than lunch. Bedtime is later than lunch.
+
+Be careful: More seconds does not mean faster. More seconds means slower.
+
+Remember: Less time is quicker.
+
+- Who is quicker? Options: Zoe: 8 seconds \| Max: 11 seconds \| Eli: 10 seconds. **Answer: Zoe: 8 seconds**. Why: 8 seconds is the least time.
+- Which is later in the day? Options: bedtime \| breakfast \| lunch. **Answer: bedtime**. Why: Bedtime comes after lunch and breakfast.
+
+### 1E5 Measure length, weight and capacity
+
+To measure length we use a ruler. The small numbers on it are centimetres.
+
+Put the 0 at one end of the thing. Then read the number at the other end.
+
+We measure weight in kilograms with scales. We measure water in litres with a jug.
+
+- **centimetre**: a small unit for length, about as wide as your finger
+
+Worked example:
+
+1.  I want to measure a crayon.
+2.  I put the 0 of the ruler at the flat end.
+3.  The tip is at 7.
+4.  The crayon is 7 centimetres long.
+
+Be careful: Start at 0, not at 1.
+
+Remember: Zero at the start. Read the end.
+
+- Where do you put the end of the pencil on a ruler? Options: at 0 \| at 1 \| at 10. **Answer: at 0**. Why: The ruler starts from 0.
+- What do we use to weigh potatoes? Options: scales \| a ruler \| a clock. **Answer: scales**. Why: Scales tell us how heavy things are.
+
+### 1E6 Know hours, minutes and seconds
+
+Time has small parts and big parts. A second is very short: say “one elephant”.
+
+60 seconds make 1 minute. You can brush your teeth in 2 minutes.
+
+60 minutes make 1 hour. A long film can last 2 hours.
+
+- **second**: a very short time
+- **minute**: 60 seconds
+- **hour**: 60 minutes
+
+Worked example:
+
+1.  How long does it take to clap once? About 1 second.
+2.  How long to eat an apple? A few minutes.
+3.  How long do I sleep at night? Many hours.
+4.  I choose the unit that fits.
+
+Be careful: A minute is not an hour. An hour is much longer.
+
+Remember: 60 seconds is 1 minute. 60 minutes is 1 hour.
+
+- Which is the longest? Options: 1 hour \| 1 minute \| 1 second. **Answer: 1 hour**. Why: One hour is 60 minutes.
+- How many minutes are in 1 hour? Options: 60 \| 100 \| 10. **Answer: 60**. Why: An hour has 60 minutes.
+
+### 1E7 Know coins and notes
+
+Each coin has a value. The value is written on it. A 5p coin is worth five 1p coins.
+
+Look at the number, not the size. A 5p coin is small, but it is worth more than a 2p coin.
+
+100 pence make 1 pound. We write £1. Notes are worth £5, £10, £20 and £50.
+
+- **value**: how much something is worth
+
+Worked example:
+
+1.  I have a 10p coin, two 2p coins and a 1p coin.
+2.  I start with the biggest value: 10.
+3.  Then I count on: 12, 14, 15.
+4.  I have 15p.
+
+Be careful: Do not count how many coins there are. Count what they are worth.
+
+Remember: Start with the biggest value and count on.
+
+- How much is 10p and 5p? Options: 15p \| 2p \| 105p. **Answer: 15p**. Why: 10 and 5 more is 15.
+- Which coin is worth the most? Options: 10p \| 5p \| 2p. **Answer: 10p**. Why: Look at the numbers. 10 is the biggest.
+
+### 1E8 Put events in order
+
+Things happen in order. First you get up. Next you have breakfast. Then you go out.
+
+Order words help us: before, after, first, next, last.
+
+Yesterday is the day before today. Tomorrow is the day after today.
+
+Morning comes first, then afternoon, then evening.
+
+Worked example:
+
+1.  I want to tell how I make toast.
+2.  First, I put bread in the toaster.
+3.  Next, I wait for it to pop up.
+4.  Last, I put on the butter and eat it.
+
+Be careful: Yesterday has gone. Tomorrow has not come yet.
+
+Remember: First, next, then, last.
+
+- Today is Tuesday. What was yesterday? Options: Monday \| Wednesday \| Sunday. **Answer: Monday**. Why: Yesterday is the day before. Monday comes before Tuesday.
+- What do you do first? Options: put on socks \| put on shoes over them \| tie the laces. **Answer: put on socks**. Why: Socks go on before shoes.
+
+### 1E9 Know days, weeks, months and years
+
+There are 7 days in a week: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.
+
+Then the days start again at Monday.
+
+There are 12 months in a year. January is the first and December is the last.
+
+- **month**: about 4 weeks; a year has 12
+
+Worked example:
+
+1.  What day comes after Friday?
+2.  I say the days in order: Wednesday, Thursday, Friday.
+3.  The next one is Saturday.
+4.  And after December the new year starts with January.
+
+Be careful: Tuesday is a day. October is a month. Do not mix them.
+
+Remember: 7 days in a week. 12 months in a year.
+
+- How many days are in one week? Options: 7 \| 12 \| 5. **Answer: 7**. Why: From Monday to Sunday there are 7 days.
+- Which one is a month? Options: March \| Monday \| Sunday. **Answer: March**. Why: March is the third month.
+
+### 1E10 Tell the time: o'clock and half past
+
+A clock has a short hand and a long hand. The short hand shows the hour. The long hand shows the minutes.
+
+When the long hand points straight up to 12, it is o'clock.
+
+When the long hand points straight down to 6, it is half past. It has gone half way round.
+
+At half past, the short hand is between two numbers. It has passed the hour.
+
+Worked example:
+
+1.  I look at a clock. The long hand is on 6, so it is half past.
+2.  The short hand is between 3 and 4.
+3.  It has passed 3 but has not got to 4 yet.
+4.  The time is half past 3.
+
+Be careful: Look at the short hand for the hour. Do not read the long hand first as the hour.
+
+Remember: Long hand up: o'clock. Long hand down: half past.
+
+- The long hand is on 12. The short hand is on 7. What time is it? Options: 7 o'clock \| 12 o'clock \| half past 7. **Answer: 7 o'clock**. Why: Long hand up means o'clock. The short hand shows 7.
+- At half past 2, where is the long hand? Options: on 6 \| on 12 \| on 2. **Answer: on 6**. Why: Half past means the long hand points down to 6.
+
+### 1S1 Name flat shapes
+
+A flat shape is like a drawing on paper. We look at its sides and corners.
+
+A triangle has 3 straight sides and 3 corners. A circle is round and has no corners.
+
+A square has 4 sides that are all the same. A rectangle has 4 sides and 4 square corners too.
+
+If you turn a shape, it is still the same shape.
+
+- **corner**: the place where two sides meet
+
+Worked example:
+
+1.  I see a shape that points down. What is it?
+2.  I count the sides: 1, 2, 3.
+3.  They are straight, and there are 3 corners.
+4.  It is a triangle, even upside down.
+
+Be careful: Turning a shape does not change its name. Count the sides.
+
+Remember: Count the sides and the corners.
+
+- Which shape has no corners? Options: circle \| square \| triangle. **Answer: circle**. Why: A circle is round all the way.
+- A shape has 4 sides that are all the same, and 4 square corners. What is it? Options: square \| triangle \| circle. **Answer: square**. Why: A square has 4 equal sides.
+
+### 1S2 Name solid shapes
+
+A solid shape is one you can hold. A ball, a box and a tin are solid shapes.
+
+A ball is a sphere. It rolls every way. A dice is a cube. It has 6 square faces.
+
+A box of cereal is a cuboid. An ice-cream cone is a cone. The great stone tombs in Egypt are pyramids.
+
+- **face**: a flat side of a solid shape
+
+Worked example:
+
+1.  I pick up a dice. Is it a square or a cube?
+2.  I can hold it, so it is solid.
+3.  Each face is a square, and there are 6 of them.
+4.  The solid shape is a cube.
+
+Be careful: A square is flat. A cube is solid. The square is only one face of the cube.
+
+Remember: Flat on paper, or solid in your hand?
+
+- What shape is a football? Options: sphere \| circle \| cube. **Answer: sphere**. Why: A football is solid and round every way: a sphere.
+- How many faces does a cube have? Options: 6 \| 4 \| 1. **Answer: 6**. Why: Top, bottom and four round the sides: 6.
+
+### 1P1 Say where things are and make turns
+
+Words can tell us where a thing is: on, under, next to, between, in front of, behind.
+
+Hold up your left hand with the thumb out. The finger and thumb make a letter L. L is for left.
+
+A whole turn takes you right round to where you started. A half turn makes you face the other way.
+
+A quarter turn is like a clock hand going from 12 to 3.
+
+Worked example:
+
+1.  I am facing the door. I make a half turn.
+2.  I turn until I face the other way.
+3.  Now I face the window behind me.
+4.  One more half turn and I face the door again.
+
+Be careful: Left and right change when you turn round. Check with your own hands.
+
+Remember: Two half turns make a whole turn.
+
+- You make a whole turn. Where are you facing? Options: the same way as before \| the other way \| to the side. **Answer: the same way as before**. Why: A whole turn brings you back to the start.
+- The cat is under the table. Where is the table? Options: above the cat \| below the cat \| inside the cat. **Answer: above the cat**. Why: If the cat is under, the table is over it.
+
+### 1R1 Know the sounds that letters make
+
+Letters are pictures of sounds. When we read, we say the sound and not the name of the letter.
+
+Listen to the start of the word sun. That is the sound for the letter s.
+
+Sometimes two letters work together to make one sound. The s and h in ship make one sound. So do the c and h in chip.
+
+The same sound can be written in more than one way. Rain, day and cake all have the same sound in the middle or at the end.
+
+Worked example:
+
+1.  I look at the word fish.
+2.  The letter f makes the first sound, as in fun.
+3.  Then i, as in in.
+4.  The letters s and h work together, as in ship.
+5.  That is three sounds: f, i, sh. The word is fish.
+
+Be careful: Do not say the letter names when you read. Say the sounds.
+
+Remember: Letters show sounds. Some sounds need two or three letters.
+
+- Which letters work together in the word chop? Options: c and h \| h and o \| o and p. **Answer: c and h**. Why: The letters c and h make one sound, as in chip.
+- Which word starts with the same sound as sun? Options: sock \| ship \| chin. **Answer: sock**. Why: Sock and sun both start with the sound of s.
+
+### 1R2 Blend sounds to read a new word
+
+To read a new word, say each sound from left to right. Then push the sounds together. This is called blending.
+
+Go all the way to the end of the word. The last sound matters as much as the first.
+
+Do not guess from the picture or from the first letter.
+
+- **blend**: push sounds together to make a word
+
+Worked example:
+
+1.  The word is made of these sounds: c, a, t.
+2.  I say each sound slowly.
+3.  I say them again, faster, with no gaps.
+4.  I hear the word: cat.
+5.  Now frog has four sounds: f, r, o, g. Together: frog.
+
+Be careful: Hat and hen start the same. Look at every letter, not only the first.
+
+Remember: Say the sounds. Push them together. Say the word.
+
+- Which word do these sounds make: d, o, g? Options: dog \| dig \| got. **Answer: dog**. Why: Those three sounds blend to make dog.
+- You see the word “pin”. What do you do first? Options: say the sound of each letter \| look at the picture \| guess a word that starts with p. **Answer: say the sound of each letter**. Why: We always start with the sounds.
+
+### 1R3 Read tricky words by sight
+
+Most words can be sounded out. Some words have a tricky part. We learn the tricky part by heart.
+
+Look at the word said. The s and the d are easy. The tricky part is the a and i in the middle.
+
+Others are the, was, you, they, come and one.
+
+- **tricky word**: a word with a part that does not sound the way you expect
+
+Worked example:
+
+1.  I look at the word was.
+2.  The w is easy. The s at the end sounds like the end of buzz.
+3.  The tricky part is the a. Here it sounds like the o in hot.
+4.  I look, say it, cover it, write it and check it.
+
+Be careful: Do not try to sound out every letter in said. Remember its tricky part.
+
+Remember: Find the tricky part and learn that part.
+
+- Which word is the tricky one? Options: said \| sad \| sat. **Answer: said**. Why: In said, the a and i do not make the sound you expect.
+- What helps you learn a tricky word? Options: look, cover, write, check \| guess it \| miss it out. **Answer: look, cover, write, check**. Why: You see it, remember it and test yourself.
+
+### 1R4 Read endings: -s, -es, -ing, -ed, -er, -est
+
+A word can grow at the end. Cat grows into cats. Jump grows into jumping, and into jumped.
+
+First read the main word. Then read the ending.
+
+The ending tells you something. The s can mean more than one. The ing means it is happening. The ed means it has happened.
+
+The er and est endings compare: small, smaller, smallest.
+
+- **ending**: a part added to the end of a word
+
+Worked example:
+
+1.  I see the word helped.
+2.  I cover the ending. The main word is help.
+3.  I uncover the letters e and d.
+4.  Now I read it all: helped. It has already happened.
+
+Be careful: Do not leave the ending out. Dog and dogs do not mean the same.
+
+Remember: Main word first, then the ending.
+
+- What is the main word in jumping? Options: jump \| jumper \| ing. **Answer: jump**. Why: Take off the ing and jump is left.
+- Which word means the most tall? Options: tallest \| taller \| tall. **Answer: tallest**. Why: The ending est means the most.
+
+### 1R5 Read longer words, one part at a time
+
+A long word is made of small parts. Each part is a beat. You can clap the beats.
+
+Read one part at a time. Then join the parts.
+
+Some long words are two words joined together, such as football and sunset.
+
+- **syllable**: one beat in a word
+
+Worked example:
+
+1.  The word is picnic.
+2.  I split it in the middle: pic, nic.
+3.  I read the first part: pic. I read the second part: nic.
+4.  I join them: picnic.
+
+Be careful: Do not stop after the first part. Read to the very end.
+
+Remember: Split it, read each part, join it.
+
+- How many beats are in the word rabbit? Options: 2 \| 1 \| 6. **Answer: 2**. Why: Clap it: rab, bit. That is 2 beats.
+- Which two words make sunset? Options: sun and set \| sun and sit \| son and set. **Answer: sun and set**. Why: Sun and set are joined to make sunset.
+
+### 1R6 Read short forms such as I'm and we'll
+
+When we talk, we squash two words into one. I am becomes I'm. We will becomes we'll.
+
+The little mark is an apostrophe. It sits where the missing letters were.
+
+When you read I'm, you can think of the long form: I am.
+
+- **apostrophe**: the mark ' that shows where letters are missing
+
+Worked example:
+
+1.  I see the word didn't.
+2.  The mark is between n and t. A letter is missing there.
+3.  The missing letter is o. The long form is did not.
+4.  So “I didn't fall” means “I did not fall”.
+
+Be careful: We'll is not well. The mark tells you it means we will.
+
+Remember: The mark shows where letters are missing.
+
+- What does I'm mean? Options: I am \| I will \| I have. **Answer: I am**. Why: I'm is short for I am.
+- What does can't mean? Options: cannot \| could \| can it. **Answer: cannot**. Why: Can't is short for cannot.
+
+### 1R7 Read short books again and again to get smooth
+
+Reading is like riding a bike. The more you do it, the smoother it gets.
+
+Read a short book once to work out the words. Read it again to make it smooth. Read it a third time as if you are telling a story.
+
+Stop a little at a full stop. Make your voice go up at a question mark.
+
+- **smooth**: with no stops and starts
+
+Worked example:
+
+1.  First time: The. Dog. Ran. Home. I am working out the words.
+2.  Second time: The dog, ran home. It is getting better.
+3.  Third time: The dog ran home! Now it sounds like talking.
+
+Be careful: Do not read every word by itself, like a robot. Join the words.
+
+Remember: Read it again, and again. It gets easier each time.
+
+- Why do we read the same book again? Options: to read it smoothly \| because we forgot the title \| to make it longer. **Answer: to read it smoothly**. Why: Each time the words get easier.
+- What do you do at a full stop? Options: stop for a moment \| read faster \| miss the next word. **Answer: stop for a moment**. Why: A full stop is the end of a sentence.
+
+### 1C1 Find out what a word means
+
+Sometimes you can read a word but do not know what it means. That is fine. Be a detective.
+
+Read the words before it and after it. They give you clues.
+
+Then try a word that you know in its place. Does the sentence still make sense?
+
+- **clue**: something that helps you find an answer
+
+Worked example:
+
+1.  “The puppy was tiny. It could sit in a cup.”
+2.  I do not know the word tiny.
+3.  The clue is: it could sit in a cup. So it must be very small.
+4.  I try it: The puppy was very small. That makes sense.
+
+Be careful: Do not skip the word. Stop and look for a clue.
+
+Remember: Read round the word to find clues.
+
+- “Ben was drenched. Water ran out of his shoes.” What does drenched mean? Options: very wet \| very happy \| very tall. **Answer: very wet**. Why: The clue is the water in his shoes.
+- What can you do when you do not know a word? Options: read the words round it \| close the book \| make up a story. **Answer: read the words round it**. Why: The other words give you clues.
+
+### 1C2 Know and retell famous stories
+
+Some stories are very old. Lots of families know them. In many of them, something happens three times.
+
+A story has a beginning, a middle and an end.
+
+To retell it, use your own words and keep things in order.
+
+- **retell**: tell a story again in your own words
+
+Worked example:
+
+1.  Here is the story of the three little pigs.
+2.  Beginning: three pigs each build a house: straw, sticks and bricks.
+3.  Middle: a wolf blows down the straw house and the stick house.
+4.  End: he cannot blow down the brick house, so the pigs are safe.
+
+Be careful: Do not start with the end. Your listener will be lost.
+
+Remember: Beginning, middle, end.
+
+- Which part comes first when you retell a story? Options: the beginning \| the end \| the middle. **Answer: the beginning**. Why: We start where the story starts.
+- Why was the brick house the best? Options: It was strong \| It was red \| It was small. **Answer: It was strong**. Why: The wolf could not blow it down.
+
+### 1C3 Enjoy rhymes, poems and repeated lines
+
+Two words rhyme when they sound the same at the end: cat, hat, bat.
+
+Poems often rhyme. Many poems also say a line again and again. You can join in.
+
+When you say a poem, feel the beat, like a drum.
+
+- **rhyme**: words with the same sound at the end
+
+Worked example:
+
+1.  Listen: The frog sat on a log.
+2.  Frog and log sound the same at the end.
+3.  They rhyme.
+4.  Frog and fish start the same, but they do not rhyme.
+
+Be careful: Look at the end of the words, not the start.
+
+Remember: Same end sound: they rhyme.
+
+- Which word rhymes with cake? Options: lake \| cup \| kite. **Answer: lake**. Why: Cake and lake end with the same sound.
+- Which two words rhyme? Options: star and car \| star and stop \| car and cat. **Answer: star and car**. Why: Star and car sound the same at the end.
+
+### 1C4 Check that what you read makes sense
+
+Good readers listen to themselves. They ask: does that make sense?
+
+If a sentence sounds odd, a word may be wrong. Go back and read it again. Look hard at every letter.
+
+Worked example:
+
+1.  I read: “The boy got on his house and rode away.”
+2.  You cannot ride a house! That does not make sense.
+3.  I go back and look at the word: h, o, r, s, e. It is horse.
+4.  “The boy got on his horse and rode away.” Now it makes sense.
+
+Be careful: Do not carry on when it sounds wrong. Stop and fix it.
+
+Remember: Does it make sense? If not, read it again.
+
+- “I put on my goat because it was cold.” Which word should it be? Options: coat \| boat \| goal. **Answer: coat**. Why: We put on a coat when it is cold.
+- What do you do when a sentence sounds odd? Options: go back and check the words \| keep going fast \| turn the page. **Answer: go back and check the words**. Why: A second look finds the mistake.
+
+### 1C5 Talk about the title and what happens
+
+The title is the name of the book. It gives you a clue about the story.
+
+When you talk about a story, tell the big things. Who is in it? What goes wrong? How does it end?
+
+Leave out the tiny things, such as what colour the door was.
+
+- **title**: the name of a book or story
+
+Worked example:
+
+1.  The title is “The Lost Teddy”.
+2.  I think a teddy gets lost, and somebody looks for it.
+3.  I read it. A girl leaves her teddy on a bus. The driver brings it back.
+4.  The title fits, because losing the teddy is the big thing.
+
+Be careful: Do not tell every little detail. Choose the big things.
+
+Remember: Who, what goes wrong, how it ends.
+
+- A book is called “The Snowy Day”. What is it about? Options: a day with snow \| a hot beach \| a birthday cake. **Answer: a day with snow**. Why: The title tells us that there is snow.
+- Which is a big thing in a story? Options: The dog gets lost \| The dog has a blue lead \| The wall is white. **Answer: The dog gets lost**. Why: Getting lost makes the story happen.
+
+### 1C6 Work out how someone feels
+
+A story does not always tell you how somebody feels. It shows you.
+
+Look at what they do, what they say and how their face looks.
+
+Then say how they feel, and use the word because.
+
+Worked example:
+
+1.  “Tim looked at his broken toy. A tear ran down his cheek.”
+2.  The story does not say sad. But I see clues: a broken toy and a tear.
+3.  Tim feels sad, because his toy is broken and he is crying.
+
+Be careful: Do not only say “He is sad”. Say what shows you.
+
+Remember: Feeling, because, clue.
+
+- “Ella jumped up and down and clapped.” How does Ella feel? Options: happy \| sleepy \| cross. **Answer: happy**. Why: People jump and clap when they are happy.
+- “Sam hid under the bed when the thunder came.” What shows that he was scared? Options: He hid under the bed \| It was his bed \| The thunder came. **Answer: He hid under the bed**. Why: Hiding is a clue that he was scared.
+
+### 1C7 Guess what comes next
+
+When you read, you can think ahead. What will happen next?
+
+Use what has happened so far. Use what you know about the people in the story.
+
+Your guess may be wrong, and that is fine. It must have a reason.
+
+- **predict**: say what you think will happen next
+
+Worked example:
+
+1.  “Dad left the cake on the low table. The dog licked his lips.”
+2.  The cake is low, and the dog wants it.
+3.  I think the dog will eat the cake, because he can reach it.
+4.  Now I read on to find out.
+
+Be careful: Do not guess something that has no link, such as “a spaceship will land”.
+
+Remember: I think, because.
+
+- “Mia forgot her umbrella. The sky went dark.” What may happen next? Options: Mia gets wet \| Mia finds a lion \| Mia goes to sleep. **Answer: Mia gets wet**. Why: A dark sky often means rain.
+- What makes a guess a good one? Options: It fits the clues in the story \| It is very funny \| It is very long. **Answer: It fits the clues in the story**. Why: A good guess has a reason from the story.
+
+### 1C8 Explain what you have read
+
+When someone asks about a story, find the answer in it. Then say it in your own words.
+
+Your own words show that you understand.
+
+Say it so that a friend who has not read it can follow.
+
+Worked example:
+
+1.  The book says: “Lily planted a seed. She gave it water every day. A flower grew.”
+2.  The question is: Why did the flower grow?
+3.  I look back. She gave it water every day.
+4.  In my own words: It grew because Lily looked after it and watered it.
+
+Be careful: Do not just read the line out. Tell it in your own words.
+
+Remember: Find it, think, say it your way.
+
+- “Pip put on his boots and went to splash in the mud.” Why did he put on boots? Options: to keep his feet dry \| to go to bed \| to look for a hat. **Answer: to keep his feet dry**. Why: Mud and puddles are wet.
+- What shows that you understand a story? Options: You can tell it in your own words \| You can read it fast \| You know how many pages it has. **Answer: You can tell it in your own words**. Why: Your own words show your thinking.
+
+### 1C9 Link a story to your own life
+
+A story can make you think of something that happened to you. That is a link.
+
+A link helps you to understand how the person in the story feels.
+
+Say what happened in the story. Then say what happened to you. They must match.
+
+- **link**: a way that two things go together
+
+Worked example:
+
+1.  In the story, Jo is scared on her first day at school.
+2.  I remember my first swimming lesson. I was scared too.
+3.  Both were new, and we both felt scared.
+4.  So I know how Jo feels.
+
+Be careful: “I had soup for lunch” is not a link to a story about a new school.
+
+Remember: In the story, and in my life, they are the same because.
+
+- In a story, Ali loses his cat. Which is a good link? Options: I lost my toy rabbit once \| I like green \| My shoes are new. **Answer: I lost my toy rabbit once**. Why: Both are about losing something you love.
+- Why do we make links? Options: to understand how people feel \| to finish quickly \| to change the story. **Answer: to understand how people feel**. Why: We remember our own feelings.
+
+### 1H1 Spell words with the sounds you know
+
+To spell a word, say it slowly. Listen for each sound. Write the letters for each sound, in order.
+
+Use your fingers. Put up one finger for each sound that you hear.
+
+Then read back what you wrote, to check.
+
+Worked example:
+
+1.  I want to spell the word shop.
+2.  I say it slowly: sh, o, p. That is 3 sounds.
+3.  For the first sound I write s and h.
+4.  Then o. Then p. I have written shop.
+5.  I read it back. Yes, it says shop.
+
+Be careful: Do not miss the middle sound. Bed without the e is only bd.
+
+Remember: Say it, count the sounds, write each sound, check.
+
+- How many sounds are in the word fish? Options: 3 \| 4 \| 2. **Answer: 3**. Why: f, i, sh: three sounds. The s and h make one sound.
+- How do you spell the animal that says oink and starts with p? Options: pig \| pg \| peg. **Answer: pig**. Why: p, i, g: do not miss the middle sound.
+
+### 1H2 Spell tricky words
+
+Some words are not spelt the way they sound. We need to remember the tricky part.
+
+Look at the word. Say it. Cover it. Write it. Check it.
+
+Find the tricky part and give it a good look.
+
+Worked example:
+
+1.  I want to spell the word said.
+2.  The tricky part is a, i in the middle.
+3.  A silly sentence helps: Sally Ann Is Dancing. The first letters spell said.
+4.  I cover the word, write said, and check.
+
+Be careful: Do not write sed for said, or woz for was.
+
+Remember: Look, say, cover, write, check.
+
+- Which spelling is right? Options: was \| woz \| wos. **Answer: was**. Why: The tricky part of was is the a.
+- Which spelling is right? Options: they \| thay \| thei. **Answer: they**. Why: They has e, y at the end.
+
+### 1H3 Spell the days of the week
+
+The days of the week always start with a capital letter. They all end in day.
+
+Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.
+
+Wednesday has a d that we do not hear. Say it in a funny way to remember: Wed, nes, day.
+
+Worked example:
+
+1.  I want to spell Wednesday.
+2.  I start with a capital W.
+3.  I say it the funny way: Wed, nes, day.
+4.  I write each part: Wednesday.
+
+Be careful: Do not leave the first d out of Wednesday.
+
+Remember: Capital letter at the start, day at the end.
+
+- Which spelling is right? Options: Wednesday \| Wensday \| wednesday. **Answer: Wednesday**. Why: It has a capital W and a hidden d.
+- What do all the days end with? Options: day \| ing \| es. **Answer: day**. Why: Mon-day, Tues-day, Fri-day.
+
+### 1H4 Say the alphabet and use letter names
+
+The alphabet has 26 letters. It goes from a to z.
+
+Each letter has a name and a sound. The name is what we say in the alphabet song.
+
+We use the names when we spell out loud: cat is spelt C, A, T.
+
+Every letter has a small shape and a capital shape.
+
+- **alphabet**: all the letters in order
+
+Worked example:
+
+1.  What comes after g?
+2.  I say the song from a place I know: e, f, g.
+3.  The next letter is h.
+4.  So h comes after g, and f comes before g.
+
+Be careful: L, M, N, O and P are five letters. Do not sing them as one.
+
+Remember: 26 letters, always in the same order.
+
+- Which letter comes after m? Options: n \| l \| o. **Answer: n**. Why: l, m, n.
+- How many letters are in the alphabet? Options: 26 \| 10 \| 20. **Answer: 26**. Why: From a to z there are 26.
+
+### 1H5 Add -s or -es
+
+When there is more than one, we often add s: one cat, two cats.
+
+Some words need es: one fox, two foxes. Say it. If you hear an extra beat, write es.
+
+Words that end in s, x, z, ch or sh need es.
+
+- **plural**: more than one
+
+Worked example:
+
+1.  One box, two?
+2.  Box has one beat. Boxes has two beats. I hear an extra beat.
+3.  Box ends in x, so I add es.
+4.  I write boxes.
+
+Be careful: Do not write foxs. Say it and listen for the extra beat.
+
+Remember: Extra beat: es. No extra beat: s.
+
+- One bus, two what? Options: buses \| buss \| bus. **Answer: buses**. Why: You hear an extra beat, so add es.
+- One dog, three what? Options: dogs \| doges \| dog. **Answer: dogs**. Why: There is no extra beat, so add only s.
+
+### 1H6 Add un- to the start
+
+You can put un at the start of some words. It turns the word round to mean the opposite.
+
+Happy becomes unhappy. Unhappy means not happy.
+
+The main word does not change. You just add u and n in front.
+
+- **opposite**: as different as it can be, such as hot and cold
+
+Worked example:
+
+1.  I want a word for not kind.
+2.  The main word is kind.
+3.  I add un to the start: unkind.
+4.  I check: the word kind is still there, and it is spelt the same.
+
+Be careful: Do not change the main word. Unlock is un and lock.
+
+Remember: un means not, or do the opposite.
+
+- What does unfair mean? Options: not fair \| very fair \| fair again. **Answer: not fair**. Why: un means not.
+- You tied your lace. Now you want to open it. What do you do? Options: untie it \| retie it \| tie it. **Answer: untie it**. Why: un makes the opposite of tie.
+
+### 1H7 Add -ing, -ed, -er, -est
+
+We can add ing, ed, er and est to many words without changing the main word.
+
+Jump: jumping, jumped, jumper. Quick: quicker, quickest.
+
+The ending ed can sound like t, like d, or like an extra beat. We still write ed.
+
+Worked example:
+
+1.  I want to write what I did: I helped Mum.
+2.  The main word is help.
+3.  It sounds like a t at the end, but it has happened, so I add ed.
+4.  I write helped.
+
+Be careful: Do not write jumpt. If it has happened, the ending is ed.
+
+Remember: Write the main word, then the ending.
+
+- Which is right? Options: jumped \| jumpt \| jumpd. **Answer: jumped**. Why: It has happened, so we add ed.
+- Tom is quick. Ann is even more quick. Ann is what? Options: quicker \| quickest \| quicking. **Answer: quicker**. Why: To compare two, add er.
+
+### 1H8 Write a sentence you hear
+
+Your teacher says a sentence and you write it. You need your ears and your memory.
+
+Listen to the whole sentence. Say it back. Count the words on your fingers.
+
+Write one word at a time. Then read it and check that no word is missing.
+
+Worked example:
+
+1.  I hear: The cat is on the mat.
+2.  I say it back and count: 6 words.
+3.  I write each word and leave spaces.
+4.  I check: a capital T, 6 words, a full stop.
+
+Be careful: Small words such as is, on and the are easy to forget. Count your words.
+
+Remember: Listen, say, count, write, check.
+
+- You hear “A dog can run.” How many words do you write? Options: 4 \| 3 \| 5. **Answer: 4**. Why: A, dog, can, run: 4 words.
+- What do you put at the end of the sentence? Options: a full stop \| a capital letter \| a space. **Answer: a full stop**. Why: A full stop shows that it has ended.
+
+### 1H9 Form letters and numbers on paper
+
+Sit up well. Hold your pencil with your thumb and first finger, and let it rest on the next finger.
+
+Most letters start at the top. Letters such as c, a, d, g and o start like a c and go round.
+
+Tall letters reach up. Letters such as g, p and y have tails that go below the line.
+
+Capital letters are tall. They do not have tails below the line.
+
+Worked example:
+
+1.  I want to write the letter d.
+2.  I start like a c and go round.
+3.  I go up tall, and then straight down to the line.
+4.  For b, I go down first, then up and round.
+
+Be careful: The letters b and d are easy to turn round. b: line first, then the round part. d: round part first, then the line.
+
+Remember: Start at the top. Sit on the line.
+
+- Which letter has a tail below the line? Options: g \| d \| h. **Answer: g**. Why: The tail of g goes under the line.
+- What do you draw first in the letter b? Options: the tall line \| the round part \| the dot. **Answer: the tall line**. Why: b starts with a tall line down.
+
+### 1W1 Say a sentence, then write it
+
+A sentence is a whole idea. “The dog barks” is a sentence. “The dog” is not finished.
+
+Think first. Say the sentence out loud. Then write it.
+
+Hold it in your head and write one word at a time.
+
+- **sentence**: words that make a complete idea
+
+Worked example:
+
+1.  I think of my cat. What does she do?
+2.  I say it: My cat sleeps on my bed.
+3.  It tells who and it tells what. It is a complete idea.
+4.  Now I write it, with a capital M and a full stop.
+
+Be careful: Do not start writing before you know what you want to say.
+
+Remember: Think it, say it, write it, read it.
+
+- Which one is a sentence? Options: The bird sings. \| The big \| On my bed. **Answer: The bird sings.**. Why: It tells who and what they do.
+- What do you do before you write a sentence? Options: say it out loud \| draw a line \| write the full stop. **Answer: say it out loud**. Why: Saying it helps you remember every word.
+
+### 1W2 Put sentences in order to tell a story
+
+One sentence tells one thing. Many sentences in order tell a story.
+
+Think of three boxes: beginning, middle, end. Put one idea in each box.
+
+Words such as first, then and last help the reader.
+
+Worked example:
+
+1.  My story is about a lost ball.
+2.  Beginning: Sam kicked his ball over the wall.
+3.  Middle: Then he looked for it and could not find it.
+4.  End: Last, a girl threw it back, and they played.
+
+Be careful: Do not put the end in the middle. Read it to see if the order is right.
+
+Remember: Beginning, middle, end.
+
+- What comes last? Options: Then we ate the cake. \| We bought eggs. \| We mixed the eggs and flour.. **Answer: Then we ate the cake.**. Why: You eat a cake after you make it.
+- Which word helps to start a story in order? Options: First \| Because \| Under. **Answer: First**. Why: First tells the reader what happened at the start.
+
+### 1W3 Read your writing again and check it
+
+When you finish writing, you are not quite done. Read it again, slowly, with your finger under each word.
+
+Ask: Does it make sense? Is a word missing? Is there a capital letter and a full stop?
+
+Everybody makes mistakes. Good writers find them and fix them.
+
+Worked example:
+
+1.  I wrote: I went the park
+2.  I point to each word: I, went, the, park. The word to is missing.
+3.  There is no full stop at the end.
+4.  I fix it: I went to the park.
+
+Be careful: Read what is there, not what you wanted to write.
+
+Remember: Point and read. Then fix.
+
+- “she has a red hat.” What is wrong? Options: There is no capital letter at the start \| There is no full stop \| A word is missing. **Answer: There is no capital letter at the start**. Why: A sentence starts with a capital letter: She.
+- What helps you to find a missing word? Options: pointing to each word \| reading fast \| closing your eyes. **Answer: pointing to each word**. Why: Your finger makes you look at every word.
+
+### 1W4 Talk about your writing and read it aloud
+
+When you have written something, share it. Read it aloud so that everyone can hear.
+
+Stand up tall. Look up sometimes. Do not rush.
+
+Then talk about it. What do they like? What could be better?
+
+Worked example:
+
+1.  I read my story: The king lost his crown.
+2.  I speak clearly, and I stop at the full stop.
+3.  My friend says: I like the crown. Where was it?
+4.  That is a good question. I can add one more sentence.
+
+Be careful: Do not whisper into your paper. Your listener needs to hear you.
+
+Remember: Loud, clear and slow.
+
+- What helps people to hear your story? Options: a clear voice \| a tiny voice \| reading very fast. **Answer: a clear voice**. Why: A clear voice reaches everyone.
+- A friend asks a question about your writing. What can you do? Options: add the answer to your writing \| throw it away \| stop reading. **Answer: add the answer to your writing**. Why: Questions show you what is missing.
+
+### 1G1 Leave spaces between words
+
+Words need space, just like people on a bench. A space tells the reader where one word ends.
+
+Put one finger after each word. Then start the next word.
+
+Leave the letters in one word close together.
+
+Worked example:
+
+1.  Look at this: Icanrun. It is hard to read!
+2.  I find the words: I, can, run.
+3.  I write I, leave a finger space, write can, leave a space, write run.
+4.  I can run. Now it is easy to read.
+
+Be careful: Spaces go between words, not in the middle of a word.
+
+Remember: One finger between words.
+
+- How many words are in “the cat sat”? Options: 3 \| 1 \| 9. **Answer: 3**. Why: The spaces show 3 words.
+- Which one is written well? Options: I like jam. \| Ilikejam. \| I li ke jam.. **Answer: I like jam.**. Why: There is one space between each word.
+
+### 1G2 Join words and ideas with and
+
+The word and joins things. It is like glue.
+
+It can join two words: bread and butter.
+
+It can also join two ideas: I sat down and I ate my lunch.
+
+Worked example:
+
+1.  I have two short sentences: The sun came out. We went to play.
+2.  I can glue them with and.
+3.  The sun came out and we went to play.
+4.  I take away the first full stop and the capital W.
+
+Be careful: Do not start every sentence with And. Use it in the middle, as glue.
+
+Remember: and joins words and ideas.
+
+- Which one uses and to join two ideas? Options: I ran and I jumped. \| I ran. \| And.. **Answer: I ran and I jumped.**. Why: It joins I ran with I jumped.
+- What fits: salt ? pepper Options: and \| is \| the. **Answer: and**. Why: We join two things with and.
+
+### 1G3 Use a capital letter, full stop, ? and !
+
+A sentence starts with a capital letter. It ends with a full stop.
+
+If the sentence asks something, it ends with a question mark: Where is my hat?
+
+If it shows a strong feeling, it ends with an exclamation mark: What a big dog!
+
+- **question**: something you ask
+
+Worked example:
+
+1.  I want to write: how old are you
+2.  It is a question. I need an answer.
+3.  I start with a capital H.
+4.  I end with a question mark: How old are you?
+
+Be careful: A full stop goes at the end of the sentence, not at the end of every line.
+
+Remember: Capital at the start. One mark at the end.
+
+- What goes at the end: Where are you Options: ? \| . \| !. **Answer: ?**. Why: It asks something, so it needs a question mark.
+- Which one is right? Options: We went home. \| we went home. \| We went home. **Answer: We went home.**. Why: It needs a capital letter and a full stop.
+
+### 1G4 Use a capital for names, places, days and I
+
+Some words are special names. They start with a capital letter wherever they are.
+
+Names of people: Omar, Lucy. Names of places: London, Cairo. Days of the week: Friday.
+
+The word I is always a capital, all by itself.
+
+Worked example:
+
+1.  I want to write: on sunday i saw ben in london
+2.  The first word needs a capital: On.
+3.  Sunday is a day. Ben is a person. London is a place. And I is always a capital.
+4.  On Sunday I saw Ben in London.
+
+Be careful: Do not write i by itself. It is always I.
+
+Remember: Names, places, days and I.
+
+- Which word needs a capital letter? Options: paris \| table \| happy. **Answer: paris**. Why: Paris is the name of a place.
+- Which one is right? Options: My sister and I ran. \| My sister and i ran. \| my Sister and I ran.. **Answer: My sister and I ran.**. Why: I is always a capital. Sister is not a name.
+
+### 1G5 Know the words letter, word, sentence, singular and plural
+
+These words help us to talk about writing. A letter is one sign: b.
+
+Letters make a word: ball. Words make a sentence: I kick the ball.
+
+Singular means only one: ball. Plural means more than one: balls.
+
+- **singular**: one
+- **plural**: more than one
+
+Worked example:
+
+1.  Look at: The cats run.
+2.  How many letters are in cats? c, a, t, s: 4 letters.
+3.  How many words are in the sentence? The, cats, run: 3 words.
+4.  Is cats singular or plural? There is more than one cat, so it is plural.
+
+Be careful: A letter is only one sign. Dog is a word, and it has 3 letters.
+
+Remember: Letters make words. Words make sentences.
+
+- Which one is plural? Options: hats \| hat \| the hat. **Answer: hats**. Why: Hats means more than one hat.
+- What is “m”? Options: a letter \| a word \| a sentence. **Answer: a letter**. Why: It is one sign from the alphabet.
+
+### 1L1 Listen, answer and ask questions
+
+Listening is more than being quiet. Look at the person. Wait until they finish.
+
+Then think: what did they ask me? Answer that question and not another one.
+
+If you do not understand, ask. Good question words are who, what, where, when and why.
+
+Worked example:
+
+1.  Mum asks: Where did you put your shoes?
+2.  The question word is where. She wants a place.
+3.  I do not say “They are blue”. That is not a place.
+4.  I say: I put them under the chair.
+
+Be careful: Listen to the question word. It tells you what kind of answer to give.
+
+Remember: Listen to the end. Then answer the question.
+
+- “When is your birthday?” Which answer fits? Options: in May \| at my house \| because I like cake. **Answer: in May**. Why: When asks for a time.
+- You did not understand. What do you say? Options: Can you say that again, please? \| nothing \| I like football.. **Answer: Can you say that again, please?**. Why: Asking helps you to understand.
+
+### 1L2 Tell, describe and explain aloud
+
+When you tell somebody something, use whole sentences. Put things in order.
+
+To describe a thing, say what it looks like, what it does and how it feels.
+
+To explain, use the word because.
+
+- **describe**: say what something is like
+
+Worked example:
+
+1.  Someone asks: What is your favourite toy?
+2.  Short answer: a bear. They want to know more!
+3.  I say: My favourite toy is a brown bear. He is soft and he has one ear.
+4.  I love him because my grandad gave him to me.
+
+Be careful: One word is not enough. Give your listener a picture.
+
+Remember: Whole sentence, two details, because.
+
+- Which one describes best? Options: It is a small red car with loud wheels. \| A car. \| It is nice.. **Answer: It is a small red car with loud wheels.**. Why: It tells the size, the colour and the sound.
+- Which word helps you to explain why? Options: because \| and \| under. **Answer: because**. Why: Because gives the reason.
+
+### 1L3 Talk together and act a story
+
+When we talk together, we take turns. One person speaks and the others listen.
+
+Stay on the same topic. If we are talking about dogs, do not start to talk about lunch.
+
+When you act a story, change your voice. A giant has a deep voice. A mouse has a tiny voice.
+
+Worked example:
+
+1.  Two friends plan a play about a bear.
+2.  One says: I will be the bear. I will walk slowly and growl.
+3.  The other waits, and then says: I will be the bee. I will buzz round you.
+4.  They take turns, and both ideas are in the play.
+
+Be careful: Do not talk over your friend. Wait for a gap.
+
+Remember: Listen, wait, add your idea.
+
+- Your friend is talking. What do you do? Options: wait, then speak \| speak louder \| walk away. **Answer: wait, then speak**. Why: Taking turns lets everyone be heard.
+- You act a scared mouse. Which voice fits? Options: small and shaky \| deep and slow \| bored. **Answer: small and shaky**. Why: The voice shows who you are and how you feel.
+
 ## Level test
 
 ### Maths
@@ -593,21 +2090,21 @@ Count carefully, then choose the number
 
 Level 1
 
-- How many dots? Options: 7 \| 9 \| 6 \| 8 *\[picture shown: {"type":"objects","n":7}\]*  
+- How many dots? Options: 5 \| 8 \| 6 \| 7 *\[picture shown: {"type":"objects","n":6}\]*  
+  Answer: 6. Clue after the first mistake: Each full row has 10 dots, with a gap after 5. Count the full rows first. Explanation after the second: There are 6 dots. That makes 6.
+- How many dots? Options: 9 \| 10 \| 8 \| 7 *\[picture shown: {"type":"objects","n":8}\]*  
+  Answer: 8. Clue after the first mistake: Each full row has 10 dots, with a gap after 5. Count the full rows first. Explanation after the second: There are 8 dots. That makes 8.
+- How many dots? Options: 7 \| 9 \| 8 \| 6 *\[picture shown: {"type":"objects","n":7}\]*  
   Answer: 7. Clue after the first mistake: Each full row has 10 dots, with a gap after 5. Count the full rows first. Explanation after the second: There are 7 dots. That makes 7.
-- How many dots? Options: 4 \| 6 \| 5 \| 7 *\[picture shown: {"type":"objects","n":5}\]*  
-  Answer: 5. Clue after the first mistake: Each full row has 10 dots, with a gap after 5. Count the full rows first. Explanation after the second: There are 5 dots. That makes 5.
-- How many dots? Options: 4 \| 5 \| 6 \| 7 *\[picture shown: {"type":"objects","n":5}\]*  
-  Answer: 5. Clue after the first mistake: Each full row has 10 dots, with a gap after 5. Count the full rows first. Explanation after the second: There are 5 dots. That makes 5.
 
 Level 3
 
-- How many dots? Options: 20 \| 18 \| 19 \| 21 *\[picture shown: {"type":"objects","n":19}\]*  
+- How many dots? Options: 27 \| 26 \| 24 \| 25 *\[picture shown: {"type":"objects","n":25}\]*  
+  Answer: 25. Clue after the first mistake: Each full row has 10 dots, with a gap after 5. Count the full rows first. Explanation after the second: There are 2 full rows of 10 and 5 more. That makes 25.
+- How many dots? Options: 19 \| 20 \| 18 \| 21 *\[picture shown: {"type":"objects","n":19}\]*  
   Answer: 19. Clue after the first mistake: Each full row has 10 dots, with a gap after 5. Count the full rows first. Explanation after the second: There are 1 full row of 10 and 9 more. That makes 19.
-- How many dots? Options: 22 \| 20 \| 23 \| 21 *\[picture shown: {"type":"objects","n":21}\]*  
-  Answer: 21. Clue after the first mistake: Each full row has 10 dots, with a gap after 5. Count the full rows first. Explanation after the second: There are 2 full rows of 10 and 1 more. That makes 21.
-- How many dots? Options: 16 \| 14 \| 15 \| 17 *\[picture shown: {"type":"objects","n":15}\]*  
-  Answer: 15. Clue after the first mistake: Each full row has 10 dots, with a gap after 5. Count the full rows first. Explanation after the second: There are 1 full row of 10 and 5 more. That makes 15.
+- How many dots? Options: 21 \| 19 \| 18 \| 20 *\[picture shown: {"type":"objects","n":19}\]*  
+  Answer: 19. Clue after the first mistake: Each full row has 10 dots, with a gap after 5. Count the full rows first. Explanation after the second: There are 1 full row of 10 and 9 more. That makes 19.
 
 ### Tens and ones (1N2 Read and write numbers to 100)
 
@@ -615,21 +2112,21 @@ Sticks are tens. Little cubes are ones
 
 Level 1
 
-- What number is this? Options: 3 \| 21 \| 22 \| 12 *\[picture shown: {"type":"tens","number":12}\]*  
-  Answer: 12. Clue after the first mistake: Count the long sticks: 10, 20, 30. Then add the little cubes. Explanation after the second: 1 ten and 2 ones make 12.
-- What number is this? Options: 37 \| 73 \| 47 \| 10 *\[picture shown: {"type":"tens","number":37}\]*  
-  Answer: 37. Clue after the first mistake: Count the long sticks: 10, 20, 30. Then add the little cubes. Explanation after the second: 3 tens and 7 ones make 37.
-- What number is this? Options: 81 \| 18 \| 28 \| 9 *\[picture shown: {"type":"tens","number":18}\]*  
-  Answer: 18. Clue after the first mistake: Count the long sticks: 10, 20, 30. Then add the little cubes. Explanation after the second: 1 ten and 8 ones make 18.
+- What number is this? Options: 41 \| 5 \| 24 \| 14 *\[picture shown: {"type":"tens","number":14}\]*  
+  Answer: 14. Clue after the first mistake: Count the long sticks: 10, 20, 30. Then add the little cubes. Explanation after the second: 1 ten and 4 ones make 14.
+- What number is this? Options: 52 \| 7 \| 25 \| 35 *\[picture shown: {"type":"tens","number":25}\]*  
+  Answer: 25. Clue after the first mistake: Count the long sticks: 10, 20, 30. Then add the little cubes. Explanation after the second: 2 tens and 5 ones make 25.
+- What number is this? Options: 26 \| 61 \| 16 \| 7 *\[picture shown: {"type":"tens","number":16}\]*  
+  Answer: 16. Clue after the first mistake: Count the long sticks: 10, 20, 30. Then add the little cubes. Explanation after the second: 1 ten and 6 ones make 16.
 
 Level 3
 
-- What number is this? Options: 26 \| 16 \| 7 \| 61 *\[picture shown: {"type":"tens","number":16}\]*  
-  Answer: 16. Clue after the first mistake: Count the long sticks: 10, 20, 30. Then add the little cubes. Explanation after the second: 1 ten and 6 ones make 16.
-- What number is this? Options: 39 \| 12 \| 103 \| 93 *\[picture shown: {"type":"tens","number":93}\]*  
-  Answer: 93. Clue after the first mistake: Count the long sticks: 10, 20, 30. Then add the little cubes. Explanation after the second: 9 tens and 3 ones make 93.
-- What number is this? Options: 59 \| 49 \| 13 \| 94 *\[picture shown: {"type":"tens","number":49}\]*  
-  Answer: 49. Clue after the first mistake: Count the long sticks: 10, 20, 30. Then add the little cubes. Explanation after the second: 4 tens and 9 ones make 49.
+- What number is this? Options: 81 \| 9 \| 91 \| 18 *\[picture shown: {"type":"tens","number":81}\]*  
+  Answer: 81. Clue after the first mistake: Count the long sticks: 10, 20, 30. Then add the little cubes. Explanation after the second: 8 tens and 1 one make 81.
+- What number is this? Options: 38 \| 11 \| 93 \| 83 *\[picture shown: {"type":"tens","number":83}\]*  
+  Answer: 83. Clue after the first mistake: Count the long sticks: 10, 20, 30. Then add the little cubes. Explanation after the second: 8 tens and 3 ones make 83.
+- What number is this? Options: 12 \| 66 \| 76 *\[picture shown: {"type":"tens","number":66}\]*  
+  Answer: 66. Clue after the first mistake: Count the long sticks: 10, 20, 30. Then add the little cubes. Explanation after the second: 6 tens and 6 ones make 66.
 
 ### Best friends (1A2 Know number bonds to 10 and 20)
 
@@ -637,21 +2134,21 @@ Find the number friend that makes 10 or 20
 
 Level 1
 
-- 8 + ? = 10  
-  Answer: 2. Clue after the first mistake: Start at 8. How many jumps to 10? Explanation after the second: 8 and 2 make 10.
-- 2 + ? = 10  
-  Answer: 8. Clue after the first mistake: Start at 2. How many jumps to 10? Explanation after the second: 2 and 8 make 10.
+- 3 + ? = 10  
+  Answer: 7. Clue after the first mistake: Start at 3. How many jumps to 10? Explanation after the second: 3 and 7 make 10.
 - 0 + ? = 10  
   Answer: 10. Clue after the first mistake: Start at 0. How many jumps to 10? Explanation after the second: 0 and 10 make 10.
+- 1 + ? = 10  
+  Answer: 9. Clue after the first mistake: Start at 1. How many jumps to 10? Explanation after the second: 1 and 9 make 10.
 
 Level 3
 
-- 10 + ? = 10  
-  Answer: 0. Clue after the first mistake: Start at 10. How many jumps to 10? Explanation after the second: 10 and 0 make 10.
-- 20 − 0 = ?  
-  Answer: 20. Clue after the first mistake: Start at 0. How many jumps to 20? Explanation after the second: 0 and 20 make 20.
-- 10 + ? = 10  
-  Answer: 0. Clue after the first mistake: Start at 10. How many jumps to 10? Explanation after the second: 10 and 0 make 10.
+- 0 + ? = 10  
+  Answer: 10. Clue after the first mistake: Start at 0. How many jumps to 10? Explanation after the second: 0 and 10 make 10.
+- 20 − 6 = ?  
+  Answer: 14. Clue after the first mistake: Start at 6. How many jumps to 20? Explanation after the second: 6 and 14 make 20.
+- 9 + ? = 10  
+  Answer: 1. Clue after the first mistake: Start at 9. How many jumps to 10? Explanation after the second: 9 and 1 make 10.
 
 ### Frog hops (1A3 Add and take away to 20, with zero)
 
@@ -659,21 +2156,21 @@ Hop forward to add. Hop back to take away
 
 Level 1
 
-- 5 + 1 *\[picture shown: {"type":"line","min":0,"max":10,"marks":\[5\]}\]*  
-  Answer: 6. Clue after the first mistake: Put your finger on 5. Hop forward 1. Do not count 5 as a hop. Explanation after the second: 5 + 1 = 6.
-- 3 − 2 *\[picture shown: {"type":"line","min":0,"max":10,"marks":\[3\]}\]*  
-  Answer: 1. Clue after the first mistake: Put your finger on 3. Hop back 2. Do not count 3 as a hop. Explanation after the second: 3 − 2 = 1.
-- 3 + 2 *\[picture shown: {"type":"line","min":0,"max":10,"marks":\[3\]}\]*  
-  Answer: 5. Clue after the first mistake: Put your finger on 3. Hop forward 2. Do not count 3 as a hop. Explanation after the second: 3 + 2 = 5.
+- 3 + 3 *\[picture shown: {"type":"line","min":0,"max":10,"marks":\[3\]}\]*  
+  Answer: 6. Clue after the first mistake: Put your finger on 3. Hop forward 3. Do not count 3 as a hop. Explanation after the second: 3 + 3 = 6.
+- 5 − 1 *\[picture shown: {"type":"line","min":0,"max":10,"marks":\[5\]}\]*  
+  Answer: 4. Clue after the first mistake: Put your finger on 5. Hop back 1. Do not count 5 as a hop. Explanation after the second: 5 − 1 = 4.
+- 2 + 2 *\[picture shown: {"type":"line","min":0,"max":10,"marks":\[2\]}\]*  
+  Answer: 4. Clue after the first mistake: Put your finger on 2. Hop forward 2. Do not count 2 as a hop. Explanation after the second: 2 + 2 = 4.
 
 Level 3
 
-- 8 + 3 *\[picture shown: {"type":"line","min":0,"max":20,"marks":\[8\]}\]*  
-  Answer: 11. Clue after the first mistake: Put your finger on 8. Hop forward 3. Do not count 8 as a hop. Explanation after the second: 8 + 3 = 11.
-- 15 − 9 *\[picture shown: {"type":"line","min":0,"max":20,"marks":\[15\]}\]*  
-  Answer: 6. Clue after the first mistake: Put your finger on 15. Hop back 9. Do not count 15 as a hop. Explanation after the second: 15 − 9 = 6.
-- 3 + 8 *\[picture shown: {"type":"line","min":0,"max":20,"marks":\[3\]}\]*  
-  Answer: 11. Clue after the first mistake: Put your finger on 3. Hop forward 8. Do not count 3 as a hop. Explanation after the second: 3 + 8 = 11.
+- 6 + 2 *\[picture shown: {"type":"line","min":0,"max":20,"marks":\[6\]}\]*  
+  Answer: 8. Clue after the first mistake: Put your finger on 6. Hop forward 2. Do not count 6 as a hop. Explanation after the second: 6 + 2 = 8.
+- 6 − 0 *\[picture shown: {"type":"line","min":0,"max":20,"marks":\[6\]}\]*  
+  Answer: 6. Clue after the first mistake: Zero means no hops at all. Explanation after the second: 6 − 0 = 6.
+- 5 + 1 *\[picture shown: {"type":"line","min":0,"max":20,"marks":\[5\]}\]*  
+  Answer: 6. Clue after the first mistake: Put your finger on 5. Hop forward 1. Do not count 5 as a hop. Explanation after the second: 5 + 1 = 6.
 
 ### Counting steps (1N3 Count in 2s, 5s and 10s)
 
@@ -681,21 +2178,21 @@ Count in 2s, 5s and 10s
 
 Level 1
 
-- 8, 10, 12, ?  
-  Answer: 14. Clue after the first mistake: These are steps of 2. Explanation after the second: Counting in 2s: 8, 10, 12, 14.
+- 4, 6, 8, ?  
+  Answer: 10. Clue after the first mistake: These are steps of 2. Explanation after the second: Counting in 2s: 4, 6, 8, 10.
 - 6, 8, 10, ?  
   Answer: 12. Clue after the first mistake: These are steps of 2. Explanation after the second: Counting in 2s: 6, 8, 10, 12.
-- 30, 40, 50, ?  
-  Answer: 60. Clue after the first mistake: These are steps of 10. Explanation after the second: Counting in 10s: 30, 40, 50, 60.
+- 6, 8, 10, ?  
+  Answer: 12. Clue after the first mistake: These are steps of 2. Explanation after the second: Counting in 2s: 6, 8, 10, 12.
 
 Level 3
 
-- 60, ?, 80, 90  
-  Answer: 70. Clue after the first mistake: These are steps of 10. Explanation after the second: Counting in 10s: 60, 70, 80, 90.
-- 20, 25, ?, 35  
-  Answer: 30. Clue after the first mistake: These are steps of 5. Explanation after the second: Counting in 5s: 20, 25, 30, 35.
-- 10, ?, 30, 40  
-  Answer: 20. Clue after the first mistake: These are steps of 10. Explanation after the second: Counting in 10s: 10, 20, 30, 40.
+- 10, 20, 30, ?  
+  Answer: 40. Clue after the first mistake: These are steps of 10. Explanation after the second: Counting in 10s: 10, 20, 30, 40.
+- ?, 6, 8, 10  
+  Answer: 4. Clue after the first mistake: These are steps of 2. Explanation after the second: Counting in 2s: 4, 6, 8, 10.
+- 2, ?, 6, 8  
+  Answer: 4. Clue after the first mistake: These are steps of 2. Explanation after the second: Counting in 2s: 2, 4, 6, 8.
 
 ### What time is it? (1E10 Tell the time: o'clock and half past)
 
@@ -703,21 +2200,21 @@ Read the clock: o'clock and half past
 
 Level 1
 
-- What time is it? Options: 12 o'clock \| 1 o'clock \| half past 11 \| half past 12 *\[picture shown: {"type":"clock","h":12,"m":0}\]*  
-  Answer: 12 o'clock. Clue after the first mistake: Look at the long hand first. On 12 it is o'clock. On 6 it is half past. Explanation after the second: The long hand is on 12, so it is o'clock. The short hand is on 12.
-- What time is it? Options: 7 o'clock \| half past 12 \| 6 o'clock \| half past 6 *\[picture shown: {"type":"clock","h":6,"m":0}\]*  
-  Answer: 6 o'clock. Clue after the first mistake: Look at the long hand first. On 12 it is o'clock. On 6 it is half past. Explanation after the second: The long hand is on 12, so it is o'clock. The short hand is on 6.
-- What time is it? Options: 7 o'clock \| 6 o'clock \| half past 12 \| half past 6 *\[picture shown: {"type":"clock","h":6,"m":0}\]*  
-  Answer: 6 o'clock. Clue after the first mistake: Look at the long hand first. On 12 it is o'clock. On 6 it is half past. Explanation after the second: The long hand is on 12, so it is o'clock. The short hand is on 6.
+- What time is it? Options: half past 12 \| 3 o'clock \| half past 2 \| 2 o'clock *\[picture shown: {"type":"clock","h":2,"m":0}\]*  
+  Answer: 2 o'clock. Clue after the first mistake: Look at the long hand first. On 12 it is o'clock. On 6 it is half past. Explanation after the second: The long hand is on 12, so it is o'clock. The short hand is on 2.
+- What time is it? Options: half past 12 \| 8 o'clock \| half past 7 \| 7 o'clock *\[picture shown: {"type":"clock","h":7,"m":0}\]*  
+  Answer: 7 o'clock. Clue after the first mistake: Look at the long hand first. On 12 it is o'clock. On 6 it is half past. Explanation after the second: The long hand is on 12, so it is o'clock. The short hand is on 7.
+- What time is it? Options: 8 o'clock \| 9 o'clock \| half past 8 \| half past 12 *\[picture shown: {"type":"clock","h":8,"m":0}\]*  
+  Answer: 8 o'clock. Clue after the first mistake: Look at the long hand first. On 12 it is o'clock. On 6 it is half past. Explanation after the second: The long hand is on 12, so it is o'clock. The short hand is on 8.
 
 Level 3
 
-- What time is it? Options: 3 o'clock \| 6 o'clock \| half past 3 \| half past 4 *\[picture shown: {"type":"clock","h":3,"m":30}\]*  
-  Answer: half past 3. Clue after the first mistake: Look at the long hand first. On 12 it is o'clock. On 6 it is half past. Explanation after the second: The long hand is on 6, so it is half past. The short hand has just gone past 3.
-- What time is it? Options: half past 12 \| half past 11 \| 12 o'clock \| 11 o'clock *\[picture shown: {"type":"clock","h":11,"m":0}\]*  
-  Answer: 11 o'clock. Clue after the first mistake: Look at the long hand first. On 12 it is o'clock. On 6 it is half past. Explanation after the second: The long hand is on 12, so it is o'clock. The short hand is on 11.
-- What time is it? Options: 6 o'clock \| half past 6 \| 7 o'clock \| half past 12 *\[picture shown: {"type":"clock","h":6,"m":0}\]*  
-  Answer: 6 o'clock. Clue after the first mistake: Look at the long hand first. On 12 it is o'clock. On 6 it is half past. Explanation after the second: The long hand is on 12, so it is o'clock. The short hand is on 6.
+- What time is it? Options: 2 o'clock \| half past 2 \| half past 3 \| 6 o'clock *\[picture shown: {"type":"clock","h":2,"m":30}\]*  
+  Answer: half past 2. Clue after the first mistake: Look at the long hand first. On 12 it is o'clock. On 6 it is half past. Explanation after the second: The long hand is on 6, so it is half past. The short hand has just gone past 2.
+- What time is it? Options: 8 o'clock \| half past 8 \| 9 o'clock \| half past 12 *\[picture shown: {"type":"clock","h":8,"m":0}\]*  
+  Answer: 8 o'clock. Clue after the first mistake: Look at the long hand first. On 12 it is o'clock. On 6 it is half past. Explanation after the second: The long hand is on 12, so it is o'clock. The short hand is on 8.
+- What time is it? Options: half past 8 \| 8 o'clock \| 9 o'clock \| half past 12 *\[picture shown: {"type":"clock","h":8,"m":0}\]*  
+  Answer: 8 o'clock. Clue after the first mistake: Look at the long hand first. On 12 it is o'clock. On 6 it is half past. Explanation after the second: The long hand is on 12, so it is o'clock. The short hand is on 8.
 
 ### Shape hunt (1S1 Name flat shapes)
 
@@ -725,21 +2222,21 @@ Name flat and solid shapes
 
 Level 1
 
-- What is this shape called? Options: circle \| square \| rectangle \| triangle *\[picture shown: {"type":"shape","name":"circle"}\]*  
-  Answer: circle. Clue after the first mistake: Count the sides and the corners. Explanation after the second: It has one curved side and no corners.
-- What is this shape called? Options: square \| triangle \| circle \| rectangle *\[picture shown: {"type":"shape","name":"square"}\]*  
+- What is this shape called? Options: square \| circle \| rectangle \| triangle *\[picture shown: {"type":"shape","name":"triangle"}\]*  
+  Answer: triangle. Clue after the first mistake: Count the sides and the corners. Explanation after the second: It has 3 sides and 3 corners.
+- What is this shape called? Options: circle \| square \| rectangle \| triangle *\[picture shown: {"type":"shape","name":"square"}\]*  
   Answer: square. Clue after the first mistake: Count the sides and the corners. Explanation after the second: It has 4 sides, all the same length.
-- What is this shape called? Options: triangle \| circle \| square \| rectangle *\[picture shown: {"type":"shape","name":"rectangle"}\]*  
-  Answer: rectangle. Clue after the first mistake: Count the sides and the corners. Explanation after the second: It has 4 sides: 2 long and 2 short here.
+- What is this shape called? Options: circle \| square \| triangle \| rectangle *\[picture shown: {"type":"shape","name":"circle"}\]*  
+  Answer: circle. Clue after the first mistake: Count the sides and the corners. Explanation after the second: It has one curved side and no corners.
 
 Level 3
 
-- What is this shape called? Options: square \| rectangle \| triangle \| circle *\[picture shown: {"type":"shape","name":"circle"}\]*  
+- What is this shape called? Options: rectangle \| circle \| triangle \| square *\[picture shown: {"type":"shape","name":"circle"}\]*  
   Answer: circle. Clue after the first mistake: Count the sides and the corners. Explanation after the second: It has one curved side and no corners.
-- What is this shape called? Options: square \| triangle \| circle \| rectangle *\[picture shown: {"type":"shape","name":"triangle"}\]*  
-  Answer: triangle. Clue after the first mistake: Count the sides and the corners. Explanation after the second: It has 3 sides and 3 corners.
-- What is this shape called? Options: sphere \| cube \| pyramid \| cuboid *\[picture shown: {"type":"shape","name":"sphere"}\]*  
-  Answer: sphere. Clue after the first mistake: It is a solid shape. You could pick it up. What does it look like? Explanation after the second: It is solid and round, like a ball.
+- What is this shape called? Options: pyramid \| sphere \| cuboid \| cube *\[picture shown: {"type":"shape","name":"cuboid"}\]*  
+  Answer: cuboid. Clue after the first mistake: It is a solid shape. You could pick it up. What does it look like? Explanation after the second: It is solid, like a box.
+- What is this shape called? Options: sphere \| cuboid \| pyramid \| cube *\[picture shown: {"type":"shape","name":"pyramid"}\]*  
+  Answer: pyramid. Clue after the first mistake: It is a solid shape. You could pick it up. What does it look like? Explanation after the second: It is solid. Its sides meet at a point.
 
 ### Penny purse (1E7 Know coins and notes)
 
@@ -747,21 +2244,21 @@ Add the coins
 
 Level 1
 
-- How much money is this? Options: 5p \| 4p \| 3p \| 2p *\[picture shown: {"type":"coins","items":\["2p","2p"\]}\]*  
+- How much money is this? Options: 2p \| 6p \| 5p \| 7p *\[picture shown: {"type":"coins","items":\["5p","1p"\]}\]*  
+  Answer: 6p. Clue after the first mistake: Read the number on each coin. Start with the biggest one and count on. Explanation after the second: 5p + 1p = 6p.
+- How much money is this? Options: 3p \| 2p \| 5p \| 4p *\[picture shown: {"type":"coins","items":\["2p","2p"\]}\]*  
   Answer: 4p. Clue after the first mistake: Read the number on each coin. Start with the biggest one and count on. Explanation after the second: 2p + 2p = 4p.
-- How much money is this? Options: 2p \| 8p \| 7p \| 6p *\[picture shown: {"type":"coins","items":\["5p","2p"\]}\]*  
-  Answer: 7p. Clue after the first mistake: Read the number on each coin. Start with the biggest one and count on. Explanation after the second: 5p + 2p = 7p.
-- How much money is this? Options: 8p \| 2p \| 6p \| 7p *\[picture shown: {"type":"coins","items":\["5p","2p"\]}\]*  
+- How much money is this? Options: 8p \| 6p \| 7p \| 2p *\[picture shown: {"type":"coins","items":\["5p","2p"\]}\]*  
   Answer: 7p. Clue after the first mistake: Read the number on each coin. Start with the biggest one and count on. Explanation after the second: 5p + 2p = 7p.
 
 Level 3
 
-- How much money is this? Options: 22p \| 24p \| 23p \| 3p *\[picture shown: {"type":"coins","items":\["20p","2p","1p"\]}\]*  
-  Answer: 23p. Clue after the first mistake: Read the number on each coin. Start with the biggest one and count on. Explanation after the second: 20p + 2p + 1p = 23p.
-- How much money is this? Options: 45p \| 46p \| 44p \| 3p *\[picture shown: {"type":"coins","items":\["20p","20p","5p"\]}\]*  
-  Answer: 45p. Clue after the first mistake: Read the number on each coin. Start with the biggest one and count on. Explanation after the second: 20p + 20p + 5p = 45p.
-- How much money is this? Options: 3p \| 28p \| 26p \| 27p *\[picture shown: {"type":"coins","items":\["20p","5p","2p"\]}\]*  
-  Answer: 27p. Clue after the first mistake: Read the number on each coin. Start with the biggest one and count on. Explanation after the second: 20p + 5p + 2p = 27p.
+- How much money is this? Options: 9p \| 10p \| 8p \| 3p *\[picture shown: {"type":"coins","items":\["5p","2p","2p"\]}\]*  
+  Answer: 9p. Clue after the first mistake: Read the number on each coin. Start with the biggest one and count on. Explanation after the second: 5p + 2p + 2p = 9p.
+- How much money is this? Options: 32p \| 3p \| 30p \| 31p *\[picture shown: {"type":"coins","items":\["20p","10p","1p"\]}\]*  
+  Answer: 31p. Clue after the first mistake: Read the number on each coin. Start with the biggest one and count on. Explanation after the second: 20p + 10p + 1p = 31p.
+- How much money is this? Options: 21p \| 22p \| 3p \| 23p *\[picture shown: {"type":"coins","items":\["20p","1p","1p"\]}\]*  
+  Answer: 22p. Clue after the first mistake: Read the number on each coin. Start with the biggest one and count on. Explanation after the second: 20p + 1p + 1p = 22p.
 
 ### Fair shares (1F1 Find one half)
 
@@ -769,21 +2266,21 @@ Find halves and quarters
 
 Level 1
 
-- What is half of 6? Options: 2 \| 4 \| 3 \| 5 *\[picture shown: {"type":"objects","n":6}\]*  
+- What is half of 2? Options: 1 \| 2 \| 11 \| 3 *\[picture shown: {"type":"objects","n":2}\]*  
+  Answer: 1. Clue after the first mistake: Share the dots into 2 equal groups. How many are in one group? Explanation after the second: 2 shared into 2 equal groups is 1 in each group.
+- What is half of 10? Options: 7 \| 5 \| 4 \| 6 *\[picture shown: {"type":"objects","n":10}\]*  
+  Answer: 5. Clue after the first mistake: Share the dots into 2 equal groups. How many are in one group? Explanation after the second: 10 shared into 2 equal groups is 5 in each group.
+- What is half of 6? Options: 5 \| 4 \| 3 \| 2 *\[picture shown: {"type":"objects","n":6}\]*  
   Answer: 3. Clue after the first mistake: Share the dots into 2 equal groups. How many are in one group? Explanation after the second: 6 shared into 2 equal groups is 3 in each group.
-- What is half of 6? Options: 4 \| 3 \| 5 \| 2 *\[picture shown: {"type":"objects","n":6}\]*  
-  Answer: 3. Clue after the first mistake: Share the dots into 2 equal groups. How many are in one group? Explanation after the second: 6 shared into 2 equal groups is 3 in each group.
-- What is half of 8? Options: 4 \| 3 \| 6 \| 5 *\[picture shown: {"type":"objects","n":8}\]*  
-  Answer: 4. Clue after the first mistake: Share the dots into 2 equal groups. How many are in one group? Explanation after the second: 8 shared into 2 equal groups is 4 in each group.
 
 Level 3
 
-- What is half of 6? Options: 3 \| 4 \| 2 \| 5 *\[picture shown: {"type":"objects","n":6}\]*  
-  Answer: 3. Clue after the first mistake: Share the dots into 2 equal groups. How many are in one group? Explanation after the second: 6 shared into 2 equal groups is 3 in each group.
-- What is a quarter of 4? Options: 11 \| 1 \| 3 \| 2 *\[picture shown: {"type":"objects","n":4}\]*  
-  Answer: 1. Clue after the first mistake: Share the dots into 4 equal groups. How many are in one group? Explanation after the second: 4 shared into 4 equal groups is 1 in each group.
-- What is half of 4? Options: 1 \| 2 \| 3 \| 4 *\[picture shown: {"type":"objects","n":4}\]*  
+- What is half of 4? Options: 2 \| 1 \| 4 \| 3 *\[picture shown: {"type":"objects","n":4}\]*  
   Answer: 2. Clue after the first mistake: Share the dots into 2 equal groups. How many are in one group? Explanation after the second: 4 shared into 2 equal groups is 2 in each group.
+- What is a quarter of 20? Options: 6 \| 4 \| 7 \| 5 *\[picture shown: {"type":"objects","n":20}\]*  
+  Answer: 5. Clue after the first mistake: Share the dots into 4 equal groups. How many are in one group? Explanation after the second: 20 shared into 4 equal groups is 5 in each group.
+- What is half of 2? Options: 3 \| 1 \| 2 \| 11 *\[picture shown: {"type":"objects","n":2}\]*  
+  Answer: 1. Clue after the first mistake: Share the dots into 2 equal groups. How many are in one group? Explanation after the second: 2 shared into 2 equal groups is 1 in each group.
 
 ### Missing sounds (1H1 Spell words with the sounds you know)
 
@@ -791,21 +2288,21 @@ Choose the letters that finish the word
 
 Level 1
 
-- It is dark then. n\_\_t Options: igh \| ai \| ee  
-  Answer: igh. Clue after the first mistake: Say the whole word slowly. Which sound is missing? Explanation after the second: night: the letters igh make the missing sound.
-- It is under your mouth. \_\_in Options: th \| sh \| ch  
-  Answer: ch. Clue after the first mistake: Say the whole word slowly. Which sound is missing? Explanation after the second: chin: the letters ch make the missing sound.
-- You wash in it. ba\_\_ Options: th \| sh \| ng  
+- It floats on water. b\_\_t Options: oa \| ee \| ai  
+  Answer: oa. Clue after the first mistake: Say the whole word slowly. Which sound is missing? Explanation after the second: boat: the letters oa make the missing sound.
+- You wash in it. ba\_\_ Options: sh \| th \| ng  
   Answer: th. Clue after the first mistake: Say the whole word slowly. Which sound is missing? Explanation after the second: bath: the letters th make the missing sound.
+- Rain comes from it. cl\_\_d Options: oa \| oi \| ou  
+  Answer: ou. Clue after the first mistake: Say the whole word slowly. Which sound is missing? Explanation after the second: cloud: the letters ou make the missing sound.
 
 Level 3
 
-- You eat with it. f\_\_k Options: or \| ir \| ar  
-  Answer: or. Clue after the first mistake: Say the whole word slowly. Which sound is missing? Explanation after the second: fork: the letters or make the missing sound.
-- Rain comes from it. cl\_\_d Options: oa \| ou \| oi  
-  Answer: ou. Clue after the first mistake: Say the whole word slowly. Which sound is missing? Explanation after the second: cloud: the letters ou make the missing sound.
-- You wash in it. ba\_\_ Options: sh \| ng \| th  
-  Answer: th. Clue after the first mistake: Say the whole word slowly. Which sound is missing? Explanation after the second: bath: the letters th make the missing sound.
+- You wear it on a finger. ri\_\_ Options: nk \| sh \| ng  
+  Answer: ng. Clue after the first mistake: Say the whole word slowly. Which sound is missing? Explanation after the second: ring: the letters ng make the missing sound.
+- It has leaves. tr\_\_ Options: ee \| ai \| oo  
+  Answer: ee. Clue after the first mistake: Say the whole word slowly. Which sound is missing? Explanation after the second: tree: the letters ee make the missing sound.
+- It falls from a cloud. r\_\_n Options: ee \| oa \| ai  
+  Answer: ai. Clue after the first mistake: Say the whole word slowly. Which sound is missing? Explanation after the second: rain: the letters ai make the missing sound.
 
 ### Tricky words (1H2 Spell tricky words)
 
@@ -814,20 +2311,20 @@ Hear or see a tricky word, then spell it
 Level 1
 
 - Listen, or look for 3 seconds. Then spell the word.  
+  Answer: some. Clue after the first mistake: It ends with an e you cannot hear. Explanation after the second: some. It ends with an e you cannot hear.
+- Listen, or look for 3 seconds. Then spell the word.  
   Answer: love. Clue after the first mistake: The middle is o. Explanation after the second: love. The middle is o.
 - Listen, or look for 3 seconds. Then spell the word.  
-  Answer: come. Clue after the first mistake: It ends with an e you cannot hear. Explanation after the second: come. It ends with an e you cannot hear.
-- Listen, or look for 3 seconds. Then spell the word.  
-  Answer: one. Clue after the first mistake: It starts with o, but you hear w. Explanation after the second: one. It starts with o, but you hear w.
+  Answer: were. Clue after the first mistake: It has two e's. Explanation after the second: were. It has two e's.
 
 Level 3
 
 - Listen, or look for 3 seconds. Then spell the word.  
-  Answer: where. Clue after the first mistake: You can see here inside it. Explanation after the second: where. You can see here inside it.
+  Answer: some. Clue after the first mistake: It ends with an e you cannot hear. Explanation after the second: some. It ends with an e you cannot hear.
 - Listen, or look for 3 seconds. Then spell the word.  
-  Answer: said. Clue after the first mistake: The middle is ai, not e. Explanation after the second: said. The middle is ai, not e.
+  Answer: come. Clue after the first mistake: It ends with an e you cannot hear. Explanation after the second: come. It ends with an e you cannot hear.
 - Listen, or look for 3 seconds. Then spell the word.  
-  Answer: they. Clue after the first mistake: It ends in ey. Explanation after the second: they. It ends in ey.
+  Answer: school. Clue after the first mistake: s, then c, then h, then oo. Explanation after the second: school. s, then c, then h, then oo.
 
 ### Mend the sentence (1G3 Use a capital letter, full stop, ? and !)
 
@@ -835,21 +2332,21 @@ Put the words in order
 
 Level 1
 
-- Build the sentence. Items: red \| like \| I \| jam.  
+- Build the sentence. Items: jam. \| red \| like \| I  
   Answer: I like red jam.. Clue after the first mistake: Which word is always a capital? It goes first here. Explanation after the second: I like red jam.
-- Build the sentence. Items: The \| big \| fast. \| ran \| dog  
+- Build the sentence. Items: ran \| dog \| The \| big \| fast.  
   Answer: The big dog ran fast.. Clue after the first mistake: Start with the capital letter. Where is the full stop? Explanation after the second: The big dog ran fast.
-- Build the sentence. Items: park? \| the \| Can \| we \| to \| go  
-  Answer: Can we go to the park?. Clue after the first mistake: It is a question. It starts with Can. Explanation after the second: Can we go to the park?
+- Build the sentence. Items: is \| hat \| the \| My \| bed. \| on  
+  Answer: My hat is on the bed.. Clue after the first mistake: Start with the capital letter. Where is the full stop? Explanation after the second: My hat is on the bed.
 
 Level 3
 
-- Build the sentence. Items: go \| the \| to \| park? \| we \| Can  
-  Answer: Can we go to the park?. Clue after the first mistake: It is a question. It starts with Can. Explanation after the second: Can we go to the park?
-- Build the sentence. Items: the \| on \| hat \| My \| is \| bed.  
+- Build the sentence. Items: red \| like \| I \| jam.  
+  Answer: I like red jam.. Clue after the first mistake: Which word is always a capital? It goes first here. Explanation after the second: I like red jam.
+- Build the sentence. Items: bed. \| hat \| on \| is \| My \| the  
   Answer: My hat is on the bed.. Clue after the first mistake: Start with the capital letter. Where is the full stop? Explanation after the second: My hat is on the bed.
-- Build the sentence. Items: chips. \| had \| and \| We \| fish  
-  Answer: We had fish and chips.. Clue after the first mistake: Start with the capital letter. Explanation after the second: We had fish and chips.
+- Build the sentence. Items: go \| to \| the \| we \| Can \| park?  
+  Answer: Can we go to the park?. Clue after the first mistake: It is a question. It starts with Can. Explanation after the second: Can we go to the park?
 
 ### Capital letter spy (1G4 Use a capital for names, places, days and I)
 
@@ -857,8 +2354,8 @@ Find the word that needs a capital letter
 
 Level 1
 
-- Tap the word that needs a capital letter. “My friend is called ben.”  
-  Answer: ben.. Clue after the first mistake: Look for a name, a place, a day, the word I, or the first word. Explanation after the second: It is a name.
+- Tap the word that needs a capital letter. “Dad and anna are here.”  
+  Answer: anna. Clue after the first mistake: Look for a name, a place, a day, the word I, or the first word. Explanation after the second: It is a name.
 - Tap the word that needs a capital letter. “It is cold on friday.”  
   Answer: friday.. Clue after the first mistake: Look for a name, a place, a day, the word I, or the first word. Explanation after the second: It is a day of the week.
 - Tap the word that needs a capital letter. “When it rains i run.”  
@@ -866,12 +2363,12 @@ Level 1
 
 Level 3
 
-- Tap the word that needs a capital letter. “We swim on monday.”  
-  Answer: monday.. Clue after the first mistake: Look for a name, a place, a day, the word I, or the first word. Explanation after the second: It is a day of the week.
+- Tap the word that needs a capital letter. “Dad and anna are here.”  
+  Answer: anna. Clue after the first mistake: Look for a name, a place, a day, the word I, or the first word. Explanation after the second: It is a name.
 - Tap the word that needs a capital letter. “It is cold on friday.”  
   Answer: friday.. Clue after the first mistake: Look for a name, a place, a day, the word I, or the first word. Explanation after the second: It is a day of the week.
-- Tap the word that needs a capital letter. “Can i have a cake?”  
-  Answer: i. Clue after the first mistake: Look for a name, a place, a day, the word I, or the first word. Explanation after the second: I is always a capital when it means me.
+- Tap the word that needs a capital letter. “My friend is called ben.”  
+  Answer: ben.. Clue after the first mistake: Look for a name, a place, a day, the word I, or the first word. Explanation after the second: It is a name.
 
 ### One or lots (1H5 Add -s or -es)
 
@@ -879,21 +2376,21 @@ Add -s or -es
 
 Level 1
 
+- One fox, two … Options: foxs \| foxes \| fox  
+  Answer: foxes. Clue after the first mistake: Say it out loud. Do you hear an extra beat at the end? Explanation after the second: You hear an extra beat, so add -es: foxes.
 - One dish, two … Options: dishs \| dishes \| dish  
   Answer: dishes. Clue after the first mistake: Say it out loud. Do you hear an extra beat at the end? Explanation after the second: You hear an extra beat, so add -es: dishes.
-- One box, two … Options: boxes \| boxs \| box  
-  Answer: boxes. Clue after the first mistake: Say it out loud. Do you hear an extra beat at the end? Explanation after the second: You hear an extra beat, so add -es: boxes.
-- One dog, two … Options: doges \| dog \| dogs  
-  Answer: dogs. Clue after the first mistake: Say it out loud. Do you hear an extra beat at the end? Explanation after the second: No extra beat, so add -s: dogs.
+- One bus, two … Options: buses \| bus \| buss  
+  Answer: buses. Clue after the first mistake: Say it out loud. Do you hear an extra beat at the end? Explanation after the second: You hear an extra beat, so add -es: buses.
 
 Level 3
 
-- One cat, two … Options: cats \| cates \| cat  
-  Answer: cats. Clue after the first mistake: Say it out loud. Do you hear an extra beat at the end? Explanation after the second: No extra beat, so add -s: cats.
-- One bench, two … Options: bench \| benchs \| benches  
-  Answer: benches. Clue after the first mistake: Say it out loud. Do you hear an extra beat at the end? Explanation after the second: You hear an extra beat, so add -es: benches.
-- One frog, two … Options: froges \| frogs \| frog  
-  Answer: frogs. Clue after the first mistake: Say it out loud. Do you hear an extra beat at the end? Explanation after the second: No extra beat, so add -s: frogs.
+- One dish, two … Options: dish \| dishs \| dishes  
+  Answer: dishes. Clue after the first mistake: Say it out loud. Do you hear an extra beat at the end? Explanation after the second: You hear an extra beat, so add -es: dishes.
+- One hat, two … Options: hats \| hat \| hates  
+  Answer: hats. Clue after the first mistake: Say it out loud. Do you hear an extra beat at the end? Explanation after the second: No extra beat, so add -s: hats.
+- One box, two … Options: box \| boxes \| boxs  
+  Answer: boxes. Clue after the first mistake: Say it out loud. Do you hear an extra beat at the end? Explanation after the second: You hear an extra beat, so add -es: boxes.
 
 ### Days train (1H3 Spell the days of the week)
 
@@ -901,20 +2398,20 @@ Put the days in the right order
 
 Level 1
 
-- Which day comes after Monday? Options: Thursday \| Wednesday \| Saturday \| Tuesday  
-  Answer: Tuesday. Clue after the first mistake: Say the days in order from Monday. Explanation after the second: Monday, then Tuesday.
-- Which day comes before Wednesday? Options: Monday \| Friday \| Thursday \| Tuesday  
+- Which day comes after Saturday? Options: Tuesday \| Wednesday \| Monday \| Sunday  
+  Answer: Sunday. Clue after the first mistake: Say the days in order from Monday. Explanation after the second: Saturday, then Sunday.
+- Which day comes before Wednesday? Options: Monday \| Tuesday \| Friday \| Thursday  
   Answer: Tuesday. Clue after the first mistake: Say the days in order from Monday. Explanation after the second: Tuesday, then Wednesday.
-- Which day comes after Sunday? Options: Monday \| Tuesday \| Saturday \| Thursday  
-  Answer: Monday. Clue after the first mistake: Say the days in order from Monday. Explanation after the second: Sunday, then Monday.
+- Which day comes after Monday? Options: Friday \| Sunday \| Tuesday \| Wednesday  
+  Answer: Tuesday. Clue after the first mistake: Say the days in order from Monday. Explanation after the second: Monday, then Tuesday.
 
 Level 3
 
-- Which day comes after Tuesday? Options: Saturday \| Monday \| Thursday \| Wednesday  
-  Answer: Wednesday. Clue after the first mistake: Say the days in order from Monday. Explanation after the second: Tuesday, then Wednesday.
-- Which day comes before Saturday? Options: Thursday \| Sunday \| Monday \| Friday  
-  Answer: Friday. Clue after the first mistake: Say the days in order from Monday. Explanation after the second: Friday, then Saturday.
-- Which day comes after Sunday? Options: Tuesday \| Monday \| Wednesday \| Saturday  
+- Which day comes after Saturday? Options: Friday \| Wednesday \| Sunday \| Monday  
+  Answer: Sunday. Clue after the first mistake: Say the days in order from Monday. Explanation after the second: Saturday, then Sunday.
+- Which day comes before Tuesday? Options: Thursday \| Monday \| Friday \| Saturday  
+  Answer: Monday. Clue after the first mistake: Say the days in order from Monday. Explanation after the second: Monday, then Tuesday.
+- Which day comes after Sunday? Options: Monday \| Wednesday \| Friday \| Thursday  
   Answer: Monday. Clue after the first mistake: Say the days in order from Monday. Explanation after the second: Sunday, then Monday.
 
 ## Short animated stories
@@ -933,7 +2430,7 @@ Questions after the story:
   Answer: 24. Clue after the first mistake: Count the sticks first: 10, 20. Explanation after the second: 2 tens and 4 ones make 24.
 - How many tens are in 50? Options: 50 \| 0 \| 5  
   Answer: 5. Clue after the first mistake: 10, 20, 30, 40, 50. How many did you say? Explanation after the second: 50 is 5 tens.
-- Which is bigger? Options: 14 \| 41  
+- Which is bigger? Options: 41 \| 14  
   Answer: 41. Clue after the first mistake: Which one has more tens? Explanation after the second: 41 has 4 tens. 14 has only 1 ten.
 
 ### Is it fair? (1F1 Find one half)
@@ -946,11 +2443,11 @@ Questions after the story:
 
 Questions after the story:
 
-- A half means the two parts are … Options: the same size \| very big \| any size  
+- A half means the two parts are … Options: the same size \| any size \| very big  
   Answer: the same size. Clue after the first mistake: Is it fair? Explanation after the second: Halves must be equal.
-- Which piece is bigger? Options: one quarter \| one half  
+- Which piece is bigger? Options: one half \| one quarter  
   Answer: one half. Clue after the first mistake: How many friends share it? Explanation after the second: 2 friends get bigger pieces than 4 friends.
-- What is half of 6? Options: 6 \| 2 \| 3 *\[picture shown: {"type":"objects","n":6}\]*  
+- What is half of 6? Options: 3 \| 6 \| 2 *\[picture shown: {"type":"objects","n":6}\]*  
   Answer: 3. Clue after the first mistake: Share the dots between 2 friends. Explanation after the second: 3 and 3 make 6.
 
 ### The two hands (1E10 Tell the time: o'clock and half past)
@@ -963,7 +2460,7 @@ Questions after the story:
 
 Questions after the story:
 
-- What time is it? Options: 7 o'clock \| half past 7 \| 12 o'clock *\[picture shown: {"type":"clock","h":7,"m":0}\]*  
+- What time is it? Options: 7 o'clock \| 12 o'clock \| half past 7 *\[picture shown: {"type":"clock","h":7,"m":0}\]*  
   Answer: 7 o'clock. Clue after the first mistake: Where is the long hand? Explanation after the second: The long hand is on 12 and the short hand is on 7.
 - What time is it? Options: half past 6 \| half past 1 \| 1 o'clock *\[picture shown: {"type":"clock","h":1,"m":30}\]*  
   Answer: half past 1. Clue after the first mistake: Where is the long hand? Explanation after the second: The long hand is on 6, so it is half past. The short hand is just past 1.
@@ -980,11 +2477,11 @@ Questions after the story:
 
 Questions after the story:
 
-- Which one is right? Options: The sun is hot \| the sun is hot. \| The sun is hot.  
+- Which one is right? Options: The sun is hot. \| the sun is hot. \| The sun is hot  
   Answer: The sun is hot.. Clue after the first mistake: Look at the start. Then look at the end. Explanation after the second: It starts with a capital and ends with a full stop.
-- What goes at the end? Where is my hat Options: ! \| . \| ?  
+- What goes at the end? Where is my hat Options: ! \| ? \| .  
   Answer: ?. Clue after the first mistake: Is it asking something? Explanation after the second: It is a question.
-- How many sentences? I ran. I fell. Mum came. Options: 6 \| 3 \| 1  
+- How many sentences? I ran. I fell. Mum came. Options: 3 \| 1 \| 6  
   Answer: 3. Clue after the first mistake: Count the full stops. Explanation after the second: There are 3 full stops, so 3 sentences.
 
 ## Test the teacher: answers with known results
