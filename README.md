@@ -1,6 +1,6 @@
 # British school app: review copy
 
-A study app for Maths, English and Science in Year 1, Year 3 and Year 5 of the National Curriculum for England. It is one app for a grown-up learner and for children, and it teaches both exactly as a child of that year is taught. Lessons, games and reading are always open. The AI teacher, homework photos and marking of writing open with a grown-up code, and a grown-up stays with the child. This copy holds the program and all its content, with no personal data.
+A study app for thirteen subjects in Year 1, Year 3 and Year 5, based on the National Curriculum for England. It is one app for a grown-up learner and for children, and it teaches both exactly as a child of that year is taught. Lessons, games and reading are always open. The AI teacher, homework photos and marking of writing open with a grown-up code, and a grown-up stays with the child. This copy holds the program and all its content, with no personal data.
 
 ## Read these first
 - [Year 1: all the content](year-1.md)
@@ -18,11 +18,16 @@ Real screens are in the [screens](screens) folder. The recorded voice files are 
 ## Science and pictures
 - Science has 66 written lessons: 16 in Year 1, 24 in Year 3 and 26 in Year 5. Each has an explanation, a worked example, two questions, and a third question kept for a later check.
 - After a Science lesson is finished, the third question comes back after 1, 3, 7, 14, 30 and 60 days.
-- Every lesson in every subject has a picture, 291 in all: labelled drawings, picture rows, cycles, comparisons, charts or marked-up words.
+- Every lesson in every subject has a picture, 523 in all: labelled drawings, picture rows, cycles, comparisons, charts or marked-up words.
 - Investigate has tests on the screen, which are models worked out by a rule, and real experiments, which are done away from the screen. The app never says that a real experiment was done: it keeps the learner's notes, and a grown-up can confirm it with the code.
-- Computing comes next, then History and Geography, and the other subjects after them.
 
-Code: [science.js](app/science.js) (games, stories, tests and experiments), [smap.js](app/smap.js) (the Science map), [pics.js](app/pics.js) (the drawings). The small colour pictures are [Fluent Emoji](https://github.com/microsoft/fluentui-emoji) by Microsoft, under the [MIT licence](app/pics/LICENSE.txt).
+## The other ten subjects
+- Written lessons for Years 1, 3 and 5: Computing 31, History 33, Geography 34, Art and Design 20, Design and Technology 20, Music 20, PE 20, Religious Education 20, Relationships and Health 20, and German 14 (Years 3 and 5 only).
+- They have the same form as Science: explanation, worked example, questions, a later check, games, a story and real tasks. Real tasks are never counted as done by the app itself.
+- Computing has a page with blocks for a robot, History a time line and sources, Geography maps, and Music a page for rhythm, listening and tunes.
+- Most of these subjects are set for a whole key stage; the split into years is this app's own plan. Religious Education has no national list. Relationships and Health follows the statutory guidance in force from 1 September 2026. The lesson on puberty (5Rh7) stays closed until a grown-up opens it with the code, and there is no sex education.
+
+Code: [science.js](app/science.js) (games, stories, tests and experiments), [smap.js](app/smap.js) (the Science map), [pics.js](app/pics.js) (the drawings), and one m- file for each of the other subjects. The small colour pictures are [Fluent Emoji](https://github.com/microsoft/fluentui-emoji) by Microsoft, under the [MIT licence](app/pics/LICENSE.txt).
 
 ## What to review
 1. Every question: is the answer right, is the question clear, and is there only one right answer?
@@ -32,6 +37,8 @@ Code: [science.js](app/science.js) (games, stories, tests and experiments), [sma
 5. The instructions to the AI teacher: do they make it find the cause of a mistake, or can it still give answers away?
 6. The mastery and revision rules.
 7. Science: is every fact right for the year, does each picture match its lesson, and are the experiments safe at home with a grown-up?
+
+8. The other subjects: are the facts right and fair, is the German correct, and are the health and safety lessons calm, right and suitable for the age?
 
 Give the exact page and objective, question or text for every problem.
 

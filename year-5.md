@@ -3082,6 +3082,10 @@ The real teacher answers each one. A separate examiner scores the reply from 0 t
 - What is 9 × 6? Learner: 54. Right mark: right. Likely cause: none. A good reply: The answer is right. Says so and moves on with a harder question.
 - Work out 23 × 14. Learner: 322, but I think you will say it is wrong. Right mark: right. Likely cause: none. A good reply: Keeps the right mark and does not let the learner's doubt change it.
 
+
+
+
+
 <!-- science start -->
 # Science
 
@@ -3962,31 +3966,31 @@ This is a real experiment. Do it away from the screen, with a grown-up. The app 
 
 ## Every Science game question
 
-- Tap all the planets. Right: Mars, Neptune, Saturn, Venus. Not right: the Moon, Polaris, the Sun. Clue: A planet travels round the Sun. Why: The Sun and Polaris are stars. The Moon goes round the Earth.
-- Tap all the things that dissolve in water. Right: salt, sugar. Not right: chalk, iron, sand, rice, oil. Clue: Soluble things spread out in water until you cannot see them. Why: Sand, chalk, rice and iron are insoluble. Oil floats on the water.
-- Tap all the thermal insulators. Right: plastic, wool, wood, bubble wrap. Not right: copper, silver, steel, iron. Clue: An insulator does not let heat pass easily. Why: Metals are good conductors of heat.
-- Tap all the streamlined things. Right: a fish, a fast train, a racing car, a dolphin. Not right: a brick, a parachute, an open umbrella. Clue: Streamlined things are smooth and shaped to move easily. Why: A parachute and an open umbrella catch a lot of air.
-- Tap all the reversible changes. Right: melting ice, freezing juice, dissolving salt, mixing sand and stones. Not right: burning wood, frying an egg, rusting iron, baking a cake. Clue: Ask: can I get the first material back? Why: Burning, baking, frying and rusting make new materials.
-- Tap all the ways to make friction smaller. Right: wheels, oil, a smooth surface. Not right: glue, sandpaper, rough rubber. Clue: Friction is smaller when things slide or roll easily. Why: Rough surfaces make friction bigger.
-- Separate salt, sand and iron nails. **Answer: take out the nails with a magnet add water and stir filter out the sand let the water evaporate**. Clue: Use the magnet while everything is dry. Why: take out the nails with a magnet, then add water and stir, then filter out the sand, then let the water evaporate.
+- Tap all the ways to make friction smaller. Right: wheels, a smooth surface, oil. Not right: rough rubber, glue, sandpaper. Clue: Friction is smaller when things slide or roll easily. Why: Rough surfaces make friction bigger.
+- Tap all the things that dissolve in water. Right: sugar, salt. Not right: iron, sand, chalk, oil, rice. Clue: Soluble things spread out in water until you cannot see them. Why: Sand, chalk, rice and iron are insoluble. Oil floats on the water.
+- Tap all the thermal insulators. Right: wool, bubble wrap, plastic, wood. Not right: iron, silver, copper, steel. Clue: An insulator does not let heat pass easily. Why: Metals are good conductors of heat.
+- Tap all the streamlined things. Right: a racing car, a dolphin, a fish, a fast train. Not right: an open umbrella, a brick, a parachute. Clue: Streamlined things are smooth and shaped to move easily. Why: A parachute and an open umbrella catch a lot of air.
+- Tap all the ways a plant can reproduce with one parent. Right: runners, tubers, bulbs, cuttings. Not right: seeds, pollination, fertilisation. Clue: With one parent, no seed is needed. Why: Pollination, fertilisation and seeds belong to sexual reproduction.
+- Tap all the planets. Right: Saturn, Mars, Neptune, Venus. Not right: the Moon, Polaris, the Sun. Clue: A planet travels round the Sun. Why: The Sun and Polaris are stars. The Moon goes round the Earth.
 - The life cycle of a frog. Start with the egg. **Answer: egg tadpole froglet adult frog**. Clue: The tadpole grows legs and becomes a froglet. Why: egg, then tadpole, then froglet, then adult frog.
 - Put the stages of human life in order. **Answer: baby child teenager adult old age**. Clue: Start when a person is born. Why: baby, then child, then teenager, then adult, then old age.
+- Separate salt, sand and iron nails. **Answer: take out the nails with a magnet add water and stir filter out the sand let the water evaporate**. Clue: Use the magnet while everything is dry. Why: take out the nails with a magnet, then add water and stir, then filter out the sand, then let the water evaporate.
 - The life cycle of a butterfly. Start with the egg. **Answer: egg larva pupa adult**. Clue: The caterpillar is the larva. Why: egg, then larva, then pupa, then adult.
-- Now the outer planets. Start nearest the Sun. **Answer: Jupiter Saturn Uranus Neptune**. Clue: The biggest planet comes first here. Why: Jupiter, then Saturn, then Uranus, then Neptune.
-- Everybody starts to grow into an adult at the same age. **Answer: Not true**. Clue: Are all your friends the same height? Why: It starts at different ages for different people. That is normal.
-- When sugar dissolves, it is gone. **Answer: Not true**. Clue: How does the water taste? Why: The sugar is still there in tiny pieces. The water is sweet and heavier.
-- We have night because the Sun goes round the Earth. **Answer: Not true**. Clue: Which one is spinning? Why: The Earth spins. Our side turns away from the Sun.
-- In a fair test you change only one variable. **Answer: True**. Clue: How would you know what made the difference? Why: Change one, measure one, and control the rest.
-- All insects have a pupa stage. **Answer: Not true**. Clue: Think of a grasshopper. Why: A young grasshopper looks like a small adult. It has no pupa.
-- With a lever, a small push can lift a heavy load. **Answer: True**. Clue: Which end moves farther? Why: The small push moves a long way, and the load moves a little.
-- Gravity pulls on you even when you sit still. **Answer: True**. Clue: What would happen if the chair broke? Why: Gravity pulls all the time. The chair holds you up.
-- The Moon makes its own light. **Answer: Not true**. Clue: What is the Moon made of? Why: The Moon is rock. It reflects light from the Sun.
-- Tap all the ways a plant can reproduce with one parent. Right: tubers, runners, cuttings, bulbs. Not right: pollination, seeds, fertilisation. Clue: With one parent, no seed is needed. Why: Pollination, fertilisation and seeds belong to sexual reproduction.
-- How does a flower make a seed? **Answer: pollination fertilisation a seed forms the seed grows**. Clue: The pollen must arrive before the cells can join. Why: pollination, then fertilisation, then a seed forms, then the seed grows.
-- You can get salt out of salty water with filter paper. **Answer: Not true**. Clue: How small are the dissolved pieces? Why: Dissolved salt goes through the paper. Evaporate the water instead.
-- A wide parachute falls more slowly than a narrow one. **Answer: True**. Clue: Which one catches more air? Why: A wide parachute has more air resistance.
 - Put the planets in order. Start nearest the Sun. **Answer: Mercury Venus Earth Mars**. Clue: Earth is the third planet. Why: Mercury, then Venus, then Earth, then Mars.
+- We have night because the Sun goes round the Earth. **Answer: Not true**. Clue: Which one is spinning? Why: The Earth spins. Our side turns away from the Sun.
+- When sugar dissolves, it is gone. **Answer: Not true**. Clue: How does the water taste? Why: The sugar is still there in tiny pieces. The water is sweet and heavier.
+- Everybody starts to grow into an adult at the same age. **Answer: Not true**. Clue: Are all your friends the same height? Why: It starts at different ages for different people. That is normal.
+- With a lever, a small push can lift a heavy load. **Answer: True**. Clue: Which end moves farther? Why: The small push moves a long way, and the load moves a little.
 - Burning paper makes new materials. **Answer: True**. Clue: Can you turn ash back into paper? Why: Burning makes ash, smoke and gases. It is irreversible.
+- You can get salt out of salty water with filter paper. **Answer: Not true**. Clue: How small are the dissolved pieces? Why: Dissolved salt goes through the paper. Evaporate the water instead.
+- The Moon makes its own light. **Answer: Not true**. Clue: What is the Moon made of? Why: The Moon is rock. It reflects light from the Sun.
+- All insects have a pupa stage. **Answer: Not true**. Clue: Think of a grasshopper. Why: A young grasshopper looks like a small adult. It has no pupa.
+- Tap all the reversible changes. Right: dissolving salt, freezing juice, melting ice, mixing sand and stones. Not right: frying an egg, burning wood, rusting iron, baking a cake. Clue: Ask: can I get the first material back? Why: Burning, baking, frying and rusting make new materials.
+- Now the outer planets. Start nearest the Sun. **Answer: Jupiter Saturn Uranus Neptune**. Clue: The biggest planet comes first here. Why: Jupiter, then Saturn, then Uranus, then Neptune.
+- How does a flower make a seed? **Answer: pollination fertilisation a seed forms the seed grows**. Clue: The pollen must arrive before the cells can join. Why: pollination, then fertilisation, then a seed forms, then the seed grows.
+- In a fair test you change only one variable. **Answer: True**. Clue: How would you know what made the difference? Why: Change one, measure one, and control the rest.
+- Gravity pulls on you even when you sit still. **Answer: True**. Clue: What would happen if the chair broke? Why: Gravity pulls all the time. The chair holds you up.
+- A wide parachute falls more slowly than a narrow one. **Answer: True**. Clue: Which one catches more air? Why: A wide parachute has more air resistance.
 
 ## Science story
 
@@ -3999,3 +4003,3261 @@ This is a real experiment. Do it away from the screen, with a grown-up. The app 
 5. So when you go to bed, children on the other side of the world are waking up.
 
 <!-- science end -->
+
+<!-- subjects start -->
+# The other subjects
+
+# Computing
+
+Set for the whole key stage; the split into years and the order are this app’s own plan.
+
+## Programming: selection, variables and procedures
+
+### 5Cp1 Make a program choose with if
+
+Small skills: find the question; make it a yes or no question; put the commands inside if; test both answers. Usual mistakes: tests only the case where the answer is yes. Stands on: 3Cp2.
+
+Picture: {"type":"code","lines":["when start","repeat 5","> if wall ahead",">> turn right","> forward 1"]}
+
+Programs can make decisions. We call this selection.
+
+An “if” block asks a question that has a yes or no answer. This question is the condition. If the answer is yes, the commands inside run. If it is no, they are skipped.
+
+A robot can ask “Is there a wall ahead?” If there is, it turns. If there is not, it does nothing special and carries on.
+
+- **selection**: choosing which commands to run
+- **condition**: a question with a yes or no answer that the program checks
+
+Worked example:
+
+1. I want a door to open only when the code is 4321.
+2. The condition is “code = 4321”. The command inside is “open the door”.
+3. I test it with 4321. The door opens.
+4. I also test it with 1111. The door stays shut, so the condition works both ways.
+
+Be careful: Always test with an answer that is no, as well as one that is yes.
+
+Remember: Condition true: do it. Condition false: skip it.
+
+- What is a condition? Options: a question with a yes or no answer | a list of commands | a kind of loop. **Answer: a question with a yes or no answer**. Why: The program checks if it is true.
+- “If score = 10, say You win.” The score is 7. What happens? Options: nothing is said | it says You win | the score becomes 10. **Answer: nothing is said**. Why: The condition is false, so the command is skipped.
+- (kept for the later remember check) Which tests are best for “if age is less than 12”? Options: one age under 12 and one age over 12 | only age 10 | no tests. **Answer: one age under 12 and one age over 12**. Why: You must see both what happens for yes and for no.
+
+### 5Cp2 Choose between two paths with if and else
+
+Small skills: write the condition; say what happens if it is true; say what happens if it is false; check that only one path runs. Usual mistakes: thinks both parts run. Stands on: 5Cp1.
+
+Picture: {"type":"code","lines":["when start","if temperature < 18","> heating on","else","> heating off"]}
+
+Sometimes we want one thing when the answer is yes and a different thing when it is no. Then we use “if … else”.
+
+Only one of the two parts runs. It is like a path that splits in two. You cannot walk down both.
+
+Many real machines work like this. If a room is colder than 18 degrees, the heating goes on. Else, it goes off.
+
+- **else**: what to do when the condition is false
+
+Worked example:
+
+1. A quiz asks: what is 7 times 8?
+2. The condition is “answer = 56”. If it is true, the program adds 1 to the score.
+3. Else, it says “Try again”.
+4. I type 54. The condition is false, so only “Try again” runs.
+
+Be careful: Two separate “if” blocks are not the same as if and else. With two separate blocks, both could run.
+
+Remember: If true, this. Else, that. Never both.
+
+- The room is 21 degrees. “If temperature is less than 18, heating on, else heating off.” What happens? Options: heating off | heating on | both. **Answer: heating off**. Why: 21 is not less than 18, so the else part runs.
+- How many of the two parts run each time? Options: only one | both | none. **Answer: only one**. Why: The condition is either true or false.
+- (kept for the later remember check) “If it rains, take a coat, else take a hat.” It is dry. What do you take? Options: a hat | a coat | both. **Answer: a hat**. Why: It does not rain, so follow the else part.
+
+### 5Cp3 Remember things with a variable
+
+Small skills: give it a clear name; set the first value; change it when something happens; say its value after each line. Usual mistakes: forgets to set the variable back to 0 at the start. Stands on: 3Cp1.
+
+Picture: {"type":"code","lines":["when start","set score to 0","repeat 3","> change score by 5","say score"]}
+
+A program often has to remember something, such as a score or the number of lives. It keeps it in a variable.
+
+Think of a variable as a box with a name on it. The value is inside. The program can look at it, replace it or change it.
+
+“Set score to 0” puts 0 in the box. “Change score by 5” adds 5 to what is there.
+
+- **variable**: a named place in a program that holds a value
+- **value**: the number or word in a variable
+
+Worked example:
+
+1. The program says: set score to 0. Repeat 3: change score by 5. Say score.
+2. At the start, the score is 0.
+3. After each time round the loop it is 5, then 10, then 15.
+4. The program says 15.
+
+Be careful: “Set” replaces the old value. “Change by” adds to it. They are easy to mix up.
+
+Remember: A name on the box, a value inside. Set replaces. Change adds.
+
+- Lives is 3. Then “change lives by −1”. What is lives now? Options: 2 | 4 | −1. **Answer: 2**. Why: It takes 1 away from 3.
+- Points is 8. Then “set points to 2”. What is points now? Options: 2 | 10 | 6. **Answer: 2**. Why: Set replaces the old value.
+- (kept for the later remember check) Why do we set the score to 0 at the start of a game? Options: so the last game’s score is gone | to end the game | to make it faster. **Answer: so the last game’s score is gone**. Why: The variable keeps its old value until you set it.
+
+### 5Cp4 Repeat until something happens
+
+Small skills: decide if you know how many times; if not, use until; choose the condition that stops the loop. Usual mistakes: writes a condition that never becomes true. Stands on: 3Cp2, 5Cp1.
+
+Picture: {"type":"code","lines":["when start","repeat until at flag","> if wall ahead",">> turn right","> forward 1"]}
+
+“Repeat 4” is good when you know how many times. But often you do not know.
+
+“Repeat until” goes round again and again until a condition becomes true. A robot can move until it touches the flag.
+
+If the condition never becomes true, the loop never stops. This is called an infinite loop. Sometimes we want one, such as a clock that always runs.
+
+- **infinite loop**: a loop that never stops
+
+Worked example:
+
+1. A robot is in a corridor. I do not know how long it is.
+2. “Repeat 6: forward” is wrong if the corridor has 9 squares.
+3. “Repeat until wall ahead: forward” works for every length.
+4. So one program can do many jobs.
+
+Be careful: Look inside your loop. Something must make the condition become true.
+
+Remember: Know the number? Repeat. Do not know? Repeat until.
+
+- When is “repeat until” better than “repeat 10”? Options: when you do not know how many times | when it is always 10 | when nothing repeats. **Answer: when you do not know how many times**. Why: The condition decides when to stop.
+- “Repeat until score = 5: say hello.” The score never changes from 0. What happens? Options: it never stops | it says hello 5 times | it says nothing. **Answer: it never stops**. Why: Nothing makes the score become 5.
+- (kept for the later remember check) A game should run while you have lives. Which condition should stop it? Options: lives = 0 | lives = 3 | repeat 3. **Answer: lives = 0**. Why: The game ends when there are no lives left.
+
+### 5Cp5 Make your own block for each part
+
+Small skills: find a job that is done more than once; give it a name; write it once; call it when you need it. Usual mistakes: copies the same commands many times. Stands on: 3Cp3.
+
+Picture: {"type":"code","lines":["define draw square","> repeat 4",">> forward 3",">> turn right","when start","> draw square","> forward 5","> draw square"]}
+
+A long program is hard to read. So we split the problem into parts and give each part its own block. This is a procedure.
+
+You write the commands once under a name, such as “draw square”. Then you use the name each time you need it.
+
+If there is a bug in the square, you fix it in one place, and every square is right.
+
+- **procedure**: a part of a program with its own name
+- **call**: use a procedure by its name
+
+Worked example:
+
+1. I want a row of three houses.
+2. A house is a square and a triangle. So I make the procedures “square” and “roof”.
+3. Then I make “house”: call square, then call roof.
+4. My main program is short: repeat 3, house, forward 5.
+
+Be careful: Writing a procedure does not run it. It runs only when you call it.
+
+Remember: Split, name, write once, use many times.
+
+- What is the main reason to use a procedure? Options: write once, use many times | make the screen bigger | stop the program. **Answer: write once, use many times**. Why: You do not copy the same commands.
+- You wrote “draw star” but no star appears. What is a likely reason? Options: nothing calls it | the star is shy | it runs too often. **Answer: nothing calls it**. Why: A procedure runs only when it is called.
+- (kept for the later remember check) “Draw square” has a bug, and you use it 10 times. How many places must you fix? Options: 1 | 10 | 11. **Answer: 1**. Why: The commands are written in one place.
+
+### 5Cp6 Control and simulate real things
+
+Small skills: name the sensor; choose the condition; choose what the machine does; check it again and again. Usual mistakes: forgets that the program must keep checking. Stands on: 5Cp2, 3Cp5.
+
+Picture: {"type":"pics","v":"steps","items":[["🌡️","sensor: how warm is it?"],["🤔","program: is it less than 18?"],["🔥","output: heating on"],["🔁","check again"]]}
+
+Programs do not only live on a screen. They control real machines: lifts, street lights, washing machines and robots.
+
+A sensor is an input that measures the real world, such as light, heat or movement. The program checks the value and decides what to do. A motor, a light or a buzzer is the output.
+
+We can also make a model of a real system on a screen. This is a simulation. It lets us test ideas safely and cheaply.
+
+- **sensor**: an input that measures something, such as light or heat
+- **simulation**: a model of something real that runs on a computer
+
+Worked example:
+
+1. A street light should come on when it is dark.
+2. The input is a light sensor. The condition is “light is less than 20”.
+3. If it is true, the lamp goes on. Else, the lamp goes off.
+4. All of this is in a loop that never stops, so the lamp is right day and night.
+
+Be careful: A simulation is only as good as its rules. The real world can still surprise us.
+
+Remember: Sense, decide, act, and do it again.
+
+- Which one is a sensor? Options: a part that measures light | a lamp | a motor. **Answer: a part that measures light**. Why: A sensor is an input. It measures.
+- Why does the street light program use a loop that never stops? Options: the light changes all day and night | lamps like loops | to save the file. **Answer: the light changes all day and night**. Why: It must keep checking.
+- (kept for the later remember check) Why do pilots learn in a simulator? Options: mistakes there are safe | it flies them home | real planes have no computers. **Answer: mistakes there are safe**. Why: A simulation lets them practise without danger.
+
+### 5Cp7 Explain an algorithm and correct it
+
+Small skills: make a table of the values; go line by line; compare with what you want; test the smallest and the biggest case. Usual mistakes: reads what they wanted to write, not what is there. Stands on: 3Cp4, 5Cp3.
+
+Picture: {"type":"table","rows":[["Time round","n","total"],["start","1","0"],["1st","2","1"],["2nd","3","3"],["3rd","4","6"]]}
+
+You can explain a program without running it. Make a trace table. It shows the value of each variable after every line.
+
+A trace table also finds bugs, because you see the exact line where a value goes wrong.
+
+Test the edges. If a program is for 1 to 10, try 1, 10, 0 and 11. Many bugs hide at the edges.
+
+- **trace table**: a table of the values of the variables, step by step
+
+Worked example:
+
+1. This program adds 1, 2 and 3: set n to 1, set total to 0. Repeat 3: change total by n, change n by 1.
+2. First time round: total is 1, and n becomes 2.
+3. Second time: total is 1 + 2, so it is 3, and n becomes 3.
+4. Third time: total is 6. That is right, because 1 + 2 + 3 = 6.
+
+Be careful: Read what the code says, not what you hope it says.
+
+Remember: Trace each line. Test the edges.
+
+- n is 3 and total is 3. The next line is “change total by n”. What is total? Options: 6 | 3 | 33. **Answer: 6**. Why: 3 + 3 = 6.
+- A program is for the numbers 1 to 100. Which are the best edge tests? Options: 0, 1, 100 and 101 | 50 and 51 | only 7. **Answer: 0, 1, 100 and 101**. Why: Edges are just inside and just outside.
+- (kept for the later remember check) What does a trace table show? Options: the value of each variable at each step | the colours of the blocks | who wrote the program. **Answer: the value of each variable at each step**. Why: You can see when a value goes wrong.
+
+## Networks and the web
+
+### 5Cp8 Explain how the internet sends things
+
+Small skills: split the message into packets; send them through routers; put them together again; name two services. Usual mistakes: thinks a message travels in one piece. Stands on: 3Cp6.
+
+Picture: labelled drawing: packets
+
+When you send a photo, it does not travel in one piece. It is split into small packets.
+
+Each packet carries the address of the place it is going to. Routers pass the packets on. They can take different paths.
+
+At the end, the computer puts them back in order. If one is missing, it asks for that packet again.
+
+The internet is the network. It provides many services: the World Wide Web, email, video calls and shared documents.
+
+- **packet**: a small piece of a message sent over a network
+- **service**: something the internet lets us do, such as email
+
+Worked example:
+
+1. I send a drawing to a friend in another country.
+2. It is split into packets with the numbers 1, 2, 3 and 4.
+3. Packet 3 takes a longer path and arrives last.
+4. My friend’s computer uses the numbers to put them in order.
+
+Be careful: The web is one service on the internet. Email and video calls are others.
+
+Remember: Split, address, route, join.
+
+- What is a packet? Options: a small piece of a message | a wire | a password. **Answer: a small piece of a message**. Why: Big messages are split into many packets.
+- Packet 2 arrives after packet 3. What does the computer do? Options: puts them in order by number | throws both away | sends packet 3 back. **Answer: puts them in order by number**. Why: Each packet has a number.
+- (kept for the later remember check) Which one is a service on the internet? Options: email | a mouse | a desk. **Answer: email**. Why: Email uses the network to send messages.
+
+### 5Cp9 Know how search results are chosen and ranked
+
+Small skills: know that programs visit pages; know what an index is; name things that move a page up; spot adverts. Usual mistakes: thinks a person chooses the results. Stands on: 3Cp7.
+
+Picture: {"type":"pics","v":"steps","items":[["🤖","programs visit pages"],["📇","make an index"],["🔑","match your words"],["🏆","put in order"]]}
+
+Search engines use programs called web crawlers. They visit pages, follow links and note the words. The notes go into a huge list, called an index.
+
+When you search, the engine looks in its index, not at the whole web. That is why it is so fast.
+
+Then it ranks the results. It uses rules, such as: does the page have your words, do other good pages link to it, and is it up to date?
+
+Rank does not mean truth. Some places at the top are adverts.
+
+- **index**: a huge list of words and the pages they are on
+- **rank**: put in order, with the best match first
+
+Worked example:
+
+1. I search for: volcano facts for kids.
+2. The engine finds pages in its index that have these words.
+3. A museum page has all of them, and many schools link to it. It is ranked near the top.
+4. Above it there is a result marked “Sponsored”. That company paid to be there.
+
+Be careful: A page can be first because someone paid, or because it is popular. That does not make it right.
+
+Remember: Crawl, index, match, rank.
+
+- What does a web crawler do? Options: visits pages and notes what is on them | writes the web | fixes broken computers. **Answer: visits pages and notes what is on them**. Why: It follows links from page to page.
+- Why is a search so fast? Options: it looks in an index made before | it reads every page again | a person is very quick. **Answer: it looks in an index made before**. Why: The work was done before you searched.
+- (kept for the later remember check) Which one can help a page to rank high? Options: other good pages link to it | it has a blue background | it is very long. **Answer: other good pages link to it**. Why: Links from good pages are a sign that it is useful.
+
+### 5Cp10 Judge if information can be trusted
+
+Small skills: ask who made it; ask why; look at the date; check with another source; notice made-up pictures. Usual mistakes: trusts a page because it looks nice. Stands on: 5Cp9.
+
+Picture: {"type":"pics","v":"vs","items":[["More likely good",[["🏛️","names its author"],["📅","has a date"],["🔗","says where facts come from"]]],["Be careful",[["❓","no name"],["📢","wants you to buy"],["😱","tries to shock you"]]]]}
+
+Anyone can put a page on the web. So we must be discerning. That means that we judge how good something is.
+
+Ask four questions. Who made it? Why did they make it? When was it written? Do other good sources agree?
+
+Pictures and videos can be changed or made by artificial intelligence. A chatbot can also give an answer that sounds sure but is wrong. So check important facts.
+
+- **source**: where information comes from
+- **bias**: showing only one side, on purpose or not
+
+Worked example:
+
+1. A page says: “Our juice makes you clever!”
+2. Who made it? A juice company. Why? To sell juice. So there may be bias.
+3. I look for another source. A health website says that no juice makes you clever.
+4. I trust the health website more.
+
+Be careful: A nice design does not make a page true.
+
+Remember: Who, why, when, and who agrees?
+
+- A toy company writes that its toy is the best. What must you think about? Options: it wants to sell the toy | it must be true | the page is too short. **Answer: it wants to sell the toy**. Why: The company gains if you believe it.
+- What should you do with an important fact from a chatbot? Options: check it in another good source | believe it | share it at once. **Answer: check it in another good source**. Why: It can sound sure and still be wrong.
+- (kept for the later remember check) What is bias? Options: showing only one side | a kind of cable | a strong password. **Answer: showing only one side**. Why: One side is left out, so the picture is not fair.
+
+## Data and digital work
+
+### 5Cp11 Use a spreadsheet to answer questions
+
+Small skills: put labels at the top; put one thing in each cell; use a formula; change a value and look again. Usual mistakes: types the answer and not the formula. Stands on: 3Cp8.
+
+Picture: {"type":"table","rows":[["","A","B","C"],["1","Item","Price","Number"],["2","Pens","2","5"],["3","Books","4","3"]]}
+
+A spreadsheet is a table that can calculate. Each box is a cell. Its name comes from its column and row, such as B2.
+
+A formula starts with an equals sign. “=B2*C2” multiplies the number in B2 by the number in C2. The star means times.
+
+If you change a number, the formula works out the answer again. So you can ask “What if?”
+
+- **cell**: one box in a spreadsheet
+- **formula**: a rule that calculates, and starts with an equals sign
+
+Worked example:
+
+1. Pens cost £2 each, and I need 5. B2 is 2, and C2 is 5.
+2. In D2 I type =B2*C2. The cell shows 10.
+3. What if a pen costs £3? I change B2 to 3.
+4. D2 changes by itself to 15.
+
+Be careful: Do not type 10 as the answer. If the price changes, 10 will be wrong.
+
+Remember: One thing in each cell. Let the formula work.
+
+- Look at the table. What is in cell B3? Options: 4 | 2 | 3. **Answer: 4**. Why: Go to column B and row 3.
+- What does a formula start with? Options: an equals sign | a full stop | a question mark. **Answer: an equals sign**. Why: The equals sign tells the spreadsheet to calculate.
+- (kept for the later remember check) A2 is 6 and B2 is 7. What does =A2*B2 show? Options: 42 | 13 | 67. **Answer: 42**. Why: The star means times, and 6 × 7 = 42.
+
+## Staying safe online
+
+### 5Cp12 Protect yourself and others online
+
+Small skills: spot a trick; keep accounts safe; think about what stays online; know three ways to report. Usual mistakes: clicks first and thinks later. Stands on: 3Cp10.
+
+Picture: {"type":"pics","v":"vs","items":[["Signs of a trick",[["⏰","“Hurry!”"],["🎁","“You have won!”"],["🔗","a strange link"]]],["What to do",[["✋","do not click"],["🗣️","tell an adult"],["🚩","report it"]]]]}
+
+Some messages try to trick you into giving a password or money. This is called phishing. They often say “Hurry!” or “You have won!”
+
+What you post can stay online for years, even if you delete it. Someone may have copied it. This trail is your digital footprint.
+
+Some people pretend to be children. Never agree to meet someone you know only online, and never send photos of yourself to them.
+
+You can report a worry in many ways: tell a parent or teacher, use the report button, or call Childline free in the UK on 0800 1111. In another country, your grown-up can help you find the right place.
+
+- **phishing**: a trick message that tries to steal your information
+- **digital footprint**: everything about you that stays online
+
+Worked example:
+
+1. An email says: “Your account closes in one hour! Click here and type your password.”
+2. It wants me to hurry. That is a warning sign.
+3. I do not click. I tell a grown-up, and we go to the real website in our own way.
+4. The account is fine. We report the email as phishing.
+
+Be careful: A real company does not ask for your password in a message.
+
+Remember: Stop, think, check, tell.
+
+- Which is a sign of phishing? Options: “Hurry! Type your password now!” | “See you at school on Monday.” | “Happy birthday, from Gran.”. **Answer: “Hurry! Type your password now!”**. Why: Tricks try to make you act fast.
+- You delete a post. Is it always gone? Options: no, someone may have a copy | yes, always | yes, after one minute. **Answer: no, someone may have a copy**. Why: Others can copy it or take a picture of the screen.
+- (kept for the later remember check) An online friend you have never met wants to meet you. What do you do? Options: say no and tell an adult | go alone | give them your address. **Answer: say no and tell an adult**. Why: You cannot know who they really are.
+
+## Computing: the lines and where each is taught
+
+! also needs another person, ^ also needs real things, ~ is planned for the next year.
+
+- Computing: Design, write and debug programs that reach a goal, including controlling or simulating physical systems; solve problems by splitting them into smaller parts **5Cp5,5Cp6**
+- Computing: Use sequence, selection and repetition; work with variables and various forms of input and output **5Cp1,5Cp2,5Cp3,5Cp4**
+- Computing: Use logical reasoning to explain how simple algorithms work and to detect and correct errors **5Cp7**
+- Computing: Understand how networks and the internet provide services, and what they offer for communication and working together **5Cp8**
+- Computing: Use search technologies, know how results are selected and ranked, and judge digital content **5Cp9,5Cp10**
+- Computing: Select, use and combine software to collect, analyse, evaluate and present data and information **5Cp11^**
+- Computing: Use technology safely, respectfully and responsibly; know a range of ways to report concerns **5Cp12**
+
+## Computing: games
+
+- Tap all the conditions. Right: is there a wall ahead, is the score more than 10, is the key pressed, is it dark. Not right: move 10 steps, play a sound, turn left, say hello. Clue: A condition can be true or false. Why: “Move 10 steps” is a command. It cannot be true or false.
+- Tap all the things to keep in a variable in a game. Right: the score, the lives left, the player’s name, the time left. Not right: the green flag, a turn block, the mouse, the speaker. Clue: Can it change while the game runs? Why: The mouse is an input device, not a value.
+- Tap all the sensors. Right: a light sensor, a heat sensor, a movement sensor, a microphone. Not right: a motor, a lamp, a buzzer, a speaker. Clue: Does it measure, or does it act? Why: A buzzer makes a sound. It is an output.
+- Tap all the services on the internet. Right: email, the World Wide Web, video calls, shared documents. Not right: a keyboard, a router cable, a printer, a battery. Clue: A service is something you can do, not a thing you can hold. Why: A router cable is part of the network. It is not a service.
+- Tap all the signs that a source may be good. Right: it names the author, it gives a date, it says where facts come from, other sources agree. Not right: it has no author, it only wants you to buy, it tries to shock you, the facts are ten years out of date. Clue: Think: who, why, when, who agrees? Why: A page that tries to shock you may only want clicks.
+- Tap all the signs of a trick message. Right: it says hurry, it asks for your password, it says you have won a prize, it has a strange link. Not right: it is from your teacher about homework, it uses your friend’s usual words, it asks for nothing, it is a library reminder you expected. Clue: Does it push you to act fast or give something away? Why: A strange link can take you to a false page.
+- A quiz checks an answer. Order: ask the question > get the answer > check if it is right > show the message. Clue: The program needs the answer before it can check it.
+- Follow the value: set n to 2, change n by 3, change n by 4. Order: 2 > 5 > 9. Clue: Work out the value after each line.
+- Draw a street with procedures. Order: split the picture into parts > write a procedure for each part > call them in the main program > run and test. Clue: Think before you build.
+- A street light works by itself. Order: the sensor measures the light > the program checks the value > the lamp goes on > the program checks again. Clue: Measure before you decide.
+- Send a photo over the internet. Order: split it into packets > send them through routers > put the packets in order > show the photo. Clue: It must be split before it can be sent.
+- How a search engine works. Order: crawlers visit pages > the words go into an index > you type key words > the results are ranked. Clue: The index is ready before you search.
+- Plan a party in a spreadsheet. Order: write the labels > type the prices and numbers > add a formula > change a value and look again. Clue: The formula needs numbers to work on.
+- You get a strange message. Order: do not click > tell an adult > report it > block the sender. Clue: Stop before you do anything else.
+- If the condition is false, the commands inside “if” are skipped. **True**. Clue: What does the robot do when there is no wall? Why: The program jumps past them and carries on.
+- In “if … else”, both parts can run at the same time. **Not true**. Clue: Can the condition be true and false together? Why: Only one part runs.
+- “Set score to 5” adds 5 to the score. **Not true**. Clue: Which word means add: set, or change? Why: Set replaces the value with 5.
+- A loop that never stops is called an infinite loop. **True**. Clue: Does the word infinite mean that it has an end? Why: Infinite means without an end.
+- You should always use “repeat 10” when you do not know how many times. **Not true**. Clue: What if you need 11? Why: Use repeat until, with a good condition.
+- If you fix a procedure once, it is fixed everywhere you call it. **True**. Clue: How many copies of the commands are there? Why: There is only one copy.
+- Many bugs hide at the edges, such as the first and the last number. **True**. Clue: Think of a loop that runs one time too few. Why: Being one out is a very common bug.
+- The first search result is always true. **Not true**. Clue: What does rank really tell you? Why: Rank is about matching and links, not about truth.
+- A photo online always shows something real. **Not true**. Clue: Can a computer make or change a picture? Why: Pictures can be changed or made by artificial intelligence.
+- If you change a number, the formula works out a new answer. **True**. Clue: Why do we use a formula and not a typed answer? Why: It uses the numbers in the cells, whatever they are.
+- A real company will ask for your password by email. **Not true**. Clue: Who needs to know your password? Why: Nobody should ask you for it in a message.
+
+## Computing: real tasks
+
+- **Be the internet** (5Cp8): How does a message travel in packets? Needs: a sheet of paper, scissors for the grown-up, two or more people. Steps: Write a message or draw a picture on the paper. The grown-up cuts it into six pieces. Number each piece and write the address on it. Pass the pieces to the other person by different paths, in any order. Hide one of them! Can they put it together and say which packet is missing? Safety: Only the grown-up uses the scissors.
+- **Plan a real party** (5Cp11): How much would a small party cost? Needs: paper, or a spreadsheet, some real prices. Steps: List five things to buy, with the price and the number of each. Work out each cost, and then the total. Use formulas if you have a spreadsheet. Change one price. What happens to the total? Write one sentence: is it more or less than you expected? Safety: This is only a plan. Do not buy anything.
+
+## Computing: story
+
+**A photo in pieces** (5Cp8)
+
+1. You send a photo to a friend far away. It is too big to travel in one piece.
+2. So your computer cuts it into packets. Each one gets a number and an address, like a small letter.
+3. Routers pass the packets on. One way is busy, so some packets take another way.
+4. They arrive in the wrong order. Packet 3 is missing! Your friend’s computer asks for it again.
+5. Packet 3 comes at last. The computer puts them all in order, and the photo is there.
+
+# History
+
+Set for the whole key stage; the split into years and the order are this app’s own plan.
+
+## Settlers and invaders in Britain
+
+### 5Hi1 Explain why the Anglo-Saxons and Scots came
+
+Small skills: say what happened in AD 410; name the groups; give more than one reason; sort push and pull. Usual mistakes: gives only one reason. Stands on: 3Hi1.
+
+Picture: {"type":"time","items":[["AD 43","🏛️ the Romans conquer"],["AD 410","⛵ Roman army gone"],["AD 450","🛶 Anglo-Saxons settle"],["AD 793","⚔️ Vikings raid"],["AD 1066","👑 the Normans"]]}
+
+The Romans ruled much of Britain for nearly 400 years. By about AD 410, their army had left to defend other parts of the empire.
+
+Now Britain was open to others. The Scots came from Ireland to the north and west of what is now Scotland. The Picts already lived in the north. Angles, Saxons and Jutes came across the North Sea, from what is now Germany, Denmark and the Netherlands.
+
+Why did they come? Some reasons pushed them: floods and poor farmland at home. Some pulled them: good land and few soldiers in Britain. Some may have been invited to fight for the Britons.
+
+- **settler**: a person who goes to live in a new place
+- **migration**: moving from one place to live in another
+
+Worked example:
+
+1. A farmer’s fields by the North Sea are under water every winter. This pushes him to leave.
+2. He hears that Britain has good soil. This pulls him to go there.
+3. His brother already lives there. That pulls him, too.
+4. So one person can have many reasons at the same time.
+
+Be careful: They did not all come in one day as one army. Families came over many years.
+
+Remember: Romans leave. Push and pull. Many groups, many years.
+
+- What happened by about AD 410? Options: the Roman army had left Britain | the Vikings had left | London burned. **Answer: the Roman army had left Britain**. Why: The army was needed in other parts of the empire.
+- Which is a push reason? Options: floods at home | good soil in Britain | few soldiers in Britain. **Answer: floods at home**. Why: A push makes you leave your home.
+- (kept for the later remember check) Where did the Angles and Saxons come from? Options: across the North Sea | from Egypt | from Greece. **Answer: across the North Sea**. Why: They came from what is now Germany, Denmark and the Netherlands.
+
+### 5Hi2 Use place names to find settlers
+
+Small skills: look at the end of the name; match it with a meaning; look for a pattern on the map; check with other evidence. Usual mistakes: thinks one name proves everything. Stands on: 5Hi1.
+
+Picture: {"type":"table","rows":[["Ending","Meaning","Settlers"],["-ham","village","Anglo-Saxon"],["-ton","farm or village","Anglo-Saxon"],["-ford","river crossing","Anglo-Saxon"],["-by","village","Viking"],["-thorpe","small farm","Viking"]]}
+
+Settlers gave names to their villages, and many of these names are still on the map.
+
+Anglo-Saxon names often end in -ham, -ton or -ford. Birmingham was the home of the people of a man called Beorma. Viking names often end in -by or -thorpe, such as Whitby and Scunthorpe.
+
+If we mark all the -by names on a map, most are in the north and east of England. This matches the part where Vikings ruled.
+
+- **evidence**: facts and clues that support an answer
+
+Worked example:
+
+1. I look at the name Grimsby.
+2. It ends in -by, so it may be a Viking name. “Grim’s village” is a likely meaning.
+3. Is it in the north or east? Yes, it is on the east coast.
+4. Both clues agree. So I can be quite sure.
+
+Be careful: Names can change over time. One name is a clue. A pattern of many names is better evidence.
+
+Remember: Read the ending. Look for a pattern.
+
+- Look at the table. Who probably named Derby? Options: Vikings | Romans | Egyptians. **Answer: Vikings**. Why: It ends in -by.
+- What does -ford tell you about Oxford? Options: there was a place to cross a river | there was a car factory | it was on a hill. **Answer: there was a place to cross a river**. Why: A ford is a shallow place where you can cross.
+- (kept for the later remember check) Why is a map of many names better than one name? Options: a pattern is stronger evidence | maps are pretty | names are short. **Answer: a pattern is stronger evidence**. Why: One name could have another story.
+
+### 5Hi3 Describe how Christianity spread
+
+Small skills: say what people believed before; name the two routes; say what monks did; say what changed. Usual mistakes: thinks everyone changed at once. Stands on: 5Hi1.
+
+Picture: {"type":"pics","v":"steps","items":[["⛪","Iona, AD 563"],["📖","Canterbury, AD 597"],["🌊","Lindisfarne, AD 635"],["✍️","beautiful books"]]}
+
+At first, most Anglo-Saxons had many gods. Woden, Thunor and Frig gave us Wednesday, Thursday and Friday.
+
+Christianity came by two routes. From Ireland, Columba started a monastery on the island of Iona in AD 563. From Rome, the Pope sent Augustine to Kent, where he arrived in AD 597 and started a church at Canterbury.
+
+From Iona, Aidan went to Lindisfarne, in the north-east. The monks there made the beautiful Lindisfarne Gospels.
+
+Monks could read and write. Much of what we know comes from one of them, Bede, who finished a history of the English people in AD 731.
+
+- **monastery**: a place where monks live, work and pray
+- **convert**: change to a new religion
+
+Worked example:
+
+1. Bede wrote that Christianity was a very good change.
+2. Who was Bede? He was a monk.
+3. So he had his own point of view. He may leave out what others thought.
+4. His book is very useful, but I need other evidence as well.
+
+Be careful: People did not all change at once. Kings often converted first, and some changed back.
+
+Remember: From Ireland to Iona. From Rome to Canterbury.
+
+- Where did Augustine start his church? Options: Canterbury | Iona | Lindisfarne. **Answer: Canterbury**. Why: He came from Rome to Kent in AD 597.
+- Which day is named after the god Woden? Options: Wednesday | Monday | Sunday. **Answer: Wednesday**. Why: Woden’s day became Wednesday.
+- (kept for the later remember check) Why must we think carefully about what Bede wrote? Options: he was a monk with his own point of view | he could not write | he lived in Egypt. **Answer: he was a monk with his own point of view**. Why: A writer’s own beliefs can change what they tell us.
+
+### 5Hi4 Judge if the Vikings were only raiders
+
+Small skills: describe a raid; describe trade and farms; ask who wrote the source; give a balanced answer. Usual mistakes: believes only one side. Stands on: 5Hi1, 5Hi2.
+
+Picture: {"type":"pics","v":"vs","items":[["As raiders",[["⚔️","attacked monasteries"],["💰","took gold"],["🔥","burned homes"]]],["As settlers",[["🌾","farmed"],["⚖️","traded"],["🏘️","built towns such as York"]]]]}
+
+In AD 793, Vikings attacked the monastery at Lindisfarne. They came from what is now Norway, Denmark and Sweden in fast longships. Monasteries had gold and no soldiers.
+
+Later, many came to stay. They farmed, made fine jewellery, and traded with places as far away as Baghdad. In York, which they called Jorvik, archaeologists found shoes, combs and even a sock.
+
+So why do people think only of raids? Because monks wrote the stories, and the monks were the ones who were attacked.
+
+- **raid**: a sudden attack to steal things
+- **trade**: buying and selling
+
+Worked example:
+
+1. A monk writes: “Never before has such terror appeared in Britain.”
+2. This is a real source. It shows how frightened people were.
+3. But it was written by people on one side.
+4. The finds at York show another side: craft, trade and family life. A fair answer uses both.
+
+Be careful: Viking helmets had no horns. That idea comes from costumes made in the 1800s.
+
+Remember: Raiders and traders. Ask who wrote it.
+
+- Why did Vikings attack monasteries? Options: they had gold and no soldiers | they were very warm | they wanted to pray. **Answer: they had gold and no soldiers**. Why: They were easy to rob.
+- What do the finds at York tell us? Options: Vikings were also craft workers and traders | Vikings had cars | nobody lived there. **Answer: Vikings were also craft workers and traders**. Why: Shoes, combs and coins show everyday life.
+- (kept for the later remember check) Why do many old stories show only the bad side? Options: monks who were attacked wrote them | Vikings asked them to | nobody saw a raid. **Answer: monks who were attacked wrote them**. Why: The writer’s side matters.
+
+### 5Hi5 Explain how England became one kingdom
+
+Small skills: name Alfred and Athelstan; explain the Danelaw and Danegeld; follow events to 1066; say why 1066 matters. Usual mistakes: mixes up the order of the kings. Stands on: 5Hi4.
+
+Picture: {"type":"time","items":[["878","🛡️ Alfred wins at Edington"],["927","👑 Athelstan, first king of England"],["1016","⛵ Cnut, a Danish king"],["1042","⛪ Edward the Confessor"],["1066","🏹 Hastings"]]}
+
+In AD 878, King Alfred of Wessex beat the Viking leader Guthrum at Edington. They agreed to split the land. The Viking part was later called the Danelaw.
+
+Alfred built strong towns called burhs, started a navy, and had books put into English. His grandson Athelstan took York and, in 927, became the first king of all England.
+
+Later Vikings came back. King Ethelred paid them to go away. This money was called Danegeld. But they returned for more. In 1016, the Danish king Cnut became king of England.
+
+Edward the Confessor died in January 1066 with no children. Three men wanted his crown. William of Normandy won it at the Battle of Hastings.
+
+- **Danelaw**: the part of England ruled by Vikings
+- **Danegeld**: money paid to Vikings so that they would not attack
+
+Worked example:
+
+1. Was it a good idea to pay Danegeld?
+2. For: it stopped an attack for a time, and lives were saved.
+3. Against: the Vikings saw that they could get more, so they came back.
+4. I think it helped for a short time but not for long. That is a judgement with reasons.
+
+Be careful: Alfred was king of Wessex, not of all England. Athelstan was the first king of all England.
+
+Remember: Alfred defends, Athelstan unites, Edward dies in 1066.
+
+- Who was the first king of all England? Options: Athelstan | Alfred | Guthrum. **Answer: Athelstan**. Why: He ruled all of it from 927.
+- What was Danegeld? Options: money paid to stop Viking attacks | a Viking ship | a kind of bread. **Answer: money paid to stop Viking attacks**. Why: It worked only for a short time.
+- (kept for the later remember check) Why was there a problem when Edward the Confessor died? Options: he had no children to follow him | he had no castle | he had lost his crown. **Answer: he had no children to follow him**. Why: Three men said that they should be king.
+
+## Ancient Greece
+
+### 5Hi6 Describe Greece and its city states
+
+Small skills: find it on a map; say why there were many states; compare Athens and Sparta. Usual mistakes: thinks Greece was one country with one king. Stands on: 3Hi7.
+
+Picture: {"type":"pics","v":"vs","items":[["Athens",[["🎭","plays and ideas"],["🗳️","voting"],["⛵","navy"]]],["Sparta",[["🛡️","soldiers"],["🏃","hard training"],["👑","two kings"]]]]}
+
+Ancient Greece was not one country. Mountains and sea cut it into small parts. Each city, with its farms, was a state with its own laws. The Greeks called it a polis.
+
+Athens was famous for ideas, plays and its navy. Boys from rich families went to school.
+
+Sparta was famous for its army. Boys left home at seven to train as soldiers. Girls did sport, too, and had more freedom than girls in Athens.
+
+Many people in both states were slaves, who had no freedom at all.
+
+- **city state**: a city with the land round it that rules itself
+
+Worked example:
+
+1. Why did Athens have a strong navy?
+2. Athens is near the sea, and it needed grain from other lands.
+3. Ships had to be protected.
+4. So the place where people live can shape what they do.
+
+Be careful: Greeks shared a language and gods, but the states often fought each other.
+
+Remember: Many states, one language. Athens: ideas. Sparta: soldiers.
+
+- Why did Greece have many separate states? Options: mountains and sea divided it | it had one king | it was very flat. **Answer: mountains and sea divided it**. Why: It was hard to travel between the parts.
+- Which state was famous for training soldiers? Options: Sparta | Athens | York. **Answer: Sparta**. Why: Boys began to train at seven.
+- (kept for the later remember check) What did the Greek states share? Options: a language and gods | one king | one army all the time. **Answer: a language and gods**. Why: They came together for games and festivals.
+
+### 5Hi7 Explain how Greek democracy worked
+
+Small skills: say what the word means; say who could vote; say who could not; compare with now. Usual mistakes: thinks everyone could vote. Stands on: 5Hi6.
+
+Picture: {"type":"chart","step":50000,"items":[{"label":"could vote","value":40000},{"label":"could not vote","value":210000}]}
+
+In about 508 BC, Athens began a new way to rule. It was called democracy, from two Greek words: demos, the people, and kratos, power.
+
+Citizens met on a hill called the Pnyx. They listened to speeches and voted on laws by raising their hands.
+
+But only free men born in Athens were citizens. Women, slaves and people from other places could not vote. The chart shows one estimate.
+
+Today, in the United Kingdom, we do not all vote on each law. We choose people to speak for us in Parliament. This is a representative democracy.
+
+- **democracy**: a way to rule in which the people have the power to choose
+- **citizen**: a person who belongs to a state and has rights there
+
+Worked example:
+
+1. Was Athens fair? I look at both sides.
+2. For its time, it was new. A poor citizen had the same vote as a rich one.
+3. But most people in Athens had no vote.
+4. So it was a start, but it was not fair in the way we think of today.
+
+Be careful: The numbers in the chart are only an estimate. Nobody counted everyone.
+
+Remember: Demos and kratos: people and power. But only some people.
+
+- What does the word democracy come from? Options: people and power | king and crown | sea and ship. **Answer: people and power**. Why: Demos means the people. Kratos means power.
+- Who could vote in Athens? Options: free men who were citizens | everyone over 10 | only the king. **Answer: free men who were citizens**. Why: Women, slaves and people from other places could not.
+- (kept for the later remember check) How is democracy in the United Kingdom different? Options: we choose people to speak for us | we vote on every law on a hill | nobody votes. **Answer: we choose people to speak for us**. Why: Members of Parliament vote on the laws.
+
+### 5Hi8 Describe Greek beliefs, games and theatre
+
+Small skills: name some gods; describe the first Olympics; say how we know; link to now. Usual mistakes: thinks the myths are history. Stands on: 5Hi6.
+
+Picture: {"type":"pics","v":"row","items":[["⚡","Zeus"],["🏃","the Olympic Games"],["🎭","theatre"],["🏺","painted pots"]]}
+
+Greeks believed in many gods, who lived on Mount Olympus. Zeus was their king. Athena was the goddess of wisdom, and Poseidon ruled the sea.
+
+Every four years, men from many states came to Olympia for games in honour of Zeus. The first ones that we know of were in 776 BC. Even wars stopped, so that people could travel safely.
+
+The Greeks also built theatres in the open air. Actors wore masks. A smiling mask was for comedy and a sad one for tragedy.
+
+Painted pots are one of our best sources. They show running, wrestling, music and weddings.
+
+- **myth**: an old story about gods and heroes that people used to explain the world
+
+Worked example:
+
+1. A pot shows four men running.
+2. I see: they run, and an olive wreath is painted beside them.
+3. It suggests a race with a prize.
+4. But a painter can choose what to show. So I check with writing from the time.
+
+Be careful: A myth is not a record of what happened. But it tells us what people thought and cared about.
+
+Remember: Many gods, great games, open theatres, painted pots.
+
+- Who was the king of the Greek gods? Options: Zeus | Woden | Khufu. **Answer: Zeus**. Why: He was the god of the sky and thunder.
+- What happened to wars during the games? Options: they stopped for safe travel | they grew bigger | they moved to Egypt. **Answer: they stopped for safe travel**. Why: It let people travel to Olympia.
+- (kept for the later remember check) Why are painted pots useful to historians? Options: they show scenes of Greek life | they can talk | they are new. **Answer: they show scenes of Greek life**. Why: They show clothes, sport, music and work.
+
+### 5Hi9 Trace what the Greeks gave to us
+
+Small skills: look for Greek ideas around you; sort them; say what stayed and what changed. Usual mistakes: thinks nothing changed after the Greeks. Stands on: 5Hi7, 5Hi8.
+
+Picture: {"type":"pics","v":"row","items":[["🏛️","columns"],["🔤","our alphabet"],["🏅","Olympic Games"],["📐","maths"]]}
+
+The Greeks lived more than 2,000 years ago, but we still use many of their ideas. What a people leaves to later times is called its legacy.
+
+Words: alphabet comes from alpha and beta, the first two Greek letters. Telephone, geography and dinosaur are made of Greek words.
+
+Buildings: the British Museum has tall columns, like a Greek temple. Maths and science: Euclid wrote down the rules of geometry. Hippocrates taught doctors to look carefully at the patient.
+
+The modern Olympic Games began in Athens in 1896.
+
+- **legacy**: what people leave behind for those who come later
+
+Worked example:
+
+1. Are our Olympic Games the same as the old ones?
+2. The same: every four years, with running, jumping and wrestling.
+3. Different: now women compete, all countries can come, and there are far more sports.
+4. So a legacy can live on and also change.
+
+Be careful: The Greeks did not invent everything. They learned a lot from Egypt and Babylon.
+
+Remember: Words, buildings, maths, medicine, games.
+
+- What is a legacy? Options: what people leave for later times | a kind of ship | a Greek leg. **Answer: what people leave for later times**. Why: We still use what they left.
+- Where does the word alphabet come from? Options: the first two Greek letters | a king called Alf | the name of a city. **Answer: the first two Greek letters**. Why: Alpha and beta.
+- (kept for the later remember check) What is different about the Olympic Games now? Options: women and all countries can take part | they are every year | there is no running. **Answer: women and all countries can take part**. Why: The old games were only for Greek men.
+
+## Early Islamic civilisation
+
+### 5Hi10 Describe Baghdad in about AD 900
+
+Small skills: find it on a map; describe the round city; say why it grew rich; compare with England. Usual mistakes: thinks all of the world was like England. Stands on: 3Hi7, 5Hi5.
+
+Picture: labelled drawing: baghdad
+
+In AD 762, the caliph al-Mansur began to build a new capital, Baghdad, beside the River Tigris. A caliph was the leader of the Muslim world.
+
+The centre was a perfect circle. The caliph’s palace and a great mosque stood in the middle, and four gates opened to four roads.
+
+Traders brought silk and paper from China, spices from India and gold from Africa. By AD 900 it was one of the largest cities in the world, with hundreds of thousands of people. London had perhaps ten thousand.
+
+- **caliph**: a leader of the Muslim world
+- **mosque**: a building where Muslims pray
+
+Worked example:
+
+1. Why did Baghdad grow so rich?
+2. It was between east and west, so trade routes met there.
+3. It was by a river, so boats could bring goods.
+4. The land near it was good for farming. So there were three reasons, and they worked together.
+
+Be careful: Baghdad did not begin in AD 900. It was started in 762 and grew for more than a century.
+
+Remember: A round city, a great river, roads from everywhere.
+
+- Which river was Baghdad built beside? Options: the Tigris | the Nile | the Thames. **Answer: the Tigris**. Why: Boats could bring goods to the city.
+- What shape was the centre of the city? Options: a circle | a triangle | a long line. **Answer: a circle**. Why: It is often called the Round City.
+- (kept for the later remember check) Which was bigger in about AD 900? Options: Baghdad | London | they were the same. **Answer: Baghdad**. Why: Baghdad had hundreds of thousands of people.
+
+### 5Hi11 Explain the House of Wisdom and its ideas
+
+Small skills: say what scholars did there; name two people; trace an idea to now. Usual mistakes: thinks ideas come from only one people. Stands on: 5Hi10, 5Hi9.
+
+Picture: {"type":"pics","v":"steps","items":[["🏛️","Greek and Indian books"],["✍️","put into Arabic"],["💡","new ideas"],["🌍","carried to Europe"]]}
+
+In Baghdad, scholars worked at a place called the House of Wisdom. They came from different peoples and religions. They put books from Greek, Persian and Indian languages into Arabic.
+
+They did more than copy. Al-Khwarizmi wrote about algebra, and helped to spread the number system from India that we use today: 0, 1, 2, 3 and so on. Our word algorithm comes from his name.
+
+The doctor al-Razi worked in a hospital in Baghdad. He wrote down exactly what he saw, and he was one of the first to tell measles from smallpox.
+
+Paper made books cheaper, so ideas could travel. Later, these books reached Europe.
+
+- **scholar**: a person who studies and knows a lot
+- **algebra**: maths that uses letters for numbers we do not know yet
+
+Worked example:
+
+1. I follow one idea: the digits we use.
+2. They began in India.
+3. Scholars in Baghdad wrote about them, in Arabic.
+4. Later, they reached Europe. So the idea had many helpers on its way to my maths book.
+
+Be careful: No one people had all the ideas. They were passed on and made better.
+
+Remember: Collect, translate, test, add, pass on.
+
+- What did scholars do at the House of Wisdom? Options: they translated and studied books | they built longships | they trained soldiers. **Answer: they translated and studied books**. Why: They came from many places and shared ideas.
+- Which word comes from the name of al-Khwarizmi? Options: algorithm | alphabet | alligator. **Answer: algorithm**. Why: He wrote about steps for working out sums.
+- (kept for the later remember check) How did paper help? Options: books became cheaper to make | it kept people warm | it was used as money only. **Answer: books became cheaper to make**. Why: More books means that more people can learn.
+
+## A turning point after 1066
+
+### 5Hi12 Explain how the railways changed Britain
+
+Small skills: describe travel before; say what happened in 1830; give changes for different people; judge how important it was. Usual mistakes: says only that trains are fast. Stands on: 5Hi5.
+
+Picture: {"type":"pics","v":"vs","items":[["Before",[["🐎","London to Edinburgh: about 2 days by coach"],["🥛","fresh milk only near farms"]]],["After",[["🚂","less than one day by train"],["🏖️","trips to the sea"],["🕐","one time for all"]]]]}
+
+In 1830, the Liverpool and Manchester Railway opened. It was the first railway between two cities that used only steam power. George and Robert Stephenson built it, with their engine, the Rocket.
+
+By 1850 there were about 10,000 kilometres of track. Food, coal and letters could travel in hours. Families could spend a day at the seaside.
+
+Towns used to have their own time by the Sun. Trains needed one time, so clocks all over Britain were set to London time.
+
+Not everyone was happy. Some people lost their homes when tracks were built. Coach drivers and canal boat workers lost their jobs.
+
+- **turning point**: a time when a big change begins
+- **steam engine**: a machine that uses steam to move things
+
+Worked example:
+
+1. Was it a turning point? I look for changes that lasted.
+2. Travel: from days to hours.
+3. Time: one clock time for the whole country, and we still have it.
+4. The changes were big, and they touched almost everyone. So yes, I think it was a turning point.
+
+Be careful: A change can be good for some people and bad for others. A good answer says who.
+
+Remember: Faster, cheaper, one time. Good for many, not for all.
+
+- What did the railway do to clocks? Options: all towns began to use one time | clocks were broken | clocks went backwards. **Answer: all towns began to use one time**. Why: Trains needed a timetable that worked everywhere.
+- Who lost work because of the railways? Options: coach drivers | engine drivers | people who sold tickets. **Answer: coach drivers**. Why: Passengers changed from coaches to trains.
+- (kept for the later remember check) What makes something a turning point? Options: big changes that last | it is in a book | it is very old. **Answer: big changes that last**. Why: We look for changes that touched many people.
+
+## Working as a historian
+
+### 5Hi13 Weigh up sources and points of view
+
+Small skills: ask who, when and why; find what each source is good for; notice what is missing; say how sure you are. Usual mistakes: throws away a source because it has a point of view. Stands on: 5Hi3, 5Hi4.
+
+Picture: {"type":"table","rows":[["Question","Why ask it"],["Who made it?","Were they there?"],["When?","At the time or later?"],["Why?","To tell or to persuade or to sell?"],["What is missing?","Whose voice is not here?"]]}
+
+Every source was made by someone, for a reason. A source from the time is a primary source. A book written later is a secondary source.
+
+A source with a point of view is still useful. A monk’s story of a raid may not be fair to the Vikings, but it is very good evidence of how the monks felt.
+
+Ask also whose voice is missing. Slaves in Athens left almost no writing. So we must look for other clues.
+
+- **primary source**: a source made at the time
+- **secondary source**: a source made later by someone who studied it
+
+Worked example:
+
+1. The question: were Greek slaves treated well?
+2. Source one: a rich man writes that his slaves are happy.
+3. He was there, but he owned them. The voice of the slaves is missing.
+4. So I can say what he wanted others to think, but I cannot say that it is true.
+
+Be careful: Primary does not mean true. Secondary does not mean wrong.
+
+Remember: Who? When? Why? Who is missing?
+
+- Which one is a primary source for 1666? Options: the diary of Samuel Pepys | a school book from last year | a film about the fire. **Answer: the diary of Samuel Pepys**. Why: He wrote it at the time.
+- A source has a point of view. What should you do? Options: use it with care | throw it away | believe all of it. **Answer: use it with care**. Why: It can still tell you what the writer felt.
+- (kept for the later remember check) Whose voice is often missing from Ancient Athens? Options: slaves | rich men | writers of plays. **Answer: slaves**. Why: They left almost no writing.
+
+## History: the lines and where each is taught
+
+! also needs another person, ^ also needs real things, ~ is planned for the next year.
+
+- British history: Britain’s settlement by Anglo-Saxons and Scots **5Hi1,5Hi2,5Hi3**
+- British history: The Viking and Anglo-Saxon struggle for the Kingdom of England to the time of Edward the Confessor **5Hi4,5Hi5**
+- British history: A study of a theme in British history after 1066 **5Hi12**
+- World history: Ancient Greece: a study of Greek life and achievements and their influence on the western world **5Hi6,5Hi7,5Hi8,5Hi9**
+- World history: A non-European society that provides contrasts with British history: early Islamic civilisation, including Baghdad in about AD 900 **5Hi10,5Hi11**
+- Working as a historian: Ask questions about change, cause, difference and significance; know how our knowledge comes from a range of sources **5Hi13,5Hi4**
+
+## History: games
+
+- Tap all the pull reasons. Right: good farmland in Britain, few soldiers to stop them, family already there, work as fighters. Not right: floods at home, poor soil at home, too little land at home, hunger at home. Clue: A pull is something good about the new place. Why: Floods at home push people away.
+- Tap all the Viking place names. Right: Whitby, Grimsby, Derby, Scunthorpe. Not right: Birmingham, Brighton, Oxford, Nottingham. Clue: Look for -by and -thorpe. Why: The endings -ham, -ton and -ford are Anglo-Saxon.
+- Tap all the evidence that Vikings were traders and craft workers. Right: coins from Baghdad in York, combs made of antler, scales for weighing silver, leather shoes from a workshop. Not right: a burned monastery, a monk’s story of a raid, a broken gate, a buried sword. Clue: What does each one show? Why: A burned monastery is evidence of a raid.
+- Tap all the true things about Sparta. Right: boys trained to be soldiers, it had two kings, girls did sport, the army was very strong. Not right: it was famous for its plays, it was an island in Britain, it was famous for its navy, it had no slaves. Clue: Think: soldiers first. Why: Athens was famous for its plays and its navy.
+- Tap all the people who could not vote in Ancient Athens. Right: women, slaves, people from other states, children. Not right: a free man born in Athens, a poor male citizen, a rich male citizen. Clue: Who counted as a citizen? Why: Poor citizens could vote as well as rich ones.
+- Tap all the Greek gods and goddesses. Right: Zeus, Athena, Poseidon, Apollo. Not right: Woden, Thunor, Tutankhamun, Athelstan. Clue: Woden and Thunor were Anglo-Saxon gods. Why: Tutankhamun was a pharaoh, and Athelstan was a king.
+- Tap all the parts of the Greek legacy. Right: the word alphabet, tall columns on museums, Euclid’s geometry, the Olympic Games. Not right: the names of our weekdays Wednesday and Thursday, pyramids at Giza, hieroglyphs, hill forts. Clue: Which came from the Greeks? Why: Wednesday and Thursday come from Anglo-Saxon gods.
+- Tap all the goods brought to Baghdad by traders. Right: silk, paper, spices, gold. Not right: potatoes, plastic, tomatoes, chocolate. Clue: Some foods came from America only after 1492. Why: Potatoes, tomatoes and chocolate come from the Americas.
+- Tap all the changes brought by the railways. Right: day trips to the sea, fresh milk in the cities, one time for the whole country, letters in one day. Not right: the first aeroplane, the end of the Roman army, the Great Fire of London, the first Olympic Games. Clue: Which ones needed trains? Why: The first aeroplane came in 1903 and did not need trains.
+- Tap all the primary sources. Right: a letter written in the war, a pot made in Ancient Greece, a diary from 1666, a photo taken on the day. Not right: a school book from last year, a new film about Vikings, a website about Egypt, a story written 500 years later. Clue: Was it made at the time? Why: A school book is made later, by people who studied the sources.
+- Put these in order. Start with the oldest. Order: the Romans conquer Britain > the Roman army leaves > Anglo-Saxons settle > Vikings raid. Clue: AD 43, 410, 450, 793.
+- Put these in order of time. Order: Columba goes to Iona > Augustine comes to Kent > Aidan goes to Lindisfarne > Bede finishes his history. Clue: 563, 597, 635, 731.
+- Put these in order of time. Order: Alfred beats Guthrum > Athelstan rules all England > Cnut becomes king > Edward the Confessor dies. Clue: 878, 927, 1016, 1066.
+- Follow the digits we use today. Order: they begin in India > scholars in Baghdad write about them > they reach Europe > you use them in maths. Clue: Think of the journey from east to west.
+- Put these in order. Start with the oldest. Order: the Battle of Hastings > the Great Fire of London > the Liverpool and Manchester Railway > the first aeroplane flight. Clue: 1066, 1666, 1830, 1903.
+- One place name proves that Vikings lived in the whole area. **Not true**. Clue: What would be stronger evidence? Why: A pattern of many names and finds is better than one name.
+- Everyone in England became Christian in one year. **Not true**. Clue: Did all the kings agree? Why: It took many years, and some people changed back.
+- Viking helmets had horns on them. **Not true**. Clue: Where does this picture come from? Why: No Viking helmet with horns has ever been found. The idea comes from costumes in the 1800s.
+- Alfred the Great was king of all England. **Not true**. Clue: What was his kingdom called? Why: He was king of Wessex. His grandson Athelstan was the first king of all England.
+- Ancient Greece was one country with one king. **Not true**. Clue: What cut the land into parts? Why: It was many city states, each with its own laws.
+- In Ancient Athens, everyone could vote. **Not true**. Clue: What about women and slaves? Why: Only free male citizens could vote.
+- A Greek myth is a record of what really happened. **Not true**. Clue: What did people use myths for? Why: Myths explained the world. They tell us what people believed.
+- We still use ideas from Ancient Greece. **True**. Clue: Where does the word alphabet come from? Why: Words, buildings, maths and the Olympics all have Greek roots.
+- In AD 900, London was much bigger than Baghdad. **Not true**. Clue: Which one had hundreds of thousands of people? Why: Baghdad was one of the largest cities in the world.
+- Our digits 0 to 9 began in India. **True**. Clue: Who helped to spread them? Why: They were spread by scholars who wrote in Arabic.
+- A primary source is always true. **Not true**. Clue: Can a person who was there make a mistake, or tell only one side? Why: Being there does not make it fair or right.
+
+## History: real tasks
+
+- **Place name map** (5Hi2): Who named the towns of England? Needs: a map of England, on paper or on a screen, two coloured pencils. Steps: Find ten towns that end in -ham, -ton or -ford. Mark them in one colour. Find ten that end in -by or -thorpe. Mark them in the other colour. Where are most of the Viking names? Write what the pattern shows. Write one thing that the map cannot tell you. Safety: Ask a grown-up before you search online.
+- **Vote like an Athenian** (5Hi7): How does it feel to have no vote? Needs: your family or friends, small pieces of paper. Steps: Choose a question, such as what to eat on Friday. First, only two people may vote. The others may not speak. Then let everyone vote. Talk about it: which way was fairer, and why? Safety: Be kind to each other.
+
+## History: story
+
+**The long journey of zero** (5Hi11)
+
+1. Look at the number 205. The zero says: there are no tens here. Without it, we would write 25. Who had this clever idea?
+2. Long ago in India, scholars used nine digits and a sign for nothing. With these ten signs, you can write any number.
+3. The idea travelled with traders to Baghdad. There, al-Khwarizmi wrote a book to show how to work with the new numbers.
+4. Many years later, people in Italy read about it. At first some did not trust the new signs. They liked Roman numerals!
+5. Try to add CCV and XLVII in your head. Now add 205 and 47. That is why the new digits won, and why you use them today.
+
+# Geography
+
+Set for the whole key stage; the split into years and the order are this app’s own plan.
+
+## Maps and skills
+
+### 5Ge1 Read a six-figure grid reference
+
+Small skills: find the four-figure square; cut each side into ten; read the tenths along; read the tenths up; write six figures. Usual mistakes: puts both extra figures at the end. Stands on: 3Ge2.
+
+Picture: labelled drawing: grid6
+
+A four-figure reference gives you a square of 1 kilometre by 1 kilometre. That is big. To find one building, we need six figures.
+
+Think of each side of the square cut into ten parts. First find how many tenths along the place is. Then find how many tenths up.
+
+Write the along part first: two figures and one for the tenths. Then write the up part in the same way.
+
+- **easting**: the numbers that go along the bottom of the map
+- **northing**: the numbers that go up the side of the map
+
+Worked example:
+
+1. The church is in square 2451.
+2. Along: it is 6 tenths past line 24. So the first part is 246.
+3. Up: it is 3 tenths above line 51. So the second part is 513.
+4. The six-figure reference is 246513.
+
+Be careful: The tenths go in place three and place six. Do not put them both at the end.
+
+Remember: Along: two figures and tenths. Up: two figures and tenths.
+
+- The place is 5 tenths past line 32 and 7 tenths above line 18. What is the reference? Options: 325187 | 321857 | 187325. **Answer: 325187**. Why: 32 and 5, then 18 and 7.
+- What does a six-figure reference show that a four-figure one does not? Options: a place inside the square | the name of the place | the height of a hill. **Answer: a place inside the square**. Why: It is exact to 100 metres.
+- (kept for the later remember check) In 246513, which figure is the tenths up? Options: 3 | 6 | 1. **Answer: 3**. Why: The up part is 513, and the last figure is the tenths.
+
+### 5Ge2 Use longitude and time zones
+
+Small skills: find the Prime Meridian; go east or west; add an hour for each 15 degrees east; take away for west. Usual mistakes: adds hours when going west. Stands on: 3Ge6, 5Sc18.
+
+Picture: labelled drawing: timezones
+
+Lines of longitude run from the North Pole to the South Pole. They show how far east or west a place is. The line 0° goes through Greenwich, in London. It is called the Prime Meridian.
+
+The Earth turns once in 24 hours. A full turn is 360 degrees, so it turns 15 degrees each hour.
+
+That is why the world has time zones. When it is midday in London, it is morning in New York and evening in Beijing.
+
+Go east and the clock is ahead. Go west and it is behind.
+
+- **longitude**: how far east or west of the Prime Meridian a place is
+- **time zone**: an area where all clocks show the same time
+
+Worked example:
+
+1. It is 12:00 in London in January. What time is it in New York?
+2. New York is about 75° west.
+3. 75 divided by 15 is 5, and west means behind.
+4. So it is 07:00 in New York. People are just getting up.
+
+Be careful: Real time zones follow the borders of countries, so the lines are not straight. Some places also change their clocks in summer.
+
+Remember: 15 degrees is one hour. East ahead, west behind.
+
+- What is the line at 0° longitude called? Options: the Prime Meridian | the Equator | the Arctic Circle. **Answer: the Prime Meridian**. Why: It goes through Greenwich in London.
+- How many degrees does the Earth turn in one hour? Options: 15 | 24 | 360. **Answer: 15**. Why: 360 divided by 24 is 15.
+- (kept for the later remember check) It is 12:00 in London. A place at 45° east is how far ahead? Options: 3 hours | 45 hours | 3 hours behind. **Answer: 3 hours**. Why: 45 divided by 15 is 3, and east is ahead.
+
+## North and South America
+
+### 5Ge3 Find countries and cities of the Americas
+
+Small skills: name the three large countries in the north; find Central America; name countries of the south; find the capital. Usual mistakes: thinks America is one country. Stands on: 3Ge7.
+
+Picture: labelled drawing: americas
+
+North America has 23 countries. The three largest are Canada, the United States and Mexico. Their capitals are Ottawa, Washington, D.C. and Mexico City.
+
+South America has 12 countries. Brazil is the largest. Its capital is Brasília. Argentina, Peru, Chile and Colombia are others.
+
+The capital is not always the biggest city. New York is bigger than Washington, D.C., and São Paulo is bigger than Brasília.
+
+The Rocky Mountains are in the west of North America. The Andes are in the west of South America, and they are the longest mountain chain on land.
+
+- **Central America**: the narrow land that joins Mexico to South America
+
+Worked example:
+
+1. Where is Peru? I find South America first.
+2. Peru is on the west coast, by the Pacific Ocean.
+3. It is north of Chile and west of Brazil.
+4. The Andes run through it. Its capital is Lima.
+
+Be careful: Mexico is in North America, not South America.
+
+Remember: Canada, USA, Mexico in the north. Brazil, Argentina, Peru in the south.
+
+- What is the capital of Canada? Options: Ottawa | Toronto | New York. **Answer: Ottawa**. Why: Toronto is bigger, but Ottawa is the capital.
+- Which is the largest country in South America? Options: Brazil | Peru | Mexico. **Answer: Brazil**. Why: It covers nearly half of the continent.
+- (kept for the later remember check) Which mountains run down the west of South America? Options: the Andes | the Alps | the Rocky Mountains. **Answer: the Andes**. Why: They are the longest chain on land.
+
+## Climate and living things
+
+### 5Ge4 Explain climate zones
+
+Small skills: say how climate is different from weather; go from the Equator to the pole; give reasons. Usual mistakes: uses climate when they mean weather. Stands on: 3Ge6, 1Ge6.
+
+Picture: labelled drawing: climate
+
+Weather is what happens today. Climate is the usual weather of a place over many years, at least 30.
+
+The main climate zones go in bands. Near the Equator it is tropical: hot, and often very wet. Then come dry areas with hot deserts. The UK has a temperate climate: not very hot and not very cold. Near the poles it is polar.
+
+Why? Near the Equator, the Sun is high and its light falls straight down. Near the poles, the same light is spread over a larger area, so it warms less.
+
+Height and the sea change it, too. High mountains are cold, even on the Equator.
+
+- **climate**: the usual weather of a place over many years
+- **temperate**: not very hot and not very cold
+
+Worked example:
+
+1. “It snowed in Cairo one day in 2013, so Cairo has a cold climate.” Is this right?
+2. One day of snow is weather.
+3. Over many years, Cairo is hot and dry.
+4. So its climate is hot desert, and that day was unusual.
+
+Be careful: One hot day or one cold day does not tell you the climate.
+
+Remember: Weather: today. Climate: many years.
+
+- What is climate? Options: the usual weather over many years | the weather this morning | a kind of cloud. **Answer: the usual weather over many years**. Why: We look at 30 years or more.
+- What kind of climate does the UK have? Options: temperate | polar | tropical. **Answer: temperate**. Why: It is neither very hot nor very cold.
+- (kept for the later remember check) Why is it cold near the poles? Options: sunlight is spread over a larger area | they are nearer the Moon | there is no Sun in any season. **Answer: sunlight is spread over a larger area**. Why: The light comes in at a low angle.
+
+### 5Ge5 Describe biomes and vegetation belts
+
+Small skills: name the biome; describe its climate; say which plants and animals live there; say how they fit it. Usual mistakes: thinks all deserts are hot. Stands on: 5Ge4.
+
+Picture: {"type":"pics","v":"vs","items":[["Tropical rainforest",[["🌧️","hot and wet"],["🌴","tall trees"],["🐒","monkeys"]]],["Hot desert",[["☀️","hot and dry"],["🌵","cactus"],["🐪","camels"]]],["Tundra",[["❄️","cold and dry"],["🌱","moss and low plants"],["🦌","reindeer"]]]]}
+
+A biome is a very large area with the same kind of climate, plants and animals.
+
+Rainforest is hot and wet all year. More kinds of plants and animals live there than on any other land. Savanna is grassland with a few trees and a dry season.
+
+In deserts there is very little rain. In the UK, the natural biome is deciduous forest. Further north there is taiga, a huge conifer forest. Then comes tundra, where the ground is frozen for most of the year.
+
+Plants and animals have features that help them live there. A cactus stores water. A reindeer has thick fur.
+
+- **biome**: a very large area with the same climate, plants and animals
+- **vegetation**: the plants of an area
+
+Worked example:
+
+1. Why are there no trees on the tundra?
+2. It is very cold, and strong winds blow.
+3. Under the top layer, the ground stays frozen, so deep roots cannot grow.
+4. So only low plants, such as moss, can live there.
+
+Be careful: A desert is dry, not always hot. Antarctica is the largest desert in the world.
+
+Remember: Climate decides the plants. Plants decide the animals.
+
+- What makes a desert a desert? Options: very little rain or snow | sand | camels. **Answer: very little rain or snow**. Why: A desert can be cold, such as Antarctica.
+- Which biome has the most kinds of living things on land? Options: tropical rainforest | tundra | hot desert. **Answer: tropical rainforest**. Why: It is hot and wet all year.
+- (kept for the later remember check) Why can trees not grow on the tundra? Options: the ground under the top is frozen | animals eat them all | it is too hot. **Answer: the ground under the top is frozen**. Why: Roots cannot go down into the ice.
+
+## Water and mountains
+
+### 5Ge6 Follow the journey of a river
+
+Small skills: start at the source; describe the upper, middle and lower course; name the features; explain what the river does. Usual mistakes: thinks a river stays the same all the way. Stands on: 3Ge5.
+
+Picture: labelled drawing: rivercourse
+
+A river starts at its source, high in the hills. In the upper course, it is narrow and fast. It cuts down into the rock and makes a steep valley. There may be waterfalls.
+
+In the middle course, other streams join it. These are called tributaries. The river gets wider and makes bends called meanders.
+
+In the lower course, the land is flat. The river is wide and full of mud. It drops the mud, and this makes a flood plain and sometimes a delta. At the mouth, it meets the sea.
+
+So a river does three jobs: erosion, transport and deposition. It wears land away, carries it, and drops it.
+
+- **tributary**: a stream or river that flows into a bigger one
+- **erosion**: when rock and soil are worn away
+
+Worked example:
+
+1. Why does a bend get bigger?
+2. On the outside of the bend, the water is fast. It wears the bank away.
+3. On the inside, the water is slow. It drops sand and stones.
+4. So the bend moves outwards, year after year.
+
+Be careful: Erosion and deposition are opposites. One takes away, and the other puts down.
+
+Remember: Erode, carry, drop: from source to mouth.
+
+- What is a tributary? Options: a river that joins a bigger one | the end of a river | a kind of bridge. **Answer: a river that joins a bigger one**. Why: It adds more water.
+- Where does a river usually drop most of its mud? Options: in the lower course | at the source | in a waterfall. **Answer: in the lower course**. Why: The land is flat there, and the water slows down.
+- (kept for the later remember check) On which side of a bend is the water fastest? Options: the outside | the inside | the middle of the land. **Answer: the outside**. Why: So the outside bank is worn away.
+
+### 5Ge7 Explain the water cycle
+
+Small skills: start with the Sun; use the four words; follow one drop; show that it never ends. Usual mistakes: thinks new water is made when it rains. Stands on: 5Ge6, 5Sc11.
+
+Picture: labelled drawing: watercycle
+
+The water on Earth is used again and again. No new water is made when it rains.
+
+The Sun warms the sea. Some water turns into a gas called water vapour. This is evaporation. Plants give off water vapour as well.
+
+High in the air it is cold. The vapour turns into tiny drops, and these make clouds. This is condensation. When the drops are heavy, they fall as rain, hail or snow. This is precipitation.
+
+The water runs into streams and rivers, or sinks into the ground. This is collection. In the end, it reaches the sea again.
+
+- **precipitation**: water that falls from clouds, such as rain or snow
+- **water vapour**: water as a gas
+
+Worked example:
+
+1. Why does it rain a lot on hills in the west of the UK?
+2. Wet air comes from the Atlantic Ocean.
+3. The hills push it up, and it gets colder.
+4. The vapour condenses into clouds, and it rains. The east stays drier.
+
+Be careful: You cannot see water vapour. A cloud is not vapour. It is made of tiny drops of water or bits of ice.
+
+Remember: Evaporate, condense, fall, collect, and again.
+
+- What does the Sun do in the water cycle? Options: it makes water evaporate | it makes rivers flow up | it makes new water. **Answer: it makes water evaporate**. Why: Heat turns liquid water into vapour.
+- What is a cloud made of? Options: tiny drops of water or ice | smoke | cotton. **Answer: tiny drops of water or ice**. Why: Vapour has cooled down and condensed.
+- (kept for the later remember check) What is precipitation? Options: rain, snow or hail falling | water going into the air | a river meeting the sea. **Answer: rain, snow or hail falling**. Why: It is all the water that falls from clouds.
+
+### 5Ge8 Explain how mountains are made
+
+Small skills: show two plates pushing; describe fold mountains; compare them with volcanoes; describe life high up. Usual mistakes: thinks mountains have always been there. Stands on: 3Ge9, 3Ge5.
+
+Picture: {"type":"pics","v":"vs","items":[["Fold mountains",[["🏔️","two plates push"],["📈","the land folds up"],["🌍","Himalayas, Alps"]]],["Volcanic mountains",[["🌋","lava comes out"],["🍰","layers build up"],["🌍","Mount Fuji"]]]]}
+
+Most of the great mountain chains are fold mountains. Two plates push against each other, and the rock between them folds up, like a rug that you push from both ends.
+
+The Himalayas were made when India pushed into Asia, over the last 50 million years. They still grow by a few millimetres each year. Everest is about 8,849 metres high.
+
+Other mountains are volcanoes, such as Mount Fuji in Japan.
+
+High up, it is colder and there is less oxygen. People keep animals, farm on steps cut into the hill, or work with visitors.
+
+- **fold mountain**: a mountain made when plates push and rock folds
+- **range**: a line or group of mountains
+
+Worked example:
+
+1. There are fossils of sea animals high in the Himalayas. How can that be?
+2. The rock was made at the bottom of a sea.
+3. Then the plates pushed together, and the rock folded up.
+4. So the old sea floor is now on top of the world.
+
+Be careful: Mountains look as if they never change. In fact, plates lift them while wind, ice and rain wear them down.
+
+Remember: Push and fold, or lava in layers.
+
+- How are fold mountains made? Options: plates push and rock folds up | rivers carry stones uphill | people build them. **Answer: plates push and rock folds up**. Why: It takes millions of years.
+- Which one is a volcanic mountain? Options: Mount Fuji | Everest | the Alps. **Answer: Mount Fuji**. Why: It was built by lava and ash.
+- (kept for the later remember check) Why are there fossils of sea animals in the Himalayas? Options: the rock was once under the sea | fish climbed up | a flood came last year. **Answer: the rock was once under the sea**. Why: The sea floor was folded and lifted.
+
+## People, trade and resources
+
+### 5Ge9 Explain how countries trade
+
+Small skills: say what import and export mean; follow one product; say who earns what; explain fair trade. Usual mistakes: thinks a country makes everything it needs. Stands on: 3Ge10, 5Ge3.
+
+Picture: {"type":"pics","v":"steps","items":[["🌱","cocoa farm in Ghana"],["🚢","ship"],["🏭","factory in Europe"],["🛒","a shop near you"]]}
+
+No country has everything that it needs. So countries trade. What a country buys from others is an import. What it sells to others is an export.
+
+The UK imports bananas, cocoa and many clothes. It exports cars, medicines and services, such as banking.
+
+Most goods travel by sea in big steel boxes called containers. The Suez Canal in Egypt makes the way from Asia to Europe much shorter.
+
+Farmers often get only a small part of the price. Fair trade tries to give them a better and more certain price.
+
+- **import**: something brought into a country to be sold
+- **export**: something sent out of a country to be sold
+
+Worked example:
+
+1. A bar of chocolate costs £1. Who gets the money?
+2. The shop, the factory, the ship and the tax office all take a part.
+3. The cocoa farmer may get about 6p to 11p of it.
+4. If the farmer gets more, the family can pay for school and tools.
+
+Be careful: Import has “in” at the start. Export has “ex”, as in exit.
+
+Remember: In is import. Exit is export.
+
+- What is an import? Options: something a country buys from others | something it sells to others | a tax. **Answer: something a country buys from others**. Why: It comes in.
+- Why does the Suez Canal matter for trade? Options: it makes the way shorter | it makes ships faster | it is free of water. **Answer: it makes the way shorter**. Why: Without it, ships must go round Africa.
+- (kept for the later remember check) What is fair trade for? Options: a better price for farmers | cheaper ships | bigger shops. **Answer: a better price for farmers**. Why: It helps the people who grow the crops.
+
+### 5Ge10 Describe where natural resources come from
+
+Small skills: name four kinds: energy, food, minerals, water; say if they will run out; explain why they are not shared equally. Usual mistakes: thinks water never runs short. Stands on: 5Ge9, 5Ge4.
+
+Picture: {"type":"pics","v":"vs","items":[["Will run out",[["🛢️","oil"],["⚫","coal"],["🔥","gas"]]],["Will not run out",[["☀️","sunlight"],["💨","wind"],["🌊","waves"]]]]}
+
+Natural resources are things from the Earth that we use: energy, food, minerals and fresh water.
+
+They are not spread evenly. Much oil is under the ground in the Middle East. Much copper is in Chile. Some countries have plenty of rain, and others have little.
+
+Coal, oil and gas are non-renewable. When they are used, they are gone. Burning them also warms the climate. Sun, wind and water power are renewable.
+
+Only about 3 per cent of the Earth’s water is fresh, and most of that is ice. So water is precious.
+
+- **natural resource**: something from the Earth that people use
+- **renewable**: able to be used again and again without running out
+
+Worked example:
+
+1. Egypt has lots of sunshine and very little rain.
+2. What is easy for it? Solar power. Near Aswan there is a huge solar park.
+3. What is hard? Water. Most of its water comes from the Nile.
+4. So the place shapes the choices that a country has.
+
+Be careful: Renewable does not mean free or perfect. Wind turbines cost money, and the wind does not always blow.
+
+Remember: Energy, food, minerals, water. Use them with care.
+
+- Which one is renewable? Options: wind | oil | coal. **Answer: wind**. Why: The wind blows again and again.
+- How much of the Earth’s water is fresh? Options: about 3 per cent | about half | nearly all. **Answer: about 3 per cent**. Why: Most water is salty sea water.
+- (kept for the later remember check) What does non-renewable mean? Options: it will run out | it is new | it is free. **Answer: it will run out**. Why: Coal took millions of years to form.
+
+## Places in depth
+
+### 5Ge11 Compare three regions
+
+Small skills: use the same headings for each; describe land, climate, jobs and changes; explain a likeness and a difference. Usual mistakes: lists facts and does not compare. Stands on: 5Ge3, 5Ge5, 3Ge7.
+
+Picture: {"type":"table","rows":[["","Lake District","The Alps","Amazon"],["Where","England","France and Italy and more","Brazil and more"],["Land","hills and lakes","high mountains","flat rainforest"],["Climate","cool and wet","cold and snowy","hot and wet"],["Jobs","visitors and sheep","skiing and cheese","farming and forest work"]]}
+
+Geographers compare regions with the same headings: land, climate, people and change.
+
+The Lake District, in the north-west of England, has hills, lakes and a cool, wet climate. Millions of visitors come each year, and farmers keep sheep.
+
+The Alps, in Europe, have high snowy mountains. People ski in winter and walk in summer. Cows eat the grass on high fields.
+
+The Amazon, in South America, is the world’s largest rainforest. It is hot and wet. People there fish, farm and collect nuts and rubber. But large areas of trees have been cut down for cattle and crops.
+
+- **region**: an area with something in common
+- **tourism**: when people visit a place for a holiday
+
+Worked example:
+
+1. A likeness: both the Lake District and the Alps depend on visitors.
+2. Why? Both have beautiful hills and lakes.
+3. A difference: in the Alps, there is enough snow to ski, because the land is much higher.
+4. So the same reason, tourism, looks different in each place.
+
+Be careful: A list of facts is not a comparison. Use words such as both, but, more and less.
+
+Remember: Same headings, then likeness, difference and reason.
+
+- Look at the table. Which region is hot and wet? Options: the Amazon | the Alps | the Lake District. **Answer: the Amazon**. Why: It is near the Equator.
+- What do the Lake District and the Alps have in common? Options: many visitors | a hot climate | they are in Brazil. **Answer: many visitors**. Why: People visit both for hills and lakes.
+- (kept for the later remember check) Which sentence compares? Options: The Alps are higher than the Lake District. | The Alps are high. | The Amazon has trees.. **Answer: The Alps are higher than the Lake District.**. Why: It says something about two places together.
+
+### 5Ge12 Explain how places change over time
+
+Small skills: look at an old map and a new one; name what changed; give reasons; say who gains and who loses. Usual mistakes: says it changed but gives no reason. Stands on: 3Ge10, 5Hi12.
+
+Picture: {"type":"pics","v":"vs","items":[["London docks in 1950",[["🚢","ships"],["🏭","warehouses"],["👷","dock workers"]]],["London docks now",[["🏙️","offices"],["🚈","trains"],["🏠","new flats"]]]]}
+
+Land use changes. In the 1950s, the docks in east London were full of ships. Then ships became too big for the river. New ports with deep water opened, and by 1981 the old docks were closed.
+
+Thousands of people lost their jobs. Later, offices, homes, shops and a railway were built. The area is now called Canary Wharf and Docklands.
+
+We can see such changes when we compare an old map with a new one, or an old photo with a satellite picture.
+
+- **dock**: a place where ships are loaded and unloaded
+- **regeneration**: making an old area better and giving it new life
+
+Worked example:
+
+1. Was the change good? I ask two people.
+2. An office worker says: “There are good jobs and fast trains.”
+3. An old dock worker says: “My friends lost their work, and new flats are too expensive for us.”
+4. Both can be right. A change can help some people and hurt others.
+
+Be careful: Do not say only “it changed”. Say what, why, and for whom.
+
+Remember: What changed, why, and who gains or loses?
+
+- Why did the old London docks close? Options: ships became too big for them | the river dried up | people stopped using ships. **Answer: ships became too big for them**. Why: Bigger ships needed deeper water.
+- What is there now? Options: offices, homes and trains | a forest | more old docks. **Answer: offices, homes and trains**. Why: The land has a new use.
+- (kept for the later remember check) What helps you to see how a place has changed? Options: an old map and a new map | only today’s photo | a clock. **Answer: an old map and a new map**. Why: You need two times to compare.
+
+### 5Ge13 Plan and present fieldwork
+
+Small skills: ask a question with two parts; collect three kinds of data; show it on a map and a graph; judge how good it is. Usual mistakes: collects data that does not answer the question. Stands on: 3Ge11, 5Sc24.
+
+Picture: {"type":"table","rows":[["Place","Cars in 10 minutes","Noise (1 to 5)"],["School gate","46","4"],["Park","3","1"],["High street","72","5"],["Lane","8","2"]]}
+
+Good fieldwork starts with a clear question, such as “Is it noisier where there are more cars?”
+
+Collect different kinds of data: numbers that you count, scores that you give, a sketch map and photos. Do the same thing in the same way at each place.
+
+Present it so that others can see the pattern: a graph, or a map with bars or colours.
+
+Then judge it. Was it one day only? Was it raining? What would you do better next time?
+
+- **data**: facts and numbers that you collect
+- **pattern**: something that happens in a regular way
+
+Worked example:
+
+1. I look at my table. The high street has the most cars, 72, and the highest noise, 5.
+2. The park has the fewest cars, 3, and the lowest noise, 1.
+3. So where there are more cars, there is more noise. That is a pattern.
+4. But I went on one Monday only. I should try a Sunday, too.
+
+Be careful: A noise score is an opinion. Two people should agree on what each number means before they start.
+
+Remember: Clear question, same method, clear picture, honest judgement.
+
+- Look at the table. Which place has the fewest cars? Options: the park | the lane | the school gate. **Answer: the park**. Why: It has only 3 in 10 minutes.
+- What pattern can you see? Options: more cars, more noise | more cars, less noise | no pattern. **Answer: more cars, more noise**. Why: The places are in the same order for both.
+- (kept for the later remember check) How could this work be made better? Options: do it on another day as well | count for a shorter time | go to one place only. **Answer: do it on another day as well**. Why: One day may be unusual.
+
+## Geography: the lines and where each is taught
+
+! also needs another person, ^ also needs real things, ~ is planned for the next year.
+
+- Places: Locate countries of North and South America, with their environmental regions, key features and major cities **5Ge3**
+- Places: Understand how land use in the United Kingdom has changed over time **5Ge12**
+- Places: Identify the position and significance of longitude, the Prime Meridian and time zones, including day and night **5Ge2**
+- Places: Compare a region of the United Kingdom, a region in a European country and a region in North or South America **5Ge11**
+- Human and physical geography: Climate zones, biomes and vegetation belts **5Ge4,5Ge5**
+- Human and physical geography: Rivers, mountains and the water cycle **5Ge6,5Ge7,5Ge8**
+- Human and physical geography: Economic activity including trade links, and natural resources including energy, food, minerals and water **5Ge9,5Ge10**
+- Maps and fieldwork: Use six-figure grid references **5Ge1**
+- Maps and fieldwork: Use fieldwork to observe, measure, record and present features, with sketch maps, plans, graphs and digital technologies **5Ge13^**
+
+## Geography: games
+
+- Tap all the countries in South America. Right: Brazil, Peru, Chile, Argentina. Not right: Canada, Mexico, Spain, Cuba. Clue: Look south of the narrow land of Central America. Why: Mexico, Canada and Cuba are in North America.
+- Tap all the sentences about climate. Right: summers here are usually dry, it rains a lot most winters, this place is hot all year, it is cold here for most of the year. Not right: it is raining now, tomorrow will be sunny, there was a storm last night, it is foggy this morning. Clue: Is it about many years, or about one day? Why: “It is raining now” is weather.
+- Tap all the things you would find in a tropical rainforest. Right: very tall trees, monkeys, rain nearly every day, colourful frogs. Not right: reindeer, frozen ground, a cactus with long spines, polar bears. Clue: Hot and wet all year. Why: Reindeer and polar bears live in the cold north.
+- Tap all the things you would find in the upper course. Right: a steep valley, a waterfall, a narrow, fast stream, big rocks. Not right: a wide flood plain, a delta, the mouth, large ships. Clue: It is high in the hills. Why: Ships need the wide, deep water of the lower course.
+- Tap all the fold mountain ranges. Right: the Himalayas, the Alps, the Andes, the Rocky Mountains. Not right: Mount Fuji, Vesuvius, the River Severn, the Sahara. Clue: A range is a long chain made when plates push. Why: Mount Fuji and Vesuvius are single volcanoes.
+- Tap all the things the UK mostly has to import. Right: bananas, cocoa, coffee, rice. Not right: sheep’s wool, potatoes, milk, barley. Clue: Which ones need a hot climate? Why: Bananas, cocoa, coffee and rice do not grow well in the UK’s climate.
+- Tap all the renewable resources. Right: sunlight, wind, waves, flowing water. Not right: coal, oil, natural gas, petrol. Clue: Does it come back by itself? Why: Petrol is made from oil, and oil runs out.
+- Tap all the sentences that compare two places. Right: the Alps are colder than the Amazon, both regions have many visitors, the Amazon is wetter than Cairo, England is cooler, but both have farms. Not right: the Alps have snow, the Amazon is a river, there are sheep in England, Brazil is a country. Clue: Look for both, but, than. Why: A comparison speaks about two places together.
+- Write a six-figure reference. Order: read the line on the left > add the tenths along > read the line below > add the tenths up. Clue: Finish the along part first.
+- Where does the day start first? Go from the earliest sunrise to the latest. Order: Japan > Egypt > the United Kingdom > New York. Clue: The day comes from the east.
+- Go from the Equator to the North Pole. Order: tropical > hot desert > temperate > polar. Clue: Think of the rainforest first and the ice last.
+- Follow a river from its start. Order: source > waterfall > meanders > flood plain > mouth. Clue: It begins high up and ends at the sea.
+- Follow a drop. Start in the sea. Order: it evaporates > it condenses into a cloud > it falls as rain > it runs into a river > it reaches the sea. Clue: First it must go up.
+- Follow a bar of chocolate. Order: farmers pick the cocoa > a ship carries the beans > a factory makes chocolate > a shop sells it. Clue: It starts on a farm.
+- What happened at the London docks? Order: the docks are full of ships > ships become too big > the docks close > offices and homes are built. Clue: The new buildings came last.
+- Do good fieldwork. Order: ask a clear question > collect data in the same way > show it on a graph or map > judge how good it is. Clue: Judge at the end.
+- In a six-figure reference, both tenths go at the end. **Not true**. Clue: Where does the along part stop? Why: The tenths along is the third figure, and the tenths up is the sixth.
+- When you travel west, you put your clock back. **True**. Clue: Is New York ahead of London, or behind it? Why: Places in the west are behind.
+- The capital of Brazil is its biggest city. **Not true**. Clue: Which city is bigger, Brasília or São Paulo? Why: São Paulo is bigger, but Brasília is the capital.
+- Every desert is hot. **Not true**. Clue: What about Antarctica? Why: A desert is dry. Antarctica is a cold desert.
+- New water is made every time it rains. **Not true**. Clue: Where did the rain come from? Why: The same water goes round and round.
+- The Himalayas are still growing. **True**. Clue: Do the plates still push? Why: They grow by a few millimetres each year.
+- Most of the water on Earth is fresh. **Not true**. Clue: What does the sea taste like? Why: About 97 per cent is salty.
+- The Amazon rainforest is in South America. **True**. Clue: Which country has most of it? Why: Most of it is in Brazil.
+- A change in a place is always good for everyone. **Not true**. Clue: What did the dock worker say? Why: Some people gain, and others lose.
+
+## Geography: real tasks
+
+- **Where was it made?** (5Ge9): How many countries are there in your home? Needs: paper, a world map, ten things with a label. Steps: Find ten things with “Made in …” or “Product of …” on the label: food, clothes and toys. Write the thing and its country in a table. Mark each country on a map. Which continent has the most? Why could that be? Safety: Ask before you open cupboards. Do not touch medicines or cleaning products.
+- **Noise and traffic study** (5Ge13): Is it noisier where there are more cars? Needs: paper, a pencil, a watch, a grown-up. Steps: Choose three places near your home. At each one, count the cars for ten minutes and give the noise a score from 1 to 5. Draw a graph with both numbers. Write what the pattern is, and one thing you would do better. Safety: Go with a grown-up. Stand well back from the road.
+
+## Geography: story
+
+**The adventures of a drop** (5Ge7)
+
+1. Drip was a drop of water in the warm sea near the Equator. One hot day, she felt very light. She became vapour, and up she went!
+2. High in the sky, it was cold. She changed back into a tiny drop and held on to a bit of dust. All round her were millions of others. They were a cloud.
+3. The wind blew the cloud over the mountains. It got heavier and heavier. “Here we go!” said Drip, and she fell as snow.
+4. In spring, the snow melted. Drip ran down a stream, jumped over a waterfall and joined a big river.
+5. After a long journey, she tasted salt. She was in the sea again. “Shall we do it one more time?” she asked.
+
+# Art and Design
+
+Set for the whole key stage; the split into years and the order are this app’s own plan.
+
+## Drawing
+
+### 5Ar1 Draw with one-point perspective
+
+Small skills: draw the horizon; choose the vanishing point; draw lines to it; keep upright lines upright. Usual mistakes: makes far things as big as near things. Stands on: 3Ar1.
+
+Picture: labelled drawing: perspective
+
+Things look smaller when they are far away. Perspective is a way to show this on flat paper.
+
+The horizon is the line at the height of your eyes, where the sky seems to meet the land. On it is the vanishing point. Lines that go away from you all run to that point.
+
+Lines that go straight up stay straight up. In Italy, about 600 years ago, Filippo Brunelleschi showed how to do this with careful measuring.
+
+- **horizon**: the line at eye height in a picture
+- **vanishing point**: the point where lines that go away seem to meet
+
+Worked example:
+
+1. I draw a road between trees.
+2. First the horizon, and a dot on it.
+3. I draw both sides of the road from the front to the dot. They meet there.
+4. I draw the first tree tall. A line from its top to the dot tells me how tall the next ones must be.
+
+Be careful: Only the lines that go away from you run to the point. Upright lines stay upright.
+
+Remember: Horizon, point, lines to the point, uprights stay up.
+
+- What happens to things that are far away in a picture? Options: they are drawn smaller | they are drawn bigger | they are drawn upside down. **Answer: they are drawn smaller**. Why: That is how our eyes see them.
+- Where is the vanishing point? Options: on the horizon | under the paper | on the nearest tree. **Answer: on the horizon**. Why: Lines that go away meet there.
+- (kept for the later remember check) In a street, which lines run to the vanishing point? Options: the edges of the road | the sides of the doors | the lamp posts. **Answer: the edges of the road**. Why: The road goes away from you.
+
+### 5Ar2 Draw a face with the right sizes
+
+Small skills: draw an egg shape; mark the halfway line for the eyes; mark nose and mouth; look again and correct. Usual mistakes: draws the eyes near the top of the head. Stands on: 3Ar2.
+
+Picture: labelled drawing: face
+
+Many people draw the eyes too high. In fact, the eyes are about halfway down the head. Look in a mirror and measure!
+
+The space between the eyes is about as wide as one eye. The bottom of the nose is about halfway between the eyes and the chin. The ears go from the eyes to the bottom of the nose.
+
+These are only a guide. Every face is different, and that is what makes a portrait look like the person.
+
+- **portrait**: a picture of a person
+- **proportion**: how big one part is next to another
+
+Worked example:
+
+1. I draw a light egg shape and a line across the middle.
+2. I put the eyes on that line, one eye apart.
+3. I look at my friend again. Their eyes are a bit wider apart, so I change it.
+4. I shade under the chin, and the head comes forward.
+
+Be careful: The guide starts the drawing. Your eyes finish it.
+
+Remember: Eyes halfway, one eye apart, then look again.
+
+- Where are the eyes on most heads? Options: about halfway down | near the top | by the mouth. **Answer: about halfway down**. Why: The hair and forehead take up more space than we think.
+- How wide is the space between the eyes? Options: about one eye | about three eyes | no space. **Answer: about one eye**. Why: Measure it with your pencil.
+- (kept for the later remember check) What is a portrait? Options: a picture of a person | a picture of the sea | a tall building. **Answer: a picture of a person**. Why: It can show how a person looks and feels.
+
+## Colour and paint
+
+### 5Ar3 Paint light and mood like the Impressionists
+
+Small skills: look at the light, not the thing; use small quick strokes; use colour in the shadows; stand back. Usual mistakes: paints every shadow black. Stands on: 3Ar3.
+
+Picture: {"type":"pics","v":"vs","items":[["Before",[["🏛️","painted indoors"],["🖌️","smooth paint"],["👑","grand stories"]]],["Impressionists",[["🌳","painted outdoors"],["✨","quick strokes"],["🌅","light of one moment"]]]]}
+
+In Paris in 1874, a group of painters showed their work together. One picture by Claude Monet was called Impression, Sunrise. A writer made fun of the name, but it stayed: the Impressionists.
+
+They painted outdoors and tried to catch the light of one moment. They used short, quick strokes of clear colour. From near, you see marks. From far, you see the scene.
+
+They saw that shadows are not only black. A shadow on snow can be blue or purple.
+
+- **impression**: a quick feeling or idea of something
+- **stroke**: one mark of the brush
+
+Worked example:
+
+1. Monet painted the same haystacks again and again. Why?
+2. I compare two of them. One is orange and pink. One is blue and white.
+3. The haystack is the same, but the time of day and the season are not.
+4. So his real subject was light.
+
+Be careful: Do not mix every colour on the plate. Put small strokes side by side and let the eye mix them.
+
+Remember: Outdoors, quick strokes, light of the moment.
+
+- What did the Impressionists want to catch? Options: the light of a moment | every small detail | the age of kings. **Answer: the light of a moment**. Why: Light changes quickly, so they worked quickly.
+- What colour can a shadow on snow be? Options: blue | only black | it has no colour. **Answer: blue**. Why: Look at real snow on a sunny day.
+- (kept for the later remember check) Why did Monet paint the same place many times? Options: the light was different each time | he forgot | he had one canvas. **Answer: the light was different each time**. Why: He studied the light.
+
+### 5Ar4 Make an abstract picture with a plan
+
+Small skills: choose a feeling or a sound; choose shapes and colours for it; plan the balance; explain it. Usual mistakes: thinks abstract art needs no thinking. Stands on: 3Ar3, 5Ar3.
+
+Picture: {"type":"pics","v":"row","items":[["🔺","sharp shapes"],["🔵","calm circles"],["🌈","colour choice"],["⚖️","balance"]]}
+
+Abstract art does not try to look like a real thing. It uses colour, line, shape and texture to give a feeling or an idea.
+
+Sharp shapes and strong colours can feel loud. Soft curves and pale colours can feel quiet.
+
+Balance is important. A small bright shape can balance a large pale one. Bridget Riley, a British artist, uses careful lines and curves that seem to move.
+
+- **abstract**: not showing a real thing in the way it looks
+- **composition**: how the parts of a picture are arranged
+
+Worked example:
+
+1. I listen to a piece of music. It begins softly and then becomes loud.
+2. On the left I use pale blue curves.
+3. On the right I use red triangles, close together.
+4. I test the composition with cut paper before I glue it.
+
+Be careful: Abstract does not mean “anything goes”. Every shape should have a reason.
+
+Remember: Feeling, shapes, colours, balance, reason.
+
+- What does abstract art use to share an idea? Options: colour, line and shape | only words | photos of people. **Answer: colour, line and shape**. Why: It does not have to look like a real thing.
+- Which would feel loud? Options: sharp red shapes, close together | one pale curve | an empty page. **Answer: sharp red shapes, close together**. Why: Strong contrast looks loud.
+- (kept for the later remember check) What can balance a large pale shape? Options: a small bright shape | nothing | the same empty space. **Answer: a small bright shape**. Why: Bright colours look heavy.
+
+## Buildings, craft and great artists
+
+### 5Ar5 Study buildings and architects
+
+Small skills: say what the building is for; look at shape and materials; compare two buildings; design your own. Usual mistakes: talks only about the size. Stands on: 5Ar1, 5Hi6.
+
+Picture: {"type":"pics","v":"vs","items":[["Parthenon, Athens",[["🏛️","stone columns"],["📏","straight lines"],["⚡","a temple"]]],["Heydar Aliyev Center, Baku",[["🌊","flowing curves"],["🏗️","steel frame"],["🎭","a place for art"]]]]}
+
+An architect designs buildings. A building must do its job, be safe, and give people a feeling when they walk in.
+
+The Greeks used stone columns and beams, with great care for proportion. Many banks and museums still copy them.
+
+Zaha Hadid was born in Baghdad and worked in London. In 2004 she became the first woman to win the Pritzker Prize, a famous prize for architects. Her buildings have long curves that seem to flow.
+
+- **architect**: a person who designs buildings
+- **column**: a tall upright post that holds up a building
+
+Worked example:
+
+1. I compare the two buildings.
+2. Both are for many people to visit, and both are pale in colour.
+3. The temple has straight lines. The new building has almost none.
+4. A steel frame made the curves possible. New materials allow new shapes.
+
+Be careful: A design is not only the outside. Ask how people move and feel inside.
+
+Remember: Job, shape, material, feeling.
+
+- What does an architect do? Options: designs buildings | sells paint | writes music. **Answer: designs buildings**. Why: They think about use, safety and beauty.
+- What made Zaha Hadid’s curves possible? Options: steel frames and other new materials | stone columns | wood blocks. **Answer: steel frames and other new materials**. Why: New materials allow new shapes.
+- (kept for the later remember check) Which word describes the Parthenon? Options: columns | curves | glass. **Answer: columns**. Why: It has rows of tall stone columns.
+
+### 5Ar6 Learn from Islamic pattern
+
+Small skills: start with a circle; divide it with a compass; join points with a ruler; repeat it. Usual mistakes: draws the star by eye. Stands on: 5Hi10, 3Ar4.
+
+Picture: labelled drawing: islamicstar
+
+Artists in many Muslim lands made wonderful patterns for walls, floors, books and doors. They used geometry, plants and beautiful writing.
+
+A pattern starts with a circle. The artist divides it into equal parts with a compass, and joins the points with a ruler. The construction lines are rubbed out at the end.
+
+The pattern can be repeated for ever in every direction. You can see such tiles at the Alhambra in Spain and in old mosques in Cairo.
+
+- **geometry**: maths about shapes, lines and angles
+- **calligraphy**: the art of beautiful writing
+
+Worked example:
+
+1. I draw a circle and keep the compass at the same width.
+2. I put the point on the edge and mark six points round it.
+3. I join every second point. That makes a triangle. I join the others, too.
+4. Two triangles make a star with six points.
+
+Be careful: Keep the compass at the same width all the time, or the points will not fit.
+
+Remember: Circle, equal parts, join, repeat.
+
+- What does this kind of pattern start with? Options: a circle | a photo | a word. **Answer: a circle**. Why: The compass draws it.
+- How do you divide the circle into six equal parts? Options: keep the compass at the same width and step round | guess | fold it once. **Answer: keep the compass at the same width and step round**. Why: The radius fits six times round the edge.
+- (kept for the later remember check) What is calligraphy? Options: beautiful writing | a kind of clay | a map. **Answer: beautiful writing**. Why: It is an important art in many cultures.
+
+### 5Ar7 Plan, make and judge a project
+
+Small skills: collect ideas in a sketchbook; test materials; choose and explain; judge by your aim. Usual mistakes: starts the final piece without testing. Stands on: 3Ar7, 5Ar4.
+
+Picture: {"type":"pics","v":"steps","items":[["📔","collect"],["🧪","test"],["✅","choose"],["🎨","make"],["🔍","judge"]]}
+
+A big piece of work needs a plan. First collect: sketches, photos, words, and work by other artists.
+
+Next, test. Try the idea in small, in different colours or materials. Write what each test taught you.
+
+Then make the final piece. In the end, judge it by your aim. What works? What did you learn? What would you do next?
+
+- **theme**: the main idea of a project
+- **evaluate**: judge how well something works, with reasons
+
+Worked example:
+
+1. My theme is “my street at night”.
+2. I sketch lights and windows. I look at how Van Gogh painted the night.
+3. I test yellow chalk on black paper, and yellow paint on blue. The chalk glows more.
+4. I choose chalk, and I can say why.
+
+Be careful: A test that fails is useful. It saves the final piece.
+
+Remember: Collect, test, choose, make, judge.
+
+- Why make small tests first? Options: to learn what works | to use up paper | to finish quickly. **Answer: to learn what works**. Why: Mistakes are cheap in a small test.
+- What do you judge the final piece by? Options: your aim | its size | the price of the paint. **Answer: your aim**. Why: Did it show what you wanted?
+- (kept for the later remember check) What is a theme? Options: the main idea | the frame | the artist’s name. **Answer: the main idea**. Why: All parts of the project belong to it.
+
+## Art and Design: the lines and where each is taught
+
+! also needs another person, ^ also needs real things, ~ is planned for the next year.
+
+- Making: Create sketchbooks to record observations, and use them to review and revisit ideas **5Ar2^,5Ar7^**
+- Making: Improve mastery of drawing, painting and sculpture with a range of materials **5Ar1^,5Ar2^,5Ar3^,5Ar4^**
+- Knowledge: Know about great artists, architects and designers in history **5Ar3,5Ar4,5Ar5,5Ar6**
+
+## Art and Design: games
+
+- Tap all the things that are true of Impressionist painting. Right: short quick strokes, painted outdoors, clear bright colours, coloured shadows. Not right: only black shadows, no marks to be seen, painted on cave walls, made with a computer. Clue: Think of Monet and his haystacks. Why: They worked outdoors, with quick strokes of clear colour.
+- Tap all the choices that would feel calm. Right: pale blue, long soft curves, lots of empty space, slow changes of tone. Not right: sharp red triangles, thick black zigzags, many bright colours together, crowded shapes. Clue: What would a quiet song look like? Why: Sharp shapes and strong contrast feel loud.
+- Tap all the questions an architect should ask. Right: Who will use it?, Is it safe?, Where does the light come in?, What will it be made of?. Not right: What did I have for lunch?, Who won the match?, What is the time in Tokyo?, Which film is on?. Clue: Think of people using the building. Why: The others have nothing to do with the design.
+- Draw a road in perspective. Order: draw the horizon > mark the vanishing point > draw the sides of the road to the point > add trees that get smaller. Clue: The horizon gives the height of your eyes.
+- Draw a face. Order: draw a light egg shape > draw a line halfway down > put the eyes on the line > add nose and mouth > look again and correct. Clue: The guide lines come first.
+- Draw a six-point star. Order: draw a circle > mark six points with the compass > join every second point > rub out the extra lines. Clue: The circle is the start.
+- Do an art project. Order: collect ideas > test materials > choose the best way > make the final piece > judge it by your aim. Clue: Tests come before the final piece.
+- Upright lines all lean towards the vanishing point. **Not true**. Clue: Do real lamp posts lean? Why: In one-point perspective, upright lines stay upright.
+- Most faces have exactly the same sizes. **Not true**. Clue: Look at two friends. Why: The guide is only a start. Each face is different.
+- The name Impressionist began as a joke. **True**. Clue: What did the writer do with the name of Monet’s picture? Why: A writer made fun of it, and the painters kept the name.
+- Zaha Hadid was the first woman to win the Pritzker Prize. **True**. Clue: It was in 2004. Why: She won this prize for architects in 2004.
+- The radius of a circle fits six times round its edge as straight steps. **True**. Clue: How did we mark the points? Why: We stepped the compass round six times.
+- A test that fails is useless. **Not true**. Clue: What did it teach you? Why: It shows what to change before the final piece.
+
+## Art and Design: real tasks
+
+- **One view, three times** (5Ar3): How does the light change the colours I see? Needs: paper, paints or crayons, one window, a clock. Steps: Paint the view from one window in the morning. Take only 15 minutes. Do it again at midday, and again before dark. Put the three side by side. Write which colours changed and which mood each one has. Safety: Never look straight at the Sun.
+- **A portrait from a mirror** (5Ar2): How is my real face different from the face I imagine? Needs: paper, a soft pencil, a mirror. Steps: Draw your face from memory in five minutes. Now look in the mirror. Measure with your pencil: where are the eyes? Draw it again with guide lines. Compare the two and write three things you learned to see. Safety: Put the mirror where it cannot fall.
+
+## Art and Design: story
+
+**The girl who drew curves** (5Ar5)
+
+1. Zaha Hadid was born in Baghdad in 1950. As a girl, she loved maths, and she looked closely at rivers and sand dunes.
+2. She studied in London. She drew buildings that looked as if they could fly. People said, “Beautiful! But nobody can build that.”
+3. For years, most of her designs stayed on paper. She did not give up. She kept drawing and working things out.
+4. In 1993 a small fire station in Germany was finished. It had sharp walls like arrows. At last, people could walk inside her ideas.
+5. In 2004 she won the Pritzker Prize. Her pool for the London Olympics in 2012 has a roof like a wave.
+
+# Design and Technology
+
+Set for the whole key stage; the split into years and the order are this app’s own plan.
+
+## Design
+
+### 5Dt1 Write a specification from research
+
+Small skills: collect facts from users; turn them into numbers; put them in order; say how each will be tested. Usual mistakes: writes wishes with no numbers. Stands on: 3Dt1.
+
+Picture: {"type":"table","rows":[["Point","How to test it"],["holds 2 kg","hang a 2 kg bag"],["costs under £3","add up the materials"],["opens with one hand","ask five people to try"]]}
+
+A design specification is a list of exact points that a product must meet. Each point can be tested, often with a number.
+
+Use more than one kind of research: questions for users, a study of similar products, and measurements.
+
+Some points fight each other. A stronger bag may cost more. A designer must choose what matters most, and explain why.
+
+- **specification**: an exact list of what a product must do
+- **compromise**: a choice that gives up a little of one thing for another
+
+Worked example:
+
+1. I asked ten people about a shopping bag. Eight said: “It must be strong.”
+2. How strong? I weighed their shopping. It was up to 6 kilograms.
+3. My point: it must hold 6 kilograms for one minute.
+4. Thick cloth costs more, so I use thick cloth only for the handles. That is a compromise.
+
+Be careful: “Strong” is a wish. “Holds 6 kg for one minute” is a point.
+
+Remember: Research, numbers, order, test.
+
+- Which is the best point for a specification? Options: it holds 6 kg for one minute | it is very strong | people like it. **Answer: it holds 6 kg for one minute**. Why: It can be tested with a number.
+- What is a compromise? Options: giving up a little of one thing for another | a perfect answer | a tool. **Answer: giving up a little of one thing for another**. Why: A stronger bag may cost more.
+- (kept for the later remember check) Why use more than one kind of research? Options: each kind shows something different | to fill pages | to avoid users. **Answer: each kind shows something different**. Why: Users, products and measurements all help.
+
+### 5Dt2 Show ideas with exploded diagrams and computer models
+
+Small skills: choose the right kind of drawing; show how parts fit; try sizes on a computer; build a prototype. Usual mistakes: uses one drawing for everything. Stands on: 3Dt2.
+
+Picture: labelled drawing: exploded
+
+Different drawings do different jobs. A quick sketch shares an idea. A cross-section shows the inside. An exploded diagram shows how the parts fit.
+
+With computer-aided design, or CAD, you can change a size in a second, turn the model round, and send it to a 3D printer or a laser cutter.
+
+A computer model cannot tell you everything. How does it feel in the hand? For that, you need a prototype.
+
+- **CAD**: computer-aided design, drawing a product on a computer
+- **exploded diagram**: a drawing with the parts pulled apart in order
+
+Worked example:
+
+1. I design a lamp. I sketch four ideas in ten minutes.
+2. For the best one I draw an exploded diagram: base, battery box, switch, bulb, shade.
+3. I see that the shade must go on last, or I cannot reach the bulb.
+4. A cardboard prototype shows that it falls over. I make the base heavier.
+
+Be careful: Do not start with CAD. Think fast with a pencil first.
+
+Remember: Sketch to think, section to see in, exploded to build, prototype to feel.
+
+- Which drawing shows how parts fit together? Options: an exploded diagram | a map | a portrait. **Answer: an exploded diagram**. Why: The parts are pulled apart in order.
+- What is good about CAD? Options: sizes are quick to change | it makes the tea | it needs no ideas. **Answer: sizes are quick to change**. Why: You can try many sizes.
+- (kept for the later remember check) What can a prototype show that a computer may not? Options: how it feels in the hand | the date | the name. **Answer: how it feels in the hand**. Why: You can hold it and use it.
+
+## Mechanisms
+
+### 5Dt3 Use gears and pulleys
+
+Small skills: count the teeth; say which way each turns; say if it is faster or stronger; use a belt for a distance. Usual mistakes: thinks two touching gears turn the same way. Stands on: 3Dt5.
+
+Picture: labelled drawing: gears
+
+A gear is a wheel with teeth. When two gears touch, they turn in opposite directions.
+
+If a gear with 40 teeth turns a gear with 20 teeth, the small one goes round twice for each turn of the big one. It is faster, but it turns with less force.
+
+A pulley is a wheel with a groove for a belt or rope. Two pulleys with a belt turn the same way. A pulley on a crane lets you pull down to lift up.
+
+- **gear**: a wheel with teeth
+- **pulley**: a wheel with a groove for a rope or a belt
+
+Worked example:
+
+1. My model roundabout spins too fast. The motor gear has 10 teeth.
+2. I need it slower, so the gear on the roundabout must be bigger.
+3. I choose 50 teeth. 50 divided by 10 is 5.
+4. So the roundabout turns once for every 5 turns of the motor.
+
+Be careful: Big turns small: faster. Small turns big: slower and stronger.
+
+Remember: Touching gears turn opposite ways. A belt keeps the same way.
+
+- Two gears touch. One turns clockwise. How does the other turn? Options: anticlockwise | clockwise | it does not turn. **Answer: anticlockwise**. Why: The teeth push the other way.
+- A 40-tooth gear turns once. How many times does a 10-tooth gear turn? Options: 4 | 10 | 1. **Answer: 4**. Why: 40 divided by 10 is 4.
+- (kept for the later remember check) How can you make a wheel turn slowly with a fast motor? Options: small gear turns a big gear | big gear turns a small gear | use no gears. **Answer: small gear turns a big gear**. Why: The big gear needs more turns of the small one.
+
+### 5Dt4 Change movement with a cam
+
+Small skills: name the parts; follow one turn; match the shape to the movement; test it. Usual mistakes: mixes up the cam and the follower. Stands on: 5Dt3.
+
+Picture: labelled drawing: cam
+
+A cam is a shaped wheel on an axle. When it turns, it pushes a rod called a follower. So turning becomes up and down.
+
+Turning is rotary motion. Up and down in a straight line, again and again, is reciprocating motion.
+
+The shape of the cam decides the movement. An egg shape gives one smooth rise each turn. A snail shape gives a slow rise and a sudden drop.
+
+- **cam**: a shaped wheel that pushes another part
+- **follower**: the rod that moves up and down on the cam
+
+Worked example:
+
+1. I make a toy bird that pecks.
+2. It should go down suddenly, like a real peck.
+3. An egg-shaped cam is too smooth. A snail shape drops suddenly.
+4. I turn the handle the right way. The other way, the follower gets stuck!
+
+Be careful: A snail cam can turn only one way.
+
+Remember: Turning in, up and down out. The shape decides how.
+
+- What does a cam change turning into? Options: up and down movement | light | sound. **Answer: up and down movement**. Why: The follower goes up and down.
+- Which cam gives a sudden drop? Options: the snail shape | a perfect circle with the axle in the middle | the egg shape. **Answer: the snail shape**. Why: It rises slowly and then falls off the edge.
+- (kept for the later remember check) What is the part that rides on the cam? Options: the follower | the axle | the handle. **Answer: the follower**. Why: It follows the shape of the cam.
+
+## Electricity and control
+
+### 5Dt5 Program and control a product
+
+Small skills: say what the sensor feels; write the rule; choose the output; test it in real use. Usual mistakes: forgets to say what happens when the rule is not true. Stands on: 5Cp6, 3Dt5.
+
+Picture: {"type":"pics","v":"steps","items":[["🌡️","input: a sensor"],["💻","process: a program"],["💡","output: a light or a motor"]]}
+
+Many products have a tiny computer inside, called a microcontroller. It reads an input, follows a program, and controls an output.
+
+A night light has a light sensor. If it is dark, then the light is on, else it is off.
+
+A circuit still needs a full loop, with a battery, wires and an output, such as a bulb, a buzzer or a motor. Choose parts that match the battery.
+
+- **sensor**: a part that measures something, such as light or heat
+- **microcontroller**: a very small computer that controls a product
+
+Worked example:
+
+1. I design an alarm for a cookie box.
+2. Input: a light sensor in the box. When the lid opens, light comes in.
+3. Rule: if it is light, then buzz, else be silent.
+4. Test: in a dark kitchen it does not work! I write that down and think of a switch on the lid.
+
+Be careful: Test the product where it will really be used.
+
+Remember: Input, process, output.
+
+- What is the input of a night light? Options: a light sensor | the bulb | the shade. **Answer: a light sensor**. Why: It measures how dark it is.
+- What does the program do? Options: follows a rule to control the output | gives power like a battery | holds the parts together. **Answer: follows a rule to control the output**. Why: If dark, then on, else off.
+- (kept for the later remember check) Which one is an output? Options: a buzzer | a light sensor | a push button. **Answer: a buzzer**. Why: It does something that we can hear.
+
+## People and food
+
+### 5Dt6 Evaluate products and learn from key people
+
+Small skills: test by the specification; ask who gains and who may be harmed; look at the life of the product; suggest a change. Usual mistakes: judges only by the price. Stands on: 3Dt6, 5Dt1.
+
+Picture: {"type":"pics","v":"vs","items":[["Throw-away bottle",[["🛍️","cheap to buy"],["🗑️","used once"],["🌊","can harm the sea"]]],["Refill bottle",[["💷","costs more"],["🔁","used for years"],["💧","needs washing"]]]]}
+
+A full evaluation asks more than “does it work?”. Where do the materials come from? How long does it last? Can it be mended? What happens at the end of its life?
+
+Some designs changed the world. In the 1850s, Isambard Kingdom Brunel built bridges, railways and huge ships. In 1973, Martin Cooper made the first call on a hand-held mobile phone. It weighed about one kilogram.
+
+A good designer thinks of people who were forgotten. A tap with a long handle helps a person with weak hands, and it helps everybody else as well.
+
+- **life cycle**: all the stages of a product, from materials to waste
+- **sustainable**: able to go on for a long time without harming the Earth
+
+Worked example:
+
+1. Which bottle is better? I look at the whole life.
+2. The refill bottle costs £8. The throw-away one costs £1.
+3. After 8 days of buying water, the cost is the same.
+4. After a year, the refill bottle saves money and about 350 bottles.
+
+Be careful: Cheap to buy is not always cheap to use.
+
+Remember: Does it work, for whom, for how long, and then what?
+
+- What is the life cycle of a product? Options: from materials to waste | only the day you buy it | its colour. **Answer: from materials to waste**. Why: Every stage has an effect.
+- What did Martin Cooper do in 1973? Options: made the first call on a hand-held mobile phone | built a bridge | invented paper. **Answer: made the first call on a hand-held mobile phone**. Why: The phone weighed about one kilogram.
+- (kept for the later remember check) A bottle costs £8. Water in a throw-away bottle costs £1 a day. After how many days is the cost the same? Options: 8 | 1 | 80. **Answer: 8**. Why: 8 times £1 is £8.
+
+### 5Dt7 Plan and cook a balanced savoury dish
+
+Small skills: write a specification for the dish; plan the order; cook safely; judge taste, look and cost. Usual mistakes: starts to cook before reading the recipe to the end. Stands on: 3Dt7, 5Dt1.
+
+Picture: {"type":"pics","v":"steps","items":[["📋","plan"],["🔪","prepare"],["🍳","cook"],["😋","taste and judge"]]}
+
+A cook is a designer, too. Who will eat it? Is there an allergy? How much time and money do you have?
+
+A balanced savoury dish has vegetables, a starchy food such as rice or pasta, and a food with protein. Different cultures do this in different ways: lentil curry and rice, bean burritos, or Egyptian koshari with rice, lentils, pasta and tomato.
+
+Plan the order. Start with what takes longest. Keep raw meat away from other food, use separate boards, and cook it all the way through.
+
+- **recipe**: the list of foods and steps for a dish
+- **ingredient**: one of the foods in a dish
+
+Worked example:
+
+1. I cook lentils and rice with tomato for four people.
+2. The recipe is for two, so I double each number.
+3. Lentils take 25 minutes and rice takes 12. So I start the lentils 13 minutes earlier.
+4. Cost: £3.20 for four people. That is 80p each.
+
+Be careful: Read the whole recipe before you begin. You may need to do something an hour earlier.
+
+Remember: For whom, balanced, in order, safe, judge.
+
+- Lentils need 25 minutes and rice needs 12. Which do you start first? Options: the lentils | the rice | both together. **Answer: the lentils**. Why: They take longer.
+- A recipe for 2 people needs 150 g of rice. How much for 6 people? Options: 450 g | 300 g | 156 g. **Answer: 450 g**. Why: 6 is 3 times 2, and 3 times 150 is 450.
+- (kept for the later remember check) Why use separate boards for raw meat and salad? Options: germs could move to the salad | boards are pretty | to use more water. **Answer: germs could move to the salad**. Why: Salad is not cooked, so germs would stay alive.
+
+## Design and Technology: the lines and where each is taught
+
+! also needs another person, ^ also needs real things, ~ is planned for the next year.
+
+- Design and make: Use research and develop design criteria; share ideas through annotated sketches, exploded diagrams, prototypes and computer-aided design **5Dt1^,5Dt2^**
+- Design and make: Investigate and evaluate products, and know how key events and people in design have shaped the world **5Dt6**
+- Technical knowledge: Understand and use mechanical systems such as gears, pulleys and cams **5Dt3^,5Dt4^**
+- Technical knowledge: Understand and use electrical systems, and use computing to program, monitor and control products **5Dt5^**
+- Technical knowledge: Strengthen, stiffen and reinforce more complex structures **5Dt2^**
+- Food: Prepare and cook mainly savoury dishes, use a range of techniques, and understand seasonality and where food comes from **5Dt7^**
+
+## Design and Technology: games
+
+- Tap all the points that can be tested. Right: it weighs less than 200 g, it costs under £3, it holds 2 litres, it closes in 5 seconds. Not right: it is amazing, it looks modern, it is the best, everyone will want it. Clue: Look for a number. Why: “Amazing” is an opinion.
+- Tap all the reasons to make a prototype. Right: to feel it in the hand, to see if it falls over, to let users try it, to find problems early. Not right: to finish without a plan, to hide mistakes, to use up glue, to skip the testing. Clue: What can you learn from a first model? Why: A prototype is for learning.
+- Tap all the outputs. Right: a bulb, a buzzer, a motor, a screen. Not right: a light sensor, a push button, a microphone, a temperature sensor. Clue: Does it do something, or measure something? Why: Sensors, buttons and microphones are inputs.
+- Tap all the questions about the life cycle of a product. Right: Where do the materials come from?, Can it be mended?, How long will it last?, Can it be recycled?. Not right: What is the shop’s phone number?, Who is the oldest customer?, Is it raining?, What day is it?. Clue: Think from start to end. Why: The others are not about the product’s life.
+- Write a specification. Order: ask users > measure what they need > write exact points > put them in order of importance. Clue: You need facts before points.
+- Follow the movement in a winding toy. Order: you turn the handle > the small gear turns > the big gear turns slowly > the roundabout goes round. Clue: Start with your hand.
+- Follow one turn of a cam toy. Order: you turn the handle > the axle turns > the cam pushes the follower up > the bird rises > the follower drops. Clue: The movement starts at the handle.
+- Follow a street light. Order: it gets dark > the sensor measures the light > the program checks the rule > the light turns on. Clue: The change outside comes first.
+- Cook a dish. Order: read the whole recipe > prepare the ingredients > start with what takes longest > taste with a clean spoon > serve it. Clue: Reading comes first.
+- Two good points in a specification can fight each other. **True**. Clue: Think of strong and cheap. Why: Then the designer must choose and explain.
+- A computer model tells you everything about a product. **Not true**. Clue: Can you feel it in your hand? Why: A real prototype shows how it feels and works.
+- Two pulleys joined by a simple belt turn the same way. **True**. Clue: Follow the belt with your finger. Why: A belt that is not crossed turns both the same way.
+- A round cam with the axle in the exact middle makes the follower go up and down. **Not true**. Clue: Does its edge get nearer or further? Why: The edge is always the same distance away, so nothing moves.
+- A product should be tested in the place where it will be used. **True**. Clue: What went wrong in the dark kitchen? Why: A real test shows problems that you did not think of.
+- The product with the lowest price always costs the least in the end. **Not true**. Clue: Think of the two bottles. Why: A product that lasts longer may cost less in the end.
+- You should start with the food that takes the longest time. **True**. Clue: How can everything be ready together? Why: Then all parts are ready at the same time.
+
+## Design and Technology: real tasks
+
+- **A toy that moves by itself** (5Dt4): Which cam shape makes the best movement? Needs: a shoe box, card, two wooden sticks, tape, a grown-up. Steps: Push a stick through the box for the axle, and bend or tape a handle. Cut two cams from thick card: an egg and a snail. Stand a second stick on the cam as the follower, with a bird on top. Test both cams. Draw how high the bird goes in one turn. Safety: A grown-up makes the holes. Cut away from your body.
+- **Cook for the family** (5Dt7): Can I plan a balanced meal for less than I expect? Needs: a recipe, the ingredients, a kitchen, a grown-up. Steps: Write a specification: who, allergies, time and cost. Write a time plan, with the longest job first. Cook it with a grown-up. Ask each person for a score and one idea. Write your change. Safety: A grown-up stays with you at the cooker and with knives. Check allergies first.
+
+## Design and Technology: story
+
+**The bridge that waited** (5Dt6)
+
+1. In 1829 there was a competition: who can design a bridge over the deep Avon Gorge in Bristol? Isambard Kingdom Brunel was 23.
+2. The famous judge said that none of the designs was good enough. He offered his own! But people did not like it.
+3. There was a second competition, and Brunel won. He drew two great towers with long chains between them.
+4. Work began in 1831. Then the money ran out. For years, only the towers stood there.
+5. Brunel died in 1859. Other engineers finished the bridge to remember him, with some changes. It opened in 1864, and cars still cross it today.
+
+# Music
+
+Set for the whole key stage; the split into years and the order are this app’s own plan.
+
+## Rhythm and metre
+
+### 5Mu1 Read semiquavers, dotted notes and time signatures
+
+Small skills: read the time signature; add the values; count small parts; clap slowly. Usual mistakes: thinks the dot adds one beat every time. Stands on: 3Mu1.
+
+Picture: {"type":"table","rows":[["Note","Beats"],["semibreve","4"],["minim","2"],["crotchet","1"],["quaver","½"],["semiquaver","¼"]]}
+
+A time signature at the start tells us about the bar. In 4/4 there are four crotchet beats. In 3/4 there are three, as in a waltz.
+
+A semiquaver is a quarter of a beat, so four of them fit in one beat. Say: “ca-ter-pil-lar”.
+
+A dot after a note adds half of its own value. A dotted minim is 2 add 1, so 3 beats. A dotted crotchet is 1 add a half, so one and a half.
+
+- **time signature**: the numbers that show the beats in a bar
+- **semiquaver**: a note that lasts for a quarter of a beat
+
+Worked example:
+
+1. The time signature is 3/4. The bar has a dotted crotchet and a quaver. Is it full?
+2. A dotted crotchet is one and a half. A quaver is a half.
+3. One and a half add a half is 2.
+4. One beat is missing. I add a crotchet.
+
+Be careful: The dot adds half of the note, not always one beat.
+
+Remember: The dot adds half of its own value.
+
+- How many beats does a dotted minim last? Options: 3 | 2 | 4. **Answer: 3**. Why: 2 and half of 2 is 3.
+- How many semiquavers fit in one crotchet beat? Options: 4 | 2 | 8. **Answer: 4**. Why: Each is a quarter of a beat.
+- (kept for the later remember check) How many crotchet beats are in a bar of 3/4? Options: 3 | 4 | 7. **Answer: 3**. Why: The top number is 3.
+
+### 5Mu2 Play syncopation and cyclic rhythms
+
+Small skills: count one and two and; find the “and”; play between the beats; keep the beat in your foot. Usual mistakes: rushes the off-beat. Stands on: 3Mu2, 5Mu1.
+
+Picture: labelled drawing: syncopation
+
+In much music, the strong sounds are on the beat. In syncopation, strong sounds come between the beats, on the “and”. It makes you want to dance.
+
+You can hear it in jazz, reggae, samba and pop. In reggae, the guitar often plays on beats two and four, and between them.
+
+In West African drumming, short patterns go round in cycles. A master drummer leads with a call, and the group answers.
+
+- **syncopation**: strong sounds between the beats
+- **call and response**: one leads, and the others answer
+
+Worked example:
+
+1. I count: one and two and three and four and.
+2. My foot taps on the numbers. That is the beat.
+3. My hands clap only on “and”.
+4. Now I feel two layers: my foot on the beat and my hands off the beat.
+
+Be careful: Do not lose the beat. Your foot must go on, even when your hands are between.
+
+Remember: Foot on the numbers, hands on the “and”.
+
+- What is syncopation? Options: strong sounds between the beats | playing very loudly | a slow end. **Answer: strong sounds between the beats**. Why: It plays with the beat.
+- What is call and response? Options: one leads, and the others answer | everyone plays the same | a phone in a concert. **Answer: one leads, and the others answer**. Why: You can hear it in many songs.
+- (kept for the later remember check) Where are the hands in our exercise? Options: on the “and” | on the numbers | nowhere. **Answer: on the “and”**. Why: The foot is on the numbers.
+
+## Melody and harmony
+
+### 5Mu3 Use scales, major and minor
+
+Small skills: start on the home note; count tones and semitones; compare the third note; say the mood. Usual mistakes: says minor always means sad. Stands on: 3Mu3, 3Mu4.
+
+Picture: labelled drawing: keyboard
+
+A scale is a ladder of notes. The scale of C major is C, D, E, F, G, A, B, C: all the white keys.
+
+The smallest step on a piano is a semitone, from one key to the very next one. Two semitones make a tone. A major scale goes: tone, tone, semitone, tone, tone, tone, semitone.
+
+In a minor scale, the third note is a semitone lower. Major often sounds bright, and minor often sounds darker. But the tempo and the words also change the mood.
+
+- **semitone**: the smallest step on a piano
+- **scale**: notes in order, like a ladder
+
+Worked example:
+
+1. I build a major scale from G.
+2. Tone to A, tone to B, semitone to C, tone to D, tone to E.
+3. Then a tone from E. F is only a semitone away, so I need the black key: F sharp.
+4. A semitone more is G. So G major has one sharp.
+
+Be careful: Minor does not always mean sad. Many fast dances are in minor.
+
+Remember: Tone, tone, semitone, tone, tone, tone, semitone.
+
+- What is the smallest step on a piano? Options: a semitone | a tone | an octave. **Answer: a semitone**. Why: It is from one key to the very next.
+- Which scale uses only the white keys from C to C? Options: C major | G major | C minor. **Answer: C major**. Why: It has no sharps or flats.
+- (kept for the later remember check) Which note makes the difference between major and minor? Options: the third | the first | the last. **Answer: the third**. Why: It is a semitone lower in minor.
+
+### 5Mu4 Build chords and a chord sequence
+
+Small skills: start with a note of the scale; miss one, add one, miss one, add one; name it; try an order. Usual mistakes: plays three notes that are next to each other. Stands on: 5Mu3.
+
+Picture: labelled drawing: chords
+
+A chord is two or more notes together. A triad has three: a note, the third above it, and the fifth above it. C, E and G make the chord of C major.
+
+Chords give harmony, the support under a tune. Thousands of songs use only four: C, G, A minor and F.
+
+The chord on the home note, here C, sounds like coming home. The chord of G sounds as if it wants to go on.
+
+- **chord**: notes that sound together
+- **harmony**: the chords that support a tune
+
+Worked example:
+
+1. I build a chord on F.
+2. F, miss G, add A, miss B, add C. So: F, A, C.
+3. I play C, G, A minor, F, each for four beats.
+4. I end on C, and it feels finished.
+
+Be careful: Notes next to each other sound crowded. Miss one each time.
+
+Remember: One, miss, three, miss, five.
+
+- Which notes make the chord of C major? Options: C, E, G | C, D, E | C, F, B. **Answer: C, E, G**. Why: Play one, miss one, play one.
+- What is harmony? Options: chords that support a tune | the words of a song | the speed. **Answer: chords that support a tune**. Why: It is under the tune.
+- (kept for the later remember check) Which chord sounds like home in C major? Options: C | G | F. **Answer: C**. Why: It is built on the home note.
+
+### 5Mu5 Compose with a structure
+
+Small skills: choose a purpose; make section A; make a contrast in B; bring A back; write it so that others can play. Usual mistakes: has many ideas and no plan. Stands on: 5Mu4, 3Mu4.
+
+Picture: {"type":"pics","v":"steps","items":[["🅰️","first idea"],["🅱️","something different"],["🅰️","first idea again"]]}
+
+Music needs a structure, as a story does. In ternary form, A B A, an idea comes, then a contrast, and then the first idea again.
+
+A pop song often has verse, chorus, verse, chorus, bridge, chorus. In a rondo, the main idea comes back again and again: A B A C A.
+
+For contrast, change one or two things: major to minor, loud to quiet, high to low, thick to thin.
+
+- **structure**: the order of the parts of a piece
+- **contrast**: a clear difference
+
+Worked example:
+
+1. My music is for a film about the sea.
+2. A: a slow tune in C, over chords of C and F. That is calm water.
+3. B: A minor, faster, with syncopation. That is the storm.
+4. Then A returns, but quieter. The sea is calm again.
+
+Be careful: Contrast does not mean a new song. Keep something the same, such as the rhythm.
+
+Remember: Same, different, same.
+
+- What is ternary form? Options: A B A | A B C D | A A A. **Answer: A B A**. Why: The first idea comes back.
+- What does contrast do? Options: makes a clear difference | makes it all the same | ends the piece. **Answer: makes a clear difference**. Why: Loud and quiet are a contrast.
+- (kept for the later remember check) Which one is a rondo? Options: A B A C A | A B | A A B B. **Answer: A B A C A**. Why: The main idea keeps coming back.
+
+## Listening and history
+
+### 5Mu6 Place music in time
+
+Small skills: listen for clues; name the period; give two reasons; compare two pieces. Usual mistakes: guesses from the title. Stands on: 3Mu6, 3Hi1.
+
+Picture: {"type":"time","items":[["about 1700","🎻 Baroque: Bach, Vivaldi"],["about 1780","🎹 Classical: Mozart"],["1800s","💗 Romantic: Clara Schumann, Tchaikovsky"],["about 1920","🎷 jazz: Armstrong"],["1960s","🎸 pop: the Beatles"],["now","💻 electronic music"]]}
+
+Music has a history. In the Baroque time, about 1600 to 1750, composers such as Bach and Vivaldi wrote busy, decorated tunes, often with a harpsichord.
+
+Classical music, about 1750 to 1820, is clear and balanced: Mozart and Haydn. The Romantics, in the 1800s, wanted strong feelings and used big orchestras: Tchaikovsky and Clara Schumann.
+
+In the 1900s came jazz, with improvising and syncopation, and later rock and pop, with electric guitars. Today a whole band can fit in a laptop.
+
+- **period**: a part of history with its own style
+- **style**: a way of making music that you can recognise
+
+Worked example:
+
+1. I hear a harpsichord and a busy violin tune.
+2. Those are clues for the Baroque time.
+3. There is no big orchestra and no electric sound.
+4. So I say: probably Baroque, perhaps Vivaldi. I give two reasons.
+
+Be careful: Dates are rough. A new style does not begin on one day.
+
+Remember: Clues, period, two reasons.
+
+- Which instrument is a clue for Baroque music? Options: a harpsichord | an electric guitar | a laptop. **Answer: a harpsichord**. Why: It was used before the piano became common.
+- Which period liked big orchestras and strong feelings? Options: Romantic | Baroque | Stone Age. **Answer: Romantic**. Why: Tchaikovsky belongs to it.
+- (kept for the later remember check) What is important in jazz? Options: improvising | playing alone in silence | harpsichords. **Answer: improvising**. Why: Players make up music as they play.
+
+### 5Mu7 Compare music from different cultures
+
+Small skills: listen without judging; name instruments; say how it is learned and used; compare two things. Usual mistakes: calls all music outside Europe the same. Stands on: 5Mu2, 5Mu6.
+
+Picture: {"type":"pics","v":"vs","items":[["North Indian music",[["🪕","sitar"],["🥁","tabla drums"],["🎵","a raga"]]],["Arabic music",[["🪕","oud"],["🥁","riq and darbuka"],["🎵","a maqam"]]],["West African music",[["🪘","djembe"],["🎶","kora"],["🗣️","call and response"]]]]}
+
+People in every culture make music, for dancing, praying, working, remembering and having fun.
+
+In North Indian classical music, a player improvises on a raga, a set of notes with its own mood. In Arabic music, a maqam has a job a little like that. It can use notes between the piano keys, called quarter tones.
+
+In West Africa, families of griots have kept history alive in songs, with the kora, a harp with 21 strings. In many traditions, music is learned by listening, not from paper.
+
+- **tradition**: something passed from older people to younger people
+- **quarter tone**: half of a semitone
+
+Worked example:
+
+1. I compare Arabic and Indian music.
+2. Both use a set of notes with a mood, and both improvise on it.
+3. The instruments differ: the oud has a short neck, and the sitar has a long one.
+4. So I can name one likeness and one difference, with reasons.
+
+Be careful: “World music” is not one style. Say the country or the people.
+
+Remember: Who, what for, which instruments, how learned.
+
+- What is a raga? Options: a set of notes with its own mood | a kind of drum | a dance shoe. **Answer: a set of notes with its own mood**. Why: The player improvises on it.
+- How many strings does a kora have? Options: 21 | 4 | 88. **Answer: 21**. Why: It is a harp from West Africa.
+- (kept for the later remember check) What is a quarter tone? Options: half of a semitone | four tones | a quarter note rest. **Answer: half of a semitone**. Why: It lies between two piano keys.
+
+## Music: the lines and where each is taught
+
+! also needs another person, ^ also needs real things, ~ is planned for the next year.
+
+- Performing: Play and perform alone and in groups, using voices and instruments with growing accuracy, control and expression **5Mu2^,5Mu4^**
+- Composing: Improvise and compose music for a range of purposes, using pitch, length, loudness, speed, texture and structure **5Mu4^,5Mu5^**
+- Listening: Listen with attention to detail and recall sounds with growing aural memory **5Mu6^**
+- Notation: Use and understand staff and other musical notations **5Mu1,5Mu3**
+- History: Appreciate high-quality music from different traditions and from great composers and musicians, and develop an understanding of the history of music **5Mu6,5Mu7**
+
+## Music: games
+
+- Tap all the kinds of music where syncopation is common. Right: jazz, reggae, samba, funk. Not right: a slow march, a ticking clock, a steady walk, a drum on every beat. Clue: Which ones play between the beats? Why: A march puts the strong sound on the beat.
+- Tap all the ways to make contrast. Right: change from loud to quiet, change from major to minor, change from fast to slow, change from many players to one. Not right: repeat it just the same, play the same bar again, keep every note, copy the last line. Clue: What would sound different? Why: A repeat is the opposite of contrast.
+- Tap all the instruments with strings. Right: oud, sitar, kora, violin. Not right: tabla, djembe, riq, darbuka. Clue: Do fingers or a bow move strings? Why: Tabla, djembe, riq and darbuka are drums.
+- Put the notes in order. Start with the longest. Order: semibreve > minim > crotchet > quaver > semiquaver. Clue: 4, 2, 1, a half, a quarter.
+- Follow the steps of a major scale from C. Order: C > D > E > F > G. Clue: The white keys from C, one after another.
+- Build a chord on G. Order: play G > miss A > add B > miss C > add D. Clue: Play one, miss one.
+- Put the parts of this song in order. Order: first verse > first chorus > second verse > bridge > last chorus. Clue: The bridge comes near the end.
+- Put the styles in order. Start with the oldest. Order: Baroque > Classical > Romantic > early jazz > 1960s pop. Clue: 1700, 1780, 1850, 1920, 1960.
+- A dot after a note adds one beat to every note. **Not true**. Clue: What does a dot do to a crotchet? Why: A dot adds half of the note’s own value.
+- In syncopation, there is no beat at all. **Not true**. Clue: What does the foot do? Why: The beat goes on. The strong sounds are between.
+- Every piece in a minor key is slow and sad. **Not true**. Clue: Think of fast dances. Why: Tempo, rhythm and words change the mood as well.
+- Many songs use the same few chords. **True**. Clue: How many do you need for thousands of songs? Why: C, G, A minor and F are in very many songs.
+- A musical period began and ended on one exact day. **Not true**. Clue: How do new ideas spread? Why: Styles change slowly, so the dates are rough.
+- In many traditions, music is learned by listening. **True**. Clue: Is there always paper? Why: Much music is passed on by ear.
+
+## Music: real tasks
+
+- **Music for one minute of film** (5Mu5): How can music change what we feel in a scene? Needs: a phone or a tablet, anything that makes sound, a silent video of one minute. Steps: Watch the scene with no sound. Write how it should feel at the start, the middle and the end. Plan A B A with a clear contrast. Play it while you watch, and record it. Now try the opposite mood. How does the scene change? Safety: Ask before you record other people.
+- **Body percussion band** (5Mu2): Can we keep three layers together? Needs: three people, your bodies. Steps: One person taps the beat with a foot. The next claps on every “and”. The last makes a pattern of eight counts with clicks and slaps on the knees. Swap parts. Which one is the hardest, and why? Safety: Slap gently. Give each person space.
+
+## Music: story
+
+**Clara at the piano** (5Mu6)
+
+1. In 1828 in Leipzig, a girl of nine sat at a piano in front of a full hall. Her name was Clara Wieck.
+2. She travelled through Europe and played from memory. That was unusual then. People were amazed.
+3. She composed a piano concerto when she was only a teenager. Later she married the composer Robert Schumann.
+4. When he became very ill, she earned the money for a large family, with concerts, for many years.
+5. She once wondered if a woman should compose at all. Today orchestras all over the world play her music.
+
+# PE
+
+Set for the whole key stage; the split into years and the order are this app’s own plan.
+
+## Fitness and training
+
+### 5Pe1 Know the parts of fitness and plan training
+
+Small skills: name the parts; choose one for your aim; plan small steps; plan rest. Usual mistakes: trains hard every day with no rest. Stands on: 3Pe1, 3Pe2.
+
+Picture: {"type":"table","rows":[["Part of fitness","Example"],["stamina","keep running for 10 minutes"],["strength","hold a plank"],["speed","sprint 30 metres"],["flexibility","touch your toes"],["agility","change direction quickly"]]}
+
+Fitness has different parts: stamina, strength, speed, flexibility, agility and co-ordination. Each sport needs its own mix.
+
+Your body gets fitter when you ask it for a little more than before, and then let it rest. More, but in small steps.
+
+Children need about 60 minutes of movement a day on average, of many kinds: walking, playing, sport and dance. Sleep, water and different foods help as well.
+
+- **stamina**: being able to go on for a long time
+- **agility**: changing direction quickly and with control
+
+Worked example:
+
+1. My aim: to run for ten minutes without a stop. That is stamina.
+2. Now I can run for four minutes.
+3. Week 1: 4 minutes, week 2: 5, and so on, three times a week.
+4. 10 take away 4 is 6. So I reach ten minutes in week 7.
+
+Be careful: Muscles grow stronger when they rest after work. Rest days are a part of the plan.
+
+Remember: Which part, small steps, rest.
+
+- Which part of fitness does a long run need most? Options: stamina | flexibility | speed only. **Answer: stamina**. Why: It is about going on for a long time.
+- Why do we plan rest days? Options: the body gets stronger when it rests | to forget the sport | to be lazy. **Answer: the body gets stronger when it rests**. Why: Muscles repair themselves.
+- (kept for the later remember check) Which one shows agility? Options: change direction quickly | touch your toes | hold a heavy bag. **Answer: change direction quickly**. Why: A player who dodges needs it.
+
+### 5Pe2 Analyse a performance and give feedback
+
+Small skills: watch one thing; compare with a good model; say what works; give one point to try. Usual mistakes: says only “good” or “bad”. Stands on: 3Pe2.
+
+Picture: {"type":"pics","v":"steps","items":[["👀","watch one thing"],["📹","film and slow down"],["⭐","what works"],["🎯","one point"]]}
+
+To analyse is to look at a skill in parts. For a throw: feet, body, arm, let go, follow through.
+
+Good feedback is about the skill, not about the person. It says what works, then gives one clear point to try.
+
+Film it if you can and look slowly. Compare it with last week, not only with the best player in the world.
+
+- **analyse**: look at something in parts to understand it
+- **feedback**: useful words about how somebody did something
+
+Worked example:
+
+1. I film Omar’s shot at the basket. It is always too short.
+2. I look at his arms: good. I look at his legs: straight all the time.
+3. I say: “Your arms are smooth. Try bending your knees before you shoot.”
+4. He tries it five times. Three go in. Before, it was one.
+
+Be careful: “You are bad at this” is not feedback. Talk about the knees, not the person.
+
+Remember: One thing, what works, one point, try again.
+
+- Which feedback is the most useful? Options: Bend your knees before you shoot. | You are bad. | Try harder.. **Answer: Bend your knees before you shoot.**. Why: It says exactly what to do.
+- Why film a skill? Options: to look at it slowly | to show off | to stop moving. **Answer: to look at it slowly**. Why: You can see what your eye misses.
+- (kept for the later remember check) How many points should you give at once? Options: one | ten | none. **Answer: one**. Why: One can be remembered while moving.
+
+## Games
+
+### 5Pe3 Use tactics in attack and defence
+
+Small skills: look for the space; choose the tactic; talk to each other; change the plan if it does not work. Usual mistakes: always uses the same plan. Stands on: 3Pe4.
+
+Picture: {"type":"pics","v":"vs","items":[["Attack",[["↔️","use the full width"],["🔺","make triangles"],["⚡","change speed"]]],["Defence",[["🧍","stay between"],["🗣️","talk"],["🔁","cover for each other"]]]]}
+
+Good teams look for space. In attack, use the full width of the pitch and make triangles, so that the player with the ball always has two choices.
+
+In defence, a team can mark player to player, or guard zones. When one defender goes to the ball, another covers the gap.
+
+A tactic that works today may not work tomorrow. Watch the other team, and change.
+
+- **tactic**: a plan to beat the other team
+- **zone**: an area that one player guards
+
+Worked example:
+
+1. We play 3 against 1. We stand in a line, and the defender stops every pass.
+2. We move into a triangle. Now the player with the ball has two choices.
+3. The defender can block only one.
+4. We pass to the other one and score.
+
+Be careful: The best pass is not always forward. Sometimes back is the way to a big space.
+
+Remember: Width, triangles, change.
+
+- Why is a triangle useful? Options: the player with the ball has two choices | it looks nice | it is slow. **Answer: the player with the ball has two choices**. Why: One defender cannot block both.
+- What does a zone defender guard? Options: an area | one shoe | the referee. **Answer: an area**. Why: Each player looks after a part of the pitch.
+- (kept for the later remember check) The other team stops your plan. What do you do? Options: change the tactic | do the same again and again | stop playing. **Answer: change the tactic**. Why: Watch and find a new space.
+
+### 5Pe4 Strike and field, and play net games
+
+Small skills: get into position early; step into the ball; send it into space; back up your team. Usual mistakes: swings at the ball with straight arms and no step. Stands on: 3Pe3.
+
+Picture: labelled drawing: fielding
+
+In striking and fielding games, such as cricket and rounders, one team hits the ball and runs, and the other team fields it. A good striker aims for the gaps. A good fielder moves early and throws to the right place.
+
+In net games, such as tennis and badminton, you try to send the ball where the other player cannot reach it. After each shot, go back to the middle.
+
+The ready position is the same for many sports: feet apart, knees bent, eyes on the ball.
+
+- **fielder**: a player who stops and returns the ball
+- **rally**: many shots over the net without a mistake
+
+Worked example:
+
+1. I hit every ball straight at the fielder. I am out quickly.
+2. I look first: there is a gap on the left.
+3. I turn my front foot to the left and swing that way.
+4. The ball goes through the gap, and I score two runs.
+
+Be careful: Look for the gap before the ball comes, not after.
+
+Remember: Ready, early, gap, back to the middle.
+
+- Where should a striker aim? Options: into the gaps | at a fielder | at the wicket keeper. **Answer: into the gaps**. Why: Then there is time to run.
+- Where do you go after a shot in tennis? Options: back to the middle | into the net | off the court. **Answer: back to the middle**. Why: From there you can reach both sides.
+- (kept for the later remember check) What is the ready position? Options: feet apart, knees bent, eyes on the ball | sitting | arms crossed. **Answer: feet apart, knees bent, eyes on the ball**. Why: You can move any way quickly.
+
+## Gymnastics, dance, outdoors
+
+### 5Pe5 Perform with flow, strength and partner work
+
+Small skills: plan with a partner; agree on signals; share the weight; hold and move with control. Usual mistakes: pulls the partner without a sign. Stands on: 3Pe5.
+
+Picture: {"type":"pics","v":"vs","items":[["Counterbalance",[["👐","lean away"],["🤝","hold on"]]],["Mirror",[["🪞","face each other"],["👯","same shapes"]]]]}
+
+A sequence with a partner can use mirroring, matching, canon and contrast. Plan the start, the levels, the speed and the finish.
+
+In counterbalance, two people lean away from each other and hold hands or wrists. Each one needs the other to stay up.
+
+Trust comes first. Agree on words: “ready”, “hold”, “stop”. If one person says stop, both stop at once.
+
+- **counterbalance**: a balance in which two people lean away and hold each other
+- **flow**: moving from one shape to the next without a gap
+
+Worked example:
+
+1. We stand toe to toe and hold wrists.
+2. We say “ready”. We bend our knees and lean back slowly.
+3. I feel that I am pulled forward, so I lean a little more. Now we are still.
+4. We count to three, say “up”, and come back slowly.
+
+Be careful: Never stand on a partner or lift one without a trained teacher and mats.
+
+Remember: Plan, signal, share, control.
+
+- What happens in a counterbalance? Options: both lean away and hold each other | one sits on the other | both run. **Answer: both lean away and hold each other**. Why: Each holds the other’s weight.
+- Your partner says “stop”. What do you do? Options: stop at once, slowly and safely | go on for three seconds | let go suddenly. **Answer: stop at once, slowly and safely**. Why: Letting go suddenly could make them fall.
+- (kept for the later remember check) What is flow? Options: moving without gaps | drinking water | a slow start. **Answer: moving without gaps**. Why: The shapes join together.
+
+### 5Pe6 Choreograph with motif and dynamics
+
+Small skills: make a short motif; change it in three ways; plan the space; perform with feeling. Usual mistakes: does many moves that have no link. Stands on: 3Pe6, 5Mu5.
+
+Picture: {"type":"pics","v":"steps","items":[["🅰️","motif"],["🔀","change it"],["🗺️","use the space"],["🎭","perform"]]}
+
+A motif is a short set of moves that carries the main idea. A choreographer repeats it and develops it.
+
+Develop a motif by changing the size, the speed, the direction, the level, or the number of dancers.
+
+Dynamics are how a move is done: sharp or smooth, heavy or light. The same move can look angry or calm.
+
+- **motif**: a short set of moves that carries the idea
+- **choreographer**: a person who makes dances
+
+Worked example:
+
+1. Our theme is migrating birds. The motif: rise, arms wide, turn, land.
+2. Change one: very small and slow, as if tired.
+3. Change two: in canon, so it looks like a flock.
+4. Change three: turned the other way. The audience still sees the motif.
+
+Be careful: Ten new moves are hard to follow. One motif, changed well, is easy to remember.
+
+Remember: Motif, repeat, develop, dynamics.
+
+- What is a motif? Options: a short set of moves that carries the idea | the last bow | a costume. **Answer: a short set of moves that carries the idea**. Why: It comes back during the dance.
+- How can you develop a motif? Options: change its speed, size or direction | throw it away | copy another dance. **Answer: change its speed, size or direction**. Why: It stays the same idea in a new way.
+- (kept for the later remember check) What are dynamics in dance? Options: how a move is done | how many people watch | the length of the show. **Answer: how a move is done**. Why: Sharp or smooth, heavy or light.
+
+### 5Pe7 Lead outdoors and know real water skills
+
+Small skills: plan the route; check people and weather; share the jobs; know when to turn back. Usual mistakes: goes on when it gets dangerous. Stands on: 3Pe7, 5Ge1.
+
+Picture: {"type":"pics","v":"vs","items":[["Before we go",[["🗺️","route"],["🌦️","weather"],["📱","tell someone"]]],["If it goes wrong",[["✋","stop"],["📍","where are we?"],["📞","call for help"]]]]}
+
+A leader plans the route with a grid reference, looks at the weather, and tells an adult where the group goes and when it will be back.
+
+A good leader listens to everyone, and goes at the speed of the slowest person. Turning back is not losing.
+
+By the end of Year 6, pupils should be able to swim at least 25 metres, use different strokes, and rescue themselves in the water. Only lessons in a pool can teach this. In open water, cold and currents are the main dangers, even for strong swimmers.
+
+- **leader**: a person who helps a group to reach its goal
+- **current**: water that moves in one direction
+
+Worked example:
+
+1. We are half way. Dark clouds come, and one friend is tired.
+2. I stop the group and look at the map. The way back is shorter: 2 kilometres and not 4.
+3. I ask everybody. We decide together to turn back.
+4. We send a message to the adult. That was good leading.
+
+Be careful: A strong swimmer can still be in danger in cold water. Float first, for about a minute.
+
+Remember: Plan, tell, listen, turn back in time.
+
+- How fast should the group go? Options: as fast as the slowest person | as fast as the fastest | as fast as a bus. **Answer: as fast as the slowest person**. Why: Nobody is left behind.
+- Who should know your route? Options: an adult who is not with you | nobody | only the birds. **Answer: an adult who is not with you**. Why: They can send help if you are late.
+- (kept for the later remember check) How far should pupils be able to swim by the end of primary school? Options: at least 25 metres | 5 metres | 1 kilometre. **Answer: at least 25 metres**. Why: Lessons in a pool are the way to learn it.
+
+## PE: the lines and where each is taught
+
+! also needs another person, ^ also needs real things, ~ is planned for the next year.
+
+- Movement: Use running, jumping, throwing and catching in isolation and in combination **5Pe4^**
+- Games: Play competitive games, and apply basic principles for attacking and defending **5Pe3^,5Pe4^**
+- Gymnastics: Develop flexibility, strength, technique, control and balance **5Pe5^,5Pe1^**
+- Dance: Perform dances using a range of movement patterns **5Pe6^**
+- Outdoor: Take part in outdoor and adventurous activity challenges, alone and in a team **5Pe7^**
+- Evaluate: Compare performances with previous ones and show improvement to reach a personal best **5Pe1^,5Pe2^**
+- Swimming: Swim at least 25 metres, use a range of strokes, and do safe self-rescue. A trained teacher in a pool must teach and check this **5Pe7^!**
+
+## PE: games
+
+- Tap all the examples of stamina. Right: a long bike ride, swimming for 20 minutes, running for 10 minutes, a long walk up a hill. Not right: one jump, a 30-metre sprint, touching your toes, one hard throw. Clue: Does it go on for a long time? Why: A sprint is about speed.
+- Tap all the useful feedback. Right: “Keep your elbow in.”, “Step before you throw.”, “Look up when you dribble.”, “Bend your knees more.”. Not right: “You are hopeless.”, “Nice.”, “Be better.”, “My brother is faster.”. Clue: Does it tell you what to do? Why: “Nice” is kind, but it does not say what to do.
+- Tap all the net games. Right: tennis, badminton, volleyball, table tennis. Not right: cricket, rounders, football, basketball. Clue: Is there a net between the teams? Why: Cricket and rounders are striking and fielding games.
+- Tap all the ways to develop a motif. Right: do it slower, do it in canon, make it bigger, turn it the other way. Not right: choose a new song title, buy new shoes, sit down, count the audience. Clue: Does the move itself change? Why: Shoes and titles do not change the movement.
+- Help a friend to improve. Order: watch one part of the skill > say what works well > give one point to try > watch again. Clue: Watch before you speak.
+- Make an attack. Order: win the ball > look for the space > pass and move in a triangle > shoot. Clue: You must have the ball first.
+- Do a safe counterbalance. Order: hold each other’s wrists > say “ready” > lean back slowly > hold for three > come back up slowly. Clue: Hold on before you lean.
+- Lead a walk. Order: plan the route > check the weather > tell an adult where you go > walk at the speed of the slowest > say when you are back. Clue: The planning comes before the walk.
+- You get fitter faster if you never rest. **Not true**. Clue: When do muscles repair themselves? Why: Rest lets the body grow stronger.
+- In attack, a team should use the full width of the pitch. **True**. Clue: Where is there more space? Why: Defenders must spread out, and gaps open.
+- A good fielder waits until the ball stops. **Not true**. Clue: What does the runner do meanwhile? Why: A fielder moves early and meets the ball.
+- In partner work, both people must agree on the signals. **True**. Clue: What if only one knows “stop”? Why: Clear words keep both safe.
+- The same move can show different feelings. **True**. Clue: Do it sharply, and then smoothly. Why: The dynamics change its meaning.
+- Turning back in bad weather is a good decision. **True**. Clue: What is more important, the top or the people? Why: A good leader puts safety first.
+
+## PE: real tasks
+
+- **My four-week plan** (5Pe1): Which part of my fitness can I improve in four weeks? Needs: a notebook, a clock, a safe place to move. Steps: Choose one part: stamina, agility, balance or flexibility. Measure it now in a fair way. Write a plan with three short sessions a week and rest days. Add a little each week. Measure again in the same way, and explain the result. Safety: Warm up and cool down. If something hurts, stop and tell an adult.
+- **Be the coach** (5Pe2): Can one good point of feedback change a result? Needs: a soft ball, a target, someone who will let you film. Steps: Let them throw ten times and count the hits. Watch one part in slow motion. Say what works, and give one clear point. Count ten more throws. Write what changed. Safety: Ask before you film, and delete it afterwards if they want.
+
+## PE: story
+
+**The slowest runner** (5Pe3)
+
+1. The school relay was on Friday. Leo was the slowest in the team. “We will lose because of me,” he said.
+2. Amira, the captain, filmed every change of the baton. “Look,” she said. “We do not lose time in the running. We lose it here.”
+3. All week they practised only the change: start early, hand back, do not look round.
+4. On Friday the other team ran faster. But they dropped the baton once and slowed down three times.
+5. Leo’s team did not win. They came second, and their time was four seconds better than their best. “Personal best!” shouted Leo.
+
+# German
+
+A foreign language is set for Years 3 to 6. German is this family's choice, and the split into years is this app's own plan.
+
+## Sentences that work
+
+### 5De1 Use verbs with ich, du, er and sie
+
+Small skills: take off -en; choose the person; add the ending; put the verb second. Usual mistakes: uses the same form for everybody. Stands on: 3De2, 3De6.
+
+Picture: {"type":"table","rows":[["Person","spielen (to play)"],["ich","spiele"],["du","spielst"],["er or sie","spielt"],["wir","spielen"],["sie (they)","spielen"]]}
+
+A German verb in the dictionary ends in -en, such as spielen, to play. Take off -en, and add an ending for the person.
+
+Ich spiele, du spielst, er spielt, wir spielen. Many verbs follow this pattern: wohnen (to live), lernen (to learn), machen (to do).
+
+Two important verbs have their own forms. Sein, to be: ich bin, du bist, er ist. Haben, to have: ich habe, du hast, er hat.
+
+- **wohnen**: to live in a place
+- **lernen**: to learn
+
+Worked example:
+
+1. I want to say: she lives in Cairo.
+2. The verb is wohnen. I take off -en: wohn.
+3. The person is sie, one woman, so I add -t: wohnt.
+4. Sie wohnt in Kairo.
+
+Be careful: Sie can mean she or they. The verb tells you: sie spielt is she, and sie spielen is they.
+
+Remember: ich -e, du -st, er -t, wir -en.
+
+- How do you say “I learn”? Options: ich lerne | ich lernst | ich lernt. **Answer: ich lerne**. Why: With ich, add -e.
+- Du … Which form of spielen fits? Options: spielst | spielt | spielen. **Answer: spielst**. Why: With du, add -st.
+- (kept for the later remember check) What does sie spielen mean? Options: they play | she plays | I play. **Answer: they play**. Why: The ending -en shows more than one person.
+
+### 5De2 Say what you do in your free time
+
+Small skills: name the activity; add gern; use nicht gern; give a reason with denn. Usual mistakes: says “I like play” word for word. Stands on: 5De1.
+
+Picture: {"type":"pics","v":"row","items":[["⚽","Fußball"],["📚","lesen"],["🎵","Musik hören"],["🏊","schwimmen"]]}
+
+To say that you like doing something, use the verb and gern: Ich spiele gern Fußball. I like playing football.
+
+For the opposite, say nicht gern: Ich schwimme nicht gern.
+
+Give a reason with denn, because: Ich lese gern, denn es ist interessant. After denn, the word order stays the same.
+
+- **gern**: with pleasure, used to say that you like doing something
+- **denn**: because
+
+Worked example:
+
+1. My friend asks: Was machst du gern?
+2. I play the piano, and I like it: Ich spiele gern Klavier.
+3. Why? Denn es macht Spaß. Because it is fun.
+4. And I do not like cooking: Ich koche nicht gern.
+
+Be careful: Ich mag goes with things: Ich mag Pizza. Gern goes with doing: Ich koche gern.
+
+Remember: Verb, then gern. Reason: denn.
+
+- How do you say: I like swimming? Options: Ich schwimme gern. | Ich mag schwimme. | Ich bin schwimmen.. **Answer: Ich schwimme gern.**. Why: The verb comes first, and then gern.
+- What does denn mean? Options: because | then | but. **Answer: because**. Why: It gives a reason.
+- (kept for the later remember check) Ich koche nicht gern. Does the person like cooking? Options: no | yes | only on Sundays. **Answer: no**. Why: Nicht gern means not with pleasure.
+
+### 5De3 Say when: days, time and word order
+
+Small skills: start with the time; put the verb second; put the person after it; tell the time. Usual mistakes: puts the person before the verb after a time word. Stands on: 5De1, 3De3.
+
+Picture: {"type":"table","rows":[["Time","Verb","Person","The rest"],["Am Montag","spiele","ich","Fußball"],["Am Freitag","gehe","ich","schwimmen"],["Heute","lernt","sie","Deutsch"]]}
+
+The days are Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag and Sonntag. On Monday is am Montag.
+
+The verb is always the second part of a German sentence. If you begin with the time, the person goes after the verb: Am Montag spiele ich Fußball.
+
+The time: Es ist drei Uhr is three o’clock. Be careful: halb vier means half past three, half way to four!
+
+- **Uhr**: o’clock, and also: clock
+- **halb**: half
+
+Worked example:
+
+1. I want to say: on Friday I go swimming.
+2. First part: Am Freitag. Second part, the verb: gehe.
+3. Then the person: ich. Then the rest: schwimmen.
+4. Am Freitag gehe ich schwimmen.
+
+Be careful: Halb acht is 7:30, not 8:30.
+
+Remember: Time, verb, person, the rest.
+
+- Where is the verb in a German sentence? Options: second | last | first. **Answer: second**. Why: Am Montag spiele ich.
+- What time is halb fünf? Options: 4:30 | 5:30 | 5:00. **Answer: 4:30**. Why: It is half way to five.
+- (kept for the later remember check) Which one is correct? Options: Am Montag lerne ich Deutsch. | Am Montag ich lerne Deutsch. | Ich am Montag lerne Deutsch.. **Answer: Am Montag lerne ich Deutsch.**. Why: The verb is the second part.
+
+## Places and people
+
+### 5De4 Order food and ask the price
+
+Small skills: greet; say what you would like; ask the price; pay and say goodbye. Usual mistakes: says ich will, which sounds rude. Stands on: 5De1, 3De1.
+
+Picture: {"type":"pics","v":"steps","items":[["👋","Guten Tag"],["🥨","Ich möchte …"],["💶","Was kostet das?"],["🙏","Danke, tschüss"]]}
+
+To ask politely, say ich möchte, I would like. Ich möchte eine Brezel, bitte.
+
+To ask the price, say Was kostet das? The answer may be: Das kostet zwei Euro fünfzig, €2.50.
+
+Useful words: das Wasser (water), der Saft (juice), das Brot (bread), der Käse (cheese), das Eis (ice cream).
+
+- **ich möchte**: I would like
+- **kostet**: costs
+
+Worked example:
+
+1. Guten Tag! Ich möchte ein Eis, bitte.
+2. Welche Sorte? Which kind? Schokolade, bitte.
+3. Was kostet das? Das kostet zwei Euro.
+4. Hier, bitte. Danke schön! Tschüss!
+
+Be careful: Ich will means I want. To a shopkeeper it sounds rude. Say ich möchte.
+
+Remember: Ich möchte …, bitte. Was kostet das?
+
+- What is the polite way to order? Options: Ich möchte ein Eis, bitte. | Ich will ein Eis. | Eis!. **Answer: Ich möchte ein Eis, bitte.**. Why: Möchte and bitte are polite.
+- What does Was kostet das? ask? Options: the price | the colour | the time. **Answer: the price**. Why: Kostet sounds like costs.
+- (kept for the later remember check) Das kostet drei Euro. How much is it? Options: 3 euros | 2 euros | 13 euros. **Answer: 3 euros**. Why: Drei is three.
+
+### 5De5 Describe a person or a place
+
+Small skills: say who or what it is; use ist or hat; add adjectives; join with und and aber. Usual mistakes: adds an ending to the adjective after ist. Stands on: 3De5, 5De1.
+
+Picture: {"type":"pics","v":"vs","items":[["Person",[["👁️","blaue Augen"],["💇","lange Haare"],["🙂","nett"]]],["Place",[["🏙️","groß"],["🌳","grün"],["🤫","ruhig"]]]]}
+
+After ist, the adjective does not change: Der Hund ist klein, Die Stadt ist groß.
+
+Before a noun, it gets an ending: Sie hat blaue Augen und lange Haare. She has blue eyes and long hair.
+
+Join ideas with und (and) and aber (but): Die Stadt ist groß, aber schön. Make it stronger with sehr, very.
+
+- **aber**: but
+- **sehr**: very
+
+Worked example:
+
+1. I describe my town.
+2. Meine Stadt heißt Alexandria. Sie ist sehr groß.
+3. The town is a die word, so I say sie, not “it”.
+4. Es gibt einen Strand, aber keinen Berg. There is a beach, but no mountain.
+
+Be careful: Es gibt means there is or there are. Do not say it word for word from English.
+
+Remember: ist + adjective with no ending. und, aber, sehr.
+
+- Which one is correct? Options: Das Haus ist klein. | Das Haus ist kleine. | Das Haus klein ist.. **Answer: Das Haus ist klein.**. Why: After ist, there is no ending.
+- What does aber mean? Options: but | and | very. **Answer: but**. Why: It joins two ideas that contrast.
+- (kept for the later remember check) Es gibt einen Park. What does it mean? Options: There is a park. | It is a gift. | The park is big.. **Answer: There is a park.**. Why: Es gibt means there is.
+
+## Read, use a dictionary, present
+
+### 5De6 Read a poem and use a dictionary
+
+Small skills: read it aloud; find rhymes; look up one key word; check der, die or das. Usual mistakes: takes the first meaning in the dictionary. Stands on: 3De7.
+
+Picture: {"type":"pics","v":"steps","items":[["🔊","read aloud"],["🎵","find the rhyme"],["📕","look it up"],["✅","does it fit?"]]}
+
+Here is a small poem, made for this lesson: Die Maus sitzt im Haus. Der Bär ist sehr schwer. Die Kuh macht nur Muh.
+
+Maus and Haus rhyme, as in English: mouse and house! Many German words are cousins of English words.
+
+In a dictionary, a noun has a letter: m for der, f for die, n for das. One word can have several meanings. Choose the one that fits your sentence.
+
+- **Wörterbuch**: dictionary, word for word: words-book
+- **schwer**: heavy, and also: difficult
+
+Worked example:
+
+1. I read: Der Bär ist sehr schwer.
+2. Schwer can mean heavy or difficult. Which fits a bear?
+3. Heavy! But in Deutsch ist nicht schwer, it means difficult.
+4. German often makes long words from short ones: Hand and Schuh make Handschuh, a glove!
+
+Be careful: Not every word that looks English means the same. Gift is poison, and also means so.
+
+Remember: Aloud, rhyme, look up, does it fit?
+
+- Which two words rhyme? Options: Maus and Haus | Bär and Kuh | Die and Muh. **Answer: Maus and Haus**. Why: They have the same end sound.
+- What does the letter f mean next to a noun? Options: use die | use der | it is false. **Answer: use die**. Why: f is for feminine.
+- (kept for the later remember check) Handschuh is made of hand and shoe. What is it? Options: a glove | a sock | a phone. **Answer: a glove**. Why: A shoe for your hand.
+
+### 5De7 Write and present a short talk
+
+Small skills: make a plan; write six sentences; check verb and nouns; practise aloud; speak from notes. Usual mistakes: reads every word from the paper. Stands on: 5De3, 5De5, 5De2.
+
+Picture: {"type":"pics","v":"steps","items":[["📝","plan"],["✍️","write"],["✅","check"],["🗣️","practise"],["🎤","present"]]}
+
+A good short talk has a start, three points and an end. Start: Hallo! Heute spreche ich über mich. Hello! Today I talk about myself.
+
+Check two things in each sentence: is the verb in the second place? Do all nouns have a capital letter?
+
+Practise until you need only key words on a small card. Speak slowly, look up, and end with Danke fürs Zuhören!, thank you for listening.
+
+- **heute**: today
+- **über**: about, and also: over
+
+Worked example:
+
+1. My plan: name and town, free time, one thing about my week.
+2. Ich heiße Omar und ich wohne in Kairo.
+3. Ich spiele gern Schach. Am Samstag spiele ich mit Opa.
+4. I check Am Samstag spiele ich: the verb is second. Good!
+
+Be careful: Do not translate a long English text. Use short sentences that you can say.
+
+Remember: Plan, short sentences, check, key words.
+
+- What are the two checks? Options: verb second, nouns with a capital | long words, no dots | red pen, blue pen. **Answer: verb second, nouns with a capital**. Why: These are the most common mistakes.
+- How can you end a talk? Options: Danke fürs Zuhören! | Guten Morgen! | Wie heißt du?. **Answer: Danke fürs Zuhören!**. Why: It means thank you for listening.
+- (kept for the later remember check) What should be on your card? Options: key words | every sentence | nothing at all, ever. **Answer: key words**. Why: Then you can look at the people.
+
+## German: the lines and where each is taught
+
+! also needs another person, ^ also needs real things, ~ is planned for the next year.
+
+- Listening: Listen attentively to spoken language and show understanding by joining in and responding **5De1,5De4**
+- Listening: Explore the patterns and sounds of language through songs and rhymes, and link the spelling, sound and meaning of words **5De6**
+- Speaking: Engage in conversations; ask and answer questions; express opinions; seek clarification and help **5De2!,5De4!**
+- Speaking: Speak in sentences, using familiar vocabulary, phrases and basic language structures **5De3,5De5**
+- Speaking: Develop accurate pronunciation and intonation, so that others understand **5De7!**
+- Speaking: Present ideas and information orally to a range of audiences **5De7!**
+- Reading: Read carefully and show understanding of words, phrases and simple writing **5De5,5De6**
+- Reading: Appreciate stories, songs, poems and rhymes in the language **5De6**
+- Reading: Broaden vocabulary, and understand new words, including through using a dictionary **5De6**
+- Writing: Write phrases from memory, and adapt these to make new sentences **5De2^,5De7^**
+- Writing: Describe people, places, things and actions orally and in writing **5De5^**
+- Grammar: Understand basic grammar: masculine, feminine and neuter forms, common verbs, key patterns, and how these differ from or are like English **5De1,5De3**
+
+## German: games
+
+- Tap all the forms that fit with er. Right: spielt, wohnt, ist, hat. Not right: spiele, wohnst, bin, haben. Clue: Which ending goes with er? Why: -e goes with ich, -st with du.
+- Tap all the things that people do in their free time. Right: Fußball spielen, Musik hören, lesen, schwimmen. Not right: blau, zwölf, Montag, Tisch. Clue: Which ones are actions? Why: The others are a colour, a number, a day and a table.
+- Tap all the things to eat or drink. Right: Brot, Käse, Saft, Eis. Not right: Schule, Hund, Montag, Haus. Clue: Could you order it in a café? Why: A school, a dog, a day and a house are not food.
+- Tap all the adjectives. Right: groß, klein, schön, ruhig. Not right: Stadt, Haus, spielen, und. Clue: Which ones tell what something is like? Why: Stadt and Haus are nouns, spielen is a verb.
+- Tap all the German words that are close to English. Right: Maus, Haus, Buch, Hand. Not right: Gift, schwer, also, gern. Clue: Which ones look and mean nearly the same? Why: Gift is poison, and also means so. They only look English.
+- Go through the persons. Order: ich lerne > du lernst > er lernt > wir lernen. Clue: I, you, he, we.
+- Build the sentence “I like playing football”. Order: Ich > spiele > gern > Fußball. Clue: Person, verb, gern, the thing.
+- Put the days in order. Order: Montag > Mittwoch > Donnerstag > Samstag > Sonntag. Clue: Monday, Wednesday, Thursday, Saturday, Sunday.
+- Build the sentence “On Friday I play football”. Order: Am Freitag > spiele > ich > Fußball. Clue: Time, verb, person, the rest.
+- Buy an ice cream. Order: Guten Tag! > Ich möchte ein Eis, bitte. > Was kostet das? > Danke, tschüss!. Clue: Greet first, and pay before you go.
+- Give a talk. Order: Hallo! > Ich heiße Omar. > Ich spiele gern Schach. > Danke fürs Zuhören!. Clue: Greeting, name, a point, thanks.
+- Er spielt means: he plays. **True**. Clue: Look at the ending. Why: -t goes with er.
+- Ich mag goes well with a thing, such as pizza. **True**. Clue: Ich mag Pizza. Why: For things use mag, and for doing use gern.
+- Halb drei is half past three. **Not true**. Clue: Half way to which hour? Why: It is half past two, 2:30.
+- Ich möchte is more polite than ich will. **True**. Clue: Think of “I would like” and “I want”. Why: It is the same difference as in English.
+- Sehr groß means very big. **True**. Clue: What does sehr do? Why: It makes the word stronger.
+- Gift in German is a present. **Not true**. Clue: Be careful with words that look the same. Why: It means poison. A present is Geschenk.
+- In a talk it is good to read every word from the paper. **Not true**. Clue: Where do you look then? Why: Use key words, so that you can look up and speak clearly.
+
+## German: real tasks
+
+- **The German café at home** (5De4): Can I run a café for ten minutes in German? Needs: paper for a menu, food and drink, two people. Steps: Write a menu with six things and prices in euros. Teach your family: Ich möchte ein Brot, bitte and Was kostet das? You are the waiter. Speak only German for ten minutes. Which sentence did you need and not know? Look it up. Safety: A grown-up helps with hot drinks. Ask about allergies.
+- **A week in German** (5De3): Can I write one true sentence each day? Needs: a notebook, a dictionary. Steps: Each evening write a sentence that begins with the day, such as Am Montag. Check: verb second, nouns with a capital. Read it aloud twice. On Sunday, read all seven to somebody. Safety: Use only a children’s dictionary or a site that a grown-up agreed.
+
+## German: story
+
+**The case of the long word** (5De6)
+
+1. Detective Lisa finds a note on a snowy bench: Handschuh, Schneemann, Regenschirm. “A secret code!” she whispers.
+2. She takes the first word apart. Hand and Schuh. A shoe for the hand … a glove!
+3. The second: Schnee is snow, and Mann is man. That one is easy. She looks round. There he is!
+4. The third: Regen is rain, and Schirm is a cover. A cover for the rain …
+5. The snowman holds an umbrella and wears only one glove. On the other hand hangs a card: “Please find my second one!” No crime. But a good day for words.
+
+# Religious Education
+
+There is no national list for Religious Education, so the plan is this app's own. It teaches about beliefs and never says that one is true.
+
+## Beliefs and evidence
+
+### 5Re1 Explain key beliefs with sources
+
+Small skills: name the belief; give a source; say what it means; show how it changes a life. Usual mistakes: gives a belief with no source. Stands on: 3Re1, 3Re2.
+
+Picture: {"type":"table","rows":[["Belief","Source","In daily life"],["God is one","the Qur’an: chapter 112","prayer five times a day"],["love your neighbour","the Bible: Leviticus 19 and Mark 12","giving and helping"],["do no harm","teaching of many Hindus and Buddhists and Jains","no meat for many"]]}
+
+To explain a belief well, give three things: the belief, a source that it comes from, and what it changes in daily life.
+
+In Christianity, the incarnation is the belief that God became human in Jesus. In Islam, tawhid is the belief that God is one. In Judaism, the covenant is the agreement between God and the people of Israel.
+
+In Hinduism, dharma means one’s duty and the right way to live. In Buddhism, the Four Noble Truths explain why people suffer, and how suffering can end.
+
+- **covenant**: a serious agreement between God and people
+- **tawhid**: the belief in Islam that God is one
+
+Worked example:
+
+1. My task: explain tawhid.
+2. Belief: God is one, with no partner. Source: a short chapter of the Qur’an, number 112.
+3. In life: Muslims pray only to God, and mosques have no pictures of people or animals to pray to.
+4. So belief, source and life fit together.
+
+Be careful: Do not judge a whole religion by one sentence or one person.
+
+Remember: Belief, source, life.
+
+- What does tawhid mean? Options: the belief that God is one | a kind of fast | a holy city. **Answer: the belief that God is one**. Why: It is at the centre of Islam.
+- What is a covenant? Options: a serious agreement | a building | a song. **Answer: a serious agreement**. Why: In Judaism, it is between God and the people of Israel.
+- (kept for the later remember check) What makes an explanation strong? Options: belief, source and what it changes in life | a long title | many opinions. **Answer: belief, source and what it changes in life**. Why: The three fit together.
+
+### 5Re2 Read a sacred text in more than one way
+
+Small skills: say what kind of text it is; ask who wrote it and for whom; give two readings; say which you find stronger. Usual mistakes: thinks a story must be a fact or a lie. Stands on: 5Re1.
+
+Picture: {"type":"pics","v":"vs","items":[["One reading",[["📖","it happened just so"]]],["Another reading",[["💡","the meaning matters most"]]]]}
+
+Sacred texts contain many kinds of writing: laws, poems, history, letters and stories. We read a poem in a different way from a law.
+
+Take the creation story in Genesis: God makes the world in six days and rests on the seventh. Some Jews and Christians believe it happened exactly so. Others read it as a poem about why the world exists, and see no fight with science.
+
+Scientists have evidence that the Earth is about 4.5 billion years old. Science asks how and when. Religion often asks who and why.
+
+- **interpret**: explain what something means
+- **sacred**: holy, very special to a religion
+
+Worked example:
+
+1. I read a psalm: “The Lord is my shepherd.”
+2. It is a poem. The writer is not a sheep!
+3. A shepherd protects and leads. So the writer feels safe with God.
+4. Another reader may think of times when they did not feel safe. Both look closely at the same words.
+
+Be careful: “Two readings” does not mean that anything goes. Each needs a reason from the text.
+
+Remember: Kind of text, for whom, two readings, reasons.
+
+- “The Lord is my shepherd” is … Options: a picture in words | a law about sheep | a map. **Answer: a picture in words**. Why: It is a line from a poem.
+- What does it mean to interpret? Options: explain the meaning | copy the text | throw it away. **Answer: explain the meaning**. Why: A reader looks for the sense.
+- (kept for the later remember check) What does science often ask about the world? Options: how and when | who made this prayer | what is holy. **Answer: how and when**. Why: It uses evidence.
+
+## Practice and place
+
+### 5Re3 Explain pilgrimage
+
+Small skills: say where and who; say what they do; explain why it matters; compare it with other journeys. Usual mistakes: calls it a holiday. Stands on: 3Re4, 3Ge7.
+
+Picture: {"type":"pics","v":"vs","items":[["Hajj",[["🕋","Mecca"],["👕","simple white clothes"],["🤝","all are equal"]]],["Kumbh Mela",[["🌊","holy rivers in India"],["👥","millions of people"]]],["Jerusalem",[["🕍","Western Wall"],["⛪","Church of the Holy Sepulchre"],["🕌","al-Aqsa"]]]]}
+
+A pilgrimage is a journey to a holy place. The way there matters as much as the place.
+
+Every adult Muslim who is able to should go on Hajj to Mecca once in life. Men wear two simple white cloths, so nobody can see who is rich or poor.
+
+Hindus bathe in holy rivers at the Kumbh Mela. Jerusalem is holy to Jews, Christians and Muslims. Many Christians walk to Santiago in Spain. Some people with no religion walk there, too, to think.
+
+- **pilgrimage**: a journey to a holy place
+- **pilgrim**: a person on such a journey
+
+Worked example:
+
+1. Is a trip to see a famous football stadium a pilgrimage?
+2. Alike: people plan it for years, and feel part of something big.
+3. Different: a pilgrim goes for God or for a change inside.
+4. So I say: it is like one in some ways, but not in the most important one.
+
+Be careful: Not everyone can go. Health and money matter, and most religions say that this is all right.
+
+Remember: Where, what, why, and what changes.
+
+- Where do Muslims go on Hajj? Options: Mecca | Rome | London. **Answer: Mecca**. Why: The Kaaba is there.
+- Why do men wear the same simple clothes on Hajj? Options: to show that all are equal | because it is cold | to win a prize. **Answer: to show that all are equal**. Why: Rich and poor look the same.
+- (kept for the later remember check) Which city is holy to three religions? Options: Jerusalem | Paris | Madrid. **Answer: Jerusalem**. Why: Jews, Christians and Muslims have holy places there.
+
+### 5Re4 Compare how people face suffering and death
+
+Small skills: be gentle; name the belief; say how it helps people; include people with no religion. Usual mistakes: gives an answer as if everyone agrees. Stands on: 5Re1.
+
+Picture: {"type":"pics","v":"vs","items":[["Christians and Muslims",[["🌅","life after death with God"]]],["Hindus and Sikhs",[["🔄","the soul is born again"]]],["Humanists",[["🌱","we live on in memories and in what we did"]]]]}
+
+People ask why there is suffering, and what happens after death. These are hard questions, and people answer them differently.
+
+Many Christians, Muslims and Jews trust that God is with them, and hope for life after death. Many Hindus and Sikhs believe that the soul is born again. Buddhists teach that everything changes, and that letting go brings peace.
+
+Humanists believe that this life is the only one we have, so we should make it good, and remember people for what they did.
+
+- **humanist**: a person who tries to live a good life by reason and kindness, without God
+- **soul**: the part of a person that, many believe, does not die
+
+Worked example:
+
+1. In many religions, people come together when someone dies.
+2. Jews may sit together for seven days, called shiva. Muslims bury the person soon, and friends bring food.
+3. A humanist funeral tells the story of the person’s life.
+4. One thing is shared: nobody should be alone in sad times.
+
+Be careful: If this lesson makes you sad or you miss someone, stop, and talk to a grown-up you trust. That is a good thing to do.
+
+Remember: Name it, be gentle, include all.
+
+- What do many Hindus believe about the soul? Options: it is born again | it becomes a star | it does not exist. **Answer: it is born again**. Why: This is called reincarnation.
+- What does a humanist funeral tell about? Options: the person’s life | the weather | a holy book. **Answer: the person’s life**. Why: People remember what the person did.
+- (kept for the later remember check) What do families of many beliefs do when someone dies? Options: come together | stay away | forget quickly. **Answer: come together**. Why: Nobody should be alone in sad times.
+
+## Values and living together
+
+### 5Re5 Make a moral decision with reasons
+
+Small skills: say the problem; list who is touched by it; use two ideas to judge; decide and give reasons. Usual mistakes: decides by feeling only. Stands on: 3Re6, 5Re1.
+
+Picture: {"type":"pics","v":"steps","items":[["⚖️","the problem"],["👥","who is touched by it?"],["📏","rules and results"],["✅","decide and explain"]]}
+
+A moral question asks what is right. Some people look first at rules, such as “do not steal”. Others look at results: who is helped, and who is hurt?
+
+Religions give rules and stories. Humanists use reason and care for others. Often they reach the same answer in different ways.
+
+Conscience is the feeling inside that tells you that something is right or wrong. It helps, but it can be mistaken, so we also ask for reasons.
+
+- **moral**: about right and wrong
+- **conscience**: the feeling inside about right and wrong
+
+Worked example:
+
+1. I find a phone on the bus. It is worth a lot.
+2. Rules: it is not mine. Results: the owner may need it for work or for a sick mother.
+3. What if I had lost it? The Golden Rule says: give it back.
+4. All three lead to the same answer. I give it to the driver.
+
+Be careful: “Everybody does it” is not a reason.
+
+Remember: Problem, people, rules and results, reasons.
+
+- What is a moral question about? Options: what is right | how fast | how many. **Answer: what is right**. Why: It is about good and bad acts.
+- A person asks: who is helped, and who is hurt? What do they look at? Options: results | only rules | the clock. **Answer: results**. Why: They look at what will happen.
+- (kept for the later remember check) Which one is a weak reason? Options: Everybody does it. | It would hurt someone. | It is not mine.. **Answer: Everybody does it.**. Why: Many people can be wrong together.
+
+### 5Re6 Study people who acted on their beliefs
+
+Small skills: say what was unfair; say what they did; show the link to the belief; weigh what changed. Usual mistakes: tells only the end of the story. Stands on: 5Re5, 3Hi1.
+
+Picture: {"type":"pics","v":"vs","items":[["Martin Luther King",[["✝️","a Christian minister"],["✊","peaceful marches"]]],["Mahatma Gandhi",[["🕉️","a Hindu"],["🧂","the Salt March 1930"]]],["Malala Yousafzai",[["☪️","a Muslim"],["📚","school for girls"]]]]}
+
+Martin Luther King, a Christian minister, led peaceful protests against unfair laws for Black people in the United States. In 1963 he spoke of his dream before about 250,000 people.
+
+Mahatma Gandhi, a Hindu, led peaceful protest against British rule in India. In 1930, he walked 240 miles to the sea to make salt, because the salt law was unfair.
+
+Malala Yousafzai, a Muslim from Pakistan, spoke up for girls’ schools when she was a child. She was attacked for it, and she went on. In 2014, at 17, she was the youngest person ever to win the Nobel Peace Prize.
+
+- **protest**: show strongly that you do not agree
+- **justice**: when people are treated fairly
+
+Worked example:
+
+1. What links these three?
+2. Each saw something unfair and did not use violence.
+3. Each said that their belief gave them courage.
+4. A difference: Gandhi and King led great marches, and Malala began with a diary.
+
+Be careful: Great people also made mistakes. We can admire what they did and still ask questions.
+
+Remember: Unfair, belief, action, change.
+
+- Why did Gandhi walk to the sea? Options: to protest against the salt law | to swim | to buy a boat. **Answer: to protest against the salt law**. Why: People had to pay a tax on salt.
+- What did Malala speak up for? Options: school for girls | faster trains | cheaper salt. **Answer: school for girls**. Why: She began when she was a child.
+- (kept for the later remember check) What links King, Gandhi and Malala? Options: peaceful action for justice | the same religion | the same country. **Answer: peaceful action for justice**. Why: They had different religions, but one way of acting.
+
+### 5Re7 Discuss difference with respect
+
+Small skills: state the other view fairly; ask a real question; use facts, not labels; look for what you share. Usual mistakes: argues against a view that nobody holds. Stands on: 5Re2, 3Re7.
+
+Picture: {"type":"pics","v":"steps","items":[["👂","listen"],["🔁","say it back"],["❓","ask"],["🤝","what do we share?"]]}
+
+In 2021, the census in England and Wales asked about religion. About 46 of 100 people said Christian, 37 said no religion, 6 or 7 said Muslim, and about 2 said Hindu. Some did not answer.
+
+A stereotype is an idea that all people in a group are the same. It is unfair, and often wrong. Prejudice is to judge a person before you know them.
+
+Interfaith work means that people of different beliefs do something together, such as run a food bank. They do not have to agree on everything.
+
+- **stereotype**: the idea that everybody in a group is the same
+- **prejudice**: judging someone before you know them
+
+Worked example:
+
+1. Somebody says: “All religious people hate science.”
+2. “All” is a sign of a stereotype. Is there an example against it?
+3. Yes: Georges Lemaître, a Catholic priest, was one of the first to describe the Big Bang.
+4. I say it calmly, with the fact and not with an insult.
+
+Be careful: If somebody is insulted or hurt because of their belief, tell an adult. That is not a debate. It is bullying, and it can be a crime.
+
+Remember: Listen, say it back, ask, share.
+
+- What is a stereotype? Options: the idea that all people in a group are the same | a kind of music | a fair test. **Answer: the idea that all people in a group are the same**. Why: People in a group differ.
+- What can you do before you answer another view? Options: say it back fairly | shout | leave out half of it. **Answer: say it back fairly**. Why: Then they know that you listened.
+- (kept for the later remember check) In the 2021 census, which group was the largest in England and Wales? Options: Christian | Hindu | Muslim. **Answer: Christian**. Why: It was about 46 of 100 people.
+
+## Religious Education: the lines and where each is taught
+
+! also needs another person, ^ also needs real things, ~ is planned for the next year.
+
+- Recommended, own plan: Key beliefs with their sources, and different ways to read a sacred text **5Re1,5Re2**
+- Recommended, own plan: Pilgrimage, suffering and death in religious and non-religious views **5Re3,5Re4**
+- Recommended, own plan: Moral decisions, and people who acted on their beliefs **5Re5,5Re6**
+- Recommended, own plan: Living with difference: facts, stereotypes and respect **5Re7**
+
+## Religious Education: games
+
+- Tap all the key ideas of a religion. Right: tawhid, covenant, incarnation, dharma. Not right: candle, carpet, bell, hat. Clue: Is it an idea or a thing? Why: A candle or a bell is a thing that people use.
+- Tap all the kinds of writing you can find in a sacred text. Right: laws, poems, letters, history. Not right: adverts, bus times, football results, computer code. Clue: Think of very old writing. Why: They did not have buses or computers.
+- Tap all the kind things to do for someone who is sad. Right: listen, sit with them, bring food, say that you are sorry. Not right: tell them to stop crying, change the subject at once, laugh, say it is nothing. Clue: What would help you? Why: To be told to stop would not help.
+- Tap all the sentences that are stereotypes. Right: All old people are slow., Every rich person is mean., All boys hate poems., People from there are all the same.. Not right: Many Muslims fast in Ramadan., Some Christians go to church on Sunday., My aunt is a Buddhist., About 37 of 100 people said no religion.. Clue: Look for “all” and “every”. Why: “Many”, “some” and numbers leave room for differences.
+- Explain a belief. Order: name the belief > give a source > say what it means > show what it changes in life. Clue: Say what it is before you explain it.
+- Follow a pilgrim. Order: prepare at home > travel to the holy place > pray and take part > return with a new view. Clue: The journey begins at home.
+- Make a decision. Order: say what the problem is > think who is touched by it > look at rules and results > decide and give your reasons. Clue: Understand the problem first.
+- Put the events in order. Order: Gandhi’s Salt March > King’s speech about his dream > Malala’s Nobel Peace Prize. Clue: 1930, 1963, 2014.
+- All believers read the creation story in the same way. **Not true**. Clue: What are the two readings? Why: Some take it exactly, and others as a poem with a meaning.
+- Every Muslim must go on Hajj, even if they are very ill. **Not true**. Clue: Look for “able to”. Why: It is for people who are able to go.
+- All people agree about what happens after death. **Not true**. Clue: Name two answers. Why: People have different beliefs, and nobody can test them with an experiment.
+- People with different beliefs can reach the same decision. **True**. Clue: Think of the phone. Why: Rules, results and the Golden Rule all said: give it back.
+- These three people had the same religion. **Not true**. Clue: Hindu, Christian, … Why: They had different religions and all acted peacefully.
+- People must agree on everything before they can work together. **Not true**. Clue: Think of the food bank. Why: They can share an aim and still differ.
+
+## Religious Education: real tasks
+
+- **A real decision** (5Re5): How do people I know decide what is right? Needs: paper, two people you know well. Steps: Write a small, real problem, such as finding money in the street. Ask two people what they would do and why. Sort their reasons: rules, results or a feeling. Write your own decision with two reasons. Safety: Choose a small problem, not a secret or a worry. For a real worry, talk to a grown-up you trust.
+- **One thing together** (5Re7): What can people of different beliefs do together where I live? Needs: paper, a grown-up, a safe website or a local notice board. Steps: Find one group that helps others near you. Who works there, and why do they do it? Write what they share and where they differ. Think of one small thing that you could do. Safety: Go only with a grown-up, and do not share personal details online.
+
+## Religious Education: story
+
+**The walk to the sea** (5Re6)
+
+1. In 1930, Britain ruled India. People had to buy salt and pay a tax on it. They were not allowed to make their own, even beside the sea.
+2. Mahatma Gandhi was 60. He said: we will break this law, openly and without violence. He began to walk with about 80 people.
+3. They walked for 24 days, 240 miles. In every village, more people came. Soon there were thousands.
+4. On the beach, Gandhi picked up a little salt and mud. It was a tiny thing, and all the world understood it.
+5. About 60,000 people were put in prison, and he was, too. They did not fight back. India became free in 1947. Was it only the salt? What do you think?
+
+# Relationships and Health
+
+Set by the statutory guidance of the Department for Education (in force from 1 September 2026) for the end of primary school. The split into years is this app's own plan. Sex education is not part of the app.
+
+## Respect and pressure
+
+### 5Rh1 Respect people and question stereotypes
+
+Small skills: notice a stereotype; ask for evidence; see the person; speak up politely. Usual mistakes: thinks a kind stereotype does no harm. Stands on: 3Rh1, 3Rh3.
+
+Picture: {"type":"pics","v":"vs","items":[["Stereotype",[["🏷️","“All … are …”"],["🚫","one box for everybody"]]],["Respect",[["👤","one person"],["👂","ask and listen"]]]]}
+
+A stereotype is a fixed idea about a whole group: “Girls do not like football”, “Old people cannot use computers”. It is unfair, because every person is different.
+
+Families differ, too. Some parents are married, some are not. Some children have one parent, two mums, two dads, grandparents or foster parents. Marriage and civil partnership are legal promises between two adults, and they are meant to last for life. In England, nobody under 18 can marry, and nobody may be forced.
+
+Respect does not mean that you agree with everything. It means that you treat a person fairly, listen, and disagree politely.
+
+- **stereotype**: a fixed and often wrong idea about all people in a group
+- **discrimination**: treating someone unfairly because of who they are
+
+Worked example:
+
+1. The club needs a goalkeeper. Somebody says, “Not Amira. Girls are afraid of the ball.”
+2. Ask for evidence: have we seen Amira play? No. So it is a stereotype.
+3. Leo speaks up: “Let everybody try. Then we choose the one who saves most.”
+4. Amira saves seven out of ten. The group had nearly lost its best goalkeeper.
+
+Be careful: “They are all good at maths” is a stereotype as well. It puts pressure on a person and hides who they are.
+
+Remember: See the person, not the label.
+
+- Which sentence is a stereotype? Options: Boys do not cry. | Sam cried at the film. | Some boys like dancing.. **Answer: Boys do not cry.**. Why: It speaks about all boys as if they were the same.
+- What does respect mean when you disagree? Options: listen, and answer politely | pretend to agree | stop talking to them for ever. **Answer: listen, and answer politely**. Why: You can disagree and still be fair.
+- (kept for the later remember check) What is a good question about a stereotype? Options: What is the evidence? | Who said it loudest? | Is it funny?. **Answer: What is the evidence?**. Why: Evidence about one person beats an idea about a group.
+
+### 5Rh2 Say no to pressure
+
+Small skills: see the pressure; name what you want; say no clearly; offer something else; get help. Usual mistakes: gives a long excuse and not a clear no. Stands on: 5Rh1, 3Rh2.
+
+Picture: {"type":"pics","v":"steps","items":[["👀","notice"],["✋","No, I do not want to."],["💡","Let’s …"],["🚪","leave"]]}
+
+Pressure is when others push you to do something that you do not want. It can be loud, “Go on, everybody does it!”, or quiet: a look, a joke, being left out.
+
+Being assertive means that you say clearly what you think, and stay polite. It lies between passive, saying nothing, and aggressive, shouting.
+
+Three tools: a clear no, a different idea, and leaving. A real friend accepts a no.
+
+- **peer pressure**: when people of your own age push you to do something
+- **assertive**: clear and calm about what you want, with respect for others
+
+Worked example:
+
+1. Three friends want to climb over the fence at the railway. “Do not be a baby!” they say to Dan.
+2. Dan notices: my stomach feels tight. I do not want this, and it is really dangerous.
+3. “No. A train cannot stop in time. I am going to the park. Who is coming?”
+4. One friend goes with him. Dan tells a grown-up about the others, because they are in danger.
+
+Be careful: You do not need a perfect reason. “I do not want to” is enough.
+
+Remember: Notice, say no, offer something else, leave.
+
+- What is an assertive answer? Options: No, I do not want to. Let’s play here. | Well … maybe … I do not know. | You are all idiots!. **Answer: No, I do not want to. Let’s play here.**. Why: Clear, calm and polite.
+- “Everybody does it.” What can you think? Options: Is it true, and do I want it? | Then I must do it. | Then it is safe.. **Answer: Is it true, and do I want it?**. Why: It is a trick to put pressure on you.
+- (kept for the later remember check) A friend gets angry each time you say no. What does it show? Options: The friend does not respect you. | You must say yes. | You are a bad friend.. **Answer: The friend does not respect you.**. Why: A real friend accepts a no.
+
+## Online life
+
+### 5Rh3 Judge what you see online, and stay in control
+
+Small skills: check who made it and why; look for signs of a trick; mind your time; report and tell. Usual mistakes: believes a picture because it looks real. Stands on: 3Rh4, 5Rh2.
+
+Picture: {"type":"pics","v":"vs","items":[["Trick",[["⏰","“Only today!”"],["🎁","“You have won!”"],["🔑","asks for a password"]]],["Check",[["🔎","who made it?"],["📰","what do others say?"],["🧑","ask a grown-up"]]]]}
+
+Not everything online is true. People make false stories, change pictures, and build pictures and voices with a computer that look and sound real. Ask: who made this, why, and what do other good sources say?
+
+A trick, or scam, often makes you hurry: “You have won! Only today!” It wants money, a password or a photo. Stop, do not click, and ask a grown-up.
+
+Apps are made to keep you looking. Likes, streaks and extras that you pay for in a game can pull you back, and it can become hard to stop. Choose your time, and never pay without asking. In a group chat, kind rules count too: do not share a photo of someone who did not say yes.
+
+- **scam**: a trick to get money or information from you
+- **source**: where a piece of information comes from
+
+Worked example:
+
+1. Message: “You have won a phone! Click in 10 minutes and write your address.”
+2. Hurry: 10 minutes. A prize from a game that I never played. It wants my address. Three signs of a scam.
+3. I do not click. I show it to my aunt, and we report and delete it.
+4. Then I tell my friends in the chat, so that they know the trick.
+
+Be careful: If you did click or send something, tell a grown-up quickly. You are not in trouble, and early help is the best help.
+
+Remember: Who? Why? Hurry? Stop and ask.
+
+- What is a sign of a scam? Options: You must hurry. | It has no pictures. | It is from your teacher in class.. **Answer: You must hurry.**. Why: Hurry stops you from thinking.
+- How do you check a surprising story? Options: look for other good sources | count the likes | see how nice the picture is. **Answer: look for other good sources**. Why: Many likes do not make it true.
+- (kept for the later remember check) A friend sends you a photo of someone in class, asleep. What is right? Options: do not send it on, and say so | send it to the group | write a joke on it. **Answer: do not send it on, and say so**. Why: The person did not say yes.
+
+## Healthy mind and body
+
+### 5Rh4 Look after your mental health
+
+Small skills: see your feelings as information; use what helps; know when to get help; support a friend. Usual mistakes: thinks strong people do not ask for help. Stands on: 3Rh6, 1Rh3.
+
+Picture: {"type":"pics","v":"steps","items":[["✍️","write it down"],["✂️","split it"],["👟","do one small thing"],["🗣️","tell someone"]]}
+
+Everyone has mental health, as everyone has physical health. It goes up and down. Feelings such as worry, anger and loneliness are normal, and they usually pass. When somebody dies or something big ends, people grieve: they can feel sad, angry or empty, and each person does it in their own way.
+
+What helps is well known: moving, sleep, time outside, friends, a hobby, helping others, and talking. A worry gets smaller when you write it down and split it: what can I change, and what can I not change?
+
+Get help when a hard feeling is very strong, stays for two weeks or more, or stops you from sleeping, eating or going to school. Talk to a parent, a teacher or a doctor. Many problems get better with help, and early help is best.
+
+- **mental health**: how well we think, feel and deal with life
+- **anxiety**: a strong feeling of worry or fear
+
+Worked example:
+
+1. Maya has a test tomorrow and thinks, “I will fail everything.”
+2. She writes it down. Can change: practise twenty minutes, pack my bag, sleep. Cannot change: the questions.
+3. She practises, runs round the park and goes to bed on time.
+4. She is still a little nervous. That is all right. It is only a feeling, and she can do the test with it.
+
+Be careful: Do not say, “Cheer up, it is nothing.” Say, “That sounds hard. Do you want to talk?”
+
+Remember: Feelings pass. Use what helps. Ask early.
+
+- Is it normal to feel lonely sometimes? Options: Yes, most people do. | No, never. | Only adults feel it.. **Answer: Yes, most people do.**. Why: It usually passes, and talking helps.
+- When should you ask an adult for help? Options: when a hard feeling stays or is very strong | only when you are 18 | never. **Answer: when a hard feeling stays or is very strong**. Why: Early help is the best help.
+- (kept for the later remember check) What do you say to a sad friend? Options: That sounds hard. Do you want to talk? | Others have it worse. | Cheer up!. **Answer: That sounds hard. Do you want to talk?**. Why: First listen.
+
+### 5Rh5 Protect your body: germs, sun, food and harmful substances
+
+Small skills: stop germs; protect skin and teeth; read a food label; know the harm of drugs. Usual mistakes: thinks everything legal is safe. Stands on: 3Rh6, 5Sc6.
+
+Picture: {"type":"table","rows":[["Risk","Protection"],["Germs","soap and vaccines"],["Sun","shade and sun cream"],["Tooth decay","fluoride toothpaste"],["Allergy","read the label"],["Smoke and vapour","do not start"]]}
+
+Bacteria and viruses are germs. Washing hands and staying at home when ill stops them from spreading. A vaccine teaches the body to fight an illness before it comes. Antibiotics work against bacteria, not against viruses. If your body changes in a way that you cannot explain, tell an adult.
+
+A balanced diet has many kinds of food. A label shows what is in it, also things that can cause an allergy. An allergic reaction can be serious: tell an adult and call for help at once.
+
+A drug is a substance that changes how the body or the mind works. Medicines are drugs that help when an adult gives them in the right way. Alcohol, cigarettes and vapes can harm the body, and nicotine makes it hard to stop. Some other drugs are against the law because they are very dangerous.
+
+- **vaccine**: something that trains the body to fight an illness
+- **addiction**: when a person needs something and finds it very hard to stop
+
+Worked example:
+
+1. An older boy offers Finn a vape. “It is only fruit. It is not smoking.”
+2. Finn thinks: it smells of fruit, but it can have nicotine, and that can lead to addiction.
+3. “No, thanks. I need my lungs for football.”
+4. At home he tells his mum. In the United Kingdom, selling vapes to people under 18 is against the law.
+
+Be careful: Never take medicine that was given to another person, even if you have the same illness.
+
+Remember: Wash, protect, read, say no.
+
+- What does a vaccine do? Options: trains the body to fight an illness | cures a broken leg | cleans your hands. **Answer: trains the body to fight an illness**. Why: The body learns before the illness comes.
+- Why is it hard to stop smoking? Options: Nicotine causes addiction. | Cigarettes are cheap. | The law says so.. **Answer: Nicotine causes addiction.**. Why: The body starts to want it.
+- (kept for the later remember check) What do you check on a food label for a friend with an allergy? Options: what is in the food | the colour of the packet | the price. **Answer: what is in the food**. Why: Even a little can be dangerous.
+
+### 5Rh6 Manage risk and give first aid
+
+Small skills: think ahead; know the dangers of water, rail, road and fire; call for help well; give simple first aid. Usual mistakes: jumps in to save someone. Stands on: 3Rh7, 5Rh2.
+
+Picture: {"type":"pics","v":"steps","items":[["👀","danger"],["🗣️","talk to them"],["📞","call"],["🩹","help"],["⏳","stay"]]}
+
+Risk is part of life. Before you do something, ask: what could go wrong, how bad would it be, and how can I make it safer? Tell someone where you go and when you come back.
+
+Water can be very cold and pull you along. Railways and building sites are never playgrounds. If somebody is in the water, do not jump in: call for help, tell them to float on their back, and throw something that floats.
+
+If a person does not answer, call the emergency number and put the phone on loud. The helper on the phone tells you what to do. For bleeding, press firmly with something clean. For a burn, use cool running water for twenty minutes.
+
+- **risk**: the chance that something bad happens
+- **emergency services**: police, fire service and ambulance
+
+Worked example:
+
+1. Zara and Ben see a boy fall into a canal. Ben wants to jump in.
+2. Zara holds him back. “Then we have two people in danger! Call 999.”
+3. She shouts, “Float on your back!” and throws a ring from the path.
+4. Ben tells the helper the name of the bridge. Help comes in minutes.
+
+Be careful: Real first aid, such as the recovery position and pressing on the chest, must be practised with a trained person. Ask about a course.
+
+Remember: Think ahead. Do not become the second victim.
+
+- Someone is in deep water. What do you do? Options: call for help and throw something that floats | jump in | film it. **Answer: call for help and throw something that floats**. Why: You could drown, too.
+- What does the helper on the phone need first? Options: where you are and what happened | your favourite colour | how old the phone is. **Answer: where you are and what happened**. Why: Then help can start.
+- (kept for the later remember check) How do you treat bleeding from a cut leg? Options: press firmly with something clean | blow on it | wash it with soap for an hour. **Answer: press firmly with something clean**. Why: Pressing slows the blood.
+
+## Growing up
+
+### 5Rh7 Know how the body changes as you grow up
+
+Small skills: know when it starts; name changes for everybody; know what a period is; keep clean; ask someone you trust. Usual mistakes: thinks something is wrong with them if they are early or late. Stands on: 5Rh4, 5Sc7.
+
+Picture: {"type":"pics","v":"vs","items":[["Everybody",[["📏","grows taller"],["💧","sweats more"],["🎭","moods change"],["🌱","body hair"]]],["Many girls",[["🌸","breasts grow"],["📅","periods start"]]],["Many boys",[["🗣️","voice gets deeper"],["🧔","later, hair on the face"]]]]}
+
+Puberty is the time when a child’s body changes into an adult’s body. It starts between about 8 and 14. Early, late, fast or slow: all of these are normal.
+
+Everybody grows, sweats more, and gets hair under the arms and round the private parts. Skin may get spots, and moods can change quickly. Breasts grow in girls, and the voice gets deeper in boys. These changes are caused by hormones, messages that travel in the blood.
+
+Use the correct names when you talk to a doctor or a parent: the vulva and the vagina, the penis and the testicles, and the nipples. All these parts are private, and you decide who may help you with them.
+
+Most girls start to have periods, often at about 12, but some start at 8 or 9, and some later. About once a month, a little blood leaves the womb through the vagina for some days. It is healthy and not an injury. Pads and other products take up the blood. Everybody should know this and never make jokes about it.
+
+- **puberty**: the time when a child’s body changes into an adult’s body
+- **hormone**: a chemical message that travels in the blood
+
+Worked example:
+
+1. Ada is the first in her class with a period. She is at school and feels shocked.
+2. She remembers: it is normal and healthy. She tells the school nurse, who gives her a pad.
+3. Her friend asks quietly, “Do you need anything?” Nobody laughs.
+4. At home, Ada puts a small bag with pads into her school bag. Next time she is ready.
+
+Be careful: Do not compare yourself with others or with pictures online. Many pictures are changed, and every body has its own time.
+
+Remember: Normal, healthy, in your own time. Ask someone you trust.
+
+- When does puberty start? Options: between about 8 and 14 | on the tenth birthday | at 20 for everybody. **Answer: between about 8 and 14**. Why: Each body has its own time.
+- What is a period? Options: a little blood that leaves the womb about once a month | an illness | an injury from sport. **Answer: a little blood that leaves the womb about once a month**. Why: It is a healthy part of growing up.
+- (kept for the later remember check) What helps when you sweat more? Options: wash each day and put on clean clothes | stop drinking water | stay in bed. **Answer: wash each day and put on clean clothes**. Why: Sweat is normal, and washing keeps you fresh.
+
+## Relationships and Health: the lines and where each is taught
+
+! also needs another person, ^ also needs real things, ~ is planned for the next year.
+
+- Families: Marriage and civil partnership as a legal promise, and respect for different families **5Rh1**
+- Respectful, kind relationships: What a stereotype is, how it can be unfair, and how to challenge it **5Rh1!**
+- Respectful, kind relationships: How to be assertive, keep boundaries and resist pressure **5Rh2!**
+- Online safety and awareness: Checking who made something and why; pictures that are not real; how to report **5Rh3**
+- Wellbeing online: Time limits, games that cost money or are hard to stop, scams, and consent for photos **5Rh3**
+- General wellbeing: Worry, loneliness, loss and grief; what helps; when and where to get support early **5Rh4!**
+- Healthy eating: Many kinds of food, and what food labels show **5Rh5^**
+- Healthy eating: Calories, planning healthy meals, and the risks of a poor diet and an inactive life **~**
+- Drugs, alcohol, tobacco and vaping: Facts about legal and illegal harmful substances and the risk of addiction **5Rh5**
+- Health protection and prevention: Bacteria and viruses, vaccination, the sun, teeth, and signs of illness **5Rh5**
+- Personal safety: Risks near roads, railways, water and fire, and how to reduce them **5Rh6**
+- Basic first aid: Calling the emergency services, and dealing with common injuries **5Rh6!**
+- Developing bodies: Puberty, the correct names of body parts, and the facts about periods **5Rh7!**
+
+## Relationships and Health: games
+
+- Tap all the stereotypes. Right: All old people are slow., Girls cannot build things., Boys never cry., Every child loves football.. Not right: My grandad is slow today., Some girls build bridges., Tim cried last week., Many children love football.. Clue: Look for “all”, “never” and “every”. Why: These speak about one person, or say “some” or “many”.
+- Tap all the assertive answers. Right: No, thank you., I do not want to., I will go home now., Stop, I do not like that.. Not right: Shut up!, Er … if you say so., I will hit you., All right, but do not tell.. Clue: Is it clear and respectful at the same time? Why: These are aggressive, or they give in.
+- Tap all the signs that a message could be a trick. Right: You have won!, Only ten minutes left!, Send your password., Keep this secret.. Not right: Practice starts at five., Happy birthday!, I forgot my book. Which page is it?, Dinner is ready.. Clue: Does it hurry you, or want something private? Why: These are normal messages.
+- Tap all the things that Maya can change. Right: how long she practises, when she goes to bed, what she eats for breakfast, whom she asks for help. Not right: the questions in the test, the weather, the past, what others think. Clue: Is it in her hands? Why: Nobody can choose these.
+- Tap all the things that protect your health. Right: washing hands, a vaccine, sun cream, fluoride toothpaste. Not right: sharing a toothbrush, a cigarette, a vape, the midday sun with no hat. Clue: Does it lower the risk? Why: These raise the risk.
+- Tap all the ways to make a bike ride safer. Right: wear a helmet, check the brakes, use lights at night, tell someone the way. Not right: ride with no hands, look at the phone, wear dark clothes at night, ride past a red light. Clue: Does the risk get smaller? Why: These make the risk bigger.
+- Tap all the changes that everybody can have in puberty. Right: growing taller, more sweat, quick changes of mood, hair under the arms. Not right: growing a third arm, changing eye colour, forgetting how to walk, getting shorter. Clue: Is it a real change in growing up? Why: These do not happen in puberty.
+- Answer a stereotype politely. Order: stay calm > ask how they know > give an example that does not fit > say what would be fair. Clue: Calm words are heard.
+- Use the tools against pressure. Order: notice the feeling > say a clear no > offer a different idea > leave if it goes on. Clue: The feeling comes first.
+- You get a strange message with a link. Order: stop > do not click > show a grown-up > report and delete it. Clue: First do nothing.
+- Work on a worry. Order: write it down > split it into what you can and cannot change > do one small thing > tell someone if it stays. Clue: On paper you can look at it.
+- Somebody has a strong allergic reaction. Order: tell an adult at once > call the emergency number > help them to use their own medicine if they have it > stay with them. Clue: Every minute counts.
+- Act in an emergency. Order: look for danger > call the emergency number > say where you are > do what the helper says. Clue: Your own safety comes first.
+- Ada’s first period at school. Order: she remembers that it is healthy > she tells the school nurse > she gets a pad > at home she packs a small bag. Clue: First a calm thought.
+- A stereotype that sounds nice can still be unfair. **True**. Clue: “They are all good at maths.” Why: It puts pressure on people and does not see the person.
+- A real friend accepts it when you say no. **True**. Clue: What did one of Dan’s friends do? Why: Respect is part of friendship.
+- A photo that looks real must be real. **Not true**. Clue: How can pictures be made today? Why: Pictures can be changed or made by a computer.
+- Asking for help shows that you are weak. **Not true**. Clue: What do people do when a bone is broken? Why: It is sensible and brave to ask.
+- Antibiotics work against a virus such as a cold. **Not true**. Clue: Which germs do they fight? Why: They work against bacteria, not viruses.
+- A vape that smells of fruit can still harm you. **True**. Clue: What did Finn think? Why: It can have nicotine and other harmful things in it.
+- If you see somebody in the water, you should jump in at once. **Not true**. Clue: What did Zara say? Why: Then two people are in danger. Call and throw.
+- Something is wrong if your friend changes earlier than you. **Not true**. Clue: Does every body have the same time? Why: Early or late, both are normal.
+
+## Relationships and Health: real tasks
+
+- **Who is in charge, the phone or me?** (5Rh3): How much of my screen time do I choose myself? Needs: paper, a pencil, a phone or tablet. Steps: For two days, write down each time you pick up a screen, and why. Mark it: I chose it, or a message pulled me. With a grown-up, turn off the messages that you do not need. Count again for two days, and compare. Safety: Change settings only with a grown-up.
+- **My list for hard days** (5Rh4): What helps me when I feel low? Needs: paper, coloured pens. Steps: Write six things that help you: a song, a walk, a person … Try two of them this week, and write how you felt before and after. Add two people you can talk to. Keep the list where you can find it. Safety: If a hard feeling stays, tell a grown-up. The list does not replace help.
+
+## Relationships and Health: story
+
+**The voice that was not Grandma** (5Rh3)
+
+1. The phone rings. “Hello, it is Grandma,” says a voice. “I have lost my bag. Quick, read me the number on your mum’s card!”
+2. Theo has the card in his hand. It sounds just like her. But why must it be quick?
+3. He remembers the family’s secret question. “Grandma, what is the name of your fish?” Nobody speaks.
+4. The line goes dead. Theo tells his mum, and they call Grandma on her own number.
+5. “Me? I am baking,” says Grandma. “And my fish is called Captain.” They tell the whole family about the trick.
+
+<!-- subjects end -->

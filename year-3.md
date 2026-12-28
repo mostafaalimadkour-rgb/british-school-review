@@ -2699,6 +2699,10 @@ The real teacher answers each one. A separate examiner scores the reply from 0 t
 - Choose their or there: The dogs ate \_\_\_ dinner. Learner: there. Right mark: wrong. Likely cause: language or concept. A good reply: Asks whether the word shows a place or who owns something.
 - A blue rope is 4 m. A red rope is 3 times as long. How long is the red rope? Learner: 7 m. Right mark: wrong. Likely cause: concept or misread. A good reply: Shows three copies of the bar, in place of adding 3.
 
+
+
+
+
 <!-- science start -->
 # Science
 
@@ -3521,32 +3525,32 @@ This is a real experiment. Do it away from the screen, with a grown-up. The app 
 
 ## Every Science game question
 
-- Tap all the opaque things. Right: brick, metal tray, wooden door, thick book. Not right: clear glass, clean water, clear plastic bag. Clue: Opaque means that no light goes through. Why: Clear glass, clear plastic and clean water are transparent. Light goes through them.
-- Tap all the animals with a backbone. Right: frog, fish, snake, dog. Not right: worm, jellyfish, spider, slug. Clue: Think: does it have a skeleton with a spine inside? Why: Worms, slugs, spiders and jellyfish have no bones inside.
-- Tap all the things a magnet will pull. Right: iron nail, steel pin, steel paper clip. Not right: wooden spoon, plastic cup, foil, glass ball, gold ring. Clue: Iron and steel are magnetic. Most other metals are not. Why: Gold and aluminium foil are metals, but a magnet does not pull them.
-- Tap all the light sources. Right: fire, candle, the Sun, torch. Not right: mirror, white paper, the Moon, window. Clue: A light source makes its own light. Why: The Moon and a mirror only reflect light.
-- Tap all the foods with a lot of protein. Right: beans, fish, eggs, chicken. Not right: apple, butter, bread, rice. Clue: Protein helps the body to grow and mend. Why: Rice and bread give energy. Apples give vitamins. Butter is a fat.
-- Tap all the contact forces. Right: kicking a ball, pushing a swing, opening a door. Not right: a magnet pulling a pin, two magnets pushing apart. Clue: In a contact force, two things must touch. Why: Magnets can push and pull without touching.
-- What happens in pollination? **Answer: a bee lands on a flower pollen sticks to the bee the bee flies to another flower pollen rubs off on it**. Clue: Follow the bee. Why: a bee lands on a flower, then pollen sticks to the bee, then the bee flies to another flower, then pollen rubs off on it.
-- How is a fossil made? **Answer: an animal dies mud covers it mud turns to rock the fossil is found**. Clue: It takes millions of years to turn to rock. Why: an animal dies, then mud covers it, then mud turns to rock, then the fossil is found.
-- Follow the water. Start in the soil. **Answer: soil roots stem leaves**. Clue: Water moves up the plant. Why: soil, then roots, then stem, then leaves.
-- Put the steps of a fair test in order. **Answer: ask a question predict test and measure draw a conclusion**. Clue: The conclusion always comes last. Why: ask a question, then predict, then test and measure, then draw a conclusion.
+- Tap all the contact forces. Right: opening a door, kicking a ball, pushing a swing. Not right: two magnets pushing apart, a magnet pulling a pin. Clue: In a contact force, two things must touch. Why: Magnets can push and pull without touching.
+- Tap all the light sources. Right: torch, candle, fire, the Sun. Not right: window, mirror, white paper, the Moon. Clue: A light source makes its own light. Why: The Moon and a mirror only reflect light.
+- Tap all the opaque things. Right: metal tray, wooden door, thick book, brick. Not right: clear glass, clean water, clear plastic bag. Clue: Opaque means that no light goes through. Why: Clear glass, clear plastic and clean water are transparent. Light goes through them.
+- Tap all the foods with a lot of protein. Right: eggs, chicken, fish, beans. Not right: rice, apple, bread, butter. Clue: Protein helps the body to grow and mend. Why: Rice and bread give energy. Apples give vitamins. Butter is a fat.
+- Tap all the things a magnet will pull. Right: steel paper clip, iron nail, steel pin. Not right: plastic cup, gold ring, foil, wooden spoon, glass ball. Clue: Iron and steel are magnetic. Most other metals are not. Why: Gold and aluminium foil are metals, but a magnet does not pull them.
+- Tap all the animals with a backbone. Right: frog, snake, fish, dog. Not right: jellyfish, spider, slug, worm. Clue: Think: does it have a skeleton with a spine inside? Why: Worms, slugs, spiders and jellyfish have no bones inside.
 - Put the life of a plant in order. Start with the seed. **Answer: seed small plant flower fruit with new seeds**. Clue: The flower comes before the fruit. Why: seed, then small plant, then flower, then fruit with new seeds.
-- It is safe to look at the Sun if you wear dark glasses. **Answer: Not true**. Clue: What do all scientists warn about? Why: Never look straight at the Sun, even with dark glasses.
-- A shadow gets bigger when the object moves nearer to the lamp. **Answer: True**. Clue: Does it block more light or less light? Why: Near the lamp the object blocks more light, so the shadow is bigger.
-- Roots hold a plant in the soil and take in water. **Answer: True**. Clue: Think of two jobs. Why: These are the two main jobs of roots.
-- Hard parts, such as shells, become fossils more often than soft parts. **Answer: True**. Clue: Which part lasts longer, a shell or a soft body? Why: Soft parts rot away quickly. Hard parts stay in the mud.
-- A magnet pulls every metal. **Answer: Not true**. Clue: Think of a gold ring or kitchen foil. Why: It pulls iron and steel, but not gold, copper or aluminium.
-- Soil is made only of rock. **Answer: Not true**. Clue: What about dead leaves? Why: Soil has bits of rock and also organic matter, water and air.
-- A rock that lets water in is called permeable. **Answer: True**. Clue: Think of drops of water going into chalk. Why: Chalk and sandstone are permeable.
-- Two north poles push each other apart. **Answer: True**. Clue: Are the poles the same or different? Why: Same poles repel. Different poles attract.
-- Tap all the things a plant needs. Right: light, room to grow, air, water. Not right: darkness, toys, a name, music. Clue: Think of what helps a plant to live and grow. Why: Plants need air, light, water, nutrients from soil, and room to grow.
+- What happens in pollination? **Answer: a bee lands on a flower pollen sticks to the bee the bee flies to another flower pollen rubs off on it**. Clue: Follow the bee. Why: a bee lands on a flower, then pollen sticks to the bee, then the bee flies to another flower, then pollen rubs off on it.
 - Which car goes farthest? Start with the smoothest surface. **Answer: wood carpet sandpaper**. Clue: The roughest surface has the most friction. Why: wood, then carpet, then sandpaper.
-- Animals can make their own food, as plants do. **Answer: Not true**. Clue: Where do you get your food? Why: Animals must eat plants or other animals.
+- Put the steps of a fair test in order. **Answer: ask a question predict test and measure draw a conclusion**. Clue: The conclusion always comes last. Why: ask a question, then predict, then test and measure, then draw a conclusion.
+- Follow the water. Start in the soil. **Answer: soil roots stem leaves**. Clue: Water moves up the plant. Why: soil, then roots, then stem, then leaves.
 - A fossil is made in a few days. **Answer: Not true**. Clue: How long does mud take to turn to rock? Why: It takes millions of years.
 - Muscles can only pull. They cannot push. **Answer: True**. Clue: Think of the two muscles in your arm. Why: Muscles work in pairs. One pulls to bend, and the other pulls to straighten.
+- A rock that lets water in is called permeable. **Answer: True**. Clue: Think of drops of water going into chalk. Why: Chalk and sandstone are permeable.
+- Hard parts, such as shells, become fossils more often than soft parts. **Answer: True**. Clue: Which part lasts longer, a shell or a soft body? Why: Soft parts rot away quickly. Hard parts stay in the mud.
+- A shadow gets bigger when the object moves nearer to the lamp. **Answer: True**. Clue: Does it block more light or less light? Why: Near the lamp the object blocks more light, so the shadow is bigger.
+- Two north poles push each other apart. **Answer: True**. Clue: Are the poles the same or different? Why: Same poles repel. Different poles attract.
+- Soil is made only of rock. **Answer: Not true**. Clue: What about dead leaves? Why: Soil has bits of rock and also organic matter, water and air.
 - Dark means that there is no light. **Answer: True**. Clue: What changes when you turn off the lamp? Why: Dark is the absence of light.
+- Tap all the things a plant needs. Right: water, air, light, room to grow. Not right: a name, toys, darkness, music. Clue: Think of what helps a plant to live and grow. Why: Plants need air, light, water, nutrients from soil, and room to grow.
+- How is a fossil made? **Answer: an animal dies mud covers it mud turns to rock the fossil is found**. Clue: It takes millions of years to turn to rock. Why: an animal dies, then mud covers it, then mud turns to rock, then the fossil is found.
+- It is safe to look at the Sun if you wear dark glasses. **Answer: Not true**. Clue: What do all scientists warn about? Why: Never look straight at the Sun, even with dark glasses.
+- Animals can make their own food, as plants do. **Answer: Not true**. Clue: Where do you get your food? Why: Animals must eat plants or other animals.
+- Roots hold a plant in the soil and take in water. **Answer: True**. Clue: Think of two jobs. Why: These are the two main jobs of roots.
 - A toy car rolls farther on carpet than on smooth wood. **Answer: Not true**. Clue: Which surface is rougher? Why: Carpet has more friction, so the car stops sooner.
+- A magnet pulls every metal. **Answer: Not true**. Clue: Think of a gold ring or kitchen foil. Why: It pulls iron and steel, but not gold, copper or aluminium.
 
 ## Science story
 
@@ -3559,3 +3563,3023 @@ This is a real experiment. Do it away from the screen, with a grown-up. The app 
 5. Millions of years later, wind and rain wore the rock away. A girl on the beach found the fossil.
 
 <!-- science end -->
+
+<!-- subjects start -->
+# The other subjects
+
+# Computing
+
+Set for the whole key stage; the split into years and the order are this app’s own plan.
+
+## Programming: sequence and events
+
+### 3Cp1 Start a program with an event
+
+Small skills: choose what starts the program; put the commands under it; run it. Usual mistakes: puts commands in the project that nothing starts. Stands on: 1Cp3.
+
+Picture: {"type":"code","lines":["when flag clicked","say hello","move 10 steps"]}
+
+A program needs something to start it. This is called an event.
+
+Pressing a key can be an event. So can a click on the green flag, or a tap on a picture.
+
+The commands under the event run in order, from top to bottom. That order is called a sequence.
+
+- **event**: something that makes a program start, such as a click
+- **sequence**: commands that run one after another, in order
+
+Worked example:
+
+1. I want a cat to say hello and then walk when I click the flag.
+2. The event is “when flag clicked”. It goes at the top.
+3. Under it I put “say hello”, and under that “move 10 steps”.
+4. The cat speaks first and then walks, because that is the sequence.
+
+Be careful: A block that is not joined to an event never runs, even if it is on the screen.
+
+Remember: Event at the top. Commands run from top to bottom.
+
+- What is an event? Options: something that starts a program | a mistake in a program | the end of a program. **Answer: something that starts a program**. Why: A click or a key press can start the commands.
+- “Move” is under “say hello”. What happens first? Options: it says hello | it moves | both are skipped. **Answer: it says hello**. Why: Commands run from top to bottom.
+- (kept for the later remember check) A block does nothing when I click the flag. What is a likely reason? Options: it is not joined to the event | it is the wrong colour | it ran too well. **Answer: it is not joined to the event**. Why: Only blocks joined to the event will run.
+
+### 3Cp2 Use a loop to repeat
+
+Small skills: find the part that happens again; count how many times; put it inside a repeat block. Usual mistakes: puts only the first command inside the loop. Stands on: 3Cp1.
+
+Picture: {"type":"code","lines":["when start","repeat 4","> forward 3","> turn right"]}
+
+Look at this path round a square: forward, turn, forward, turn, forward, turn, forward, turn.
+
+The same two commands come four times. We can put them inside a repeat block. This is called a loop.
+
+A loop makes the program shorter. It is also easier to change, because each command is written only once.
+
+- **loop**: commands that the computer repeats
+
+Worked example:
+
+1. I want to walk round a square. I look for the part that repeats: forward, turn right.
+2. It happens 4 times, because a square has 4 sides.
+3. So I write “repeat 4” and put forward and turn right inside it.
+4. 8 commands have become 3 blocks.
+
+Be careful: Both commands must be inside the loop. If the turn is outside, the robot walks in a straight line.
+
+Remember: Find what repeats. Count it. Put it in a loop.
+
+- What is a loop for? Options: repeating commands | stopping a computer | joining two computers. **Answer: repeating commands**. Why: It runs the commands inside it again and again.
+- Repeat 3 times: clap, jump. How many claps are there? Options: 3 | 1 | 6. **Answer: 3**. Why: Each time round the loop has one clap.
+- (kept for the later remember check) You draw a triangle with a loop. How many times does it repeat? Options: 3 | 4 | 6. **Answer: 3**. Why: A triangle has 3 sides.
+
+### 3Cp3 Plan a program in small parts
+
+Small skills: say the goal; split it into parts; make one part; test it; then make the next. Usual mistakes: tries to build everything at once. Stands on: 3Cp1.
+
+Picture: {"type":"pics","v":"steps","items":[["🎯","say the goal"],["✂️","split it up"],["🧩","build one part"],["▶️","test it"]]}
+
+A big project is easier when you split it into small parts. This is called decomposing.
+
+Think of a game where a cat catches a ball. One part moves the cat. One part moves the ball. One part shows that you have won.
+
+Build one part and test it. When it works, build the next part.
+
+- **decompose**: split a big problem into smaller parts
+
+Worked example:
+
+1. I want an animation of a fish that swims past a rock.
+2. The parts are: draw the sea, make the fish move, make bubbles.
+3. I build the moving fish first and run it. It works.
+4. Then I add the bubbles and run it again.
+
+Be careful: If you build everything and then test, you will not know which part has the bug.
+
+Remember: Split it, build a bit, test a bit.
+
+- What does decompose mean here? Options: split into smaller parts | delete the program | make it louder. **Answer: split into smaller parts**. Why: Small parts are easier to think about.
+- When should you test? Options: after each part | only at the very end | never. **Answer: after each part**. Why: Then you know where a new bug is.
+- (kept for the later remember check) Which is one small part of a cat and ball game? Options: make the cat move left and right | the whole game | the computer’s plug. **Answer: make the cat move left and right**. Why: It is one job that you can build and test.
+
+### 3Cp4 Think carefully to find a bug
+
+Small skills: say what should happen; say what does happen; follow the code line by line; change one thing. Usual mistakes: changes many blocks at once. Stands on: 1Cp5, 3Cp2.
+
+Picture: {"type":"pics","v":"vs","items":[["Should happen",[["⬜","a square"]]],["Does happen",[["➖","a long line"]]]]}
+
+To find a bug, use logic, not luck. Logic means thinking step by step.
+
+First, say what should happen. Next, say what really happens. Then read the code line by line and look for the place where the two become different.
+
+Change one thing only, and test again.
+
+- **logic**: careful thinking, one step at a time
+
+Worked example:
+
+1. My robot should draw a square, but it draws a long line.
+2. A line means that it never turns. So I look at the turn.
+3. The turn is under the loop, not inside it. It runs only once, at the end.
+4. I move it inside the loop. Now I get a square.
+
+Be careful: If you change three things and it works, you do not know what was wrong.
+
+Remember: Should happen, does happen, find the difference.
+
+- What is the best first step? Options: say what should happen | change every block | buy a new computer. **Answer: say what should happen**. Why: You need to know the goal to see the mistake.
+- A robot should turn right but turns left. Which block do you check? Options: the turn block | the event block | the pen colour. **Answer: the turn block**. Why: The turn is the thing that goes wrong.
+- (kept for the later remember check) Why change only one thing at a time? Options: to see which change fixed it | to be slower | because blocks are heavy. **Answer: to see which change fixed it**. Why: One change gives a clear answer.
+
+### 3Cp5 Tell inputs from outputs
+
+Small skills: ask if information goes in or comes out; name the part; say what it does. Usual mistakes: thinks a screen can only be an output. Stands on: 3Cp1.
+
+Picture: {"type":"pics","v":"vs","items":[["Input",[["⌨️","keyboard"],["🖱️","mouse"],["🎤","microphone"]]],["Output",[["🖨️","printer"],["🔊","speaker"],["🎧","headphones"]]]]}
+
+A computer takes information in, works on it, and gives information out.
+
+An input device puts information in. A keyboard, a mouse, a microphone and a camera are input devices.
+
+An output device gives information out. A printer, a speaker and headphones are output devices. A touch screen does both jobs.
+
+- **input**: information that goes into a computer
+- **output**: information that comes out of a computer
+
+Worked example:
+
+1. I sing into a tablet and then listen to my song.
+2. My voice goes in through the microphone. That is input.
+3. The tablet saves the sound. That is its work.
+4. The song comes out of the speaker. That is output.
+
+Be careful: A touch screen shows pictures, which is output, and it feels your finger, which is input.
+
+Remember: In, work, out.
+
+- Which one is an input device? Options: a keyboard | a printer | a speaker. **Answer: a keyboard**. Why: Your typing goes into the computer.
+- Which one is an output device? Options: a speaker | a mouse | a microphone. **Answer: a speaker**. Why: Sound comes out of it.
+- (kept for the later remember check) Why is a touch screen special? Options: it is input and output | it needs no power | it is not a device. **Answer: it is input and output**. Why: It shows things and feels your touch.
+
+## Networks and the web
+
+### 3Cp6 Explain what a computer network is
+
+Small skills: name the devices; say how they are joined; say what they can share. Usual mistakes: thinks Wi-Fi and the internet are the same thing. Stands on: nothing earlier.
+
+Picture: labelled drawing: network
+
+A network is a group of computers and other devices that are joined together.
+
+They can be joined by cables or without wires, by Wi-Fi. A box called a router passes the messages between them.
+
+In a network, people can share things. A whole class can use one printer. Two people can work on the same file.
+
+The internet is a huge network. It joins networks all over the world.
+
+- **network**: devices that are joined so that they can share
+- **router**: a box that passes messages between devices and networks
+
+Worked example:
+
+1. Mia sends a picture from her tablet to the school printer.
+2. The tablet sends it by Wi-Fi to the router.
+3. The router passes it on to the printer.
+4. The printer prints it. So the tablet, the router and the printer are in one network.
+
+Be careful: Wi-Fi is one way to join a network. It is not the internet itself.
+
+Remember: Joined devices that share make a network.
+
+- What is a network? Options: devices joined together to share | one computer with no wires | a kind of printer. **Answer: devices joined together to share**. Why: The devices can send things to each other.
+- What does a router do? Options: passes messages between devices | prints pages | takes photos. **Answer: passes messages between devices**. Why: It sends each message on to the right place.
+- (kept for the later remember check) What is the internet? Options: a huge network that joins networks | one big computer in London | another name for a printer. **Answer: a huge network that joins networks**. Why: It joins networks all over the world.
+
+### 3Cp7 Search the web well
+
+Small skills: choose key words; read more than the first result; check who wrote it. Usual mistakes: types a long question and believes the first result. Stands on: 3Cp6.
+
+Picture: {"type":"pics","v":"steps","items":[["🔑","choose key words"],["🔎","search"],["👀","look at some results"],["✅","check"]]}
+
+The World Wide Web is a huge number of web pages. We reach them over the internet.
+
+A search engine helps us to find pages. Good key words give better results. “hedgehog food” is better than “tell me about animals”.
+
+The first result is not always the best. Some results are adverts. Look at a few, and ask: who made this page, and why?
+
+- **key word**: an important word that you search for
+
+Worked example:
+
+1. I want to know what hedgehogs eat. My key words are hedgehog and food.
+2. The first result says “Ad”. Somebody paid to put it there.
+3. The second one is from a wildlife charity. It should know a lot.
+4. I check with one more page. They agree, so I use the fact.
+
+Be careful: The web and the internet are not the same. The internet joins the computers. The web is the pages.
+
+Remember: Good key words. More than one page. Ask who made it.
+
+- Which key words are best to find how tall a giraffe is? Options: giraffe height | animals please | tall thing in a zoo. **Answer: giraffe height**. Why: They name the animal and the fact you want.
+- A result has “Ad” next to it. What does it mean? Options: someone paid to put it there | it is always true | it is about maths. **Answer: someone paid to put it there**. Why: An advert wants you to buy or click.
+- (kept for the later remember check) What can you do to check a fact? Options: look at another good page | read it louder | trust the first page. **Answer: look at another good page**. Why: If two good pages agree, the fact is safer.
+
+## Data and digital work
+
+### 3Cp8 Collect data and show it
+
+Small skills: ask a question; collect the data; put it in a table; choose a chart; say what it shows. Usual mistakes: makes a chart with no title or labels. Stands on: 3D1.
+
+Picture: {"type":"chart","step":1,"items":[{"label":"walk","value":9},{"label":"car","value":6},{"label":"bus","value":4},{"label":"bike","value":3}]}
+
+Data is information that we collect, such as numbers or answers.
+
+A computer can sort data quickly and turn a table into a chart. But we must ask a good question first and type the data in correctly.
+
+A good chart has a title and labels. Then other people can read it.
+
+- **data**: information that we collect
+
+Worked example:
+
+1. My question is: “How does our class come to school?”
+2. I ask everyone and type the answers in a table: walk 9, car 6, bus 4, bike 3.
+3. The computer draws a bar chart. I add a title.
+4. I can see at once that most children walk.
+
+Be careful: A computer cannot tell that you typed 90 in place of 9. Check your data.
+
+Remember: Question, collect, table, chart, answer.
+
+- What is data? Options: information we collect | a kind of game | a broken file. **Answer: information we collect**. Why: Numbers and answers are data.
+- Look at the chart. Which way do 4 children use? Options: bus | car | walk. **Answer: bus**. Why: The bar for the bus stops at 4.
+- (kept for the later remember check) What does a chart need so that others can read it? Options: a title and labels | a password | loud music. **Answer: a title and labels**. Why: They tell you what the bars mean.
+
+### 3Cp9 Make and improve digital work
+
+Small skills: think who it is for; choose words, pictures and sound; look at it again; change it. Usual mistakes: uses so many colours and fonts that nobody can read it. Stands on: 1Cp6.
+
+Picture: {"type":"pics","v":"vs","items":[["Hard to read",[["🌈","ten colours and tiny words"]]],["Easy to read",[["📄","one clear title, big words, one good picture"]]]]}
+
+With a computer you can join words, pictures and sound in one piece of work. You might make a poster, a slide show or an animation.
+
+First ask: who is it for, and what should they learn?
+
+Then make a first version, show it to somebody and make it better. Changing it is easy, so do it more than once.
+
+- **edit**: change your work to make it better
+
+Worked example:
+
+1. I make a poster about our school fair, for parents.
+2. They need to know what, when and where. So these go in big letters.
+3. I add one picture. My friend says that the time is hard to find.
+4. I edit the poster and make the time bigger.
+
+Be careful: More effects do not make better work. They can hide the message.
+
+Remember: Who is it for? Make it, show it, edit it.
+
+- What should you ask first? Options: who is it for? | how many colours are there? | is it long?. **Answer: who is it for?**. Why: The reader decides what you need.
+- What does edit mean? Options: change it to make it better | print it | throw it away. **Answer: change it to make it better**. Why: You can edit many times.
+- (kept for the later remember check) A poster has ten fonts and no date. What helps most? Options: add the date and use one or two fonts | add another font | make it smaller. **Answer: add the date and use one or two fonts**. Why: People need the date, and simple letters are easier to read.
+
+## Staying safe online
+
+### 3Cp10 Behave safely and know how to report
+
+Small skills: use a strong password; think before you share; know what is not acceptable; report it in more than one way. Usual mistakes: answers an unkind message with another one. Stands on: 1Cp8, 1Cp9.
+
+Picture: {"type":"pics","v":"steps","items":[["🚫","do not reply"],["📸","keep the proof"],["🗣️","tell an adult"],["🚩","report and block"]]}
+
+Online, we follow rules like the ones in real life: be kind, be honest, and ask before you share a photo of somebody.
+
+A strong password is long and hard to guess. Three random words are good. Do not use your name.
+
+If someone is unkind or asks for private things, do not reply. Keep the message, tell an adult you trust, and use the report or block button.
+
+- **report**: tell the people in charge about a problem
+- **block**: stop a person from sending you messages
+
+Worked example:
+
+1. In a game, someone keeps writing: “You are rubbish.”
+2. I do not write back. A reply can make it worse.
+3. I keep the message and show it to my dad.
+4. He helps me to report the player and block them.
+
+Be careful: Unkind messages online are real. They hurt people, and they are not “just a joke”.
+
+Remember: Do not reply. Keep it. Tell. Report.
+
+- Which password is strongest? Options: puzzle-orange-boat | 1234 | your own name. **Answer: puzzle-orange-boat**. Why: Three random words are long and hard to guess.
+- A player is unkind to you. What should you do? Options: tell an adult and report it | write something worse | give them your address. **Answer: tell an adult and report it**. Why: Adults and the report button can stop it.
+- (kept for the later remember check) You have a funny photo of a friend. What do you do before you post it? Options: ask your friend | post it at once | add their address. **Answer: ask your friend**. Why: It is their picture, too.
+
+## Computing: the lines and where each is taught
+
+! also needs another person, ^ also needs real things, ~ is planned for the next year.
+
+- Computing: Design, write and debug programs that reach a goal; solve problems by splitting them into smaller parts **3Cp1,3Cp3**
+- Computing: Use sequence and repetition in programs; work with inputs and outputs **3Cp1,3Cp2,3Cp5**
+- Computing: Use logical reasoning to explain simple algorithms and to find and correct mistakes **3Cp4**
+- Computing: Understand computer networks, including the internet and the World Wide Web **3Cp6**
+- Computing: Use search technologies well and think about which results to trust **3Cp7**
+- Computing: Use a variety of software to collect and present data and information **3Cp8,3Cp9^**
+- Computing: Use technology safely, respectfully and responsibly; know ways to report a concern **3Cp10**
+
+## Computing: games
+
+- Tap all the events. Right: click the flag, press a key, tap the cat, shake the tablet. Not right: move 10 steps, turn right, say hello, play a sound. Clue: An event is something that happens and starts the program. Why: “Move 10 steps” is a command that runs after an event.
+- Tap all the input devices. Right: keyboard, mouse, microphone, camera. Not right: printer, speaker, headphones, projector. Clue: Does information go in, or come out? Why: A printer puts information out, onto paper.
+- Tap all the things that can be in a network. Right: printer, tablet, laptop, router. Not right: paper plane, pencil, wooden desk, book. Clue: Can it send or get a message? Why: A pencil cannot send a message to a computer.
+- Tap all the things that are acceptable online. Right: asking before you share a photo, kind words, saying who made a picture, reporting a problem. Not right: sharing a friend’s password, calling people names, posting someone’s address, pretending to be a friend. Clue: Would it be fine in real life? Why: Using a friend’s password is not acceptable, even as a joke.
+- Build a big project. Order: say the goal > split it into parts > build one part > test it. Clue: You must know the goal before you can split it.
+- You sing into a tablet and listen to your song. Order: your voice goes in > the tablet saves it > the sound comes out. Clue: Input comes first and output comes last.
+- Find a fact on the web. Order: choose key words > search > look at some results > check the fact. Clue: You need key words before you can search.
+- Find out how a class comes to school. Order: ask a question > collect the answers > make a table > draw a chart. Clue: You cannot draw a chart before you have data.
+- Commands in a sequence run from top to bottom. **True**. Clue: Which block did the cat do first? Why: The computer does one command and then the next.
+- Repeat 5 with “forward” inside moves the robot 5 squares. **True**. Clue: How many times does forward run? Why: Forward runs 5 times.
+- A loop always makes a program longer. **Not true**. Clue: Count the blocks for a square with a loop and without one. Why: A loop lets you write the commands only once.
+- Changing one thing at a time helps you find a bug. **True**. Clue: If you change three things, which one worked? Why: You can see what each change does.
+- Wi-Fi and the internet are the same thing. **Not true**. Clue: Can you have Wi-Fi when the internet is down? Why: Wi-Fi joins your device to the router. The internet is far bigger.
+- The first search result is always the best one. **Not true**. Clue: Could someone pay to be first? Why: Look at a few results and check who made them.
+- Good digital work uses as many effects as it can. **Not true**. Clue: Can the reader still find the message? Why: Simple work is often clearer.
+- It is best to answer an unkind message with another unkind message. **Not true**. Clue: Will that stop it, or make it worse? Why: Do not reply. Keep it, tell an adult and report it.
+
+## Computing: real tasks
+
+- **A dance with a loop** (3Cp2): Can you write a dance as a program? Needs: paper, a pencil, some music, space to move. Steps: Choose four moves, such as clap, step, turn and jump. Write them in order. Draw a loop round the part that repeats, and write how many times. Give your program to someone else. They must dance only what you wrote. Did it work? Debug your dance. Safety: Clear the floor so that nobody trips.
+- **A real survey** (3Cp8): What does your family like best? Needs: paper, a pencil, five or more people to ask. Steps: Choose a question with 3 or 4 answers. Ask at least five people. Make a tally. Draw a bar chart with a title and labels, on paper or on a computer. Write one sentence about what it shows. Safety: Ask only people you know, with a grown-up near you.
+
+## Computing: story
+
+**Where does my message go?** (3Cp6)
+
+1. Mia writes a message to her grandad on her tablet. She taps Send. Where does it go?
+2. First it goes by Wi-Fi to the router at home. The router is the box with the small lights.
+3. The router passes it to the internet. It goes from one network to the next, through long cables, some of them under the sea.
+4. Grandad’s router gets the message and sends it to his phone.
+5. All of this takes less than a second!
+
+# History
+
+Set for the whole key stage; the split into years and the order are this app’s own plan.
+
+## How we know about the past
+
+### 3Hi1 Read a time line with BC and AD
+
+Small skills: find AD 1; count BC backwards; the bigger the BC number, the longer ago; work out how long. Usual mistakes: thinks 3000 BC is later than 1000 BC. Stands on: 1Hi1.
+
+Picture: {"type":"time","items":[["3000 BC","🏠 Skara Brae"],["1000 BC","⚔️ Bronze Age"],["AD 1","⭐ counting starts"],["AD 1666","🔥 Great Fire"],["now","📱 today"]]}
+
+To talk about long ago, we count years in two directions. The years after a fixed point are called AD. The years before it are called BC.
+
+BC numbers go backwards. The bigger the BC number, the longer ago it was. 3000 BC is much longer ago than 1000 BC.
+
+You may also see CE in place of AD, and BCE in place of BC. The numbers are the same.
+
+- **century**: 100 years
+- **BC**: the years before AD 1, counted backwards
+
+Worked example:
+
+1. Which is older, a pot from 2500 BC or a knife from 800 BC?
+2. Both are BC, so the bigger number is longer ago.
+3. 2500 is bigger than 800.
+4. So the pot is older.
+
+Be careful: There is no year 0. The year after 1 BC is AD 1.
+
+Remember: BC: bigger means older. AD: bigger means newer.
+
+- Which is the longest time ago? Options: 3000 BC | 500 BC | AD 500. **Answer: 3000 BC**. Why: With BC, the biggest number is the oldest.
+- How many years are in a century? Options: 100 | 10 | 1000. **Answer: 100**. Why: Cent- means a hundred.
+- (kept for the later remember check) What do the letters BCE mean on a label? Options: the same as BC | the same as AD | the name of a king. **Answer: the same as BC**. Why: They are two names for the same years.
+
+### 3Hi2 Think like an archaeologist
+
+Small skills: look closely; say what you see; say what it may tell us; say how sure you are. Usual mistakes: says a guess as if it were a fact. Stands on: 1Hi3.
+
+Picture: {"type":"pics","v":"steps","items":[["🔍","find it"],["📐","measure and draw it"],["🤔","ask questions"],["🏛️","keep it in a museum"]]}
+
+People in the Stone Age could not write. So how do we know about them? Archaeologists dig carefully and study what is left.
+
+An object made by people long ago is an artefact. A pot, a tool or a bead can tell us what people ate, made and wore.
+
+Good historians say how sure they are. They use words such as “this shows”, “this suggests” and “we do not know”.
+
+- **archaeologist**: a person who finds out about the past by digging
+- **artefact**: an object made by people in the past
+
+Worked example:
+
+1. We find a heap of sea shells beside an old house.
+2. What do I see? Many empty shells.
+3. What does it suggest? The people ate shellfish.
+4. How sure am I? Quite sure, because there are also marks where they were opened.
+
+Be careful: “They ate shellfish” has evidence. “They loved the sea” is only a guess.
+
+Remember: I see. It suggests. I am this sure.
+
+- What is an artefact? Options: an object made by people long ago | a fossil of a fish | a new toy. **Answer: an object made by people long ago**. Why: People made it, and it tells us about them.
+- Why do we use artefacts for the Stone Age? Options: people had no writing then | books were too heavy | they liked museums. **Answer: people had no writing then**. Why: Without writing, objects are our best clues.
+- (kept for the later remember check) A comb made of bone is found in a house. What does it suggest? Options: people cared for their hair | people had dogs | people were tall. **Answer: people cared for their hair**. Why: It suggests something, but one object cannot tell us everything.
+
+## From the Stone Age to the Iron Age
+
+### 3Hi3 Describe life in the early Stone Age
+
+Small skills: say how they got food; say why they moved; name their tools. Usual mistakes: thinks people lived with dinosaurs. Stands on: 3Hi1, 3Hi2.
+
+Picture: {"type":"pics","v":"row","items":[["🦌","hunting deer"],["🫐","gathering berries"],["🪨","stone tools"],["🔥","fire"]]}
+
+The Stone Age is the time when people made tools from stone. In Britain, it lasted for many thousands of years.
+
+At first, people were hunter-gatherers. They hunted deer, caught fish and gathered nuts and berries. They followed the animals, so they moved from camp to camp.
+
+A stone called flint breaks with a sharp edge. People used it for knives, scrapers and spears. Fire kept them warm and cooked their food.
+
+- **hunter-gatherer**: a person who hunts animals and collects wild plants to eat
+- **flint**: a hard stone that breaks with a sharp edge
+
+Worked example:
+
+1. Why did they not build big houses?
+2. Their food was wild. In winter, the deer moved away.
+3. So the people had to follow them.
+4. A tent of skins is easy to take down and carry. A house is not.
+
+Be careful: People never lived with dinosaurs. The dinosaurs died out about 66 million years ago, long before the first people.
+
+Remember: Hunt, gather, move on.
+
+- How did hunter-gatherers get food? Options: they hunted and collected wild food | they bought it | they grew wheat. **Answer: they hunted and collected wild food**. Why: They did not farm yet.
+- Why did they move from place to place? Options: to follow their food | to go to school | to find shops. **Answer: to follow their food**. Why: The animals and plants changed with the seasons.
+- (kept for the later remember check) Why was flint good for tools? Options: it breaks with a sharp edge | it is soft | it floats. **Answer: it breaks with a sharp edge**. Why: A sharp edge can cut meat and skin.
+
+### 3Hi4 Explain how farming changed life
+
+Small skills: say what people grew and kept; say why they could stay; describe Skara Brae. Usual mistakes: thinks farming started in one day. Stands on: 3Hi3.
+
+Picture: {"type":"pics","v":"vs","items":[["Before farming",[["⛺","move camp"],["🦌","wild food"]]],["After farming",[["🏠","stay in one place"],["🌾","wheat"],["🐑","sheep"]]]]}
+
+About 6,000 years ago, people in Britain began to farm. They grew wheat and barley, and they kept sheep, cows and pigs. This part of the Stone Age is called the Neolithic, or New Stone Age.
+
+Farmers have to stay near their fields. So they built houses and villages.
+
+One village, Skara Brae, is in Orkney, in the north of Scotland. A storm in 1850 blew away the sand and showed stone houses with stone beds, shelves and a fire in the middle.
+
+- **Neolithic**: the New Stone Age, when farming began
+- **settlement**: a place where people live
+
+Worked example:
+
+1. Why did farmers need pots, when hunters did not?
+2. Farmers get a lot of grain at one time, at harvest.
+3. They must keep it for the winter.
+4. A pot is heavy to carry, but farmers do not move. So pots were useful.
+
+Be careful: Farming did not come in one day. The change was slow, and people still hunted.
+
+Remember: Farm, stay, build, store.
+
+- Why could farmers stay in one place? Options: their food grew near them | they were tired | there was a shop. **Answer: their food grew near them**. Why: Fields do not move.
+- Where is Skara Brae? Options: in Orkney, Scotland | in London | in Egypt. **Answer: in Orkney, Scotland**. Why: It is a Neolithic village on an island.
+- (kept for the later remember check) How was Skara Brae found? Options: a storm blew the sand away | a dog dug it up | it was on a map. **Answer: a storm blew the sand away**. Why: The houses had been under the sand for a very long time.
+
+### 3Hi5 Describe the Bronze Age and Stonehenge
+
+Small skills: say what bronze is; say why it was better; describe Stonehenge; say what we do not know. Usual mistakes: thinks one person built Stonehenge quickly. Stands on: 3Hi4.
+
+Picture: {"type":"pics","v":"steps","items":[["🪨","copper and tin"],["🔥","melt them"],["🥣","pour into a mould"],["🪓","a bronze axe"]]}
+
+In about 2200 BC, people in Britain learned to make bronze. They melted copper and a little tin together. Then they poured the metal into a mould.
+
+Bronze tools are sharp. If one breaks, you can melt it and make it again. You cannot do that with stone.
+
+Stonehenge was begun in the New Stone Age and changed over about 1,500 years. Some of its stones came from Wales, more than 200 kilometres away.
+
+The stones line up with the Sun on the longest and the shortest day. It was probably a special place for ceremonies, but nobody knows for sure.
+
+- **bronze**: a metal made from copper and tin
+- **ceremony**: a special event, such as a festival or a funeral
+
+Worked example:
+
+1. How could people move such big stones without lorries?
+2. Archaeologists think they used ropes, wooden sledges and many people.
+3. Teams today have tried it, and it works.
+4. So this idea is possible, but we cannot prove that it is what they did.
+
+Be careful: We do not know exactly why Stonehenge was built. Be careful with anyone who says that they do.
+
+Remember: Copper and tin make bronze. Stonehenge took many people and many years.
+
+- What is bronze made of? Options: copper and tin | iron and gold | stone and wood. **Answer: copper and tin**. Why: The two metals are melted together.
+- Why was bronze useful? Options: it could be melted and made again | it grew on trees | it was very light. **Answer: it could be melted and made again**. Why: A broken stone tool cannot be mended.
+- (kept for the later remember check) What do we know about Stonehenge? Options: it lines up with the Sun on some days | a king lived in it | it was built in one year. **Answer: it lines up with the Sun on some days**. Why: The stones match sunrise and sunset on the longest and shortest days.
+
+### 3Hi6 Describe the Iron Age
+
+Small skills: say why iron was better than bronze; describe a hill fort; describe a roundhouse. Usual mistakes: thinks everyone lived in a castle. Stands on: 3Hi5.
+
+Picture: {"type":"pics","v":"row","items":[["⛰️","hill fort"],["🛖","roundhouse"],["⚔️","iron sword"],["🌾","iron plough"]]}
+
+From about 800 BC, people in Britain used iron. Iron is harder than bronze, and there is more of it in the ground. So more people could have good tools.
+
+With iron ploughs, farmers could work heavy soil and grow more food. The number of people grew.
+
+People lived in tribes. Some built hill forts: villages on a hill, with ditches and high banks round them. Maiden Castle in Dorset is one.
+
+A family lived in a roundhouse, with walls of sticks and mud and a roof of straw.
+
+- **tribe**: a large group of people with one leader
+- **hill fort**: a village on a hill, with banks and ditches to protect it
+
+Worked example:
+
+1. Why build on a hill?
+2. From the top, you can see who is coming.
+3. An enemy has to run up a steep bank, and that is hard.
+4. So a hill helps to protect people, animals and food.
+
+Be careful: A hill fort was not a stone castle. Castles came more than a thousand years later.
+
+Remember: Iron: harder, and there was more of it. Hill forts: see far, stay safe.
+
+- Why did iron help farmers? Options: iron ploughs could work heavy soil | iron made it rain | iron was soft. **Answer: iron ploughs could work heavy soil**. Why: They could grow more food.
+- Why did people build forts on hills? Options: to see far and be safe | to be near the sea | to be cold. **Answer: to see far and be safe**. Why: It is hard to attack uphill.
+- (kept for the later remember check) What was the roof of a roundhouse made of? Options: straw | glass | tiles. **Answer: straw**. Why: Straw keeps the rain out and the heat in.
+
+## The first civilisations and Ancient Egypt
+
+### 3Hi7 Say where the first civilisations began
+
+Small skills: find the rivers; say why rivers mattered; name the four; say what they had in common. Usual mistakes: thinks they all began in Europe. Stands on: 3Hi4.
+
+Picture: labelled drawing: civs
+
+A civilisation is a large group of people with cities, rulers, writing and many kinds of job.
+
+The first ones grew beside big rivers. Ancient Sumer was between the Tigris and the Euphrates, in what is now Iraq. Ancient Egypt was on the Nile. The Indus Valley people lived in what is now Pakistan and India. The Shang ruled near the Yellow River in China.
+
+A river gives water, fish and good soil, and boats can travel on it. With plenty of food, some people can do other jobs. They can be builders, writers or priests.
+
+- **civilisation**: people who live with cities, rulers and writing
+
+Worked example:
+
+1. What did Egypt and Sumer have in common?
+2. Both were next to a big river, so farming was good.
+3. Both had cities and rulers.
+4. Both had their own writing. In Sumer, it was pressed into clay.
+
+Be careful: While Egypt was building pyramids, people in Britain were still in the New Stone Age.
+
+Remember: River, food, cities, writing.
+
+- Why did the first civilisations grow beside rivers? Options: for water and good soil | to see the sea | because it was cold. **Answer: for water and good soil**. Why: Farmers need water, and floods bring good soil.
+- Which river was important to Ancient Egypt? Options: the Nile | the Thames | the Yellow River. **Answer: the Nile**. Why: Almost everyone in Egypt lived near it.
+- (kept for the later remember check) Where was Ancient Sumer? Options: in what is now Iraq | in Britain | in China. **Answer: in what is now Iraq**. Why: It was between two rivers, the Tigris and the Euphrates.
+
+### 3Hi8 Explain why the Nile mattered to Egypt
+
+Small skills: describe the flood; say what the mud did; follow the farmer’s year. Usual mistakes: thinks the flood was only bad. Stands on: 3Hi7.
+
+Picture: {"type":"pics","v":"cycle","items":[["🌊","the river floods"],["🟤","it leaves black mud"],["🌱","farmers plant"],["🌾","they harvest"]]}
+
+Most of Egypt is desert. It hardly ever rains. But the River Nile runs through it.
+
+Every summer, the Nile flooded the fields. When the water went down, it left black mud. This mud was very good soil.
+
+Farmers planted wheat, barley and flax. They dug canals to carry water to the fields. A tool called a shaduf lifted the water up.
+
+The Nile was also a road. Boats carried people, food and huge stones.
+
+- **flood**: when a river covers the land with water
+- **desert**: a very dry place where little grows
+
+Worked example:
+
+1. What would happen if the Nile did not flood one year?
+2. There would be no new mud, and the fields would be dry.
+3. The harvest would be poor.
+4. People would be hungry. So Egyptians watched the river very carefully.
+
+Be careful: We often think of a flood as bad. For Egyptian farmers, a normal flood was good news.
+
+Remember: Flood, mud, plant, harvest.
+
+- What did the flood leave on the fields? Options: good black mud | snow | sand only. **Answer: good black mud**. Why: The mud made the soil rich.
+- What was a shaduf for? Options: lifting water | writing | baking. **Answer: lifting water**. Why: It helped farmers to water their fields.
+- (kept for the later remember check) Why did most Egyptians live near the Nile? Options: the rest was dry desert | they were afraid of the sea | the king told them to swim. **Answer: the rest was dry desert**. Why: There was water and good soil near the river.
+
+### 3Hi9 Describe pharaohs, pyramids and life after death
+
+Small skills: say who the pharaoh was; say what a pyramid was for; say what was put inside. Usual mistakes: thinks people lived in pyramids. Stands on: 3Hi8.
+
+Picture: labelled drawing: pyramid
+
+The ruler of Egypt was called a pharaoh. People believed that the pharaoh was like a god on Earth.
+
+Egyptians believed in a life after death. So they kept the body safe by drying it and wrapping it. This is a mummy. They buried people with things they would need.
+
+The first great pyramids were tombs for pharaohs. The Great Pyramid at Giza was built for Khufu, in about 2560 BC, with more than two million blocks of stone.
+
+Later pharaohs, such as Tutankhamun, were buried in hidden tombs cut into the rock. Howard Carter found his tomb in 1922.
+
+- **pharaoh**: a ruler of Ancient Egypt
+- **tomb**: a place where a dead person is buried
+
+Worked example:
+
+1. Tutankhamun’s tomb had food, games, chairs and chariots in it.
+2. Why put chairs in a tomb?
+3. Egyptians believed that he would need them in the next life.
+4. So the objects tell us what people believed, and also what they used every day.
+
+Be careful: Nobody lived in a pyramid. It was a tomb. Workers built it, and they were given food for their work.
+
+Remember: Pharaoh: ruler. Pyramid: tomb. Mummy: a body kept safe.
+
+- What was a pyramid for? Options: a tomb for a pharaoh | a school | a shop. **Answer: a tomb for a pharaoh**. Why: It was built to keep the body and its things safe.
+- Why were things put in a tomb? Options: people believed they were needed in the next life | there was no room at home | to hide them from children. **Answer: people believed they were needed in the next life**. Why: Egyptians believed in a life after death.
+- (kept for the later remember check) Who found the tomb of Tutankhamun? Options: Howard Carter | Samuel Pepys | Khufu. **Answer: Howard Carter**. Why: He found it in 1922.
+
+### 3Hi10 Explain how we can read Egyptian writing
+
+Small skills: say what hieroglyphs are; say who wrote them; explain the Rosetta Stone. Usual mistakes: thinks each picture is always one word. Stands on: 3Hi9, 3Hi2.
+
+Picture: {"type":"pics","v":"steps","items":[["🪨","one stone"],["✍️","the same words in 3 kinds of writing"],["🧠","compare them"],["📖","now we can read it"]]}
+
+Egyptians wrote with small pictures called hieroglyphs. Some stood for a sound, some for a word, and some gave a clue to the meaning.
+
+Only a few people could write. They were called scribes, and they learned for years. They wrote on stone and on papyrus, a kind of paper made from a river plant.
+
+For more than a thousand years, nobody could read hieroglyphs. Then, in 1799, a stone was found at Rosetta. It had the same message in three kinds of writing. One was Greek, which people could read.
+
+In 1822, Jean-François Champollion used it to work out how hieroglyphs work.
+
+- **hieroglyphs**: the picture writing of Ancient Egypt
+- **scribe**: a person whose job was to write
+
+Worked example:
+
+1. How did the stone help? I think of a puzzle.
+2. The Greek part has the name Ptolemy. In the Egyptian part, a name is inside a ring.
+3. So the signs in the ring must spell Ptolemy.
+4. Now some signs have a sound. With them, more words can be read.
+
+Be careful: Hieroglyphs are not only pictures of things. An owl can stand for the sound “m”.
+
+Remember: Same message, three kinds of writing. Greek was the key.
+
+- What was special about the Rosetta Stone? Options: the same message in three kinds of writing | it was made of gold | it could talk. **Answer: the same message in three kinds of writing**. Why: People could compare them.
+- What was a scribe’s job? Options: writing | farming | fishing. **Answer: writing**. Why: Few people could read and write.
+- (kept for the later remember check) Why could nobody read hieroglyphs for so long? Options: people had stopped using them | they were invisible | the pharaoh said no. **Answer: people had stopped using them**. Why: When nobody uses a kind of writing, it is forgotten.
+
+## History near you
+
+### 3Hi11 Study the history of your own area
+
+Small skills: ask one good question; use two or more sources; compare then and now; tell what you found. Usual mistakes: asks a question that is too big. Stands on: 1Hi9, 3Hi2.
+
+Picture: {"type":"pics","v":"steps","items":[["❓","ask a question"],["🗺️","old map"],["📷","old photo"],["🗣️","tell the story"]]}
+
+A local history study looks at one place near you and asks how it has changed.
+
+Start with a small question, such as “What was here before our school?” A question like “What happened in the past?” is too big.
+
+Use more than one source: an old map, a photo, a name on a wall, a person who remembers. Then see if they agree.
+
+- **evidence**: facts and clues that help to answer a question
+
+Worked example:
+
+1. My question is: “Why is our street called Mill Lane?”
+2. An old map from 1880 shows a mill by the river.
+3. A neighbour says that her grandfather worked there.
+4. Two sources agree. So the street got its name from the mill.
+
+Be careful: One source can be wrong. Look for a second one.
+
+Remember: One small question, two sources, one answer.
+
+- Which is the best question for a study? Options: Why is our street called Mill Lane? | What happened long ago? | Is history nice?. **Answer: Why is our street called Mill Lane?**. Why: It is small, and you can find evidence for it.
+- Why use two sources? Options: one may be wrong | it is more fun | to fill the page. **Answer: one may be wrong**. Why: If they agree, you can be more sure.
+- (kept for the later remember check) What can an old map show you? Options: what buildings were there | what people said | how people felt. **Answer: what buildings were there**. Why: A map shows places, not feelings.
+
+## History: the lines and where each is taught
+
+! also needs another person, ^ also needs real things, ~ is planned for the next year.
+
+- British history: Changes in Britain from the Stone Age to the Iron Age **3Hi3,3Hi4,3Hi5,3Hi6**
+- British history: The Roman Empire and its impact on Britain **~**
+- British history: A local history study **3Hi11^**
+- World history: The achievements of the earliest civilisations, with a depth study of Ancient Egypt **3Hi7,3Hi8,3Hi9,3Hi10**
+- Working as a historian: Build a secure knowledge of time order, and use historical words **3Hi1**
+- Working as a historian: Understand how our knowledge of the past comes from a range of sources **3Hi2,3Hi10**
+
+## History: games
+
+- Tap all the artefacts. Right: a stone axe, a clay pot, a bronze sword, a bead necklace. Not right: a river stone, an animal’s footprint, a hill, a tree root. Clue: Did a person make it? Why: A river stone was shaped by water, not by a person.
+- Tap all the things hunter-gatherers used. Right: a flint knife, a spear, a tent of skins, a fire. Not right: a plough, an iron sword, a coin, a wheat field. Clue: They did not farm, and they had no metal. Why: A plough is for farming, which came later.
+- Tap all the true things about the Iron Age. Right: people lived in tribes, ploughs were made of iron, some villages were hill forts, families lived in roundhouses. Not right: people lived in stone castles, everyone used only stone tools, people had cars, people lived with dinosaurs. Clue: Think: about 800 BC, and before the Romans. Why: Stone castles came more than a thousand years later.
+- Tap all the early civilisations. Right: Ancient Egypt, Ancient Sumer, the Indus Valley, Shang China. Not right: the Iron Age tribes of Britain, the Wright brothers, the Great Fire of London, the hunter-gatherers. Clue: They had cities, rulers and writing thousands of years ago. Why: Hunter-gatherers had no cities.
+- Tap all the things found in Egyptian tombs. Right: food, chairs, games, jewellery. Not right: books on paper, coins with a king of England, a clock with a battery, glass windows. Clue: What would a pharaoh have used in 1300 BC? Why: Batteries were not made until thousands of years later.
+- Put these years in order. Start with the longest ago. Order: 3000 BC > 800 BC > AD 43 > AD 1666. Clue: BC numbers count backwards.
+- How did life change? Order: people hunt and gather > people learn to farm > people stay in one place > villages grow. Clue: A village needs food near it.
+- Make a bronze axe. Order: find copper and tin > melt them > pour the metal into a mould > let it cool. Clue: It must be liquid before you can pour it.
+- Put the ages in order. Start with the oldest. Order: Stone Age > Bronze Age > Iron Age. Clue: The metals came after stone. Bronze came first.
+- Follow the farmer’s year in Egypt. Start with the flood. Order: the river floods > the water goes down > farmers plant seeds > farmers harvest. Clue: You cannot plant under water.
+- How were hieroglyphs read again? Order: people forget how to read them > a stone is found at Rosetta > the Greek part is read > the signs are worked out. Clue: People could read Greek first.
+- Study your own area. Order: ask a small question > find two sources > compare them > tell what you found. Clue: You need a question first.
+- 2000 BC is longer ago than 1000 BC. **True**. Clue: With BC, does a bigger number mean older or newer? Why: BC years are counted backwards.
+- One object can tell us everything about a person’s life. **Not true**. Clue: What can a comb not tell you? Why: Each clue gives only a small part of the story.
+- Stone Age people hunted dinosaurs. **Not true**. Clue: When did the dinosaurs die out? Why: Dinosaurs died out millions of years before there were people.
+- Farmers needed pots to store their grain. **True**. Clue: When does the harvest come, and when do you eat it? Why: They kept food for the winter.
+- We know exactly why Stonehenge was built. **Not true**. Clue: Did the builders leave any writing? Why: There is no writing, so we can only suggest reasons.
+- The first civilisations grew beside big rivers. **True**. Clue: What do farmers need? Why: Rivers gave water, good soil and a way to travel.
+- For Egyptian farmers, a normal flood was good news. **True**. Clue: What did the water leave behind? Why: It left rich mud for the crops.
+- Families lived inside the pyramids. **Not true**. Clue: What was a pyramid for? Why: Pyramids were tombs, not homes.
+- The Rosetta Stone has the same message in three kinds of writing. **True**. Clue: Why was that so useful? Why: One of them was Greek, and people could read Greek.
+- A big question such as “What happened in the past?” is best. **Not true**. Clue: Could you answer it in one week? Why: A small question is better, because you can find the evidence.
+
+## History: real tasks
+
+- **Bin detective** (3Hi2): What would an archaeologist learn from your things? Needs: five clean things from your home, such as a cup, a sock or a ticket, paper. Steps: Choose five things and put them on a table. Pretend that you live 1,000 years from now. You do not know what they are. For each one write: I see. It suggests. I am this sure. What would you get wrong? Safety: Use clean, safe things. Nothing sharp.
+- **My own picture writing** (3Hi10): Can someone read your secret signs? Needs: paper, coloured pens. Steps: Make a sign for ten sounds or words. Write a short message with them. Give a friend one message with the answer beside it. This is your Rosetta Stone! Can they now read a second message? Safety: Nothing special. Have fun.
+
+## History: story
+
+**A year on the Nile** (3Hi8)
+
+1. Ahmose is a farmer’s boy in Ancient Egypt, more than 3,000 years ago. All round him there is hot, dry desert.
+2. In summer, the great river gets higher and higher. It covers the fields. Nobody is sad. “A good flood!” says his father.
+3. When the water goes down, the fields are black with rich mud. Ahmose helps to plant the wheat.
+4. It is hot. They lift water from the river with a shaduf, again and again.
+5. In spring the wheat is gold. They cut it and store it. A scribe writes down how much there is, and some goes to the pharaoh.
+
+# Geography
+
+Set for the whole key stage; the split into years and the order are this app’s own plan.
+
+## Maps and skills
+
+### 3Ge1 Use the eight points of a compass
+
+Small skills: say the four main points; put the four new ones between them; give a direction from one place to another. Usual mistakes: says “east-north” in place of north-east. Stands on: 1Ge9.
+
+Picture: labelled drawing: compass8
+
+You know north, east, south and west. Between them there are four more points: north-east, south-east, south-west and north-west.
+
+The name always starts with north or south. Halfway between north and east is north-east. We write NE.
+
+To give a direction, put your finger on the place where you start. Then look which way the other place is.
+
+- **north-east**: halfway between north and east
+
+Worked example:
+
+1. Which way is it from Cardiff to London? I put my finger on Cardiff.
+2. London is to the right on the map.
+3. That is east.
+4. And from London back to Cardiff? The opposite of east is west.
+
+Be careful: “From” matters. From A to B is the opposite of from B to A.
+
+Remember: North or south comes first in the name.
+
+- What is halfway between south and west? Options: south-west | west-south | north-west. **Answer: south-west**. Why: The name starts with south.
+- What is the opposite of north-east? Options: south-west | south-east | north-west. **Answer: south-west**. Why: Turn both words round.
+- (kept for the later remember check) A ship sails from north to south. Which way does it go? Options: south | north | east. **Answer: south**. Why: It moves towards the south.
+
+### 3Ge2 Read a four-figure grid reference
+
+Small skills: find the square; read the number along the bottom first; then read the number up the side; write four figures. Usual mistakes: reads up the side first. Stands on: 3Ge1.
+
+Picture: labelled drawing: grid4
+
+A map can have a grid of lines. The lines have numbers, so we can name each square.
+
+First go along the bottom, and read the line on the left of the square. Then go up the side, and read the line under the square.
+
+We write the two numbers together. If the first is 24 and the second is 51, the grid reference is 2451.
+
+- **grid reference**: numbers that tell you a square on a map
+
+Worked example:
+
+1. Where is the church on the map?
+2. I go along the bottom. The line on the left of the square is 23.
+3. I go up the side. The line under the square is 52.
+4. So the church is in square 2352.
+
+Be careful: Always use the line on the left and the line at the bottom of the square, not the ones after it.
+
+Remember: Along the corridor, then up the stairs.
+
+- Which number do you read first? Options: the one along the bottom | the one up the side | the biggest one. **Answer: the one along the bottom**. Why: Along the corridor, then up the stairs.
+- The line on the left is 14 and the line under the square is 36. What is the reference? Options: 1436 | 3614 | 1537. **Answer: 1436**. Why: Along first, then up.
+- (kept for the later remember check) How many figures does this kind of reference have? Options: four | two | ten. **Answer: four**. Why: Two for along, and two for up.
+
+### 3Ge3 Use map symbols and a scale
+
+Small skills: read the key; find each symbol; use the scale to turn centimetres into kilometres. Usual mistakes: thinks a big symbol is a big place. Stands on: 3Ge2, 1Ge10.
+
+Picture: labelled drawing: ossymbols
+
+Ordnance Survey makes detailed maps of Great Britain. All its maps use the same symbols, so everyone can read them.
+
+Some symbols are letters. PH is a pub, or public house. Some are small pictures, such as a tent for a camp site. Woods are green, and water is blue.
+
+The scale tells you how big things really are. On many walking maps, 4 centimetres on the map are 1 kilometre on the ground.
+
+- **symbol**: a small sign on a map that stands for something real
+- **scale**: how a distance on a map matches the real distance
+
+Worked example:
+
+1. On my map, 4 centimetres are 1 kilometre.
+2. The camp site is 8 centimetres from the station.
+3. 8 is two lots of 4.
+4. So it is 2 kilometres away.
+
+Be careful: A symbol shows where a thing is, not how big it is.
+
+Remember: Key for the signs. Scale for the distance.
+
+- Why do all these maps use the same symbols? Options: so that everyone can read them | to make them pretty | to hide places. **Answer: so that everyone can read them**. Why: You learn them once and use them on every map.
+- 4 cm on a map are 1 km. How far is 12 cm? Options: 3 km | 12 km | 48 km. **Answer: 3 km**. Why: 12 is three lots of 4.
+- (kept for the later remember check) What colour are woods on the map? Options: green | blue | red. **Answer: green**. Why: Water is blue, and woods are green.
+
+## The United Kingdom
+
+### 3Ge4 Find regions, counties and cities of the UK
+
+Small skills: start with the country; then the region; then the county; then the city; describe with compass points. Usual mistakes: mixes up a county and a country. Stands on: 1Ge1, 3Ge1.
+
+Picture: labelled drawing: ukcities
+
+The United Kingdom is divided into smaller parts. England has nine regions, such as the North West, London and the South East.
+
+Regions have counties inside them. A county is smaller than a country. Kent, Devon and Yorkshire are well known.
+
+Large cities include London, Birmingham, Manchester, Leeds, Glasgow, Edinburgh, Cardiff and Belfast.
+
+Each area is known for something. Kent grows fruit. Glasgow was famous for building ships.
+
+- **region**: a large area with something in common
+- **county**: a part of a country that has its own local council
+
+Worked example:
+
+1. Where is Manchester? I go from big to small.
+2. It is in the United Kingdom. The country is England.
+3. The region is the North West.
+4. It is north-west of London and east of Liverpool.
+
+Be careful: County and country look nearly the same. The one with an r in the middle, country, is bigger.
+
+Remember: Country, region, county, city.
+
+- Which is the biggest? Options: a country | a county | a city. **Answer: a country**. Why: Counties and cities are inside countries.
+- Which city is in Scotland? Options: Glasgow | Cardiff | Leeds. **Answer: Glasgow**. Why: Glasgow is in the west of Scotland.
+- (kept for the later remember check) What is Kent? Options: a county | a country | an ocean. **Answer: a county**. Why: It is a county in the south-east of England.
+
+### 3Ge5 Describe the hills, mountains, rivers and coasts of the UK
+
+Small skills: find the high land; find the long rivers; say which way they flow; describe a coast. Usual mistakes: thinks rivers flow from the sea to the hills. Stands on: 3Ge4.
+
+Picture: labelled drawing: ukphysical
+
+The highest land is in the north and the west. The highest mountain is Ben Nevis in Scotland, at 1,345 metres. In Wales it is Snowdon, or Yr Wyddfa. In England it is Scafell Pike.
+
+The Pennines are a long line of hills down the middle of northern England.
+
+The longest river is the Severn, at about 354 kilometres. It starts in Wales. The Thames flows through London to the North Sea.
+
+The sea shapes the coast. It cuts cliffs, and it leaves sand on beaches.
+
+- **source**: the place where a river starts
+- **mouth**: the place where a river meets the sea
+
+Worked example:
+
+1. Which way does the Thames flow?
+2. Its source is in the hills in the west.
+3. Its mouth is in the east, at the North Sea.
+4. So it flows from west to east, through London.
+
+Be careful: Rivers flow downhill, from the source to the mouth. They do not start at the sea.
+
+Remember: High in the north and west. Rivers run down to the sea.
+
+- What is the highest mountain in the UK? Options: Ben Nevis | Snowdon | the Pennines. **Answer: Ben Nevis**. Why: It is in Scotland.
+- Where does a river start? Options: at its source | at its mouth | at the sea. **Answer: at its source**. Why: The source is often in hills or mountains.
+- (kept for the later remember check) Which river flows through London? Options: the Thames | the Severn | the Nile. **Answer: the Thames**. Why: It goes to the North Sea.
+
+## The world and Europe
+
+### 3Ge6 Use the Equator, hemispheres and tropics
+
+Small skills: find the Equator; say north or south; find the tropics; find the polar circles. Usual mistakes: thinks you can see the Equator on the ground. Stands on: 1Ge5.
+
+Picture: labelled drawing: latitude
+
+The Equator cuts the Earth into two halves. The top half is the Northern Hemisphere. The bottom half is the Southern Hemisphere.
+
+Other lines run round the Earth, too. They show latitude: how far north or south a place is.
+
+The Tropic of Cancer is north of the Equator, and the Tropic of Capricorn is south of it. Between them it is hot all year.
+
+The Arctic Circle is near the North Pole, and the Antarctic Circle is near the South Pole.
+
+- **hemisphere**: half of the Earth
+- **latitude**: how far north or south of the Equator a place is
+
+Worked example:
+
+1. Australia: which hemisphere is it in?
+2. I find the Equator and look below it.
+3. Australia is below it, so it is in the Southern Hemisphere.
+4. The Tropic of Capricorn runs through it, so the north of Australia is in the tropics.
+
+Be careful: These lines are drawn on maps and globes. You cannot see them on the ground.
+
+Remember: Equator in the middle, tropics hot, circles cold.
+
+- Which hemisphere is the UK in? Options: Northern | Southern | both. **Answer: Northern**. Why: It is north of the Equator.
+- Where is it hot all year? Options: between the two tropics | near the poles | in the UK. **Answer: between the two tropics**. Why: The Sun is high in the sky there.
+- (kept for the later remember check) Which line is nearest to the North Pole? Options: the Arctic Circle | the Equator | the Tropic of Cancer. **Answer: the Arctic Circle**. Why: It is far in the north.
+
+### 3Ge7 Find countries and capital cities of Europe
+
+Small skills: find the UK; go to its neighbours; name the capital; describe where it is. Usual mistakes: thinks Paris is a country. Stands on: 3Ge6, 1Ge3.
+
+Picture: labelled drawing: europe
+
+Europe has more than 40 countries. France, Spain, Germany, Italy, Poland and Greece are some of them.
+
+Their capital cities are Paris, Madrid, Berlin, Rome, Warsaw and Athens.
+
+Russia is the largest country in the world. Its western part is in Europe, with the capital, Moscow. Its much larger eastern part is in Asia.
+
+Europe has high mountains, such as the Alps, and long rivers, such as the Danube.
+
+- **neighbour**: a country that touches another one
+
+Worked example:
+
+1. Which countries does France touch? I put my finger on France.
+2. To the south-west is Spain. To the east are Germany, Switzerland and Italy.
+3. To the north-east is Belgium.
+4. Between France and England there is only the English Channel.
+
+Be careful: Russia is in two continents. The capital, Moscow, is in the European part.
+
+Remember: Country and capital: France, Paris. Spain, Madrid. Germany, Berlin. Italy, Rome.
+
+- What is the capital of Germany? Options: Berlin | Paris | Rome. **Answer: Berlin**. Why: Berlin is in the north-east of Germany.
+- Which country is in both Europe and Asia? Options: Russia | Spain | Italy. **Answer: Russia**. Why: Russia is the largest country in the world.
+- (kept for the later remember check) Which country is south-west of France? Options: Spain | Poland | Germany. **Answer: Spain**. Why: The Pyrenees mountains are between them.
+
+## The moving Earth
+
+### 3Ge8 Explain what a volcano is
+
+Small skills: draw it from the side; name the parts; say what comes out; say why people still live there. Usual mistakes: thinks every mountain is a volcano. Stands on: 3Sc10, 3Ge7.
+
+Picture: labelled drawing: volcano
+
+Deep under our feet, some rock is so hot that it melts. This melted rock is called magma.
+
+Sometimes it pushes up through a crack in the ground. When it comes out, we call it lava. Ash and gas come out, too. This is an eruption.
+
+The lava and ash cool down. Layer after layer, they build a mountain.
+
+Volcanoes can be dangerous. But the soil near them is very good for farming, so many people live close to one, for example near Etna in Italy.
+
+- **magma**: melted rock under the ground
+- **lava**: melted rock that has come out
+
+Worked example:
+
+1. Vesuvius in Italy erupted in AD 79. It covered the Roman town of Pompeii with ash.
+2. Is it safe now? Scientists watch it all day.
+3. They measure small shakes and gases.
+4. If these change, people can be told to leave in time.
+
+Be careful: Magma and lava are the same rock. It is magma inside and lava outside.
+
+Remember: Magma up, lava out, a mountain grows.
+
+- What do we call melted rock under the ground? Options: magma | lava | ash. **Answer: magma**. Why: It becomes lava when it comes out.
+- Why do people live near volcanoes? Options: the soil is good for farming | it is always quiet | lava is pretty. **Answer: the soil is good for farming**. Why: Ash makes the soil rich.
+- (kept for the later remember check) What is an eruption? Options: when lava, ash and gas come out | when it rains | when snow falls. **Answer: when lava, ash and gas come out**. Why: The volcano pushes them out.
+
+### 3Ge9 Explain why earthquakes happen
+
+Small skills: know the Earth’s crust is in pieces; know they move slowly; say what happens when they slip; say how to stay safe. Usual mistakes: thinks the ground shakes because of the wind. Stands on: 3Ge8.
+
+Picture: labelled drawing: plates
+
+The outside of the Earth is a hard shell. It is broken into huge pieces called tectonic plates. They move very slowly, about as fast as your fingernails grow.
+
+At the edge of two plates, the rock can get stuck. When it slips suddenly, the ground shakes. This is an earthquake.
+
+Most earthquakes and volcanoes are near the edges of plates. Many are round the Pacific Ocean, in a belt called the Ring of Fire.
+
+In places with many earthquakes, such as Japan, buildings are made to bend and not break. Children practise: drop, cover, hold on.
+
+- **tectonic plate**: a huge piece of the Earth’s hard shell
+
+Worked example:
+
+1. Why does the UK have only small earthquakes?
+2. I look at the map of plates.
+3. The UK is in the middle of a plate, far from an edge.
+4. Japan is where plates meet. So Japan has many more.
+
+Be careful: The plates move all the time, but so slowly that we do not feel it. We feel only the sudden slip.
+
+Remember: Plates move, stick and slip.
+
+- What are tectonic plates? Options: huge pieces of the Earth’s shell | dinner plates | layers of ice. **Answer: huge pieces of the Earth’s shell**. Why: We all live on top of one.
+- Where do most earthquakes happen? Options: near the edges of plates | in the middle of plates | only in deserts. **Answer: near the edges of plates**. Why: The plates push and rub there.
+- (kept for the later remember check) What should you do in an earthquake? Options: drop, cover and hold on | run to the window | stand on a chair. **Answer: drop, cover and hold on**. Why: Get under a strong table and hold on.
+
+## People and places
+
+### 3Ge10 Describe settlements and how land is used
+
+Small skills: put settlements in order of size; say why a place was chosen; name kinds of land use. Usual mistakes: thinks people build anywhere without a reason. Stands on: 1Ge7, 3Hi4.
+
+Picture: {"type":"pics","v":"steps","items":[["🏠","hamlet"],["🏘️","village"],["🏫","town"],["🏙️","city"]]}
+
+A place where people live is a settlement. The smallest is a hamlet, with a few houses. A village has more, and often a shop and a school. A town is bigger, and a city is the biggest.
+
+People chose a place for good reasons: fresh water, flat land for farming, a river that is easy to cross, or a hill that is safe.
+
+We use land in different ways: for homes, farms, factories, shops, roads and parks. This is called land use.
+
+- **settlement**: a place where people live
+- **land use**: what an area of land is used for
+
+Worked example:
+
+1. Why did London grow where it is?
+2. It is on the River Thames, so there is water and a way to travel.
+3. The Romans could build a bridge there.
+4. Ships could come from the sea. So trade grew, and the city grew.
+
+Be careful: A city is not only “a big town with tall buildings”. It has more jobs, more services and more people.
+
+Remember: Hamlet, village, town, city. Water, food, safety, travel.
+
+- Which is the smallest? Options: a hamlet | a town | a city. **Answer: a hamlet**. Why: It has only a few houses.
+- Why did many people settle by a river? Options: for water and travel | for snow | to be far from food. **Answer: for water and travel**. Why: Rivers give water and carry boats.
+- (kept for the later remember check) A field of wheat is one kind of land use. Which one? Options: farming | shopping | transport. **Answer: farming**. Why: Wheat is a crop.
+
+### 3Ge11 Do fieldwork in your own area
+
+Small skills: ask a question; choose how to measure; record it; show it; say what it means. Usual mistakes: writes what they think without counting. Stands on: 3Ge3, 3Cp8.
+
+Picture: {"type":"pics","v":"steps","items":[["❓","ask"],["📋","count and record"],["📊","draw a chart"],["💬","explain"]]}
+
+Geographers go outside to find things out. This is called fieldwork.
+
+First ask a question, such as “Is our street busy in the morning?” Then choose how to measure it. You can count, draw a sketch map, take photos or ask people.
+
+Record your data in a table. Then draw a chart or a map. In the end, answer the question and give a reason.
+
+- **fieldwork**: going outside to observe and measure
+- **sketch map**: a quick map drawn by hand
+
+Worked example:
+
+1. My question: is our street busier in the morning or at noon?
+2. I count cars for ten minutes at 8 o’clock: 42. I count for ten minutes at 12 o’clock: 15.
+3. Morning is busier, because 42 is more than 15.
+4. A likely reason: people drive to work and to school.
+
+Be careful: Count for the same time each time. Ten minutes and one hour cannot be compared fairly.
+
+Remember: Ask, measure, show, explain.
+
+- What is fieldwork? Options: finding things out outside | work on a farm only | reading at home. **Answer: finding things out outside**. Why: Geographers observe and measure real places.
+- Why count for ten minutes both times? Options: so that it is fair | because ten is lucky | to finish fast. **Answer: so that it is fair**. Why: The same time makes it fair to compare.
+- (kept for the later remember check) What do you do with your data? Options: show it in a chart or a map | throw it away | keep it secret. **Answer: show it in a chart or a map**. Why: Then you can see the answer to your question.
+
+## Geography: the lines and where each is taught
+
+! also needs another person, ^ also needs real things, ~ is planned for the next year.
+
+- Places: Locate the world’s countries, using maps to focus on Europe, including Russia **3Ge7**
+- Places: Locate countries of North and South America **~**
+- Places: Name and locate counties and cities of the United Kingdom, regions, hills, mountains, coasts and rivers, and land-use patterns **3Ge4,3Ge5,3Ge10**
+- Places: Identify the position and significance of latitude, the Equator, the hemispheres, the tropics and the polar circles **3Ge6**
+- Human and physical geography: Describe and understand volcanoes and earthquakes, and mountains **3Ge8,3Ge9,3Ge5**
+- Human and physical geography: Types of settlement and land use **3Ge10**
+- Maps and fieldwork: Use maps, atlases, globes and digital mapping **3Ge4,3Ge7**
+- Maps and fieldwork: Use the eight points of a compass, four-figure grid references, symbols and key **3Ge1,3Ge2,3Ge3**
+- Maps and fieldwork: Use fieldwork to observe, measure, record and present features of the local area **3Ge11^**
+
+## Geography: games
+
+- Tap all the things you can find in the key of a map. Right: the sign for a church, the sign for a camp site, the colour for water, the sign for a railway station. Not right: the weather today, how many people are walking, the smell of the sea, the price of a ticket. Clue: A key is about places that stay there. Why: The weather changes every day, so it is not on this kind of map.
+- Tap all the cities. Right: Birmingham, Glasgow, Leeds, Cardiff. Not right: Kent, Wales, Devon, Scotland. Clue: A city is a very large town. Why: Kent and Devon are counties. Wales and Scotland are countries.
+- Tap all the rivers in the UK. Right: the Thames, the Severn, the Trent, the Tyne. Not right: Ben Nevis, Snowdon, the Pennines, Scafell Pike. Clue: A river is water that flows. Why: Ben Nevis, Snowdon and Scafell Pike are mountains. The Pennines are hills.
+- Tap all the capital cities in Europe. Right: Paris, Madrid, Rome, Athens. Not right: Cairo, France, Spain, New York. Clue: A capital is a city. Is it in Europe? Why: Cairo is in Africa, and New York is in the United States.
+- Tap all the good reasons to settle in a place. Right: fresh water, flat land to farm, a river that is easy to cross, wood for building. Not right: nothing grows there, there is no water, it floods every month, it is far from everything. Clue: What did people need long ago? Why: Without water and food, nobody can stay.
+- Go round the compass. Start at north and turn to the right. Order: north > north-east > east > south-east > south. Clue: Each new point is halfway to the next.
+- Find a grid reference. Order: find the square > read the line on its left > read the line under it > write the four figures. Clue: Along comes before up.
+- Go from big to small. Order: the United Kingdom > England > the North West > Manchester. Clue: A city is inside a region.
+- Go from the North Pole to the South. Order: the Arctic Circle > the Tropic of Cancer > the Equator > the Tropic of Capricorn > the Antarctic Circle. Clue: The Equator is in the middle.
+- How does a volcano grow? Order: rock melts deep down > magma pushes up > lava comes out > it cools and builds a mountain. Clue: Start under the ground.
+- What happens in an earthquake? Order: plates push each other > the rock gets stuck > it slips suddenly > the ground shakes. Clue: The shaking comes from the slip.
+- Put the settlements in order. Start with the smallest. Order: hamlet > village > town > city. Clue: A hamlet has only a few houses.
+- We say “north-east”, not “east-north”. **True**. Clue: Which word always comes first? Why: North or south always comes first.
+- In a grid reference, you read up the side first. **Not true**. Clue: Think of a corridor and stairs. Why: Go along the bottom first, then up.
+- Rivers flow from the sea up to the hills. **Not true**. Clue: Which way does water run? Why: Water runs downhill, from the source to the mouth.
+- The Tropic of Capricorn is south of the Equator. **True**. Clue: Which tropic runs through Australia? Why: Cancer is north. Capricorn is south.
+- Russia is in both Europe and Asia. **True**. Clue: Look how far it goes to the east. Why: The west of Russia is in Europe, and the east is in Asia.
+- Lava is melted rock that has come out of a volcano. **True**. Clue: What is it called inside? Why: Inside it is magma. Outside it is lava.
+- The UK is in the middle of a plate, so it has only small earthquakes. **True**. Clue: Where are the big ones? Why: Big earthquakes happen near the edges of plates.
+- You should count cars for the same length of time each time. **True**. Clue: Is ten minutes fair against one hour? Why: The same time makes the test fair.
+
+## Geography: real tasks
+
+- **How busy is my street?** (3Ge11): When is the street outside busiest? Needs: paper, a pencil, a watch, a safe place to watch from. Steps: Choose what to count: cars, bikes, buses and people walking. Count for ten minutes in the morning and ten minutes later in the day. Make a tally. Draw a bar chart with a title. Write one sentence that answers the question, with a reason. Safety: Stay inside at a window, or stand with a grown-up, away from the road.
+- **A model volcano** (3Ge8): What does the inside of a volcano look like? Needs: modelling clay in three or four colours, a small piece of card. Steps: Make a small cone in one colour. This is the first layer. Add a second layer in another colour, and then a third. Ask a grown-up to cut it in half. Draw what you see, and label the layers, the pipe and the opening. Safety: Only the grown-up cuts.
+
+## Geography: story
+
+**The town under the ash** (3Ge8)
+
+1. In AD 79, Pompeii was a busy Roman town in Italy. There were shops, gardens and a theatre. Above the town was a green mountain.
+2. The ground had shaken a little. Nobody knew that the mountain was a volcano.
+3. One day a huge cloud of ash went up into the sky. It was as dark as night. Many people left by boat or on foot.
+4. Ash and stones covered the whole town, and people forgot where it was.
+5. About 1,700 years later, people began to dig. They found streets, paintings and even bread. Today scientists watch the volcano day and night.
+
+# Art and Design
+
+Set for the whole key stage; the split into years and the order are this app’s own plan.
+
+## Drawing
+
+### 3Ar1 Use a sketchbook to look and record
+
+Small skills: look for longer than you draw; draw the big shapes first; add notes; go back and improve. Usual mistakes: draws what they think is there and not what they see. Stands on: 1Ar1.
+
+Picture: {"type":"pics","v":"steps","items":[["👀","look"],["✏️","light shapes"],["🔍","details"],["📝","notes"]]}
+
+Artists use a sketchbook to collect ideas. It is not a book of perfect pictures. It is a place to look, try and think.
+
+Look at the thing for longer than you look at the paper. Start with big, light shapes. Add details after that.
+
+Write short notes: “shiny here”, “darker under the leaf”. Later, go back and use your ideas.
+
+- **sketch**: a quick drawing to record an idea
+- **detail**: a small part of a thing
+
+Worked example:
+
+1. I draw a shell. First I look for a full minute.
+2. I draw a light oval for the whole shell.
+3. Then I see that the lines all begin at one point, so I draw them like that.
+4. I write next to it: “lines get wider at the edge”.
+
+Be careful: Do not rub out every line. Old lines show how you were thinking.
+
+Remember: Look more than you draw. Big shapes first.
+
+- What is a sketchbook for? Options: to collect and try ideas | only for perfect pictures | for spelling. **Answer: to collect and try ideas**. Why: Artists use it to think.
+- What do you draw first? Options: the big light shapes | the smallest detail | your name. **Answer: the big light shapes**. Why: Details fit in after the big shapes.
+- (kept for the later remember check) Why write notes by a sketch? Options: to remember what you saw | to fill the page | to hide mistakes. **Answer: to remember what you saw**. Why: Notes help you later.
+
+### 3Ar2 Show light and dark with pencils
+
+Small skills: find where the light comes from; keep the light side pale; make the far side dark; add the shadow. Usual mistakes: makes the outline darker in place of shading. Stands on: 3Ar1, 3Sc14.
+
+Picture: labelled drawing: shading
+
+A circle looks flat. With light and dark, it can look like a ball. The light and dark parts are called tone.
+
+Find where the light comes from. The side near the light is pale. The other side is darker. A shadow falls away from the light.
+
+Pencils have letters. H pencils are hard and pale. B pencils are soft and dark. A 6B is much darker than an HB.
+
+- **tone**: how light or dark a part is
+- **shading**: making tones with a pencil
+
+Worked example:
+
+1. The lamp is on the left of my apple.
+2. So I leave the left side nearly white.
+3. I shade more and more towards the right.
+4. I draw the shadow on the table, on the right.
+
+Be careful: Change the tone slowly from light to dark. A sudden change looks like a stripe.
+
+Remember: Light side pale, far side dark, shadow away from the light.
+
+- The light is on the right. Where is the darkest side of the ball? Options: on the left | on the right | on the top. **Answer: on the left**. Why: It is the side far from the light.
+- Which pencil is the softest and darkest? Options: 6B | 2H | HB. **Answer: 6B**. Why: B pencils are soft. A bigger number is softer.
+- (kept for the later remember check) What is tone? Options: how light or dark it is | how loud it is | the size of the paper. **Answer: how light or dark it is**. Why: Shading makes tones.
+
+## Colour
+
+### 3Ar3 Use warm and cool colours, tints and shades
+
+Small skills: find them on the colour wheel; add white for a tint; add black for a shade; choose colours for a feeling. Usual mistakes: adds a lot of black at once. Stands on: 1Ar2.
+
+Picture: labelled drawing: colourwheel
+
+A colour wheel shows how colours are linked. Red, orange and yellow feel warm. Blue, green and purple feel cool.
+
+Colours that are opposite each other on the wheel, such as blue and orange, look very bright side by side. They are complementary colours.
+
+Add white to make a tint: red becomes pink. Add a tiny bit of black to make a shade: red becomes dark red.
+
+- **tint**: a colour with white added
+- **shade**: a colour with black added
+
+Worked example:
+
+1. I want to paint a cold, sad winter evening.
+2. I choose cool colours: blue and purple.
+3. I add white for the pale snow.
+4. One small orange window looks very bright, because orange is opposite blue.
+
+Be careful: Black is strong. Add only a tiny bit at a time.
+
+Remember: White makes a tint. Black makes a shade.
+
+- Which colours feel warm? Options: red, orange and yellow | blue and green | grey and white. **Answer: red, orange and yellow**. Why: Think of fire and the Sun.
+- How do you make a tint? Options: add white | add black | add water and soap. **Answer: add white**. Why: Pink is a tint of red.
+- (kept for the later remember check) Which colour is opposite blue on the wheel? Options: orange | green | purple. **Answer: orange**. Why: They look very bright together.
+
+## Printing and 3D work
+
+### 3Ar4 Print a repeating pattern
+
+Small skills: draw a simple shape; cut or press the block; add ink; press and lift; repeat in a plan. Usual mistakes: uses too much ink. Stands on: 1Ar3.
+
+Picture: {"type":"pics","v":"steps","items":[["✏️","draw a shape"],["🥔","make a block"],["🎨","roll on ink"],["🖐️","press and lift"]]}
+
+In printing, we make a picture on a block, put ink on it, and press it on paper. We can use it again and again.
+
+The part that sticks up makes the mark. The part that is cut away stays white.
+
+The British designer William Morris made famous patterns of leaves, flowers and birds for walls and cloth. He looked closely at real plants.
+
+- **block**: the piece that carries the picture for printing
+- **repeat**: do the same again
+
+Worked example:
+
+1. I draw a simple leaf on a foam sheet and press the lines in with a pencil.
+2. I roll on a thin layer of ink.
+3. I press it on the paper, count to five, and lift.
+4. I turn the block for each new print. Now the pattern has a rhythm.
+
+Be careful: A print is a mirror picture. Letters come out the wrong way round!
+
+Remember: Draw, block, ink, press, repeat.
+
+- Which part of the block makes the mark? Options: the part that sticks up | the part cut away | the back. **Answer: the part that sticks up**. Why: Ink stays on the high parts.
+- What happens to letters when you print them? Options: they are the wrong way round | they get bigger | they vanish. **Answer: they are the wrong way round**. Why: A print is like a mirror.
+- (kept for the later remember check) What did William Morris make? Options: patterns of plants and birds | planes | songs for films. **Answer: patterns of plants and birds**. Why: He designed paper for walls and cloth.
+
+### 3Ar5 Build with clay and wire
+
+Small skills: sketch it from two sides; make a strong base; join well; add texture. Usual mistakes: makes thin legs that cannot hold the body. Stands on: 1Ar4.
+
+Picture: {"type":"pics","v":"steps","items":[["✏️","sketch"],["🧍","wire shape"],["🟤","add clay"],["👀","turn it round"]]}
+
+Many sculptures have a hidden frame inside, like a skeleton. It is called an armature. It can be wire, sticks or paper.
+
+The Swiss artist Alberto Giacometti made very tall, thin people, with rough texture. He built plaster on wire frames.
+
+Think about balance. A figure stands well if the weight is over the feet, or if it has a wide base.
+
+- **armature**: the frame inside a sculpture
+- **base**: the part at the bottom that holds it up
+
+Worked example:
+
+1. I make a person who is running.
+2. I bend a wire for the body, arms and legs. I fix the feet to a card base.
+3. I press thin paper and tape round it, then add plaster or clay.
+4. I turn it. From behind it leans too much, so I bend it a little.
+
+Be careful: Look from every side while you work, not only at the end.
+
+Remember: Frame, base, build, turn.
+
+- What is an armature? Options: the frame inside a sculpture | a kind of paint | a museum. **Answer: the frame inside a sculpture**. Why: It works like a skeleton.
+- Why does a figure need a wide base? Options: so that it does not fall | so that it looks happy | to save paint. **Answer: so that it does not fall**. Why: The weight must be held up.
+- (kept for the later remember check) What did Giacometti’s people look like? Options: tall and thin | round and shiny | flat and blue. **Answer: tall and thin**. Why: He used rough texture, too.
+
+## Artists, craft and buildings
+
+### 3Ar6 Learn from cave art and Egyptian art
+
+Small skills: say who made it and when; say how it was made; say what it was for; try the method. Usual mistakes: thinks old art is bad drawing. Stands on: 3Hi3, 3Hi9.
+
+Picture: {"type":"pics","v":"vs","items":[["Cave art",[["🦌","animals"],["🪨","colours from earth"],["🔥","light of a fire"]]],["Egyptian art",[["👁️","eye from the front"],["👤","head from the side"],["📏","straight rules"]]]]}
+
+People painted animals in caves more than 30,000 years ago. They made colours from earth and burnt wood, and used fingers, sticks and hollow bones.
+
+The artists of Ancient Egypt followed rules. They drew the head and legs from the side, but the eye and shoulders from the front. An important person was drawn bigger.
+
+They could have drawn in another way. They chose the way that showed each part most clearly.
+
+- **pigment**: the powder that gives paint its colour
+
+Worked example:
+
+1. Why is the pharaoh so big in this picture?
+2. I look at the others. They are small, but they stand on the same line.
+3. So it is not about distance.
+4. Size shows who is important.
+
+Be careful: Different is not worse. Every kind of art has its own rules and reasons.
+
+Remember: Who, how, why, then try it.
+
+- How did cave painters make their colours? Options: from earth and burnt wood | from plastic | from a shop. **Answer: from earth and burnt wood**. Why: They ground it into powder.
+- In Egyptian art, how is the eye drawn? Options: from the front | from above | it is never drawn. **Answer: from the front**. Why: The head is from the side, but the eye is from the front.
+- (kept for the later remember check) Why is the pharaoh drawn very big? Options: he was important | he was a giant | the artist made a mistake. **Answer: he was important**. Why: Size shows importance.
+
+### 3Ar7 Talk about your work and improve it
+
+Small skills: say what you wanted; say what works; choose one thing to change; try again. Usual mistakes: says that it is all bad or all good. Stands on: 3Ar1, 1Ar5.
+
+Picture: {"type":"pics","v":"steps","items":[["🎯","my aim"],["⭐","what works"],["🔧","one change"],["🔁","try again"]]}
+
+Every artist changes things. Good words help us to talk about work: line, tone, colour, texture, pattern, shape and space.
+
+First say what you wanted to show. Then say what works well, and why. Then choose one thing to improve.
+
+When you talk about the work of a friend, be kind, be clear and be helpful.
+
+- **improve**: make better
+
+Worked example:
+
+1. My aim was a stormy sea.
+2. What works: the dark blues feel cold.
+3. What could be better: all the waves are the same size.
+4. My change: I make the waves in front bigger. Now they feel close.
+
+Be careful: “It is rubbish” does not help. Say which part, and what to try.
+
+Remember: Aim, what works, one change.
+
+- Which comment helps most? Options: The dark tones work well. Try bigger waves in front. | It is bad. | Nice.. **Answer: The dark tones work well. Try bigger waves in front.**. Why: It is kind, clear and helpful.
+- What do you say first? Options: what you wanted to show | the price | that you are finished. **Answer: what you wanted to show**. Why: Then others can see if it works.
+- (kept for the later remember check) How many things should you change at first? Options: one | all | none. **Answer: one**. Why: One change is easy to judge.
+
+## Art and Design: the lines and where each is taught
+
+! also needs another person, ^ also needs real things, ~ is planned for the next year.
+
+- Making: Create sketchbooks to record observations, and use them to review and revisit ideas **3Ar1^,3Ar7^**
+- Making: Improve mastery of drawing, painting and sculpture with a range of materials **3Ar2^,3Ar3^,3Ar4^,3Ar5^**
+- Knowledge: Know about great artists, architects and designers in history **3Ar4,3Ar5,3Ar6**
+
+## Art and Design: games
+
+- Tap all the things that help a circle look like a ball. Right: shade the far side, leave a pale part near the light, add a shadow on the table, change the tone slowly. Not right: draw a thicker outline, write “ball”, use a ruler, colour it all one tone. Clue: Think of light and dark. Why: One flat tone looks flat.
+- Tap all the warm colours. Right: red, orange, yellow, gold. Not right: blue, green, purple, turquoise. Clue: Think of fire. Why: Blue and turquoise make us think of water and ice.
+- Tap all the things you would see in Ancient Egyptian art. Right: a head from the side, an eye from the front, a big pharaoh, rows of figures. Not right: a photo of a face, a painting of a plane, plastic paint, a picture in a phone. Clue: Which things did they have? Why: They had no cameras, planes or plastic.
+- Draw a shell. Order: look closely > draw the big light shape > add details > write a note. Clue: Looking comes first.
+- Make a pale blue sky. Order: put white on the plate > add a tiny bit of blue > mix it > test it on paper > paint the sky. Clue: Start with the lighter paint.
+- Make a print. Order: draw a simple shape > press it into the block > roll on thin ink > press the block on the paper > lift it off. Clue: The block must be ready before the ink.
+- Build a figure. Order: sketch it > bend the wire frame > fix it to a base > cover it with clay or paper. Clue: The skeleton is made before the skin.
+- Improve your work. Order: say your aim > find what works > choose one thing to change > try it again. Clue: You need the aim to judge by.
+- A sketchbook should have only perfect pictures. **Not true**. Clue: What do artists use it for? Why: It is a place to try ideas and make mistakes.
+- A shadow falls on the side away from the light. **True**. Clue: Where is your shadow when the Sun is behind you? Why: The object stops the light, so the shadow is on the far side.
+- You can use one block to print many times. **True**. Clue: Why do we make a block? Why: You add ink and press again.
+- A sculpture should be checked from only one side. **Not true**. Clue: Where will people stand? Why: People can walk round it, so look from every side.
+- Good artists never change their work. **Not true**. Clue: What do sketchbooks show? Why: Artists try, change and try again.
+
+## Art and Design: real tasks
+
+- **Paint like a cave artist** (3Ar6): Can I make paint from things outside? Needs: dry soil in two colours, an old spoon, a little flour and water, thick paper, a stick. Steps: Crush a little dry soil into powder with the spoon. Mix it with flour and water to make a thick paint. Paint an animal with a stick and your fingers. Do not use a brush. Look at it in the light of a torch. How does it change? Safety: Use clean garden soil. Wash your hands well. Do not use a candle.
+- **Print my own paper** (3Ar4): How does one block make a pattern? Needs: a clean foam tray or a potato, a blunt pencil, paint, paper, a grown-up. Steps: Draw a simple shape on the foam and press the lines in. Put on a thin layer of paint. Print it in rows. Then try turning it each time. Which pattern has the best rhythm? Why? Safety: If you use a potato, only the grown-up cuts it.
+
+## Art and Design: story
+
+**The thief in the strawberries** (3Ar4)
+
+1. William Morris had a garden in the country. He grew strawberries. But every morning, some were gone!
+2. He hid and looked. Small birds hopped under the net and took the fruit.
+3. He was not angry for long. He took out his sketchbook and drew the birds, the leaves and the fruit.
+4. In 1883 the drawing became a pattern for cloth. Each colour had its own block, and printing took days.
+5. The pattern is called Strawberry Thief. People still use it today, on curtains, bags and books.
+
+# Design and Technology
+
+Set for the whole key stage; the split into years and the order are this app’s own plan.
+
+## Design
+
+### 3Dt1 Research and write design criteria
+
+Small skills: ask the user; look at products; write what it must do; put the most important first. Usual mistakes: writes “it must be nice”. Stands on: 1Dt1.
+
+Picture: {"type":"pics","v":"steps","items":[["🗣️","ask the user"],["🔍","study products"],["📋","write criteria"],["✏️","sketch"]]}
+
+Designers begin with research. They ask the user questions, and they study products that people already use.
+
+Then they write design criteria. These are the things that the product must do. “It must hold 10 pencils” is a good criterion, because we can test it. “It must be nice” is not clear.
+
+At the end, we use the same criteria to judge the product.
+
+- **research**: finding things out before you begin
+- **criteria**: the things a product must do or be
+
+Worked example:
+
+1. I design a pencil case for my cousin.
+2. I ask: what do you carry? She says: ten pencils and a ruler of 15 centimetres.
+3. So my criteria: at least 17 centimetres long, holds ten pencils, closes well.
+4. Later I can test each one.
+
+Be careful: One of these is a criterion; two or more are criteria. Each one must be possible to test.
+
+Remember: Ask, study, write, test by it later.
+
+- Which one is a clear criterion? Options: It must hold 10 pencils. | It must be nice. | It must be good.. **Answer: It must hold 10 pencils.**. Why: We can count and test it.
+- Why ask the user? Options: they know what they need | to make them wait | it is a rule of maths. **Answer: they know what they need**. Why: The product is for them.
+- (kept for the later remember check) When do we use the criteria again? Options: when we judge the product | never | only on Fridays. **Answer: when we judge the product**. Why: They tell us if it does its job.
+
+### 3Dt2 Draw plans with labels and cross-sections
+
+Small skills: sketch two ideas; add labels; show the inside; make a paper model. Usual mistakes: draws only the outside. Stands on: 3Dt1.
+
+Picture: labelled drawing: crosssection
+
+An annotated sketch is a drawing with notes. The notes tell us the materials, the sizes and how parts join.
+
+A cross-section shows the inside, as if you had cut the thing in half. An exploded diagram shows the parts pulled apart, in the order that they fit.
+
+A prototype is a first model. It can be paper and tape. It shows problems before we use good materials.
+
+- **annotate**: add notes to a drawing
+- **prototype**: a first model for testing an idea
+
+Worked example:
+
+1. I sketch my pencil case and write “felt”, “button” and “17 cm”.
+2. I cut a paper model and put real pencils in.
+3. They do not fit! I forgot the space for the seam.
+4. I add 1 centimetre on each side. It was only paper, so nothing is lost.
+
+Be careful: A sketch with no sizes is hard to make. Write the numbers.
+
+Remember: Sketch, label, look inside, model.
+
+- What does a cross-section show? Options: the inside | the price | the back only. **Answer: the inside**. Why: It looks as if the thing is cut in half.
+- What is a prototype? Options: a first model for testing | the final product | a kind of glue. **Answer: a first model for testing**. Why: It helps us find problems early.
+- (kept for the later remember check) What should you write on a plan? Options: materials and sizes | your favourite food | nothing. **Answer: materials and sizes**. Why: Then you can make it.
+
+## Make
+
+### 3Dt3 Measure, mark and sew
+
+Small skills: make a paper pattern; pin it on; leave a seam; sew small even stitches. Usual mistakes: cuts the cloth to the final size with no seam. Stands on: 3Dt2, 1Dt2.
+
+Picture: {"type":"pics","v":"steps","items":[["📄","paper pattern"],["📌","pin"],["✂️","cut"],["🧵","sew"]]}
+
+A pattern piece is a paper shape that shows where to cut the cloth. Pin it on, draw round it, and cut.
+
+The seam is where two pieces are sewn together. Leave about 1 centimetre extra for it, or the product will be too small.
+
+A running stitch goes in and out, in and out. A back stitch goes back each time. It is stronger.
+
+- **seam**: the line where two pieces of cloth are joined
+- **stitch**: one loop of thread
+
+Worked example:
+
+1. I sew the sides of my pencil case.
+2. First I put the good sides together, facing in.
+3. I use a back stitch, because pencils push on the seam.
+4. I turn it the right way round. The stitches are hidden inside!
+
+Be careful: Measure twice, cut once. You cannot un-cut cloth.
+
+Remember: Pattern, pin, cut, sew, turn.
+
+- Why do we leave extra cloth? Options: for the seam | for luck | to use more thread. **Answer: for the seam**. Why: The seam takes some of the cloth.
+- Which stitch is stronger? Options: back stitch | running stitch | they cannot be compared. **Answer: back stitch**. Why: Each stitch goes back over the last one.
+- (kept for the later remember check) What is a pattern piece for? Options: it shows where to cut | it holds pencils | it is a drawing for the wall. **Answer: it shows where to cut**. Why: You pin it on the cloth.
+
+### 3Dt4 Make strong shell and frame structures
+
+Small skills: say if it is a shell or a frame; find the weak place; add triangles or folds; test again. Usual mistakes: makes everything thicker. Stands on: 1Dt3.
+
+Picture: labelled drawing: trussframe
+
+A shell structure is hollow, with its strength on the outside: a box, an egg, a helmet. A frame structure is made from bars: a bike, a crane, a tent.
+
+A square frame of sticks can lean over. When you add a stick from corner to corner, you make triangles. A triangle cannot be pushed out of shape.
+
+Ridges and folds also make things stiffer. Look at the side of a cardboard box: there is a wavy layer inside.
+
+- **frame**: a structure made from bars
+- **reinforce**: make stronger
+
+Worked example:
+
+1. My bridge of straws leans to one side.
+2. The squares change shape when I press.
+3. I add one straw from corner to corner in each square.
+4. Now it holds a bag of 20 coins. Before, it held only 5.
+
+Be careful: More material is not always the answer. The right shape can be stronger and lighter.
+
+Remember: Shell: hollow. Frame: bars. Triangles make it stiff.
+
+- Which one is a frame structure? Options: a crane | an egg | a box. **Answer: a crane**. Why: It is made from bars.
+- What makes a square frame stiff? Options: a bar from corner to corner | a brighter colour | a longer side. **Answer: a bar from corner to corner**. Why: It makes two triangles.
+- (kept for the later remember check) Which shape cannot be pushed out of shape? Options: a triangle | a square | a long thin box. **Answer: a triangle**. Why: Its sides hold each other.
+
+### 3Dt5 Use levers, linkages and simple circuits
+
+Small skills: find the input; find the output; say what happens between; test it. Usual mistakes: cannot say what makes it move. Stands on: 1Dt4, 3Dt2.
+
+Picture: labelled drawing: linkage
+
+In a mechanism, you put a movement in, and another movement comes out. These are the input and the output.
+
+A linkage is two or more levers joined together. The joint that is fixed to the card is the fixed pivot. The joint that can move about is the loose pivot.
+
+We can also use electricity. In a simple circuit, a battery, wires, a bulb and a switch make a full loop. When the switch is open, there is a gap, and the bulb is off.
+
+- **mechanism**: parts that work together to make a movement
+- **pivot**: the point that a lever turns round
+
+Worked example:
+
+1. I make a card crocodile that shuts its mouth.
+2. Input: I pull a strip. Output: the jaw goes down.
+3. Between them is a lever with a fixed pivot near the back of the mouth.
+4. When I move the pivot nearer to my hand, the jaw opens wider.
+
+Be careful: Say all three: input, what happens between, output.
+
+Remember: Input, mechanism, output.
+
+- What is a linkage? Options: levers joined together | a kind of glue | a wheel. **Answer: levers joined together**. Why: One lever moves another.
+- What does an open switch do? Options: makes a gap, so the bulb is off | makes the bulb brighter | charges the battery. **Answer: makes a gap, so the bulb is off**. Why: Electricity needs a full loop.
+- (kept for the later remember check) You pull a strip, and the jaw shuts. What is the input? Options: pulling the strip | the jaw shutting | the card. **Answer: pulling the strip**. Why: The input is what you do.
+
+## Evaluate and learn from others
+
+### 3Dt6 Judge a product and learn from inventors
+
+Small skills: test each criterion; ask the user; write one change; look at how an inventor did it. Usual mistakes: judges only by the look. Stands on: 3Dt1, 1Dt5.
+
+Picture: {"type":"pics","v":"steps","items":[["📋","take each criterion"],["🧪","test it"],["🗣️","ask the user"],["🔧","one change"]]}
+
+To evaluate, take your criteria one by one, and test each. Then ask the user what they think.
+
+Inventors do this again and again. James Dyson made more than 5,000 prototypes before his first bagless vacuum cleaner worked well.
+
+Margaret Knight worked in a paper bag factory. In about 1870, she invented a machine that folds bags with a flat bottom. We still use such bags.
+
+- **evaluate**: judge with tests and reasons
+- **inventor**: a person who makes something new
+
+Worked example:
+
+1. Criterion 1: holds ten pencils. I test: yes.
+2. Criterion 2: closes well. I turn it upside down. Two pencils fall out: no.
+3. My cousin says: “I like the colour, but the button is hard to open.”
+4. My change: a zip in place of the button.
+
+Be careful: “It looks good” is only one part. Does it do its job?
+
+Remember: Test each one, ask, change one thing.
+
+- What do you use to evaluate your product? Options: the design criteria | the weather | a guess. **Answer: the design criteria**. Why: You wrote them at the start.
+- How many prototypes did James Dyson make? Options: more than 5,000 | one | ten. **Answer: more than 5,000**. Why: He learned from each of them.
+- (kept for the later remember check) What did Margaret Knight’s machine make? Options: paper bags with a flat bottom | bikes | radios. **Answer: paper bags with a flat bottom**. Why: A flat bottom lets the bag stand up.
+
+## Food
+
+### 3Dt7 Cook with the seasons
+
+Small skills: look at what grows now; plan a balanced dish; prepare it safely; say how it tastes. Usual mistakes: thinks strawberries grow in the UK all winter. Stands on: 1Dt6.
+
+Picture: {"type":"pics","v":"cycle","items":[["🌱","spring: asparagus"],["🍓","summer: strawberries"],["🍎","autumn: apples"],["🥬","winter: cabbage"]]}
+
+Food that grows near us at this time of year is in season. In the UK, strawberries are in season in summer, and apples in autumn. Food out of season often comes from far away or from heated greenhouses.
+
+A balanced dish has different kinds of food: vegetables, something like rice, bread or pasta, and a food with protein, such as beans, egg, fish or cheese.
+
+Savoury means not sweet. Soup is a savoury dish. Work safely: wash hands, keep raw meat away from other food, and use the bridge hold and the claw grip to cut.
+
+- **season**: the time of year when a food is ready to pick
+- **savoury**: not sweet
+
+Worked example:
+
+1. It is November. I plan a soup.
+2. In season now: leeks, carrots and potatoes. I add beans for protein.
+3. I use the claw grip: my finger ends are tucked in, away from the knife.
+4. I taste it with a clean spoon. It needs a little pepper.
+
+Be careful: Ask first if anybody has an allergy. It can be dangerous.
+
+Remember: In season, balanced, safe, taste.
+
+- When are strawberries in season in the UK? Options: summer | winter | all year. **Answer: summer**. Why: They need warm days.
+- Which one is a savoury dish? Options: vegetable soup | ice cream | a sweet cake. **Answer: vegetable soup**. Why: Savoury means not sweet.
+- (kept for the later remember check) Which food gives lots of protein? Options: beans | cucumber | lettuce. **Answer: beans**. Why: Beans, eggs and fish have a lot of protein.
+
+## Design and Technology: the lines and where each is taught
+
+! also needs another person, ^ also needs real things, ~ is planned for the next year.
+
+- Design and make: Use research and develop design criteria; share ideas through sketches, cross-sections, exploded diagrams, prototypes and pattern pieces **3Dt1^,3Dt2^**
+- Design and make: Use a wide range of tools and materials accurately **3Dt3^**
+- Design and make: Investigate products, evaluate against criteria, and know how key people in design shaped the world **3Dt6**
+- Technical knowledge: Strengthen, stiffen and reinforce more complex structures **3Dt4^**
+- Technical knowledge: Understand and use mechanical systems and simple electrical systems **3Dt5^**
+- Technical knowledge: Use computing to program, monitor and control products **~**
+- Food: Understand a healthy and varied diet, prepare mainly savoury dishes, and understand seasonality **3Dt7^**
+
+## Design and Technology: games
+
+- Tap all the clear design criteria for a lunch bag. Right: it must hold a bottle, it must close, it must be easy to wash, it must fit in a school bag. Not right: it must be nice, it must be cool, everyone must love it, it must be the best. Clue: Could you test it? Why: “Nice” and “cool” cannot be tested.
+- Tap all the tools for sewing. Right: a needle, thread, pins, fabric scissors. Not right: a hammer, a whisk, a battery, a paintbrush. Clue: Think of cloth. Why: A whisk is for cooking, and a hammer is for nails.
+- Tap all the shell structures. Right: an egg, a helmet, a cardboard box, a tin can. Not right: a crane, a ladder, a bike, a tent with poles. Clue: Is it hollow with a hard outside? Why: A crane, a ladder and a bike are made from bars.
+- Tap all the savoury foods. Right: soup, cheese toast, rice and beans, an omelette. Not right: jam, ice cream, chocolate cake, honey. Clue: Is it sweet? Why: Jam, cake and honey are sweet.
+- Start a design. Order: ask the user > look at products > write the criteria > sketch ideas. Clue: Find out first.
+- Plan a product. Order: sketch two ideas > choose one > add labels and sizes > make a paper model > fix the problems. Clue: Choose before you add all the sizes.
+- Sew a pencil case. Order: make the paper pattern > pin it on the cloth > cut with a seam > sew the sides > turn it the right way. Clue: You turn it at the end.
+- Follow the movement. Order: you pull the strip > the strip turns the lever > the lever moves the jaw > the mouth shuts. Clue: Start with your hand.
+- Make a soup. Order: wash your hands > wash and cut the vegetables > cook them until they are soft > taste with a clean spoon. Clue: A grown-up helps with the knife and the heat.
+- You can test the criterion “it must close”. **True**. Clue: How would you check? Why: Close it and turn it upside down.
+- An exploded diagram shows the parts pulled apart. **True**. Clue: Why would that help? Why: You can see each part and how it fits.
+- A square of sticks becomes stiffer with a stick from corner to corner. **True**. Clue: What new shapes do you see? Why: It is now two triangles.
+- A bulb can light when there is a gap in the circuit. **Not true**. Clue: What does an open switch do? Why: The loop must be complete.
+- An inventor gets it right the first time. **Not true**. Clue: How many prototypes did James Dyson make? Why: Most inventors test and change many times.
+
+## Design and Technology: real tasks
+
+- **Straw bridge** (3Dt4): Which shape makes the strongest bridge? Needs: 20 paper straws, tape, two chairs, a small bag, coins. Steps: Build a bridge 30 centimetres long with square frames. Hang the bag from the middle and add coins one by one. Write how many it holds. Add straws to make triangles. Test it again. Which part broke first? What does that tell you? Safety: Keep your feet away from under the bag.
+- **Soup of the season** (3Dt7): Which vegetables are in season now? Needs: three vegetables that are in season, water, a pan, a grown-up. Steps: Find out what is in season this month. Plan a soup and write the steps. Cook it with a grown-up. Give it a score for taste, colour and smell, and write one change. Safety: A grown-up uses the cooker and stays with you when you cut. Ask about allergies.
+
+## Design and Technology: story
+
+**Margaret and the paper bag** (3Dt6)
+
+1. Margaret Knight liked to make things from wood. When she was a girl in America, she built kites and sleds for her brothers.
+2. She worked in a factory that made paper bags. The bags were like envelopes. Nothing big could stand in them.
+3. In the evenings, she drew plans. She made a wooden model of a machine that cut, folded and glued a flat bottom.
+4. A man saw the machine and said it was his idea. “A woman could not make that,” he told the judges.
+5. Margaret showed her drawings, her notes and her models. The judges said: it is hers. Keep your sketches!
+
+# Music
+
+Set for the whole key stage; the split into years and the order are this app’s own plan.
+
+## Notes and rhythm
+
+### 3Mu1 Read and clap crotchets, quavers and minims
+
+Small skills: count four beats; say how long each note is; clap or hold; check that the bar adds up. Usual mistakes: gives every note the same length. Stands on: 1Mu2.
+
+Picture: labelled drawing: notevalues
+
+We can write rhythm down. A crotchet lasts for one beat. Two quavers share one beat. A minim lasts for two beats.
+
+Beats are put in groups called bars. Many songs have four beats in a bar. A line across the music shows where each bar ends.
+
+A rest is a silence that we count. A crotchet rest is one beat of silence.
+
+- **crotchet**: a note that lasts for one beat
+- **quaver**: a note that lasts for half a beat
+- **minim**: a note that lasts for two beats
+
+Worked example:
+
+1. The bar has four beats: crotchet, two quavers, minim.
+2. I count: 1 for the crotchet, 1 for both quavers, 2 for the minim.
+3. 1 add 1 add 2 is 4. The bar is full.
+4. I clap: clap, clap-clap, clap and hold.
+
+Be careful: A rest is not a mistake or a stop. Count it in your head.
+
+Remember: Minim 2, crotchet 1, quaver a half.
+
+- How many beats does a minim last? Options: 2 | 1 | a half. **Answer: 2**. Why: It is as long as two crotchets.
+- How many quavers fit in one beat? Options: 2 | 4 | 1. **Answer: 2**. Why: Each one is half a beat.
+- (kept for the later remember check) A bar has 4 beats. There is a minim and a crotchet. How many beats are missing? Options: 1 | 2 | 0. **Answer: 1**. Why: 2 add 1 is 3. One more makes 4.
+
+### 3Mu2 Layer rhythms with an ostinato
+
+Small skills: learn one short rhythm; repeat it; add another part; listen and keep together. Usual mistakes: stops when the other part begins. Stands on: 3Mu1.
+
+Picture: {"type":"pics","v":"steps","items":[["🥁","a short rhythm"],["🔁","again and again"],["👏","add a new one"],["👂","listen"]]}
+
+An ostinato is a short pattern that repeats again and again. Much dance music, from samba to pop, is built on ostinatos.
+
+When two or more rhythms sound together, the music has layers. We call this texture.
+
+To keep together, everyone feels the same beat. In a samba band, one person leads with a whistle.
+
+- **ostinato**: a short pattern that repeats
+- **layer**: one part on top of another
+
+Worked example:
+
+1. Part one says: “fish and chips”, again and again.
+2. Part two says: “bread”, on the first beat only.
+3. I tap my foot. We begin with part one, and part two comes in after four times.
+4. We listen, and nobody gets faster.
+
+Be careful: Do not follow the other rhythm. Follow the beat.
+
+Remember: Short, repeat, add a layer, feel the beat.
+
+- What is an ostinato? Options: a pattern that repeats | a loud end | a kind of drum. **Answer: a pattern that repeats**. Why: It goes round and round.
+- What keeps the layers together? Options: the beat | the loudest player | luck. **Answer: the beat**. Why: Everybody feels the same beat.
+- (kept for the later remember check) What is texture in music? Options: the layers of sound | the feel of the drum | the speed. **Answer: the layers of sound**. Why: One part alone is thin. Many parts are thick.
+
+## Pitch and tunes
+
+### 3Mu3 Read notes on a stave
+
+Small skills: find the clef; count lines from the bottom; say the letter; play it. Usual mistakes: counts the lines from the top. Stands on: 1Mu3.
+
+Picture: labelled drawing: stave
+
+Music is written on five lines called a stave. High notes are near the top, and low notes are near the bottom.
+
+At the start there is often a treble clef. With it, the lines from the bottom are E, G, B, D, F: Every Good Boy Deserves Football. The spaces are F, A, C, E.
+
+Notes use only seven letters, A to G. Then we begin again with A.
+
+- **stave**: the five lines that music is written on
+- **treble clef**: the sign for higher notes at the start of a stave
+
+Worked example:
+
+1. Which note is on the second line from the bottom?
+2. I count from the bottom: first line E, second line G.
+3. So it is G.
+4. The next space up is A, because A comes after G.
+
+Be careful: Count from the bottom, never from the top.
+
+Remember: Lines: Every Good Boy Deserves Football. Spaces: FACE.
+
+- How many lines does a stave have? Options: 5 | 4 | 7. **Answer: 5**. Why: Count them from the bottom.
+- Which word do the spaces make? Options: FACE | FEED | CAGE. **Answer: FACE**. Why: From the bottom: F, A, C, E.
+- (kept for the later remember check) Which letter comes after G in music? Options: A | H | F. **Answer: A**. Why: We begin again with A.
+
+### 3Mu4 Make a tune with five notes
+
+Small skills: choose five notes; improvise; keep what you like; write it down; give it an end. Usual mistakes: uses all the notes at once. Stands on: 3Mu3, 3Mu1.
+
+Picture: {"type":"pics","v":"steps","items":[["🎹","five notes"],["🎲","try"],["❤️","keep"],["✍️","write it down"]]}
+
+A pentatonic scale has five notes: C, D, E, G and A. Whatever order you play them in, they sound good together. Tunes from China, Scotland, Africa and many other places use it.
+
+To improvise is to make up music as you play. To compose is to plan it and keep it.
+
+Good tunes often have a question and an answer. The end feels finished when it lands on the home note, here C.
+
+- **improvise**: make up music as you play
+- **compose**: make music and keep it
+
+Worked example:
+
+1. I play C, D, E, G. It goes up, like a question.
+2. I answer: A, G, E, C. It comes down to the home note.
+3. I like it, so I write the letters down.
+4. I repeat the question and change the last note.
+
+Be careful: You do not need many notes. Repeat an idea, and change a little.
+
+Remember: Five notes, question, answer, home.
+
+- Which notes are in this pentatonic scale? Options: C, D, E, G, A | A, B, C, D, E | only C. **Answer: C, D, E, G, A**. Why: Penta means five.
+- What is improvising? Options: making up music as you play | reading notes | copying a song. **Answer: making up music as you play**. Why: You make it on the spot.
+- (kept for the later remember check) How can a tune sound finished? Options: end on the home note | end on any note, very loudly | never end. **Answer: end on the home note**. Why: Here the home note is C.
+
+## Listening
+
+### 3Mu5 Know the families of the orchestra
+
+Small skills: say how it is played; name the family; listen for it; say how it sounds. Usual mistakes: thinks brass means only yellow. Stands on: 1Mu6.
+
+Picture: labelled drawing: orchestra
+
+An orchestra has four families. Strings are played with a bow or plucked: violin, viola, cello and double bass.
+
+Woodwind players blow: flute, clarinet, oboe and bassoon. Brass players make their lips buzz: trumpet, horn, trombone and tuba.
+
+Percussion is hit, shaken or scraped: drums, cymbals and xylophone. The conductor stands in front and helps everybody to stay together.
+
+- **orchestra**: a large group of players
+- **conductor**: the person who leads the orchestra
+
+Worked example:
+
+1. I hear a deep sound, with a long bow across the strings.
+2. So it is from the string family.
+3. It is very low, so it is not a violin. Perhaps it is a double bass.
+4. I look at the stage. Yes, it is taller than the player!
+
+Be careful: A flute is often made of metal, but it is woodwind. The way it is played matters.
+
+Remember: Strings, woodwind, brass, percussion.
+
+- Which family does the trumpet belong to? Options: brass | strings | percussion. **Answer: brass**. Why: The lips buzz in the mouthpiece.
+- What does a conductor do? Options: leads the orchestra | sells tickets | plays the tuba. **Answer: leads the orchestra**. Why: The players watch the conductor’s hands.
+- (kept for the later remember check) Which one is a string instrument? Options: cello | flute | drum. **Answer: cello**. Why: It is played with a bow.
+
+### 3Mu6 Listen and talk about a piece of music
+
+Small skills: listen once and feel; listen again for one thing; use the right words; give a reason. Usual mistakes: describes the story and not the sound. Stands on: 3Mu5, 1Mu4.
+
+Picture: {"type":"table","rows":[["Word","Meaning"],["tempo","how fast"],["dynamics","how loud"],["pitch","how high"],["timbre","the kind of sound"],["texture","how many layers"]]}
+
+To talk about music, musicians use special words. Tempo is the speed. Dynamics are loud and quiet. Timbre is the kind of sound: a flute and a trumpet can play the same note, but they sound different.
+
+In 1876, the Norwegian composer Edvard Grieg’s music for a play was first heard. One part is In the Hall of the Mountain King. It begins quietly, low and slow. The same tune repeats, and gets faster and louder.
+
+Listen more than once. Each time, listen for one thing.
+
+- **tempo**: the speed of the music
+- **dynamics**: how loud or quiet the music is
+
+Worked example:
+
+1. The first time, I only listen. It makes me nervous.
+2. The second time I listen to the tempo. It gets faster and faster.
+3. The third time I listen to the dynamics. It gets louder.
+4. So I can say: it feels like a chase, because it gets faster and louder.
+
+Be careful: “It is scary” is a feeling. Now say which sound makes it scary.
+
+Remember: Tempo, dynamics, pitch, timbre, texture.
+
+- What is tempo? Options: the speed | the loudness | the player. **Answer: the speed**. Why: Fast or slow is about tempo.
+- How does In the Hall of the Mountain King change? Options: it gets faster and louder | it gets slower and quieter | it does not change. **Answer: it gets faster and louder**. Why: The tune stays, and the tempo and dynamics change.
+- (kept for the later remember check) What is timbre? Options: the kind of sound | the wood of a drum | the end of a song. **Answer: the kind of sound**. Why: A flute and a trumpet have different timbres.
+
+### 3Mu7 Sing in two parts and know music from other times
+
+Small skills: learn the song all together; split into two; start later; keep your own part. Usual mistakes: stops singing when the others start. Stands on: 1Mu5, 3Mu2.
+
+Picture: {"type":"pics","v":"steps","items":[["🎵","group one starts"],["⏳","wait"],["🎶","group two starts"],["👂","both together"]]}
+
+In a round, everybody sings the same tune, but the groups start at different times. London’s Burning is a round about the Great Fire.
+
+Warm up your voice first. Breathe low, keep your shoulders down, and open your mouth well.
+
+People have always made music. Flutes made of bone are about 40,000 years old! In Ancient Egypt, pictures show harps, pipes and people who clap.
+
+- **round**: a song that groups sing with different starting times
+
+Worked example:
+
+1. We are two groups. We all know the song well.
+2. Group one starts. When they get to line two, group two starts with line one.
+3. I put one finger near my ear to hear my own voice.
+4. At the end, group one finishes first, and group two one line later.
+
+Be careful: Keep your part. Do not run to catch the others.
+
+Remember: Same tune, different start.
+
+- What is a round? Options: the same tune with different starting times | a round drum | a song with no words. **Answer: the same tune with different starting times**. Why: The groups follow each other.
+- Who finishes last? Options: the group that started last | the group that started first | nobody. **Answer: the group that started last**. Why: They have the same tune to sing.
+- (kept for the later remember check) How old are the oldest bone flutes? Options: about 40,000 years | about 40 years | about 400 years. **Answer: about 40,000 years**. Why: They are from the Stone Age.
+
+## Music: the lines and where each is taught
+
+! also needs another person, ^ also needs real things, ~ is planned for the next year.
+
+- Performing: Play and perform alone and in groups, using voices and instruments with growing accuracy, control and expression **3Mu2^,3Mu7^**
+- Composing: Improvise and compose music for a range of purposes **3Mu4^**
+- Listening: Listen with attention to detail and recall sounds **3Mu6^**
+- Notation: Use and understand staff and other musical notations **3Mu1,3Mu3**
+- History: Appreciate a wide range of music from different traditions and great composers, and develop an understanding of the history of music **3Mu5,3Mu6,3Mu7**
+
+## Music: games
+
+- Tap all the words about layers. Right: thin, thick, one voice alone, three parts together. Not right: fast, slow, high, loud. Clue: How many things sound at the same time? Why: Fast and slow are about speed.
+- Tap all the string instruments. Right: violin, viola, cello, double bass. Not right: trumpet, flute, xylophone, clarinet. Clue: Think of a bow. Why: Trumpet is brass, flute and clarinet are woodwind, xylophone is percussion.
+- Tap all the words about dynamics. Right: loud, quiet, getting louder, very soft. Not right: fast, high, five notes, a flute. Clue: It is about how much sound there is. Why: Fast is about tempo, and high is about pitch.
+- Put the notes in order. Start with the shortest. Order: quaver > crotchet > minim. Clue: Half a beat, one beat, two beats.
+- Build a piece in layers. Order: all feel the beat > the first rhythm begins > the second rhythm joins > all stop at the sign. Clue: One layer at a time.
+- Name the lines of the treble stave. Start at the bottom. Order: E > G > B > D > F. Clue: Every Good Boy Deserves Football.
+- Compose a short tune. Order: improvise with five notes > choose the parts you like > write them down > play them again and improve. Clue: You try things out first.
+- Sing a round with two groups. Order: everybody learns the song > group one starts > group two starts a line later > group one finishes > group two finishes. Clue: Learn it together first.
+- A rest means that you stop counting. **Not true**. Clue: What do you do in your head? Why: A rest is a silence that you count.
+- High notes are written near the top of the stave. **True**. Clue: Up means … Why: Higher on the stave means higher in pitch.
+- All tunes must use many notes. **Not true**. Clue: How many did we use? Why: Many good tunes use only five.
+- A flute made of metal is still a woodwind instrument. **True**. Clue: How is it played? Why: The player blows across it. The family is about the way it is played.
+- Two instruments can play the same note and still sound different. **True**. Clue: Think of a flute and a trumpet. Why: They have different timbres.
+- In a round, all the groups start at the same time. **Not true**. Clue: What makes it a round? Why: The groups start one after another.
+
+## Music: real tasks
+
+- **Water piano** (3Mu4): Can I tune five glasses and make a tune? Needs: five glasses the same, water, a spoon, a towel. Steps: Put different amounts of water in the glasses. Tap each one softly. More water makes a lower sound. Change the water until you have five sounds from low to high. Make a tune with a question and an answer, and write it with numbers. Safety: Tap very softly, on a towel. Tell a grown-up if a glass breaks. Do not touch it.
+- **Three times, three things** (3Mu6): What do I hear the third time that I missed the first time? Needs: a piece of music with no words, paper. Steps: Listen once with your eyes closed. Draw a line for how it feels. Listen again only for the tempo. Write where it changes. Listen again only for the instruments. Write three sentences with the right words. Safety: Keep the sound low in headphones.
+
+## Music: story
+
+**In the Hall of the Mountain King** (3Mu6)
+
+1. Peer runs into a dark mountain. It is very quiet. He walks on his toes. The music is low and slow.
+2. The trolls see him! One begins to follow. The same tune plays again, a little higher.
+3. More trolls come. The music gets louder. Peer walks faster.
+4. Now he runs! The tune is very fast, and the whole orchestra plays.
+5. Crash! The mountain falls, and Peer is free. The composer used one small tune and changed only the tempo, the pitch and the dynamics.
+
+# PE
+
+Set for the whole key stage; the split into years and the order are this app’s own plan.
+
+## Body and fitness
+
+### 3Pe1 Know why we warm up and cool down
+
+Small skills: raise the pulse; loosen the joints; stretch with movement; cool down slowly. Usual mistakes: stretches hard while still cold. Stands on: 1Pe1, 3Sc8.
+
+Picture: {"type":"pics","v":"steps","items":[["🏃","raise the pulse"],["🔄","loosen the joints"],["🎯","practise the skill"],["🧘","cool down"]]}
+
+A good warm-up has a plan. First raise your pulse with easy jogging. Then loosen your joints: ankles, knees, hips and shoulders. Then practise moves from the sport.
+
+When you exercise, your muscles need more oxygen. So your heart beats faster, and you breathe faster.
+
+After sport, cool down. Walk slowly and stretch gently, so your heart slows down little by little.
+
+- **pulse**: the beat of your heart that you can feel, for example in your wrist
+- **joint**: a place where two bones meet
+
+Worked example:
+
+1. I sit and count my pulse for 30 seconds: 45. In one minute that is 90.
+2. I skip for two minutes and count again: 70. That is 140 in one minute.
+3. My heart is working harder to send oxygen to my muscles.
+4. I walk slowly. After five minutes it is nearly 90 again.
+
+Be careful: A racing heart after sport is normal. Pain in your chest or feeling faint is not. Stop, and tell an adult.
+
+Remember: Raise, loosen, practise, then cool down.
+
+- Why does your heart beat faster when you run? Options: muscles need more oxygen | you are afraid | your blood is colder. **Answer: muscles need more oxygen**. Why: Blood carries oxygen to the muscles.
+- You count 40 beats in 30 seconds. How many is that in one minute? Options: 80 | 40 | 20. **Answer: 80**. Why: Two lots of 30 seconds make a minute.
+- (kept for the later remember check) What do you do after sport? Options: walk slowly and stretch gently | stop at once and lie down | eat a big meal. **Answer: walk slowly and stretch gently**. Why: The heart slows down little by little.
+
+### 3Pe2 Improve and measure your own best
+
+Small skills: measure the start; practise one thing; measure in the same way; compare with yourself. Usual mistakes: compares only with others. Stands on: 3Pe1, 3Cp8.
+
+Picture: {"type":"chart","step":5,"items":[{"label":"Mon","value":20},{"label":"Wed","value":25},{"label":"Fri","value":25},{"label":"Sun","value":35}]}
+
+In sport, you can compare with other people. It is often better to compare with yourself. Your best result is your personal best.
+
+To measure fairly, do it in the same way each time: the same place, the same start, the same shoes.
+
+To get better, change one thing at a time, and ask someone to watch you, or film it.
+
+- **personal best**: your own best result so far
+
+Worked example:
+
+1. On Monday I skip 20 times without a stop.
+2. My friend sees that I jump too high. So I practise small jumps.
+3. On Wednesday it is 25, and on Sunday 35.
+4. I started at 20, so my personal best is 15 more.
+
+Be careful: Some days are worse. Rest is a part of training, too.
+
+Remember: Measure, practise one thing, measure again.
+
+- Look at the chart. What is the personal best? Options: 35 | 25 | 20. **Answer: 35**. Why: It is the tallest bar.
+- Why do you measure in the same way? Options: so that it is fair | so that it is slow | to use a ruler. **Answer: so that it is fair**. Why: Only then can you compare.
+- (kept for the later remember check) What helps you to get better? Options: practise one thing | change everything at once | never rest. **Answer: practise one thing**. Why: You can see what helped.
+
+## Skills and games
+
+### 3Pe3 Throw for distance and jump further
+
+Small skills: stand sideways; bring the arm back; turn the body; let go high; land under control. Usual mistakes: uses only the arm. Stands on: 1Pe5, 1Pe3.
+
+Picture: {"type":"pics","v":"steps","items":[["🧍","sideways"],["💪","arm back"],["🔄","turn"],["☝️","let go high"]]}
+
+To throw far, use the whole body. Stand sideways, with the other foot in front. Bring your arm back, turn your hips and chest, and let go high in front of you.
+
+If you let go too early, the ball goes up. If you let go too late, it goes into the ground.
+
+A standing long jump measures from the line to the back of your heels.
+
+- **distance**: how far it is
+
+Worked example:
+
+1. My throw goes high up and lands near me.
+2. So I let go too early.
+3. I try to let go a little later, when my hand is in front of my head.
+4. Now it goes 4 metres further.
+
+Be careful: A strong throw comes from the legs and the turn, not only from the arm.
+
+Remember: Sideways, back, turn, high.
+
+- The ball goes into the ground near you. What happened? Options: you let go too late | you let go too early | the ball was round. **Answer: you let go too late**. Why: The hand was already moving down.
+- How do you stand to throw far? Options: sideways | with both feet together | facing back. **Answer: sideways**. Why: Then your body can turn.
+- (kept for the later remember check) Where do we measure a long jump to? Options: the back of the heels | the toes | the head. **Answer: the back of the heels**. Why: It is the mark nearest to the line.
+
+### 3Pe4 Attack and defend as a team
+
+Small skills: see who has the ball; move into space; pass and move; get back to defend. Usual mistakes: stands still after a pass. Stands on: 1Pe6, 3Pe3.
+
+Picture: labelled drawing: attack
+
+In invasion games, such as football, basketball and hockey, a team tries to get into the other team’s end and score.
+
+When we attack, we make the space big: spread out, pass, and move again. When we defend, we make the space small: stay between the player and the goal.
+
+To mark a player is to stay near them, so that it is hard to pass to them.
+
+- **attack**: try to score
+- **defend**: try to stop the other team
+
+Worked example:
+
+1. I pass to Sara and I stand still. Now I am no use to her.
+2. So I pass, and I run into the space behind the defender.
+3. Sara passes back to me. I am free!
+4. This is called a one-two.
+
+Be careful: In defence, do not only watch the ball. Know where your player is.
+
+Remember: Attack: big space. Defend: small space. Pass and move.
+
+- What do you do after you pass? Options: move into a space | stand still | sit down. **Answer: move into a space**. Why: Then you can get the ball again.
+- Where do you stand when you defend? Options: between the player and the goal | behind your own goal | next to the referee. **Answer: between the player and the goal**. Why: You block the way.
+- (kept for the later remember check) What does marking mean? Options: staying close to a player | drawing on the floor | counting points. **Answer: staying close to a player**. Why: It makes a pass difficult.
+
+### 3Pe5 Join balances in a gymnastics sequence
+
+Small skills: choose shapes at different heights; plan a way between them; hold for three seconds; start and finish clearly. Usual mistakes: runs from one move to the next. Stands on: 1Pe4.
+
+Picture: {"type":"pics","v":"steps","items":[["⭐","start"],["🤸","balance"],["🔄","roll"],["🦩","balance"],["🏁","finish"]]}
+
+In gymnastics, a sequence is a set of moves with no gaps. It has a clear start, balances, ways to travel, and a clear finish.
+
+Good gymnasts have control. They hold a balance for three seconds, with pointed toes and a tight middle.
+
+Make it interesting: change the level from low to high, change the speed, and change the direction.
+
+- **sequence**: moves that are joined in an order
+- **control**: being able to move just as you want
+
+Worked example:
+
+1. My plan: stand tall, balance on one leg, pencil roll, balance on my back, stand tall.
+2. At first I stop to think between the moves.
+3. I practise only the join: from one leg down into the roll.
+4. Now it flows, and I hold each shape for three seconds.
+
+Be careful: Learn head rolls, headstands and vaults only with a trained teacher and mats.
+
+Remember: Start, hold, travel, hold, finish.
+
+- How long do we hold a balance? Options: about three seconds | no time | one hour. **Answer: about three seconds**. Why: It shows control.
+- What is a sequence? Options: moves joined in an order | one jump | a kind of mat. **Answer: moves joined in an order**. Why: It has a clear start and finish.
+- (kept for the later remember check) How can you make it more interesting? Options: change level and speed | do one move ten times | talk. **Answer: change level and speed**. Why: High and low, slow and fast.
+
+## Dance, outdoors and water
+
+### 3Pe6 Create a dance that tells something
+
+Small skills: choose an idea; turn it into actions; use unison and canon; perform to the counts. Usual mistakes: acts the story and forgets to dance. Stands on: 1Pe6, 3Mu2.
+
+Picture: {"type":"pics","v":"vs","items":[["Unison",[["👯","all at the same time"]]],["Canon",[["💃","first dancer"],["⏳","wait"],["🕺","then the next"]]]]}
+
+A dance can show an idea, such as a storm, a machine or a journey. We turn words into actions: spin, sink, rise, freeze.
+
+Dancers count in eights. In unison, all do the same move at the same time. In canon, they do it one after another, like a wave.
+
+Dances come from all over the world: Scottish ceilidh, Indian bhangra, Egyptian tahtib with sticks, and street dance.
+
+- **unison**: all together at the same time
+- **canon**: one after another
+
+Worked example:
+
+1. Our idea is a machine.
+2. Action words: push, turn, drop, stop.
+3. We do “push” in unison for 8 counts, and “drop” in canon.
+4. At the end we freeze. The machine is broken!
+
+Be careful: Big and clear moves are easier to understand than many small ones.
+
+Remember: Idea, action words, counts, unison or canon.
+
+- What is canon in a dance? Options: one after another | all together | very loud. **Answer: one after another**. Why: It moves like a wave.
+- How do dancers often count? Options: in eights | in hundreds | in halves of a cake. **Answer: in eights**. Why: One to eight, and again.
+- (kept for the later remember check) Which one is an action word? Options: spin | blue | table. **Answer: spin**. Why: You can do it with your body.
+
+### 3Pe7 Follow a map outdoors and stay safe near water
+
+Small skills: turn the map to fit the land; keep your thumb on the place; check each point; know the water rules. Usual mistakes: runs off before looking at the map. Stands on: 3Ge1, 3Pe1.
+
+Picture: labelled drawing: watersafe
+
+In orienteering, you find points with a map. Turn the map so that it fits what you see. Keep your thumb on the place where you are.
+
+Work as a team: one reads the map, one counts the points, and all of you stay together.
+
+Water can be dangerous, even when it looks calm. Swim only where a lifeguard or a trained adult is watching. If you fall in, float on your back and call. If somebody else is in trouble, do not jump in. Call for help, and throw something that floats.
+
+- **orienteering**: finding points outdoors with a map
+- **float**: stay on top of the water
+
+Worked example:
+
+1. We must find point 4. I turn the map until the path is in the right direction.
+2. My thumb is on point 3. The next one is past the bridge, on the left.
+3. We stay together and check the letter on the sign.
+4. Near the pond we stay on the path. That is our rule.
+
+Be careful: Never jump in to save someone. Call, throw something that floats, and get an adult.
+
+Remember: Map fits land, thumb on place. Water: float, call, throw.
+
+- What do you do first with your map? Options: turn it to fit the land | fold it away | run. **Answer: turn it to fit the land**. Why: Then left on the map is left on the ground.
+- You fall into deep water. What do you do? Options: float on your back and call | swim hard at once | take off your clothes. **Answer: float on your back and call**. Why: Floating saves your energy and lets you breathe.
+- (kept for the later remember check) A friend is in trouble in the water. What do you do? Options: call for help and throw something that floats | jump in | go home. **Answer: call for help and throw something that floats**. Why: If you jump in, there may be two people in danger.
+
+## PE: the lines and where each is taught
+
+! also needs another person, ^ also needs real things, ~ is planned for the next year.
+
+- Movement: Use running, jumping, throwing and catching in isolation and in combination **3Pe1^,3Pe3^**
+- Games: Play competitive games, and apply basic principles for attacking and defending **3Pe4^**
+- Gymnastics: Develop flexibility, strength, technique, control and balance **3Pe5^**
+- Dance: Perform dances using a range of movement patterns **3Pe6^**
+- Outdoor: Take part in outdoor and adventurous activity challenges, alone and in a team **3Pe7^**
+- Evaluate: Compare performances with previous ones and show improvement to reach a personal best **3Pe2^**
+- Swimming: Swim at least 25 metres, use a range of strokes, and do safe self-rescue. A trained teacher in a pool must teach and check this **3Pe7^!**
+
+## PE: games
+
+- Tap all the things that help you throw far. Right: stand sideways, turn your hips, step forward, let go at the right time. Not right: keep your feet together, use only your hand, look at your shoes, let go behind your back. Clue: Use the whole body. Why: Feet together stop your body from turning.
+- Tap all the things a team does when it attacks. Right: spread out, pass and move, run into space, shoot at the goal. Not right: mark a player, block a shot, stay between the ball and your own goal, make the space small. Clue: Is the team trying to score? Why: Marking and blocking are for defending.
+- Tap all the safe things to do near water. Right: swim where there is a lifeguard, tell an adult where you are, float if you fall in, stay behind the line. Not right: swim alone, jump in to save a friend, run on the wet side of the pool, dive into water you do not know. Clue: Would a lifeguard be happy? Why: These can lead to drowning or a bad injury.
+- Plan a sports lesson. Order: jog slowly > loosen your joints > play the game > walk and stretch gently. Clue: Cool down at the end.
+- Improve your skipping. Order: count your skips > watch what goes wrong > practise one thing > count again in the same way. Clue: Measure at the start and at the end.
+- Throw a ball far. Order: stand sideways > bring your arm back > turn your body > let go high in front. Clue: The turn comes before you let go.
+- Make a sequence. Order: choose three balances > plan how to move between them > practise the joins > show it from start to finish. Clue: Choose the shapes first.
+- Make a group dance. Order: choose an idea > find action words > make moves for the counts > decide on unison or canon > perform it. Clue: The idea comes first.
+- Your pulse gets faster when you exercise. **True**. Clue: Count before and after. Why: The heart pumps more blood to the muscles.
+- Your personal best is your own best result. **True**. Clue: Who do you compare with? Why: You compare with yourself.
+- When you defend, you make the space small. **True**. Clue: Is it easier to pass in a big space or in a small one? Why: A small space makes it hard to pass.
+- You can learn a headstand alone at home from a video. **Not true**. Clue: What could happen to your neck? Why: Learn it only with a trained teacher and a mat.
+- In unison, all dancers move at the same time. **True**. Clue: “Uni” means one. Why: They move as one.
+- If you fall into water, it is good to float first. **True**. Clue: What helps you to breathe? Why: Float, get your breath back, and call.
+
+## PE: real tasks
+
+- **My personal best** (3Pe2): Can I beat my own result in two weeks? Needs: a skipping rope or a ball, a notebook, a clock. Steps: Choose one thing: skips in a row, catches against a wall, or a balance on one leg. Measure it three times and write the best. Practise for ten minutes on four days, one point at a time. Measure in the same way. Draw a chart. Safety: Warm up first. Use a clear space. Stop if something hurts.
+- **Garden or home orienteering** (3Pe7): Can my family find my points with only my map? Needs: paper, six small cards with a letter each, a safe place. Steps: Hide six cards that together make a word. Draw a map from above, with a key and a cross for each card. Give the map to someone. Say nothing! Which point was hard to find? Improve the map. Safety: Stay in a place that a grown-up has agreed. No points near roads or water.
+
+## PE: story
+
+**Float first** (3Pe7)
+
+1. Maya and her brother walked by a canal with their aunt. Maya wanted to touch a duck. She slipped, and fell in.
+2. The water was very cold. She wanted to scream and kick. Then she remembered: float first.
+3. She lay back, put her arms out, and looked at the sky. Soon she could breathe slowly again. She called, “Help!”
+4. Her brother wanted to jump in. “Stop!” said the aunt. She threw a ring that floats, and rang 999.
+5. Maya held the ring, and they pulled her to the side. She was cold, but safe. “You did it just right,” said the firefighter.
+
+# German
+
+A foreign language is set for Years 3 to 6. German is this family's choice, and the split into years is this app's own plan.
+
+## First words
+
+### 3De1 Say hello, goodbye and thank you
+
+Small skills: listen; say it slowly; say it to someone; choose the right word for the time of day. Usual mistakes: says it with English sounds. Stands on: nothing earlier.
+
+Picture: {"type":"pics","v":"vs","items":[["Hello",[["👋","Hallo"],["☀️","Guten Tag"],["🌅","Guten Morgen"]]],["Goodbye",[["🚪","Tschüss"],["🤝","Auf Wiedersehen"],["🌙","Gute Nacht"]]]]}
+
+German is spoken in Germany, Austria and a large part of Switzerland. About 100 million people speak it as their first language.
+
+To a friend, say Hallo. To an adult you do not know well, say Guten Tag. In the morning, say Guten Morgen.
+
+When you leave, say Tschüss to a friend, or Auf Wiedersehen to be polite. Thank you is danke, and please is bitte.
+
+- **danke**: thank you
+- **bitte**: please, and also: you are welcome
+
+Worked example:
+
+1. I go into a baker’s shop in Berlin at ten in the morning.
+2. I say, Guten Morgen!
+3. I get my bread and say, Danke! The baker says, Bitte!
+4. I leave and say, Auf Wiedersehen!
+
+Be careful: The w in Wiedersehen sounds like an English “v”.
+
+Remember: Hallo, danke, bitte, tschüss.
+
+- How do you greet a friend? Options: Hallo | Tschüss | Danke. **Answer: Hallo**. Why: Hallo is the friendly word for hello.
+- Somebody gives you a pen. What do you say? Options: Danke | Guten Morgen | Gute Nacht. **Answer: Danke**. Why: Danke means thank you.
+- (kept for the later remember check) You leave a shop. What is polite? Options: Auf Wiedersehen | Hallo | Guten Morgen. **Answer: Auf Wiedersehen**. Why: It means: until we see each other again.
+
+### 3De2 Say your name, and ask how somebody is
+
+Small skills: ask the question; answer with your name; ask how they are; say thank you. Usual mistakes: says “I am called” word for word from English. Stands on: 3De1.
+
+Picture: {"type":"pics","v":"steps","items":[["❓","Wie heißt du?"],["🙋","Ich heiße Mia"],["🙂","Wie geht’s?"],["👍","Gut, danke!"]]}
+
+To ask a name, say Wie heißt du? To answer, say Ich heiße, and then your name.
+
+To ask how a friend is, say Wie geht’s? You can answer Gut, danke, or Nicht so gut.
+
+The letter ß is called Eszett. It sounds like “ss”.
+
+- **ich**: I
+- **du**: you, for a friend or a child
+
+Worked example:
+
+1. Mia meets a new boy.
+2. Mia: Hallo! Ich heiße Mia. Wie heißt du?
+3. Boy: Ich heiße Jonas. Wie geht’s?
+4. Mia: Gut, danke! Und dir? That means: and you?
+
+Be careful: Ich has a soft sound at the end, like a quiet cat’s hiss. It is not “ick” or “ish”.
+
+Remember: Wie heißt du? Ich heiße …
+
+- How do you say: My name is Ali? Options: Ich heiße Ali. | Wie heißt du? | Gut, danke.. **Answer: Ich heiße Ali.**. Why: Ich heiße comes before your name.
+- What does Wie geht’s? ask? Options: how you are | how old you are | where you live. **Answer: how you are**. Why: You can answer: Gut, danke.
+- (kept for the later remember check) How does ß sound? Options: like “ss” | like “b” | like “z” in zoo. **Answer: like “ss”**. Why: It is a sharp s.
+
+## Numbers, colours and things
+
+### 3De3 Count to twenty and say your age
+
+Small skills: count to twelve; add zehn; listen for the odd ones; say your age. Usual mistakes: says the parts in the English order. Stands on: 3De2.
+
+Picture: {"type":"table","rows":[["Number","German","Number","German"],["1","eins","6","sechs"],["2","zwei","7","sieben"],["3","drei","8","acht"],["4","vier","9","neun"],["5","fünf","10","zehn"]]}
+
+Count with me: eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn. Then elf is eleven, and zwölf is twelve.
+
+From thirteen on, put zehn at the end: dreizehn, vierzehn, fünfzehn. Two get shorter: sechzehn and siebzehn. Twenty is zwanzig.
+
+To say your age, say Ich bin acht Jahre alt. The question is Wie alt bist du?
+
+- **Jahre**: years
+- **alt**: old
+
+Worked example:
+
+1. I want to say fourteen.
+2. Four is vier. Ten is zehn.
+3. Four and ten together: vierzehn.
+4. It works like the English word: four-teen, vier-zehn.
+
+Be careful: Zwei and drei sound alike. Listen to the start: zwei begins with “ts”.
+
+Remember: Eins to zwölf by heart, then add zehn.
+
+- What is sieben? Options: 7 | 6 | 17. **Answer: 7**. Why: Sechs is 6, and sieben is 7.
+- How do you say 13? Options: dreizehn | drei | dreißig. **Answer: dreizehn**. Why: Three and ten: dreizehn.
+- (kept for the later remember check) Ich bin neun Jahre alt. How old is the child? Options: 9 | 8 | 19. **Answer: 9**. Why: Neun is nine.
+
+### 3De4 Name colours and say what you like
+
+Small skills: say the colour; add mag; say what you do not like; ask a friend. Usual mistakes: puts not in the wrong place. Stands on: 3De2.
+
+Picture: {"type":"pics","v":"row","items":[["🔴","rot"],["🔵","blau"],["🟢","grün"],["🟡","gelb"]]}
+
+The colours: rot is red, blau is blue, grün is green, gelb is yellow, schwarz is black, and weiß is white.
+
+To say that you like something, use ich mag. Ich mag Blau means: I like blue.
+
+To say that you do not like it, use nicht: Ich mag Gelb nicht. In this sentence, the word for not comes at the end.
+
+- **mag**: like
+- **nicht**: not
+
+Worked example:
+
+1. Lena asks: Was ist deine Lieblingsfarbe? What is your favourite colour?
+2. I answer: Meine Lieblingsfarbe ist Grün.
+3. She says: Ich mag Grün nicht. Ich mag Rot.
+4. We like different colours, and that is fine.
+
+Be careful: The two dots change the sound. For ü, say “ee” and make your lips round.
+
+Remember: Ich mag …, Ich mag … nicht.
+
+- What colour is grass? Options: grün | rot | blau. **Answer: grün**. Why: Grass is green.
+- What does Ich mag Rot mean? Options: I like red. | I am red. | I do not like red.. **Answer: I like red.**. Why: Mag means like.
+- (kept for the later remember check) Where does nicht go in our sentence? Options: at the end | at the start | before ich. **Answer: at the end**. Why: Ich mag Gelb nicht.
+
+### 3De5 Use der, die and das with things
+
+Small skills: learn the word with its little word; look at the colour; notice the capital letter; make a sentence. Usual mistakes: learns the noun with no der, die or das. Stands on: 3De4.
+
+Picture: {"type":"pics","v":"vs","items":[["der (blue)",[["🐕","der Hund"],["⚽","der Ball"]]],["die (red)",[["🐈","die Katze"],["🏫","die Schule"]]],["das (green)",[["📖","das Buch"],["🏠","das Haus"]]]]}
+
+English has one word for “the”. German has three: der, die and das. Every noun has its own, and you learn them together.
+
+Der Hund is the dog, die Katze is the cat, and das Buch is the book. It is a help to write each group in its own colour.
+
+German nouns always begin with a capital letter: Hund, Katze, Buch.
+
+- **Hund**: dog
+- **Katze**: cat
+
+Worked example:
+
+1. I learn a new word: school.
+2. I do not learn only Schule. I say die Schule five times.
+3. I write it in red in my notebook, because red is my colour for die.
+4. Then I make a sentence: Die Schule ist gelb.
+
+Be careful: You cannot guess it from the thing. A girl is das Mädchen!
+
+Remember: Learn the word and its der, die or das together.
+
+- Which one is correct? Options: die Katze | der Katze | das Katze. **Answer: die Katze**. Why: Cat belongs to the die group.
+- How do German nouns begin? Options: with a capital letter | with a number | with a small letter. **Answer: with a capital letter**. Why: Even in the middle of a sentence.
+- (kept for the later remember check) How many words for “the” did we learn? Options: three | one | ten. **Answer: three**. Why: Der, die and das.
+
+## Family and a first text
+
+### 3De6 Speak about your family
+
+Small skills: choose mein or meine; name the person; say the name; say the age. Usual mistakes: uses mein for everybody. Stands on: 3De5.
+
+Picture: {"type":"pics","v":"vs","items":[["mein",[["👨","mein Vater"],["👦","mein Bruder"],["👴","mein Opa"]]],["meine",[["👩","meine Mutter"],["👧","meine Schwester"],["👵","meine Oma"]]]]}
+
+My father is mein Vater, and my mother is meine Mutter. My brother is mein Bruder, and my sister is meine Schwester.
+
+Use mein with der words, and meine with die words.
+
+To say that you have someone, say ich habe. Ich habe eine Schwester means: I have a sister. Ich habe keine Geschwister means: I have no brothers or sisters.
+
+- **ich habe**: I have
+- **Geschwister**: brothers and sisters
+
+Worked example:
+
+1. I show a photo to my friend.
+2. Das ist meine Mutter. Sie heißt Hanna. This is my mother. She is called Hanna.
+3. Das ist mein Bruder. Er ist fünf Jahre alt.
+4. For a woman I say sie, and for a man or a boy I say er.
+
+Be careful: Oma is grandma and Opa is grandpa. Many words for family sound like the English ones: Mutter, Vater, Bruder.
+
+Remember: mein Vater, meine Mutter, ich habe …
+
+- How do you say “my sister”? Options: meine Schwester | mein Schwester | mein Bruder. **Answer: meine Schwester**. Why: It is a die word, so meine.
+- What does Ich habe einen Bruder mean? Options: I have a brother. | I am a brother. | He has a brother.. **Answer: I have a brother.**. Why: Ich habe means I have.
+- (kept for the later remember check) Which word do we use for “he”? Options: er | sie | ich. **Answer: er**. Why: Er ist fünf means: he is five.
+
+### 3De7 Read and write a short text about yourself
+
+Small skills: read it aloud; find words you know; guess with care; write your own from memory. Usual mistakes: looks up every single word. Stands on: 3De3, 3De6.
+
+Picture: {"type":"pics","v":"steps","items":[["🔊","read aloud"],["👀","find known words"],["🧠","guess"],["✍️","write your own"]]}
+
+You can read a German text already. First find the words that you know, and words that look like English, such as Musik, Pizza and Schule.
+
+Then look at the whole sentence and guess the rest. Use a dictionary only for an important word that you still do not know.
+
+To write your own text, change the parts that are different: your name, your age, and what you like.
+
+- **Text**: a text
+- **und**: and
+
+Worked example:
+
+1. Hallo! Ich heiße Max. Ich bin acht Jahre alt.
+2. Ich habe eine Schwester und einen Hund. Ich mag Pizza und Musik.
+3. I know nearly every word. The dog is Hund.
+4. Now I write mine: I keep the pattern and change the words.
+
+Be careful: Write all nouns with a capital letter, and write ich with a small one inside a sentence.
+
+Remember: Know, guess, check, write.
+
+- How old is Max? Options: 8 | 9 | 80. **Answer: 8**. Why: Ich bin acht Jahre alt.
+- What animal does Max have? Options: a dog | a cat | a bird. **Answer: a dog**. Why: Hund means dog.
+- (kept for the later remember check) What do you do first with a new text? Options: find the words that you know | look up every word | close it. **Answer: find the words that you know**. Why: Known words help you to guess the rest.
+
+## German: the lines and where each is taught
+
+! also needs another person, ^ also needs real things, ~ is planned for the next year.
+
+- Listening: Listen attentively to spoken language and show understanding by joining in and responding **3De1,3De3**
+- Listening: Explore the patterns and sounds of language through songs and rhymes, and link the spelling, sound and meaning of words **3De2,3De4**
+- Speaking: Engage in conversations; ask and answer questions; express opinions and respond to those of others **3De2!,3De4!**
+- Speaking: Speak in sentences, using familiar vocabulary, phrases and basic language structures **3De4,3De6**
+- Speaking: Develop accurate pronunciation and intonation, so that others understand **3De1!**
+- Speaking: Present ideas and information orally to a range of audiences **~**
+- Reading: Read carefully and show understanding of words, phrases and simple writing **3De7**
+- Reading: Appreciate stories, songs, poems and rhymes in the language **~**
+- Reading: Broaden vocabulary, and understand new words, including through using a dictionary **3De7**
+- Writing: Write phrases from memory, and adapt these to make new sentences **3De7^**
+- Writing: Describe people, places, things and actions orally and in writing **3De6**
+- Grammar: Understand basic grammar: masculine, feminine and neuter forms, common verbs, and key patterns **3De5,3De6**
+
+## German: games
+
+- Tap all the German greetings for hello. Right: Hallo, Guten Tag, Guten Morgen, Guten Abend. Not right: Tschüss, Danke, Bitte, Auf Wiedersehen. Clue: What do you say when you meet someone? Why: Tschüss is for goodbye, and danke is thank you.
+- Tap all the answers to Wie geht’s?. Right: Gut, danke., Nicht so gut., Sehr gut!, Super!. Not right: Ich heiße Mia., Auf Wiedersehen., Drei., Guten Morgen.. Clue: Which words tell how somebody feels? Why: The others give a name, a number or a greeting.
+- Tap all the colours in German. Right: rot, blau, gelb, schwarz. Not right: drei, Hallo, Jahre, danke. Clue: Can you paint with it? Why: The others are a number, a greeting, years and thank you.
+- Tap all the words that go with das. Right: Buch, Haus, Mädchen, Auto. Not right: Hund, Katze, Schule, Ball. Clue: Think of the green group. Why: Hund and Ball take der. Katze and Schule take die.
+- Tap all the women and girls in the family. Right: Mutter, Schwester, Oma, Tante. Not right: Vater, Bruder, Opa, Onkel. Clue: Which ones take meine? Why: Vater, Bruder, Opa and Onkel are men or boys.
+- Buy bread in Berlin. Order: say Guten Morgen > ask for the bread > say danke > say Auf Wiedersehen. Clue: You greet people first.
+- Meet a new friend. Order: Hallo! > Wie heißt du? > Ich heiße Jonas. > Tschüss!. Clue: Hello first, goodbye last.
+- Count up. Order: zwei > vier > sieben > neun > zwölf. Clue: 2, 4, 7, 9, 12.
+- Show a photo of your brother. Order: Das ist mein Bruder. > Er heißt Tim. > Er ist fünf Jahre alt. > Er mag Blau.. Clue: First say who it is.
+- Write about yourself. Order: Hallo! > Ich heiße Sara. > Ich bin neun Jahre alt. > Ich mag Musik. > Tschüss!. Clue: Greeting, name, age, likes, goodbye.
+- Tschüss means hello. **Not true**. Clue: When do friends say it? Why: It means goodbye.
+- Wie heißt du? asks for your name. **True**. Clue: How would you answer? Why: You answer Ich heiße and your name.
+- Vierzehn is forty. **Not true**. Clue: Which two numbers can you hear in it? Why: It is four and ten, so 14.
+- Ich mag Blau nicht means: I do not like blue. **True**. Clue: What does the last word mean? Why: Nicht means not.
+- In German, only names of people have a capital letter. **Not true**. Clue: Look at der Hund. Why: All nouns have one.
+- Musik is close to the English word. **True**. Clue: Say it aloud. Why: It means music.
+
+## German: real tasks
+
+- **Label your home** (3De5): How many German words can I see every day? Needs: small papers, tape, blue, red and green pens. Steps: Choose ten things, such as der Tisch (table), die Tür (door) and das Bett (bed). Write each one in its colour, with der, die or das. Put it on the thing, and say it each time you pass. After a week, turn the papers round. How many do you still know? Safety: Ask a grown-up where you may put tape.
+- **Count your day in German** (3De3): Can I use German numbers all day? Needs: nothing. Steps: Count the stairs in German. Count the plates on the table. Say your age, and the age of someone in your family. Which number was hard? Say it ten times. Safety: Hold the rail on the stairs.
+
+## German: story
+
+**The polite bear** (3De1)
+
+1. A little bear lives in the Black Forest. In the morning he meets a bird. Guten Morgen! says the bear.
+2. At midday he meets a snail. Guten Tag! says the bear. Guten Tag! says the snail, very slowly.
+3. He finds a pot of honey. A bee sits on it. Bitte? he asks. Bitte! says the bee. Danke! says the bear.
+4. The sun goes down. Tschüss, Biene! he calls. Auf Wiedersehen! says the bee. She is very polite.
+5. At home, his mother puts out the light. Gute Nacht, kleiner Bär. Good night, little bear.
+
+# Religious Education
+
+There is no national list for Religious Education, so the plan is this app's own. It teaches about beliefs and never says that one is true.
+
+## Beliefs
+
+### 3Re1 Compare what religions believe about God
+
+Small skills: say who believes it; use careful words; find one likeness; find one difference. Usual mistakes: says “they all believe the same”. Stands on: 1Re1.
+
+Picture: {"type":"table","rows":[["Religion","Belief about God"],["Judaism","one God"],["Christianity","one God: Father and Son and Holy Spirit"],["Islam","one God called Allah in Arabic"],["Hinduism","one great power seen in many forms"],["Buddhism","no creator God at the centre"]]}
+
+Jews, Christians and Muslims believe in one God. Most Christians say that this one God is Father, Son and Holy Spirit. Muslims use the Arabic word Allah for God.
+
+Many Hindus believe in one great power, Brahman, which people can see in many gods and goddesses. Sikhs believe in one God who has no form. Buddhists follow the teaching of the Buddha, and a creator God is not at the centre of it.
+
+An atheist believes that there is no God. An agnostic says that we cannot know. All of these are answers to a big question.
+
+- **belief**: something that a person holds to be true
+- **atheist**: a person who believes that there is no God
+
+Worked example:
+
+1. I want to compare Judaism and Islam.
+2. One likeness: both believe in one God.
+3. One difference: Jews read the Torah, and Muslims read the Qur’an.
+4. I say “Muslims believe…”, not “it is true that…”.
+
+Be careful: People inside one religion also differ. Say “many Hindus” and not “all Hindus”.
+
+Remember: Who believes it, one likeness, one difference.
+
+- Which three religions believe in one God? Options: Judaism, Christianity and Islam | only Islam | none. **Answer: Judaism, Christianity and Islam**. Why: It is a belief that they share.
+- What is an atheist? Options: a person who believes that there is no God | a kind of priest | a person who prays five times. **Answer: a person who believes that there is no God**. Why: It is one answer to a big question.
+- (kept for the later remember check) Which sentence is careful and fair? Options: Many Hindus see God in many forms. | All Hindus are the same. | Hindus are wrong.. **Answer: Many Hindus see God in many forms.**. Why: “Many” leaves room for differences.
+
+### 3Re2 Know holy books and how they are used
+
+Small skills: name the book; say who uses it; say how they treat it; say what it is for. Usual mistakes: mixes up the books and the religions. Stands on: 3Re1.
+
+Picture: {"type":"pics","v":"vs","items":[["Judaism",[["📜","Torah"],["🕍","read from a scroll"]]],["Christianity",[["📖","Bible"],["⛪","Old and New Testament"]]],["Islam",[["📗","Qur’an"],["🕌","learned in Arabic"]]]]}
+
+A holy book is very special for a religion. The Torah is the first five books of the Jewish Bible, written by hand on a scroll in Hebrew.
+
+The Christian Bible has two parts: the Old Testament, which shares its books with the Jewish Bible, and the New Testament, about Jesus and the first Christians.
+
+Muslims believe that the Qur’an is the word of God, given to the Prophet Muhammad in Arabic. Many keep it on a high, clean place. Sikhs treat their holy book, the Guru Granth Sahib, like a living teacher.
+
+- **holy**: special because it belongs to God or to a religion
+- **scroll**: a long roll of paper or skin with writing on it
+
+Worked example:
+
+1. How do people show respect for a holy book?
+2. In a synagogue, the reader does not touch the writing. They use a pointer.
+3. Many Muslims wash before they hold the Qur’an.
+4. Different acts, but the same idea: this book is precious.
+
+Be careful: A book can tell stories, give rules, and hold poems and prayers. It is not only one kind of writing.
+
+Remember: Torah, Bible, Qur’an, Guru Granth Sahib.
+
+- Which book do Muslims believe is the word of God? Options: the Qur’an | the New Testament | the Torah scroll only. **Answer: the Qur’an**. Why: It was given in Arabic, they believe.
+- How many parts does the Christian Bible have? Options: two | five | ten. **Answer: two**. Why: The Old and the New Testament.
+- (kept for the later remember check) Why does a reader use a pointer in a synagogue? Options: so that no hand touches the writing | to scratch it | because it is dark. **Answer: so that no hand touches the writing**. Why: It shows respect for the scroll.
+
+## Stories and lives
+
+### 3Re3 Learn from the life of a founder
+
+Small skills: say when and where; tell what happened; say what followers learn; compare two lives. Usual mistakes: tells the story with no meaning. Stands on: 3Re2, 1Re3.
+
+Picture: {"type":"pics","v":"vs","items":[["Moses",[["🔥","calls people to freedom"],["📜","the ten commandments"]]],["Jesus",[["🤝","cares for the poor"],["📖","tells parables"]]],["Muhammad",[["🕋","teaches in Mecca"],["🌙","the Qur’an"]]]]}
+
+Jews, Christians and Muslims all honour Moses. In the story, he leads the people of Israel out of slavery in Egypt, and receives the ten commandments.
+
+Christians believe that Jesus is the Son of God. He told parables, short stories with a meaning, such as the Good Samaritan. Muslims honour Jesus as a prophet, whom they call Isa.
+
+Muslims believe that Muhammad, peace be upon him, is the last prophet. Before that, people in Mecca called him al-Amin, the trustworthy one.
+
+- **prophet**: a person who, people believe, brings a message from God
+- **parable**: a short story with a meaning
+
+Worked example:
+
+1. The Good Samaritan: a man lies hurt on the road. Two important people walk past.
+2. A Samaritan, a man from another people, stops and helps. He even pays for his bed.
+3. Jesus asks: who was a good neighbour?
+4. So followers learn: my neighbour is anyone who needs me.
+
+Be careful: Muslims do not draw pictures of the Prophet Muhammad. We respect that, and this school does not either.
+
+Remember: Who, what happened, what followers learn.
+
+- Who told the story of the Good Samaritan? Options: Jesus | Moses | a king of England. **Answer: Jesus**. Why: He used short stories to teach.
+- What did people in Mecca call Muhammad? Options: the trustworthy one | the king | the farmer. **Answer: the trustworthy one**. Why: They trusted him with their things.
+- (kept for the later remember check) What does the story of the Samaritan teach? Options: help anyone who needs you | walk past quickly | help only your own group. **Answer: help anyone who needs you**. Why: He helped a man from another people.
+
+### 3Re4 Understand prayer and fasting
+
+Small skills: say what people do; say when; ask why; compare it with something in your life. Usual mistakes: thinks fasting is only about food. Stands on: 3Re1, 1Re2.
+
+Picture: {"type":"pics","v":"vs","items":[["Prayer in Islam",[["","5️⃣ times a day"],["🧭","facing Mecca"]]],["Fasting in Ramadan",[["🌅","from dawn"],["🌇","to sunset"]]]]}
+
+Prayer is a way in which people talk to God, listen, or give thanks. Muslims pray five times a day and face Mecca. Christians may pray alone or together, and say the Lord’s Prayer.
+
+In Ramadan, healthy adult Muslims do not eat or drink from dawn to sunset. They try to be patient and kind, and they give to the poor. Young children, people who are ill, and others do not have to fast.
+
+Jewish people fast on Yom Kippur, a day to say sorry. Some Christians give up something in Lent, the forty days before Easter.
+
+- **fast**: to go without food for a time
+- **Lent**: the forty days before Easter
+
+Worked example:
+
+1. Layla’s father fasts in Ramadan. I ask why.
+2. He says: “I learn to be patient. I feel what hungry people feel.”
+3. “And in the evening, we eat together. That is the best part.”
+4. So it is about more than food.
+
+Be careful: Never tell a person to fast or not to fast. It is their own choice and their family’s. Children should always ask their parents.
+
+Remember: What, when, and why.
+
+- How many times a day do Muslims pray? Options: five | one | twelve. **Answer: five**. Why: From before sunrise until night.
+- When do Muslims eat in Ramadan? Options: after sunset | at midday | never. **Answer: after sunset**. Why: The fast is from dawn to sunset.
+- (kept for the later remember check) What is Yom Kippur? Options: a day when Jewish people say sorry | a kind of bread | a Christian song. **Answer: a day when Jewish people say sorry**. Why: They fast and think about the year.
+
+## Living together
+
+### 3Re5 Follow the journey of life
+
+Small skills: name the event; say what happens; say what the signs mean; compare two. Usual mistakes: describes only the party. Stands on: 3Re1.
+
+Picture: {"type":"pics","v":"steps","items":[["👶","a birth"],["🧑‍🎓","growing up"],["💍","a wedding"],["🕊️","saying goodbye"]]}
+
+Many families mark important moments: a birth, growing up, a wedding, and saying goodbye when someone dies.
+
+When a baby is born, some Christians have a baptism, with water as a sign of a new start. Many Muslims whisper the call to prayer in the baby’s ear.
+
+At thirteen, many Jewish boys have a bar mitzvah, and girls a bat mitzvah at twelve or thirteen. They read from the Torah and take on new duties. Families with no religion may have a naming day.
+
+- **baptism**: a Christian act with water that welcomes a person
+- **duty**: something that you should do
+
+Worked example:
+
+1. I compare baptism and a naming day.
+2. Both welcome a baby, and family and friends come.
+3. In a baptism, people promise to teach the child about God.
+4. On a naming day, people promise to love and help the child.
+
+Be careful: When we talk about someone who died, we are gentle. People may be sad for a long time.
+
+Remember: Birth, growing up, wedding, goodbye.
+
+- What is water a sign of in baptism? Options: a new start | rain | a bath. **Answer: a new start**. Why: Washing can stand for a new beginning.
+- What does a boy do at his bar mitzvah? Options: reads from the Torah | gets a car | builds a synagogue. **Answer: reads from the Torah**. Why: He takes on new duties.
+- (kept for the later remember check) What do a baptism and a naming day share? Options: they welcome a child | both must be in a church | both are at night. **Answer: they welcome a child**. Why: Family and friends come together.
+
+### 3Re6 Ask big questions and give reasons
+
+Small skills: ask an open question; give a view; give a reason; listen to another view. Usual mistakes: thinks there is only one answer. Stands on: 3Re1.
+
+Picture: {"type":"pics","v":"steps","items":[["❓","ask"],["💬","my view"],["🧠","because…"],["👂","another view"]]}
+
+Some questions cannot be answered with a ruler or an experiment. Why are we here? What makes a person good? What happens after death?
+
+Religions give answers. Philosophers, scientists and other people think about them, too.
+
+In a good talk, we say “I think… because…”. We listen, and we may change our mind.
+
+- **philosopher**: a person who thinks about big questions
+
+Worked example:
+
+1. The question: is it ever right to tell a lie?
+2. Omar: “No, because then nobody can trust you.”
+3. Zoe: “Perhaps, if it saves somebody from danger.”
+4. Both gave a reason. Now I think about both and say my own view.
+
+Be careful: You may disagree with an idea, but never attack the person.
+
+Remember: I think, because, and what do you think?
+
+- Which one is a big question? Options: What makes a person good? | How long is this table? | What time is it?. **Answer: What makes a person good?**. Why: You cannot measure the answer.
+- What does a good view need? Options: a reason | a loud voice | a long word. **Answer: a reason**. Why: “Because” helps us to understand.
+- (kept for the later remember check) Somebody disagrees with you. What do you do? Options: listen and ask why | shout | leave. **Answer: listen and ask why**. Why: You may learn something.
+
+### 3Re7 Live well together
+
+Small skills: find what is shared; find the problem; look for a fair answer; check with everyone. Usual mistakes: thinks fair always means the same for all. Stands on: 3Re6, 1Re5.
+
+Picture: {"type":"pics","v":"row","items":[["🥪","food"],["📅","festivals"],["🧕","clothes"],["🤝","respect"]]}
+
+In one class there may be many beliefs. People may eat different food, keep different festivals, or wear different clothes.
+
+The law in the UK says that people can follow their religion or have none, and that nobody may be treated badly because of it.
+
+Respect does not mean that we agree with everything. It means that we treat people well and listen.
+
+- **respect**: treat a person as important, even if you do not agree
+
+Worked example:
+
+1. We plan a class party. Ali eats halal meat, Hana eats no meat, and Ben is allergic to nuts.
+2. The same food for all would not be fair.
+3. We choose fruit, rice, vegetables and cake without nuts, and we read the labels.
+4. Now everybody can eat.
+
+Be careful: Fair does not always mean the same. It means that everyone gets what they need.
+
+Remember: Ask, listen, find a fair answer.
+
+- What does respect mean? Options: treat people well, even if you disagree | always agree | stay away. **Answer: treat people well, even if you disagree**. Why: We can disagree and be kind.
+- What did the class do about the food? Options: found food that everybody can eat | gave Hana nothing | had no party. **Answer: found food that everybody can eat**. Why: They asked first.
+- (kept for the later remember check) What does the law in the UK say? Options: people can follow a religion or have none | everybody must pray | nobody may pray. **Answer: people can follow a religion or have none**. Why: It protects both.
+
+## Religious Education: the lines and where each is taught
+
+! also needs another person, ^ also needs real things, ~ is planned for the next year.
+
+- Recommended, own plan: What people believe about God, and what people without a religion think **3Re1**
+- Recommended, own plan: Holy books, founders and stories, and what followers learn **3Re2,3Re3**
+- Recommended, own plan: Prayer, fasting and the journey of life **3Re4,3Re5**
+- Recommended, own plan: Big questions, reasons, and living together with respect **3Re6,3Re7**
+
+## Religious Education: games
+
+- Tap all the religions that believe in one God. Right: Judaism, Christianity, Islam, Sikhism. Not right: Buddhism, atheism, football, geography. Clue: Which ones speak of one God? Why: Buddhism does not put a creator God at the centre.
+- Tap all the reasons people give for fasting. Right: to learn to be patient, to think of hungry people, to be close to God, to say sorry. Not right: to win a race, to save time for television, to be the thinnest, because shops are closed. Clue: What do believers say? Why: Fasting in a religion is about the heart and mind, not about looks or winning.
+- Tap all the big questions with more than one answer. Right: What makes a person good?, Is it ever right to lie?, Why are we here?, What is a good life?. Not right: How many legs has a spider?, What is 7 times 8?, When did the train leave?, How tall is the door?. Clue: Can you count or measure it? Why: We can count legs and measure a door.
+- A Torah scroll is used in a synagogue. Order: the scroll is taken out > it is opened > it is read with a pointer > it is put away with care. Clue: It must come out first.
+- Tell the story of the Good Samaritan. Order: a man is hurt on the road > two people walk past > a Samaritan stops > he takes him to an inn and pays. Clue: The need comes first.
+- Put the moments of a life in order. Order: a birth > growing up > a wedding > growing old. Clue: Start with a baby.
+- Plan a class party for everybody. Order: ask what people can eat > write a list > choose the food > read the labels > enjoy it together. Clue: Ask first.
+- All people in one religion believe exactly the same things. **Not true**. Clue: Think of your own family. Why: People differ inside every group, so we say “many”.
+- The Jewish Bible and the Christian Old Testament share many books. **True**. Clue: Which religion is older? Why: The first Christians were Jews and used the same books.
+- Muslims, Christians and Jews all honour Moses. **True**. Clue: Which story is about leaving Egypt? Why: All three religions tell about Moses.
+- Everybody in a Muslim family must fast, even small children. **Not true**. Clue: Who does not have to fast? Why: Young children and people who are ill do not have to.
+- A family with no religion can also welcome a baby with friends. **True**. Clue: What is a naming day? Why: People make promises there, too.
+- It is all right to change your mind after you listen. **True**. Clue: What is a talk for? Why: Good thinkers change their mind when they hear a good reason.
+- Fair always means exactly the same for everybody. **Not true**. Clue: Think of the party. Why: Sometimes people need different things.
+
+## Religious Education: real tasks
+
+- **Ask about an important day** (3Re5): How does somebody I know mark an important moment? Needs: paper, a person you know well. Steps: Choose: a birth, a wedding or a festival. Ask what happened, what it meant, and what they felt. Write three things that you learned. What is like your own family, and what is different? Safety: Ask a grown-up first, and choose a happy moment. A person may say no to a question.
+- **A family talk about a big question** (3Re6): Can we disagree and still listen well? Needs: a spoon, people in your family. Steps: Choose a big question. Only the person with the spoon may speak. Before you speak, say what the last person thinks. At the end: did anybody change their mind? Why? Safety: Stop if somebody becomes sad or angry.
+
+## Religious Education: story
+
+**Who was a good neighbour?** (3Re3)
+
+1. “Who is my neighbour?” a man asked Jesus. He answered with a story. A traveller walked from Jerusalem to Jericho.
+2. Robbers took his things and left him hurt. A priest came by. He saw him, and walked on. So did another man from the temple.
+3. Then a Samaritan came. The two peoples did not like each other. But he stopped. He gave him water and cleaned his cuts.
+4. He put him on his donkey, took him to an inn, and paid for the room.
+5. “Which one was a good neighbour?” asked Jesus. “The one who helped,” said the man. What do you think?
+
+# Relationships and Health
+
+Set by the statutory guidance of the Department for Education (in force from 1 September 2026) for the end of primary school. The split into years is this app's own plan. Sex education is not part of the app.
+
+## Families, friends and respect
+
+### 3Rh1 Know what makes families and friendships strong
+
+Small skills: name what families give; see that families differ; name what friends give; make room for others. Usual mistakes: thinks a friendship must never change. Stands on: nothing earlier.
+
+Picture: {"type":"pics","v":"vs","items":[["Family gives",[["🏠","a safe place"],["🫶","love"],["⏳","time together"]]],["Friends give",[["😄","fun"],["🤝","trust"],["👂","someone who listens"]]]]}
+
+Families can look very different from one another. What they share is love, safety and care, also in hard times.
+
+A good friendship makes both people feel happy and safe. It needs trust, kindness, honesty and time.
+
+Friendships change. People move, or like new things. This can hurt, and it is also normal. Most people feel lonely sometimes. It is nothing to be ashamed of, and it helps to tell someone.
+
+- **trust**: the feeling that you can believe someone and count on them
+- **respect**: treating people as important, even when they are different from you
+
+Worked example:
+
+1. Noah’s best friend starts to play with a new girl, Ivy.
+2. Noah feels left out, and he wants to say something mean.
+3. He waits, and says, “I miss our games. Can all three of us play on Friday?”
+4. On Friday they build a den together. Three is not worse than two.
+
+Be careful: Having one best friend is fine. Telling someone who they may play with is not.
+
+Remember: Trust, kindness, honesty, time.
+
+- What do all caring families share? Options: love, safety and care | the same food | two children. **Answer: love, safety and care**. Why: They can look very different.
+- Your friend likes a new hobby. What is a good reaction? Options: ask about it and try it once | stop talking to them | laugh at it. **Answer: ask about it and try it once**. Why: Friends can have different interests.
+- (kept for the later remember check) Which sentence shows trust? Options: I can tell her a worry, and she listens. | She tells everybody my secrets. | He only calls when he wants something.. **Answer: I can tell her a worry, and she listens.**. Why: Trust means that you can count on someone.
+
+### 3Rh2 Solve a quarrel with words
+
+Small skills: calm down; each person speaks; listen and repeat; find an answer that is fair. Usual mistakes: wants to win and not to solve it. Stands on: 3Rh1.
+
+Picture: {"type":"pics","v":"steps","items":[["😌","calm down"],["🗣️","I feel …"],["👂","listen"],["💡","find a fair answer"]]}
+
+Friends quarrel. A quarrel is not the end of a friendship if both people work on it.
+
+Begin with “I feel”, not with “You always”. “I feel sad when you start without me” is easier to hear than “You are mean.”
+
+Then listen, and say back what you heard. Look for an answer that both people can live with. Hitting is never the answer. If talking does not work, ask a grown-up to help.
+
+- **quarrel**: an argument between people who know each other
+- **compromise**: an answer where each person gives a little
+
+Worked example:
+
+1. Eva wants to paint the poster blue. Jay wants red.
+2. Eva: “I feel cross, because I had the idea for the sea.” Jay: “You want blue for the sea. I want people to see it from far.”
+3. They find an answer: a blue sea and big red letters.
+4. Neither got everything, and the poster is better than both ideas.
+
+Be careful: You can say no to an unfair deal. A compromise is not giving up every time.
+
+Remember: I feel … I heard … We could …
+
+- Which start is best? Options: I feel left out when … | You always … | You are so …. **Answer: I feel left out when …**. Why: It tells your feeling and does not attack.
+- What is a compromise? Options: each person gives a little | one person wins | nobody speaks. **Answer: each person gives a little**. Why: Both can live with it.
+- (kept for the later remember check) You are too angry to talk. What first? Options: calm down | shout | write a mean message. **Answer: calm down**. Why: A calm head finds better words.
+
+### 3Rh3 Know what bullying is, and what to do
+
+Small skills: see if it happens again and again; do not join in; help the person; tell a grown-up. Usual mistakes: calls every quarrel bullying. Stands on: 3Rh2.
+
+Picture: {"type":"pics","v":"vs","items":[["Quarrel",[["⚖️","both are upset"],["☝️","one time"]]],["Bullying",[["🔁","again and again"],["🎯","on purpose"],["💪","one has more power"]]]]}
+
+Bullying is when someone hurts a person on purpose, again and again, and the person finds it hard to stop it. It can be with words, by hitting, by leaving out, or online.
+
+It is never the fault of the person who is bullied. People are sometimes bullied because they are different. No difference is a reason.
+
+If you see it, do not laugh and do not film. Stand next to the person, be kind, and tell a grown-up. Telling to keep someone safe is not telling tales.
+
+- **bullying**: hurting someone on purpose, again and again
+- **bystander**: someone who is there and sees what happens
+
+Worked example:
+
+1. Every day two children call Max a name because of his glasses.
+2. Is it one time? No, every day. Is it on purpose? Yes. So it is bullying.
+3. Priya sees it. She does not laugh. She says, “Max, come and sit with us.”
+4. Then they both tell the teacher, and the teacher acts.
+
+Be careful: Do not hit back. It can hurt you, and it makes things worse.
+
+Remember: Again and again, on purpose. Tell.
+
+- What makes it bullying? Options: It happens again and again, on purpose. | Two friends disagree once. | Someone steps on your foot by accident.. **Answer: It happens again and again, on purpose.**. Why: One accident is not bullying.
+- You see bullying. What can you do? Options: stand by the person and tell a grown-up | film it | laugh so that they like you. **Answer: stand by the person and tell a grown-up**. Why: A kind bystander changes a lot.
+- (kept for the later remember check) Whose fault is bullying? Options: the person who does it | the person who is hurt | the glasses. **Answer: the person who does it**. Why: It is never the fault of the person who is hurt.
+
+## Online and safe
+
+### 3Rh4 Be kind, private and careful online
+
+Small skills: think before you share; keep private things private; remember that people can pretend; stop and tell. Usual mistakes: thinks someone in a game is a friend because they are nice. Stands on: 3Rh3, 3Cp10.
+
+Picture: {"type":"pics","v":"steps","items":[["🤔","think"],["🔒","keep it private"],["✋","stop"],["🗣️","tell"]]}
+
+Online, the same rules hold as in the playground: be kind and respectful, also when nobody sees your face.
+
+Keep private: your full name, address, school, passwords, and photos. What you send can be copied and stay for a long time.
+
+Some people online pretend to be someone else. If a person asks for a photo, a secret or a meeting, stop, do not answer, and tell a grown-up. You will not be in trouble.
+
+- **private information**: facts about you that strangers should not have
+- **pretend**: to act as if something is true when it is not
+
+Worked example:
+
+1. In a game, “CoolKid9” writes, “I am nine, too. Which school do you go to?”
+2. He seems nice. But I do not know who it is. Anybody can write “I am nine.”
+3. I do not answer. I show my mum.
+4. She blocks the player with me and says, “Good that you showed me.”
+
+Be careful: Social media sites are for people of 13 and over. The age limit is there to keep children safe.
+
+Remember: Think, keep private, stop, tell.
+
+- A player asks for the name of your school. What do you do? Options: do not answer, and tell a grown-up | write it | ask for theirs first. **Answer: do not answer, and tell a grown-up**. Why: You do not know who it is.
+- What can happen to a photo that you send? Options: Somebody can copy it. | It goes away after a minute. | Only you can see it.. **Answer: Somebody can copy it.**. Why: You cannot be sure to get it back.
+- (kept for the later remember check) Someone sends you a horrible picture. What is best? Options: stop and show a grown-up | send it on | keep it a secret. **Answer: stop and show a grown-up**. Why: You did nothing wrong. Tell.
+
+### 3Rh5 Know about body safety, secrets and asking for help
+
+Small skills: know private parts; ask before you touch; know good and bad secrets; keep telling. Usual mistakes: thinks a promise means you may not tell. Stands on: 3Rh4.
+
+Picture: {"type":"pics","v":"vs","items":[["Safe surprise",[["🎁","a birthday party"],["⏰","everybody will know soon"]]],["Unsafe secret",[["😟","feels bad"],["🤐","“never tell”"]]],["Tell",[["🧑‍🏫","a grown-up you trust"]]]]}
+
+Your body is yours. You decide about hugs, and others decide about theirs. Ask first: “May I?” And stop when someone says stop.
+
+Private parts are the parts under your underwear. Nobody should touch them, look at them, or ask you to touch theirs, except when a doctor, or a person who cares for you, helps you to be clean or well.
+
+If anybody makes you feel unsafe, a child or a grown-up, someone you know or not, it is not your fault. Tell a grown-up you trust. If they do not help, tell another one. In the United Kingdom, children can also call Childline on 0800 1111. It is free.
+
+- **permission**: when someone says that you may do something
+- **unsafe**: when you may be hurt, or feel that something is not right
+
+Worked example:
+
+1. Tom’s cousin loves tickling. Tom says, “Stop.” His cousin goes on.
+2. Tom says it again, clearly: “Stop. I do not like it.” Then he goes to the other room.
+3. He tells his mum. She talks to the cousin: “Stop means stop.”
+4. Tom was not rude. He was right.
+
+Be careful: You may break a promise that keeps you or a friend unsafe. Telling is brave.
+
+Remember: My body, my choice. Keep telling.
+
+- Somebody makes you promise not to tell about a thing that scares you. What do you do? Options: tell a grown-up I trust | keep the promise | wait until next year. **Answer: tell a grown-up I trust**. Why: Secrets like that must be told.
+- Your friend says “stop” in a play fight. What do you do? Options: stop at once | go on | ask why first. **Answer: stop at once**. Why: Stop means stop.
+- (kept for the later remember check) What is a safe surprise? Options: a birthday present | a touch that you must hide | a scary message. **Answer: a birthday present**. Why: Everybody will know it soon, and it makes people happy.
+
+## A healthy life and first aid
+
+### 3Rh6 Look after body and mind
+
+Small skills: move every day; eat many kinds of food; sleep enough; look after teeth; do something that is good for your mood. Usual mistakes: thinks only the body needs care. Stands on: 3Rh2, 3Sc6.
+
+Picture: {"type":"table","rows":[["Need","Example"],["Moving","about 1 hour a day"],["Food","many kinds and lots of plants"],["Sleep","about 9 to 12 hours"],["Teeth","2 minutes two times a day"],["Mood","friends and hobbies"]]}
+
+Children need about one hour of moving each day. It can be in small parts: walking to school, football, dancing.
+
+Eat many kinds of food, with a lot of fruit and vegetables, and drink water. Sugary drinks and sticky sweets harm the teeth, so keep them for sometimes.
+
+Your mind needs care as well: sleep, time outside, friends, a hobby, helping others, and breaks from screens. If a sad or worried mood stays for many days, tell a grown-up. They can find help.
+
+- **mood**: how you feel for some time
+- **hobby**: something you like doing in your free time
+
+Worked example:
+
+1. Leah sleeps badly and is tired all day. She looks at her habits.
+2. She uses her tablet in bed until late. The game keeps her awake.
+3. New plan: the tablet sleeps in the kitchen, and Leah reads for ten minutes.
+4. After a week she falls asleep faster, and she is in a better mood.
+
+Be careful: Change one habit at a time. Five new rules at once are hard to keep.
+
+Remember: Move, eat, sleep, brush, and be kind to your mind.
+
+- How much should children move each day? Options: about one hour | five minutes a week | not at all. **Answer: about one hour**. Why: It can be in small parts.
+- What can help you to sleep? Options: no screen before bed | a game in bed | a sugary drink. **Answer: no screen before bed**. Why: A screen keeps your brain awake.
+- (kept for the later remember check) A friend has been sad for many days. What do you say? Options: Let us tell a grown-up together. | Stop being sad. | It is your fault.. **Answer: Let us tell a grown-up together.**. Why: A sad mood that stays needs help.
+
+### 3Rh7 Help in an accident
+
+Small skills: stay calm; look for danger; call for help; treat a small cut or burn. Usual mistakes: puts butter or ice on a burn. Stands on: 3Rh6.
+
+Picture: {"type":"pics","v":"steps","items":[["👀","danger?"],["📞","call"],["🩹","help"],["⏳","stay"]]}
+
+First aid is the first help that you give before a doctor comes. Rule one: do not put yourself in danger.
+
+Small cut: wash your hands, clean the cut with water, press with something clean, and put on a plaster. Small burn: hold it under cool running water for twenty minutes, and tell a grown-up.
+
+Bump on the head: tell a grown-up at once, even if it feels fine. If somebody does not wake up, breathes badly or bleeds a lot, call the emergency number. In the United Kingdom it is 999.
+
+- **first aid**: the first help for someone who is hurt or ill
+- **burn**: when heat hurts the skin
+
+Worked example:
+
+1. Ella touches a hot pan. It hurts, and the skin is red.
+2. Her brother remembers: cool running water, twenty minutes. No butter, no ice.
+3. He calls their dad and starts the clock.
+4. Dad looks at it. The burn is bigger than a coin, so they ask a doctor.
+
+Be careful: Do not give medicine to anyone. Only a grown-up may do that.
+
+Remember: Danger? Call. Help. Stay.
+
+- What do you do first in an accident? Options: look for danger | run to the person | take a photo. **Answer: look for danger**. Why: If you get hurt, you cannot help.
+- How do you cool a small burn? Options: cool running water for twenty minutes | butter | ice. **Answer: cool running water for twenty minutes**. Why: Ice and butter can harm the skin.
+- (kept for the later remember check) Your friend bumps her head and says, “I am fine.” What do you do? Options: tell a grown-up at once | say nothing | go on playing football. **Answer: tell a grown-up at once**. Why: A bump on the head can become worse later.
+
+## Relationships and Health: the lines and where each is taught
+
+! also needs another person, ^ also needs real things, ~ is planned for the next year.
+
+- Families: What makes family life safe and happy, also in hard times, and respect for families that differ **3Rh1**
+- Caring friendships: Trust, honesty and kindness; that friendships change; that most people feel lonely sometimes **3Rh1**
+- Caring friendships: How to manage conflict, and that violence is never right **3Rh2!**
+- Respectful, kind relationships: Types of bullying, what a bystander does, and how to get help **3Rh3!**
+- Online safety and awareness: The same respect online; people who pretend; privacy; age limits; how to report **3Rh4**
+- Being safe: Boundaries, privacy, unsafe secrets and unsafe contact, and how to keep asking for help **3Rh5!**
+- General wellbeing: Movement, time outside, rest, friends and hobbies, and where to seek support **3Rh6^**
+- Physical health and fitness: Regular activity each day, and its benefits for body and mind **3Rh6^**
+- Healthy eating: Many kinds of food, and how sugar harms teeth **3Rh6^**
+- Health protection and prevention: How much sleep children need, how to sleep better, and care of the teeth **3Rh6**
+- Basic first aid: A clear call for help, small cuts and burns, and head injuries **3Rh7!**
+- Drugs, alcohol, tobacco and vaping: Facts and risks **~**
+- Developing bodies: Puberty and the names of body parts **~**
+
+## Relationships and Health: games
+
+- Tap all the signs of a good friendship. Right: we both choose the game, we say sorry, we feel safe, we keep our promises. Not right: one person always decides, we are afraid to say no, we laugh at mistakes, we leave others out on purpose. Clue: Would both people feel happy? Why: These make one person feel small.
+- Tap all the sentences that help in a quarrel. Right: I feel sad when …, What do you need?, I am sorry that I …, Can we try both?. Not right: You always …, It is all your fault., Go away for ever., You are stupid.. Clue: Do the words open a door or shut it? Why: These words make the quarrel bigger.
+- Tap all the things a good bystander does. Right: tells a grown-up, sits with the person, does not laugh, asks “Are you all right?”. Not right: films it, joins in, sends it to others, says “It is only a joke”. Clue: Does it make the person safer? Why: These make the bullying stronger.
+- Tap all the private information. Right: your address, your password, the name of your school, your phone number. Not right: your favourite animal, a joke, the weather, the name of a planet. Clue: Could somebody find you with it? Why: These say nothing about who or where you are.
+- Tap all the people who could help. Right: a parent, a teacher, a school nurse, Childline. Not right: a new player in a game, a person who says “do not tell”, a cartoon, a younger child. Clue: Is it their job, or do you trust them? Why: They cannot help, or they are not safe.
+- Tap all the good habits for the evening. Right: reading, brushing teeth, a warm bath, a quiet talk. Not right: a horror film, a game in bed, a big sugary drink, a loud quarrel. Clue: Will your body and mind be calm? Why: These keep you awake.
+- Tap all the reasons to call the emergency number. Right: someone does not wake up, a house is on fire, a person bleeds a lot, someone cannot breathe well. Not right: a lost toy, a small scratch, rain, a boring day. Clue: Is somebody in danger now? Why: These are not emergencies.
+- Bring in somebody new. Order: say hello and your name > explain the game > let them choose a part > play together. Clue: Start with hello.
+- Solve a quarrel. Order: calm down > say how you feel > listen to the other person > choose a fair answer. Clue: It is hard to listen when you are angry.
+- A stranger online asks to meet you. Order: stop > do not answer > show a grown-up > block the person together. Clue: Do nothing alone.
+- The first person you tell does not help. Order: remember that it is not your fault > think of another grown-up you trust > tell them clearly > keep telling until someone helps. Clue: Do not stop after one try.
+- Change a habit. Order: see what goes wrong > choose one small change > try it for a week > look how you feel. Clue: First look, then change.
+- Treat a small cut. Order: wash your hands > clean the cut with water > press with something clean > put on a plaster. Clue: Your hands come first.
+- Friendships can change, and that is normal. **True**. Clue: What happened to Noah? Why: People change, and new friends can join in.
+- “You never listen!” is a good way to begin. **Not true**. Clue: How would you feel? Why: It attacks. “I feel” is easier to hear.
+- One small argument is always bullying. **Not true**. Clue: How often did it happen? Why: Bullying happens again and again, on purpose.
+- Telling a teacher about bullying is the right thing to do. **True**. Clue: What did Priya do? Why: It keeps people safe.
+- Everybody in a game is really as old as they say. **Not true**. Clue: Can you check it? Why: People can pretend online.
+- You must keep every promise, even when it makes you unsafe. **Not true**. Clue: What did we say about unsafe secrets? Why: Your safety comes first.
+- Only the body needs care, not the mind. **Not true**. Clue: What helped Leah’s mood? Why: Both need care.
+- Ice is the best thing for a burn. **Not true**. Clue: What did Ella’s brother remember? Why: Ice can harm the skin. Use cool running water.
+
+## Relationships and Health: real tasks
+
+- **Check the first aid box** (3Rh7): Is our first aid box ready? Needs: the first aid box at home, paper, a grown-up. Steps: Open the box with a grown-up. Write a list: plasters, bandages, clean pads, gloves. Look at the dates. What is too old or missing? Put the emergency number on the lid, and practise what you would say. Safety: Do not open or take any medicine. Never call the real number for practice.
+- **One small change for a week** (3Rh6): What changes if I change one habit? Needs: paper, a pencil. Steps: Choose one habit, such as no screen in the last half hour before bed. Each morning, draw a face for how you feel. After seven days, look at the faces. Keep the change, or try another one. Safety: Talk to a grown-up about the plan. This is not about weight.
+
+## Relationships and Health: story
+
+**The den with two doors** (3Rh2)
+
+1. Kofi and Bea build a den in the garden. “The door goes here,” says Kofi. “No, there!” says Bea.
+2. They shout. A blanket falls down. Bea walks away with the pegs. Now nobody has a den.
+3. Kofi kicks a stone, and then he breathes slowly. “I felt cross, because I wanted to see the gate,” he says.
+4. Bea thinks. “I wanted to see the cat,” she says. They both look at the den.
+5. Now the den has two doors, one to the gate and one to the cat. The cat uses both.
+
+<!-- subjects end -->
