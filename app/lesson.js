@@ -18,6 +18,7 @@ const pickHeard=(t,opts)=>{const s=" "+heard(t)+" ",h=opts.map(o=>" "+heard(o)+"
  const n=opts.findIndex((_,i)=>new RegExp(`\\b(?:the |number )?${["first","second","third","fourth"][i]}(?: one)?\\b`).test(s));if(n>=0)return n;
  const w=s.trim().split(" ").filter(z=>!["the","a","an","it","is","i","think"].includes(z));if(!w.length)return-1;m=h.map((o,i)=>[o,i]).filter(([o])=>o.includes(" "+w.join(" ")+" "));return m.length==1?m[0][1]:-1};
 const SILENT="data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA=";
+const MIC='<svg class="mic" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M8 22h8"/></svg>';
 function makeLesson(x){let sub="",s=null,au=null,url={},run=0,seg=null,mic=null,rec=0,live="",msg="",tm;
  const L=()=>LSN[x.year()]||{},done=()=>x.store(),units=k=>x.maps()[k]||[],all=k=>units(k).flatMap(u=>u[2]),name=id=>Object.keys(x.maps()).flatMap(all).find(o=>o[0]==id)?.[1]||"",home=id=>Object.keys(x.maps()).find(k=>all(k).some(o=>o[0]==id)),unit=id=>units(home(id)).find(u=>u[2].some(o=>o[0]==id))?.[0]||"";
  const next=k=>all(k).find(o=>!done()[o[0]])?.[0]||all(k)[0]?.[0],quiet=()=>!!done()._q;
@@ -37,13 +38,16 @@ function makeLesson(x){let sub="",s=null,au=null,url={},run=0,seg=null,mic=null,
   catch{if(me==run){stop();const t=keys.map(k=>line(l,k)).filter(Boolean).join(" ");if(x.say){seg=1;btn();const m2=run;Promise.resolve(x.say(t)).catch(()=>{}).then(()=>{if(m2==run){seg=null;btn()}})}}}}
  const line=(l,k)=>{const n=+k.slice(1);if(k=="t")return name(s.id)+".";if(k=="n")return l.no;if(k=="y")return l.yes;if(k[0]=="s")return l.say[n];if(k[0]=="e")return l.ex[n];if(k[0]=="w")return l.words[n]?.join(": ");const m=k.match(/^q(\d)(o(\d)|w)?$/);return m?l.qs[m[1]][m[2]=="w"?4:m[3]?+m[3]+1:0]:""};
  const keys=()=>{const l=L()[s.id];return s.step==0?["t",...l.say.map((_,i)=>"s"+i),...l.words.map((_,i)=>"w"+i)]:s.step==1?["e"+s.e]:s.step==2?["n","y"]:s.step<5?["q"+(s.step-3),...s.ord.map(i=>`q${s.step-3}o${i}`)]:[]};
- const shuffle=()=>{s.ord=[0,1,2].sort(()=>Math.random()-.5);s.tries=0;s.off=[];s.fb=null;live="";msg=""};
+ const shuffle=()=>{s.ord=[0,1,2].sort(()=>Math.random()-.5);s.tries=0;s.off=[];s.fb=null;live="";msg="";typed.n=typed.on=0};
  function open(id){if(!L()[id])return;stopMic();s={id,step:0,e:0,r:0};sub=home(id);x.draw();play(keys())}
  function answer(i){const k=s.step-3,q=L()[s.id].qs[k];if(s.fb?.ok||s.off.includes(i))return;stopMic();live="";msg="";if(i==0){if(!s.tries)s.r++;s.fb={ok:1};x.draw();play([`q${k}w`])}else{s.tries++;s.off.push(i);s.fb={ok:0};x.draw();play(["y"])}}
  function take(t){const o=x.asked?.();if(o)return o(t);if(!s||s.step<3||s.step>4||s.fb?.ok)return false;const q=L()[s.id].qs[s.step-3],i=pickHeard(t,s.ord.map(n=>q[n+1]));if(i<0)return false;answer(s.ord[i]);return true}
- const miss=()=>{msg="I did not hear one of the answers. Say it again, or tap it."};
- const voice=()=>!x.mic()?"":`<div class="say">${mic?`<button class="o" data-ls="${rec?"micoff":"mic"}">${rec?"I have finished":"Say my answer"}</button> <span id="lslive" aria-live="polite">${x.esc(live)}</span>`:`<label for="lsay">Say my answer</label><input id="lsay" autocomplete="off" autocapitalize="none" placeholder="Tap here, then tap the microphone on the keyboard">`}${msg?`<p>${msg}</p>`:""}</div>`;
- function typed(t){clearTimeout(typed.t);typed.t=setTimeout(()=>{if(!t.trim())return;if(!take(t)&&/\s|\d/.test(t.trim())){miss();const e=document.querySelector(".say");if(e&&!e.querySelector("p"))e.insertAdjacentHTML("beforeend",`<p>${msg}</p>`)}},900)}
+ const miss=()=>{msg="That does not match one of the answers. Try again, or tap one."};
+ // Three ways to answer: tap, type or speak. A phone without a microphone button here uses the one on its keyboard
+ const voice=own=>!x.mic()?"":`<div class="say"><label for="lsay">${own?"Or say your answer":"Or type or say your answer"}</label><div class="row" style="margin:0"><input id="lsay" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="done"><button data-ls="said">Check my answer</button></div>${mic?`<div class="row"><button class="o" data-ls="${rec?"micoff":"mic"}">${MIC}${rec?"I have finished":"Speak"}</button><span id="lslive" aria-live="polite">${x.esc(live)}</span></div>`:`<p class="mut">${MIC}To speak: tap the box, then tap the microphone on your keyboard.</p>`}<p id="lsmsg" aria-live="polite">${msg}</p></div>`;
+ const tell=()=>{const e=document.getElementById("lsmsg");if(e)e.textContent=msg},said=()=>{clearTimeout(typed.t);const t=document.getElementById("lsay")?.value||"";if(!t.trim()){msg="Type or say an answer first.";return tell()}if(!take(t)){miss();tell()}};
+ // Speech arrives a word at a time and is taken after a short pause. Typing waits for the button, so that half a word is never marked
+ function typed(t){clearTimeout(typed.t);const jump=t.length-(typed.n||0)>1;typed.n=t.length;msg="";tell();if(jump)typed.on=1;if(!t)typed.on=0;if(typed.on)typed.t=setTimeout(()=>{if(t.trim()&&take(t))typed.n=typed.on=0},900)}
  const card=k=>{const a=all(k),n=a.filter(o=>done()[o[0]]).length;return`<button class="year" data-ls="sub:${k}"><span class="yn">${subjName(k)}</span><span>${SUBJ[k]?.[1]||""}</span><span class="track" aria-hidden="true"><i style="width:${n/a.length*100}%"></i></span><small>${n} of ${a.length} lessons finished</small><b class="yb">Open ${subjName(k)}</b></button>`};
  function list(){const k=sub,n=next(k);return`<div class="row" style="margin-top:0">${x.fixed?.()?"":`<button class="o" data-ls="subs">Change subject</button>`}</div><h2>${subjName(k)}: learn step by step</h2><p>Each lesson explains the idea in words and pictures, reads it aloud, shows you an example, and then asks you two questions.</p>
   <div class="fb"><b>Next lesson</b><p>${x.esc(name(n))}</p><button data-ls="open:${n}">Start the lesson</button></div>
@@ -60,6 +64,7 @@ function makeLesson(x){let sub="",s=null,au=null,url={},run=0,seg=null,mic=null,
   if(c=="sub"){sub=a;s=null}else if(c=="subs"){sub="";s=null;stop()}else if(c=="list"){s=null;stop();stopMic()}
   else if(c=="open"){scrollTo(0,0);return open(a)}
   else if(c=="voice"){if(seg)stop();else play(s.step>2&&s.fb?s.fb.ok?[`q${s.step-3}w`]:keys():s.step==1?L()[s.id].ex.slice(0,s.e+1).map((_,i)=>"e"+i):keys(),1);return}
+  else if(c=="said")return said();
   else if(c=="mic"){stop();rec=1;live="";msg="";try{Promise.resolve(mic.start()).catch(()=>{rec=0;msg="The microphone is not available now. Tap your answer.";x.draw()})}catch{rec=0}return x.draw()}
   else if(c=="micoff"){Promise.resolve(mic.stop()).catch(()=>{}).then(()=>setTimeout(()=>{if(rec){rec=0;if(live&&!take(live))miss();x.draw()}},300));return}
   else if(c=="ans"){return answer(+a)}
