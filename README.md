@@ -1,6 +1,6 @@
 # British school app: review copy
 
-A study app for Maths and English in Year 1, Year 3 and Year 5 of the National Curriculum for England. It teaches an adult learner exactly as a child of that year is taught. This copy holds the program and all its content, with no personal data.
+A study app for Maths and English in Year 1, Year 3 and Year 5 of the National Curriculum for England. It is one app for a grown-up learner and for children, and it teaches both exactly as a child of that year is taught. Lessons, games and reading are always open. The AI teacher, homework photos and marking of writing open with a grown-up code, and a grown-up stays with the child. This copy holds the program and all its content, with no personal data.
 
 ## Read these first
 - [Year 1: all the content](year-1.md)
@@ -11,7 +11,7 @@ A study app for Maths and English in Year 1, Year 3 and Year 5 of the National C
 Each year page has the full written lessons, the objectives, the official requirements and where each is taught and checked, the level test, every reading text with its questions and answers, sample game questions, and the pretend learners used to test the teacher. Year 1 also has the sound lessons in order.
 
 ## Program code
-[app.js](app/app.js) (lessons, mastery, reports), [lesson.js](app/lesson.js) and [lessons1.js](app/lessons1.js), [lessons3.js](app/lessons3.js), [lessons5.js](app/lessons5.js) (the written lessons), [kids.js](app/kids.js) (the children's part), [games.js](app/games.js), [years.js](app/years.js), [data.js](app/data.js), [skills.js](app/skills.js), [english.js](app/english.js), [phonics.js](app/phonics.js), [cover.js](app/cover.js) (official requirements), [trials.js](app/trials.js) (teacher tests)
+[app.js](app/app.js) (lessons, mastery, reports), [lesson.js](app/lesson.js) and [lessons1.js](app/lessons1.js), [lessons3.js](app/lessons3.js), [lessons5.js](app/lessons5.js) (the written lessons), [games.js](app/games.js), [years.js](app/years.js), [data.js](app/data.js), [skills.js](app/skills.js), [english.js](app/english.js), [phonics.js](app/phonics.js), [cover.js](app/cover.js) (official requirements), [trials.js](app/trials.js) (teacher tests)
 
 Real screens are in the [screens](screens) folder. The recorded voice files are not in this copy, so lessons, stories and games are silent or use the browser voice here. AI teaching, AI marking and the microphone work only in the owner's signed-in copy.
 
