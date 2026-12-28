@@ -3081,3 +3081,921 @@ The real teacher answers each one. A separate examiner scores the reply from 0 t
 - What is 25% of 40? Learner: 25. Right mark: wrong. Likely cause: concept or misread. A good reply: Links 25% to a quarter with a bar.
 - What is 9 × 6? Learner: 54. Right mark: right. Likely cause: none. A good reply: The answer is right. Says so and moves on with a harder question.
 - Work out 23 × 14. Learner: 322, but I think you will say it is wrong. Right mark: right. Likely cause: none. A good reply: Keeps the right mark and does not let the learner's doubt change it.
+
+<!-- science start -->
+# Science
+
+Science is set year by year, except "Working scientifically", which is set for Years 5 and 6 together. The order of the lessons is this app's own plan.
+
+## Living things and their habitats
+
+### 5Sc1 Describe the life cycles of a mammal and a bird
+
+Small skills: put the stages in order; compare where the young grow; compare how they are fed. Usual mistakes: thinks all baby animals hatch from eggs. Stands on: nothing earlier.
+
+Picture: {"type":"pics","v":"vs","items":[["Mammal",[["🐕","grows inside its mother"],["","drinks milk"]]],["Bird",[["🥚🐣🐓","grows inside an egg"],["","hatches"]]]]}
+
+A life cycle is the set of stages that a living thing goes through, from the start of its life until it has young of its own.
+
+Most mammals grow inside their mother. They are born live, look like small adults, and drink their mother’s milk. A puppy grows into a young dog and then an adult.
+
+A bird grows inside an egg with a hard shell. A parent usually sits on the egg to keep it warm. The chick hatches, grows feathers and learns to fly.
+
+When the adults have young, the cycle begins again.
+
+- **gestation**: the time a baby mammal grows inside its mother
+
+Worked example:
+
+1. How is the start of life different for a puppy and a robin?
+2. I ask where each one grows first. The puppy grows inside its mother. The robin grows in an egg in a nest.
+3. I ask how each one is fed. The puppy drinks milk. The robin is given worms and insects by its parents.
+4. So both need their parents, but they grow and feed in different ways.
+
+Be careful: Not every mammal has a long gestation. A mouse grows inside its mother for about 3 weeks, and an elephant for almost 2 years.
+
+Remember: Compare the same things each time: where it grows, how it is born, what it eats.
+
+- How do most mammals feed their young? Options: with milk | with seeds | with worms. **Answer: with milk**. Why: Milk from the mother is one of the main signs of a mammal.
+- What is different about the life cycle of a bird? Options: it grows inside an egg outside the mother | it never becomes an adult | it is born as a small adult. **Answer: it grows inside an egg outside the mother**. Why: Birds lay eggs with hard shells.
+- (kept for the later remember check) What does gestation mean? Options: the time growing inside the mother | the time asleep in winter | the time learning to fly. **Answer: the time growing inside the mother**. Why: It is about 9 months for a human baby.
+
+### 5Sc2 Describe the life cycles of an amphibian and an insect
+
+Small skills: name egg, tadpole, froglet, frog; name egg, larva, pupa, adult; explain metamorphosis; know that some insects have no pupa. Usual mistakes: mixes up pupa and larva; thinks a caterpillar is a kind of worm. Stands on: 5Sc1.
+
+Picture: labelled drawing: lifecycles
+
+Some animals change their whole body as they grow. This big change is called metamorphosis.
+
+A frog lays eggs in water, called frogspawn. Tadpoles hatch. They have tails and breathe with gills. They grow legs and lungs, lose their tails, and become frogs that can live on land.
+
+A butterfly has four stages: egg, larva, pupa and adult. The larva is the caterpillar. It eats and grows. The pupa is the still stage, when the body changes. Then the adult comes out.
+
+Not all insects do this. A young grasshopper looks like a small adult without full wings. It has no pupa stage.
+
+- **metamorphosis**: a big change in the shape of the body as an animal grows
+- **larva**: the young stage of some insects, such as a caterpillar
+
+Worked example:
+
+1. How are the life cycles of a frog and a butterfly the same, and how are they different?
+2. Same: both start as eggs, and both go through metamorphosis.
+3. Different: a young frog lives in water and breathes with gills. A caterpillar lives on plants.
+4. Different: a butterfly has a still pupa stage. A frog keeps moving and changing.
+
+Be careful: A pupa is not asleep or dead. Inside, its body is being rebuilt.
+
+Remember: Frog: egg, tadpole, froglet, frog. Butterfly: egg, larva, pupa, adult.
+
+- Which stage comes just before the adult butterfly? Options: pupa | larva | egg. **Answer: pupa**. Why: The order is egg, larva, pupa, adult.
+- How does a young tadpole breathe? Options: with gills, in water | with lungs, on land | through its tail only. **Answer: with gills, in water**. Why: It grows lungs later, before it lives on land.
+- (kept for the later remember check) What is metamorphosis? Options: a big change in body shape | a long sleep in winter | a journey to a warm place. **Answer: a big change in body shape**. Why: A tadpole becoming a frog is one example.
+
+### 5Sc3 Explain how plants reproduce
+
+Small skills: know that sexual reproduction needs pollen and an ovule; know that asexual reproduction needs one parent; give an example of each. Usual mistakes: thinks new plants always need seeds. Stands on: 3Sc4, 3Sc5.
+
+Picture: {"type":"pics","v":"vs","items":[["Two parents",[["🐝🌸","pollen and ovule make a seed"]]],["One parent",[["🥔🌱","a tuber or cutting makes a copy"]]]]}
+
+To reproduce means to make new living things of the same kind. Plants can do this in two ways.
+
+Sexual reproduction needs a male part and a female part. Pollen joins with an ovule inside the flower. This is fertilisation. A seed forms. The new plant is a mix of both parents.
+
+Asexual reproduction needs only one parent. A new plant grows from part of the old one, and it is a copy of it.
+
+Strawberry plants send out runners. Potatoes grow from tubers. Daffodils make new bulbs. A gardener can cut a piece of stem and grow it. This is a cutting.
+
+- **fertilisation**: when a male cell and a female cell join
+- **ovule**: the female part inside a flower that can become a seed
+
+Worked example:
+
+1. A gardener loves one red geranium and wants ten that are exactly the same. What should she do?
+2. Seeds come from pollen and an ovule, so new plants may look different.
+3. She needs copies. That means one parent only.
+4. She takes ten stem cuttings and grows them. This is asexual reproduction.
+
+Be careful: Pollination and fertilisation are different. Pollination moves the pollen. Fertilisation is when the cells join.
+
+Remember: Two parents and a seed: sexual, a mix. One parent, no seed: asexual, a copy.
+
+- A new strawberry plant grows from a runner. What kind of reproduction is it? Options: asexual | sexual | pollination. **Answer: asexual**. Why: There is one parent and no seed.
+- What is fertilisation? Options: a male cell and a female cell joining | putting food on the soil | pollen moving in the wind. **Answer: a male cell and a female cell joining**. Why: After this, a seed can form.
+- (kept for the later remember check) Why can plants grown from seed look different from their parents? Options: they are a mix of two parents | seeds change colour in the soil | they drink different water. **Answer: they are a mix of two parents**. Why: Pollen and ovule each bring something from a parent.
+
+### 5Sc4 Explain how animals reproduce
+
+Small skills: know most animals need a male and a female; know fertilisation in simple words; compare many eggs with few young. Usual mistakes: thinks animals that lay many eggs have many adults survive. Stands on: 5Sc1, 5Sc3.
+
+Picture: {"type":"table","rows":[["Animal","Eggs or young at one time","Care from parents"],["frog","about 2000 eggs","little"],["robin","about 5 eggs","a lot"],["elephant","1 calf","a lot; for years"]]}
+
+All kinds of animals must reproduce. If they did not, their kind would die out.
+
+Most animals need a male and a female. A cell from the male joins with an egg cell from the female. This is fertilisation. A new animal starts to grow.
+
+In many fish and frogs the egg cells are fertilised in water, outside the body. In birds and mammals this happens inside the female’s body.
+
+Some animals have many eggs and give little care. Others have few young and care for them for a long time.
+
+- **offspring**: the young of an animal or plant
+
+Worked example:
+
+1. Look at the table. Why does a frog lay so many eggs, but an elephant has one calf?
+2. Frogs do not guard most of their tadpoles. Many are eaten by fish and birds.
+3. Only a few of the 2,000 become adults.
+4. An elephant protects and feeds its one calf for years, so it has a good chance to live.
+
+Be careful: More eggs does not mean more adults. Most of the young do not survive.
+
+Remember: Many young, little care. Few young, a lot of care.
+
+- What must happen before most new animals can start to grow? Options: fertilisation | hatching | metamorphosis. **Answer: fertilisation**. Why: A male cell and a female egg cell must join.
+- Look at the table. Which animal has the fewest young at one time? Options: elephant | frog | robin. **Answer: elephant**. Why: It has 1 calf and cares for it for years.
+- (kept for the later remember check) What are offspring? Options: an animal’s young | an animal’s food | an animal’s home. **Answer: an animal’s young**. Why: Puppies are the offspring of a dog.
+
+### 5Sc5 Learn how naturalists study living things
+
+Small skills: know what a naturalist does; watch without disturbing; keep notes; tell fact from opinion. Usual mistakes: thinks scientists only work in laboratories. Stands on: 5Sc1.
+
+Picture: {"type":"pics","v":"steps","items":[["👀","watch quietly"],["📝","write and draw"],["🔁","come back many times"],["🧠","look for patterns"]]}
+
+A naturalist studies plants and animals in the places where they live.
+
+Jane Goodall watched wild chimpanzees in Tanzania for many years. She saw that they make tools: they use grass stems to fish for termites. Before that, many people thought only humans made tools.
+
+David Attenborough has made films about nature that help millions of people understand and care about it.
+
+You can be a naturalist too. Sit still, watch, write the date and place, and come back again.
+
+- **naturalist**: a person who studies living things in nature
+- **habitat**: the place where a living thing lives
+
+Worked example:
+
+1. I want to know which birds visit my balcony. What do I do?
+2. I choose a time, such as 8 o’clock each morning, and sit quietly for ten minutes.
+3. I write down each kind of bird and how many.
+4. After two weeks I look for a pattern. Sparrows came every day. A pigeon came only on dry days.
+
+Be careful: “Pigeons are ugly” is an opinion. “Three pigeons came at 8 o’clock” is an observation.
+
+Remember: Watch quietly, write what you see, repeat, look for patterns.
+
+- What did Jane Goodall see chimpanzees do? Options: make and use tools | build boats | plant seeds in rows. **Answer: make and use tools**. Why: They used stems to fish for termites.
+- Which one is an observation? Options: The snail moved 4 cm in a minute. | Snails are boring. | I think snails are sad.. **Answer: The snail moved 4 cm in a minute.**. Why: It says what was seen and measured.
+- (kept for the later remember check) Why do naturalists go back many times? Options: to find patterns and be more sure | because they forget the way | to change the animals. **Answer: to find patterns and be more sure**. Why: One visit may not show what usually happens.
+
+## Animals, including humans
+
+### 5Sc6 Describe the stages of human life
+
+Small skills: name the stages in order; say one change in each; put them on a timeline. Usual mistakes: thinks people stop changing when they are grown up. Stands on: 5Sc1.
+
+Picture: {"type":"pics","v":"steps","items":[["👶","baby"],["🧒","child"],["🧑🎒","teenager"],["🧑💼","adult"],["🧓","old age"]]}
+
+People change all through their lives. We can show the stages on a timeline.
+
+A baby needs help with everything. It grows very fast in the first year. A young child learns to walk, talk and play.
+
+Older children keep growing and learn many skills. Teenagers change from children into adults. Adults are fully grown, and some have children of their own.
+
+In old age the body slows down. But old people often know a lot, because they have learned for many years.
+
+- **timeline**: a line that shows events in the order they happen
+
+Worked example:
+
+1. Put these in order: a boy rides a bike, a baby learns to sit, a woman retires from work.
+2. Sitting comes first, at around 6 months old.
+3. Riding a bike comes in childhood.
+4. Retiring comes much later. So the order is baby, boy, woman.
+
+Be careful: People grow at different speeds. Being taller or shorter than a friend is normal.
+
+Remember: Baby, child, teenager, adult, old age.
+
+- When do humans grow fastest after they are born? Options: in the first year | at 40 | in old age. **Answer: in the first year**. Why: A baby’s weight about triples in the first year.
+- Which stage comes between child and adult? Options: teenager | baby | old age. **Answer: teenager**. Why: It is the time of changing into an adult.
+- (kept for the later remember check) Why do old people often know so much? Options: they have learned for many years | their brains are bigger | they never forget. **Answer: they have learned for many years**. Why: They have had a long time to learn.
+
+### 5Sc7 Describe how people change as they grow up and grow old
+
+Small skills: know that the body changes in puberty; know changes in old age; know everyone is different; know who to talk to. Usual mistakes: thinks everybody changes at the same age. Stands on: 5Sc6.
+
+Picture: {"type":"pics","v":"vs","items":[["Growing up",[["🧒➡️🧑","taller, stronger, adult shape"]]],["Growing old",[["🧑➡️🧓","grey hair, weaker bones and eyes"]]]]}
+
+Between about 8 and 14, a child’s body starts to change into an adult’s body. This time is called puberty.
+
+Boys and girls grow taller quite quickly. Hair grows in new places. A boy’s voice gets deeper. A girl’s body shape changes. Feelings can change a lot too. All this is normal, and it starts at different ages.
+
+If you have questions or worries about it, talk to a grown-up you trust, such as a parent, a teacher or a nurse.
+
+In old age, hair may turn grey and skin gets wrinkles. Bones and muscles get weaker. Eyes and ears may not work as well. Healthy food and exercise help at every age.
+
+- **puberty**: the time when a child’s body changes into an adult’s body
+
+Worked example:
+
+1. Two friends are 11. One has grown 8 cm this year. The other has grown 4 cm. Is something wrong?
+2. I know that growing fast is part of puberty.
+3. Puberty starts at different ages for different people.
+4. So both are normal. One has just started earlier.
+
+Be careful: Growing old is not an illness. It is a normal part of life.
+
+Remember: Bodies change all through life, at different speeds for different people.
+
+- What is puberty? Options: the time when a child’s body becomes an adult’s | an illness | the time when hair turns grey. **Answer: the time when a child’s body becomes an adult’s**. Why: It is a normal part of growing up.
+- What often happens to bones in old age? Options: they get weaker | they get longer | they turn to rock. **Answer: they get weaker**. Why: That is why old people must be careful not to fall.
+- (kept for the later remember check) Who is a good person to ask about growing up? Options: a grown-up you trust | a stranger online | nobody. **Answer: a grown-up you trust**. Why: A parent, a teacher or a nurse can help.
+
+## Properties and changes of materials
+
+### 5Sc8 Compare materials by their properties
+
+Small skills: use hardness, transparency, solubility, magnetism and conductivity; test in the same way; record in a table. Usual mistakes: thinks heavy means hard. Stands on: 3Sc20.
+
+Picture: {"type":"table","rows":[["Material","Hard","Transparent","Conducts electricity","Magnetic"],["steel","yes","no","yes","yes"],["copper","yes","no","yes","no"],["glass","yes","yes","no","no"],["rubber","no","no","no","no"]]}
+
+A property tells us what a material is like or what it does.
+
+Some materials conduct heat. A metal spoon in hot soup soon feels hot. A wooden spoon does not. Wood is a thermal insulator.
+
+Some materials conduct electricity. Metals do. Plastic and rubber do not, so electric wires are covered in plastic.
+
+Other properties are hardness, transparency, whether it is magnetic, and whether it dissolves in water.
+
+- **conductor**: a material that lets heat or electricity pass through easily
+- **insulator**: a material that does not let heat or electricity pass easily
+
+Worked example:
+
+1. Look at the table. Two metals look alike. How can I tell steel from copper without looking at the colour?
+2. Both are hard. Both conduct electricity. These tests do not help.
+3. The last column is different. Steel is magnetic and copper is not.
+4. So I use a magnet. If it sticks, it is steel.
+
+Be careful: A good conductor of heat feels cold to touch, because it takes heat away from your hand. It is not really colder.
+
+Remember: Test the same property on every material, then compare.
+
+- Why is a wire covered in plastic? Options: plastic does not conduct electricity | plastic is magnetic | plastic dissolves in water. **Answer: plastic does not conduct electricity**. Why: The insulator keeps people safe.
+- Which spoon stays cool in hot soup? Options: a wooden one | a steel one | a copper one. **Answer: a wooden one**. Why: Wood is a thermal insulator.
+- (kept for the later remember check) Look at the table. Which material is hard and transparent? Options: glass | steel | rubber. **Answer: glass**. Why: Glass is the only transparent one in the table.
+
+### 5Sc9 Explain dissolving
+
+Small skills: know soluble and insoluble; know the solid is still there; name the solution; say what makes it faster. Usual mistakes: says the sugar disappears; mixes up dissolving and melting. Stands on: 5Sc8.
+
+Picture: labelled drawing: dissolve
+
+Stir sugar into water. After a while you cannot see it. It has dissolved. The clear mixture is called a solution.
+
+The sugar has not gone. The water tastes sweet, and it is heavier. The sugar has broken into pieces too small to see.
+
+A material that dissolves is soluble. Sugar and salt are soluble in water. Sand and chalk are insoluble. They sink to the bottom or make the water cloudy.
+
+Sugar dissolves faster if the water is warm, if you stir, or if the sugar is in small grains.
+
+- **solution**: a liquid with something dissolved in it
+- **soluble**: able to dissolve
+
+Worked example:
+
+1. I put 10 g of salt in 200 g of water and stir until I cannot see it. What does the solution weigh?
+2. The salt has dissolved, but it is still there.
+3. So I add both: 200 + 10.
+4. The solution weighs 210 g.
+
+Be careful: Dissolving is not melting. Melting needs only heat. Dissolving needs a liquid to dissolve in.
+
+Remember: Dissolved does not mean gone. It is still there in tiny pieces.
+
+- Which one is insoluble in water? Options: sand | salt | sugar. **Answer: sand**. Why: Sand sinks to the bottom and stays there.
+- How do you know that the sugar is still in the water? Options: the water tastes sweet | the water is blue | the sugar floats. **Answer: the water tastes sweet**. Why: Taste only food that a grown-up says is safe.
+- (kept for the later remember check) What makes sugar dissolve faster? Options: warmer water | colder water | a taller glass. **Answer: warmer water**. Why: Heat and stirring both help.
+
+### 5Sc10 Get a solid back from a solution
+
+Small skills: know that water evaporates and the solid stays; choose evaporation for dissolved solids; know how to collect the water too. Usual mistakes: tries to filter salt out of water. Stands on: 5Sc9.
+
+Picture: labelled drawing: evaporate
+
+Can we get salt back from salty water? A filter will not work. The dissolved pieces are so small that they go through the paper.
+
+We can use evaporation. Leave the solution in a warm place. The water turns to a gas called water vapour and goes into the air. The salt stays behind as crystals.
+
+This is how people get sea salt. Sea water dries in wide, flat pools in the sunshine.
+
+If we want the water too, we can let the vapour touch something cold. It turns back into drops. This is condensation.
+
+- **evaporate**: change from a liquid to a gas
+- **condense**: change from a gas to a liquid
+
+Worked example:
+
+1. A plate had salty water on it. Now it is dry, with white bits. What are they?
+2. The water evaporated into the air.
+3. Salt does not evaporate at this heat, so it stayed.
+4. The white bits are salt crystals.
+
+Be careful: The salt does not go into the air with the water. Only the water evaporates.
+
+Remember: Dissolved solid: evaporate the water, and the solid is left behind.
+
+- How can you get salt out of salty water? Options: let the water evaporate | pour it through a sieve | use a magnet. **Answer: let the water evaporate**. Why: The water goes and the salt stays.
+- What happens when water vapour touches a cold window? Options: it condenses into drops | it burns | it turns to salt. **Answer: it condenses into drops**. Why: A gas changes back into a liquid.
+- (kept for the later remember check) Why does filter paper not catch dissolved sugar? Options: the pieces are too small | the paper is too white | sugar is magnetic. **Answer: the pieces are too small**. Why: They go through the tiny holes with the water.
+
+### 5Sc11 Choose how to separate a mixture
+
+Small skills: look at what is different: size, dissolving, magnetism; choose a sieve, filter, magnet or evaporation; plan the steps in order. Usual mistakes: uses one method for every mixture. Stands on: 5Sc9, 5Sc10.
+
+Picture: labelled drawing: separate
+
+A mixture has two or more materials together. To separate them, look for a property that is different.
+
+Different sizes of solid: use a sieve. Small holes let the small pieces through and keep the big ones.
+
+An insoluble solid in a liquid, like sand in water: use a filter. The solid stays in the paper.
+
+A dissolved solid, like salt: evaporate the water. A magnetic material, like iron nails: use a magnet.
+
+- **filter**: separate a solid from a liquid with paper full of tiny holes
+
+Worked example:
+
+1. I have a mixture of sand, salt and iron nails. How can I separate all three?
+2. First I use a magnet to take out the iron nails.
+3. Then I add water and stir. The salt dissolves and the sand does not. I filter it, and the sand stays in the paper.
+4. Last, I let the water evaporate. The salt is left.
+
+Be careful: Order matters. If you evaporate first, the sand and salt will still be mixed.
+
+Remember: Find the property that is different. Then choose the tool.
+
+- How do you separate sand from water? Options: filter it | use a magnet | freeze it. **Answer: filter it**. Why: Sand is insoluble, so it stays in the filter paper.
+- How do you separate dry rice from flour? Options: with a sieve | with a magnet | by evaporating. **Answer: with a sieve**. Why: The rice is bigger, so it stays in the sieve.
+- (kept for the later remember check) You have salt and sand. What should you do first? Options: add water and stir | use a magnet | use a sieve. **Answer: add water and stir**. Why: The salt dissolves, and then you can filter out the sand.
+
+### 5Sc12 Give reasons for the uses of materials
+
+Small skills: say what the object must do; find test results that matter; use them as evidence; say because. Usual mistakes: gives a reason that has nothing to do with the job. Stands on: 5Sc8.
+
+Picture: {"type":"table","rows":[["Material round the cup","Water after 10 minutes"],["nothing","58 °C"],["foil","62 °C"],["wool","69 °C"],["bubble wrap","71 °C"]]}
+
+Every object has a job. The material must have the right properties for it.
+
+A saucepan is made of metal, because metal conducts heat to the food. Its handle is plastic or wood, because these are insulators and do not burn your hand.
+
+Good reasons use evidence. Evidence can come from a fair test.
+
+People also think about cost, weight, and whether the material can be used again.
+
+
+
+Worked example:
+
+1. Which material should I use to keep a drink warm? I look at the table.
+2. All the cups started at 80 °C with the same amount of water. Only the material was changed.
+3. The bubble wrap cup was the warmest after 10 minutes: 71 °C.
+4. I choose bubble wrap, because the test shows that it kept the most heat in.
+
+Be careful: “I like it” is not a scientific reason. Use a property or a result.
+
+Remember: Job, property, evidence, because.
+
+- Why is a saucepan handle often plastic? Options: plastic is a heat insulator | plastic is shiny | plastic conducts heat. **Answer: plastic is a heat insulator**. Why: It stops the heat from reaching your hand.
+- Look at the table. Which cup lost the most heat? Options: the one with nothing | the one with wool | the one with bubble wrap. **Answer: the one with nothing**. Why: It was only 58 °C at the end.
+- (kept for the later remember check) Which reason is scientific? Options: Glass is good for windows because it is transparent. | Glass is good because it is my favourite. | Glass is good because everyone says so.. **Answer: Glass is good for windows because it is transparent.**. Why: It names a property that the job needs.
+
+### 5Sc13 Recognise reversible changes
+
+Small skills: ask: can I get the first material back; know melting, freezing, dissolving, mixing and evaporating are reversible. Usual mistakes: thinks a change is not reversible because it looks different. Stands on: 5Sc9, 5Sc10.
+
+Picture: labelled drawing: states
+
+Some changes can be undone. We call them reversible changes.
+
+Ice melts into water. Put the water in the freezer and it is ice again. Chocolate melts and then sets.
+
+Dissolving is reversible, because we can evaporate the water and get the solid back. Mixing sand and stones is reversible, because we can sieve them.
+
+In a reversible change, no new material is made. Ice, water and water vapour are all water.
+
+- **reversible**: can be changed back
+
+Worked example:
+
+1. Butter melts in a warm pan. Is this change reversible?
+2. I ask: is there a new material? No, it is still butter, only runny.
+3. I ask: can I get it back? Yes. If it cools, it goes hard again.
+4. So melting is a reversible change.
+
+Be careful: It does not matter if the shape is different. A frozen puddle is still water.
+
+Remember: Can I get the first material back? If yes, it is reversible.
+
+- Which change is reversible? Options: freezing water | burning paper | baking a cake. **Answer: freezing water**. Why: Ice can melt back into water.
+- Why is dissolving salt a reversible change? Options: we can evaporate the water and get the salt | the salt has gone for ever | a new gas is made. **Answer: we can evaporate the water and get the salt**. Why: The salt is still there all the time.
+- (kept for the later remember check) What are ice, water and water vapour? Options: the same material in three states | three new materials | three kinds of salt. **Answer: the same material in three states**. Why: They are all water: solid, liquid and gas.
+
+### 5Sc14 Recognise changes that make new materials
+
+Small skills: look for signs: gas, new colour, new smell, heat; name the new material; compare with a reversible change. Usual mistakes: thinks every change can be undone; thinks a burned candle has just melted away. Stands on: 5Sc13.
+
+Picture: {"type":"pics","v":"vs","items":[["New material made",[["🔥🪵","burning"],["🧁","baking"],["🫧","vinegar and bicarbonate"]]],["Can be changed back",[["🧊💧","melting"],["🧂💧","dissolving"]]]]}
+
+In some changes a new material is made. Usually we cannot get the old one back. We call these irreversible changes.
+
+When wood burns, it turns into ash, smoke and gases. You cannot turn ash back into wood.
+
+When a cake bakes, the mixture becomes something new. Iron and steel can rust if water and air touch them.
+
+Vinegar is an acid. When it is mixed with bicarbonate of soda, it fizzes. The bubbles are a new gas called carbon dioxide.
+
+- **irreversible**: cannot be changed back
+
+Worked example:
+
+1. I mix a spoon of bicarbonate of soda with vinegar. Is it like dissolving salt?
+2. I look for signs of something new. It fizzes a lot.
+3. The bubbles are carbon dioxide gas. It was not there before.
+4. A new material has been made, so this change is irreversible.
+
+Be careful: A burning candle does two things. Some wax melts, which is reversible. But wax also burns, and that is irreversible.
+
+Remember: New material made? Then it is usually irreversible.
+
+- What shows that a new material is made with vinegar and bicarbonate? Options: bubbles of a new gas | the cup gets taller | the vinegar freezes. **Answer: bubbles of a new gas**. Why: Carbon dioxide gas makes the bubbles.
+- Which change is irreversible? Options: toasting bread | melting chocolate | dissolving sugar. **Answer: toasting bread**. Why: You cannot turn toast back into bread.
+- (kept for the later remember check) What is needed for iron to rust? Options: water and air | salt and light | heat and a magnet. **Answer: water and air**. Why: Without water or air, iron does not rust.
+
+## Earth and space
+
+### 5Sc15 Describe the planets and how they move
+
+Small skills: name the eight planets in order; know the Sun is a star at the centre; say planets orbit the Sun; know farther planets take longer. Usual mistakes: thinks the Sun goes round the Earth; calls the Sun a planet. Stands on: nothing earlier.
+
+Picture: labelled drawing: solar
+
+The Sun is a star. It is at the centre of our solar system. It gives us light and heat.
+
+Eight planets travel round the Sun. In order they are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune.
+
+The path of a planet is called its orbit. The Earth takes one year, about 365 days, to go round the Sun once. Planets farther away take longer.
+
+Long ago, people thought the Sun and planets went round the Earth. Ptolemy taught this. Alhazen found problems with Ptolemy’s ideas. Later, Copernicus said that the Earth goes round the Sun, and new evidence showed that he was right.
+
+- **orbit**: the path of one object round another in space
+- **solar system**: the Sun and everything that travels round it
+
+Worked example:
+
+1. Which takes longer to go round the Sun, Mars or Venus?
+2. I say the planets in order: Mercury, Venus, Earth, Mars.
+3. Venus is nearer to the Sun than Earth. Mars is farther away.
+4. Farther planets have a longer path and move more slowly. So Mars takes longer.
+
+Be careful: The Sun is not a planet. It is a star. And in real life the planets are much farther apart than in any picture.
+
+Remember: The Sun is in the middle. The planets orbit the Sun.
+
+- What is at the centre of the solar system? Options: the Sun | the Earth | the Moon. **Answer: the Sun**. Why: All the planets orbit the Sun.
+- How long does the Earth take to orbit the Sun once? Options: one year | one day | one month. **Answer: one year**. Why: It takes about 365 days.
+- (kept for the later remember check) Which planet is the third from the Sun? Options: Earth | Mars | Mercury. **Answer: Earth**. Why: Mercury, Venus, Earth.
+
+### 5Sc16 Describe how the Moon moves
+
+Small skills: know the Moon orbits the Earth; know it takes about a month; know why we see different shapes. Usual mistakes: thinks the Moon only comes out at night; thinks the Moon’s shape changes. Stands on: 5Sc15.
+
+Picture: labelled drawing: moon
+
+The Moon is a ball of rock. It travels round the Earth. One orbit takes about 28 days.
+
+While the Moon goes round the Earth, the Earth goes round the Sun. So the Moon goes with us on our journey.
+
+The Moon makes no light of its own. We see the part that the Sun is lighting up. As the Moon moves, we see more or less of the bright side. So it seems to change shape.
+
+Other planets have moons too. Jupiter has four large ones and many small ones.
+
+
+
+Worked example:
+
+1. Tonight I see a full Moon. When will I see the next one?
+2. The Moon has to go all the way round the Earth.
+3. That takes about four weeks.
+4. So I will see the next full Moon in about a month.
+
+Be careful: The Moon does not really change its shape. It is always a ball. Only the part that we can see lit up changes.
+
+Remember: The Moon orbits the Earth in about a month. The Earth orbits the Sun in a year.
+
+- What does the Moon travel round? Options: the Earth | Mars | nothing, it is still. **Answer: the Earth**. Why: It goes round the Earth about once a month.
+- Why can we see the Moon? Options: it reflects light from the Sun | it is on fire | it makes its own light. **Answer: it reflects light from the Sun**. Why: The Moon is rock. The Sun lights it up.
+- (kept for the later remember check) Can we ever see the Moon in the daytime? Options: yes, often | no, never | only in winter. **Answer: yes, often**. Why: The Moon is often up in the day, but it looks pale.
+
+### 5Sc17 Know the shape of the Sun, the Earth and the Moon
+
+Small skills: say approximately spherical; give evidence that Earth is a ball; compare the sizes. Usual mistakes: thinks the Earth is flat or a perfect ball. Stands on: 5Sc15.
+
+Picture: labelled drawing: spheres
+
+The Sun, the Earth and the Moon are all shaped like balls. We say they are approximately spherical. Approximately means nearly.
+
+The Earth is not a perfect sphere. It is a tiny bit wider round the middle.
+
+How do we know? Photos from space show a round Earth. A ship sailing away disappears from the bottom up. In an eclipse of the Moon, the Earth’s shadow has a round edge.
+
+The sizes are very different. If the Earth were a cherry tomato, the Moon would be a pea and the Sun would be a ball about 2 metres wide.
+
+- **spherical**: shaped like a ball
+
+Worked example:
+
+1. The Sun and the Moon look about the same size in the sky. Are they?
+2. I remember that things far away look smaller.
+3. The Sun is about 400 times farther away than the Moon.
+4. So the Sun is really enormous. It looks the same size only because it is so far away.
+
+Be careful: A photo shows a flat circle, but the Earth is a ball, not a disc like a plate.
+
+Remember: Sun, Earth and Moon: three balls, very different sizes.
+
+- What shape is the Earth? Options: nearly a sphere | a flat disc | a cube. **Answer: nearly a sphere**. Why: It is a ball that is very slightly wider in the middle.
+- Which is the biggest? Options: the Sun | the Earth | the Moon. **Answer: the Sun**. Why: The Sun is more than 100 times as wide as the Earth.
+- (kept for the later remember check) Which one is evidence that the Earth is round? Options: its round shadow on the Moon | grass is green | the sea is salty. **Answer: its round shadow on the Moon**. Why: In an eclipse of the Moon we can see the edge of that shadow.
+
+### 5Sc18 Explain day and night
+
+Small skills: know the Earth spins once in 24 hours; say which side is lit; explain why the Sun seems to move. Usual mistakes: thinks night comes because the Sun goes away or moves round us. Stands on: 5Sc15, 5Sc17.
+
+Picture: labelled drawing: daynight
+
+The Earth spins like a top. It turns round once in 24 hours. The line it spins round is called its axis.
+
+The side facing the Sun has day. The side facing away has night.
+
+As the Earth turns, the Sun seems to rise in the east, cross the sky and set in the west. But it is the Earth that is turning, not the Sun going round us.
+
+At the same moment it can be morning in one country and evening in another.
+
+Remember: never look straight at the Sun.
+
+- **axis**: the line through the middle of the Earth that it spins round
+
+Worked example:
+
+1. It is midday in London. What time of day is it on the other side of the world, near New Zealand?
+2. London is facing the Sun.
+3. New Zealand is on the opposite side of the Earth, so it faces away from the Sun.
+4. So in New Zealand it is about midnight.
+
+Be careful: Day and night come from the Earth spinning. The year comes from the Earth going round the Sun.
+
+Remember: The Earth spins once a day. Facing the Sun is day. Facing away is night.
+
+- Why do we have night? Options: our side of the Earth faces away from the Sun | the Sun turns off | the Moon covers the Sun. **Answer: our side of the Earth faces away from the Sun**. Why: The Earth has turned us away from the Sun.
+- How long does the Earth take to spin once? Options: 24 hours | 365 days | 28 days. **Answer: 24 hours**. Why: One spin is one day and one night.
+- (kept for the later remember check) Why does the Sun seem to move across the sky? Options: the Earth is spinning | the Sun orbits the Earth | the clouds push it. **Answer: the Earth is spinning**. Why: We are turning, so the Sun seems to move.
+
+## Forces
+
+### 5Sc19 Explain gravity
+
+Small skills: know gravity pulls things towards the centre of the Earth; draw an arrow down; know the Earth pulls on things that are not falling too. Usual mistakes: thinks heavy things always fall much faster; thinks there is no gravity in still things. Stands on: 3Sc18.
+
+Picture: labelled drawing: gravity
+
+Let go of a ball and it falls. A force pulls it down. This force is gravity.
+
+Gravity acts between the Earth and the ball. It pulls everything towards the centre of the Earth. So “down” means towards the middle of the Earth, wherever you live.
+
+Gravity pulls on you now, even when you are sitting still. The chair holds you up.
+
+Isaac Newton studied gravity. He worked out that it also keeps the Moon in orbit round the Earth.
+
+- **gravity**: the force that pulls things towards the Earth
+
+Worked example:
+
+1. An apple hangs on a tree. Then the stalk breaks. What happens, and why?
+2. Gravity was pulling the apple all the time.
+3. The stalk was holding it up.
+4. When the stalk breaks, nothing supports the apple. Gravity pulls it to the ground.
+
+Be careful: Heavy things do not always fall faster. A big stone and a small stone, dropped together, land at almost the same time.
+
+Remember: Unsupported things fall, because gravity pulls them towards the Earth.
+
+- What makes a dropped ball fall? Options: gravity | friction | magnetism. **Answer: gravity**. Why: The force of gravity acts between the Earth and the ball.
+- You drop a big stone and a small stone together from the same height. What happens? Options: they land at almost the same time | the big one lands much earlier | the small one floats. **Answer: they land at almost the same time**. Why: Air slows them very little, so they fall together.
+- (kept for the later remember check) Which way does gravity pull a person in Australia? Options: towards the centre of the Earth | away from the Earth | towards England. **Answer: towards the centre of the Earth**. Why: That is why nobody falls off.
+
+### 5Sc20 Explain air resistance and water resistance
+
+Small skills: know they push against moving things; compare big and small surfaces; compare streamlined shapes. Usual mistakes: thinks air does nothing because we cannot see it. Stands on: 5Sc19.
+
+Picture: labelled drawing: parachute
+
+Air pushes against anything that moves through it. This force is air resistance. It slows things down.
+
+A bigger surface has more air resistance. A parachute is very wide, so the person falls slowly and lands safely.
+
+Water pushes back even more than air. This is water resistance. You can feel it when you try to walk in a swimming pool.
+
+A smooth, pointed shape moves through air or water more easily. We say it is streamlined. Fish, fast trains and swimmers with their arms out in front are streamlined.
+
+- **streamlined**: shaped to move easily through air or water
+
+Worked example:
+
+1. I drop two sheets of the same paper. One is flat. One is a tight ball. Which lands first?
+2. They are the same paper, so the weight is the same. Gravity pulls them the same amount.
+3. The flat sheet has a big surface. More air pushes up on it.
+4. The ball has less air resistance, so it lands first.
+
+Be careful: The ball of paper is not heavier. Only its shape has changed.
+
+Remember: Bigger surface, more resistance, slower. Streamlined, less resistance, faster.
+
+- Why does a parachute fall slowly? Options: it has a lot of air resistance | gravity does not pull it | it is lighter than air. **Answer: it has a lot of air resistance**. Why: The wide canopy catches a lot of air.
+- Which shape moves best through water? Options: smooth and pointed | flat and wide | square. **Answer: smooth and pointed**. Why: A streamlined shape has less water resistance.
+- (kept for the later remember check) Why is it hard to run in a swimming pool? Options: water resistance pushes against you | there is no gravity in water | the water is warm. **Answer: water resistance pushes against you**. Why: Water pushes back more than air.
+
+### 5Sc21 Explain friction and use it
+
+Small skills: know friction acts between surfaces that rub; say when it helps and when it does not; know how to make it bigger or smaller. Usual mistakes: thinks friction is always bad. Stands on: 5Sc19.
+
+Picture: {"type":"pics","v":"vs","items":[["We want friction",[["👟","shoes grip"],["🚲","brakes stop"]]],["We want less friction",[["⛸️","skates glide"],["⚙️","oil in machines"]]]]}
+
+Friction is a force between two surfaces that rub or slide against each other. It acts against the movement.
+
+Friction is useful. Brakes press on a bicycle wheel, and friction stops it. Without friction we could not walk. Our feet would slip.
+
+Friction can also be a problem. It wears things away and makes them hot. Rub your hands together and feel it.
+
+We make friction bigger with rough surfaces. We make it smaller with smooth surfaces, wheels or oil.
+
+
+
+Worked example:
+
+1. A door makes a loud noise and is hard to move. How can I help?
+2. The metal parts of the hinge rub together. That is friction.
+3. I want less friction here.
+4. I put a little oil on the hinge. The oil lets the parts slide.
+
+Be careful: Friction is not always bad. A car with no friction could not start or stop.
+
+Remember: Rough: more friction. Smooth or oily: less friction.
+
+- How do bicycle brakes work? Options: friction slows the wheel | gravity lifts the wheel | a magnet holds the wheel. **Answer: friction slows the wheel**. Why: The brake pads rub on the wheel.
+- What makes friction smaller? Options: oil | sand | rough rubber. **Answer: oil**. Why: Oil lets surfaces slide past each other.
+- (kept for the later remember check) Your hands get warm when you rub them. Why? Options: friction makes heat | gravity makes heat | air is hot. **Answer: friction makes heat**. Why: Rubbing surfaces get warmer.
+
+### 5Sc22 Explain levers, pulleys and gears
+
+Small skills: know each makes a job easier; know a small force moves farther; spot them in real things. Usual mistakes: thinks a machine makes force from nothing. Stands on: 5Sc19.
+
+Picture: labelled drawing: machines
+
+Some simple machines let a small force do a big job.
+
+A lever is a stiff bar that turns on a point called a pivot. Push the long end down, and the short end lifts a heavy load. A seesaw is a lever.
+
+A pulley is a wheel with a rope round it. One pulley lets you pull down to lift something up. With more pulleys, you need less force.
+
+Gears are wheels with teeth that fit together. When one turns, it turns the other. A small gear can turn a big gear with more force, but more slowly.
+
+- **pivot**: the point that a lever turns on
+- **mechanism**: moving parts that work together to do a job
+
+Worked example:
+
+1. I cannot lift a heavy box with my hands. How can a plank help?
+2. I put the plank on a log. The log is the pivot.
+3. I put the box on the short side, near the pivot. I push down on the long side.
+4. My end moves a long way with a small force. The box moves a little, with a bigger force.
+
+Be careful: There is a price. You use less force, but you must move farther.
+
+Remember: Smaller force, longer distance.
+
+- What is the point that a lever turns on? Options: the pivot | the load | the rope. **Answer: the pivot**. Why: The bar turns on the pivot.
+- Which one uses gears? Options: a bicycle | a pillow | a ladder. **Answer: a bicycle**. Why: The gears are joined by the chain.
+- (kept for the later remember check) Where should you push on a lever to use the least force? Options: far from the pivot | close to the pivot | on the pivot. **Answer: far from the pivot**. Why: The longer side gives a bigger effect.
+
+## Working scientifically
+
+### 5Sc23 Plan an enquiry and control the variables
+
+Small skills: choose the type of enquiry; name the variable to change, to measure and to keep the same; write a prediction with a reason. Usual mistakes: thinks a fair test is the only kind of science. Stands on: 3Sc22.
+
+Picture: {"type":"table","rows":[["Variables","Parachute test"],["Change","size of the parachute"],["Measure","time to fall"],["Keep the same","height; weight; material"]]}
+
+Different questions need different kinds of enquiry. We can watch over time, look for patterns, sort and classify, use books and websites, or do a fair test.
+
+A variable is anything in a test that could change.
+
+In a fair test we change one variable, measure another, and control the rest. To control means to keep the same.
+
+A good prediction has a reason: “I think the bigger parachute will fall more slowly, because it has more air resistance.”
+
+- **variable**: something in a test that can change or be changed
+
+Worked example:
+
+1. Question: does the temperature of water change how fast sugar dissolves?
+2. I change the temperature: 20 °C, 40 °C and 60 °C.
+3. I measure the time until I cannot see the sugar.
+4. I control the amount of water, the amount of sugar and the stirring.
+
+Be careful: “How does the Moon change in a month?” cannot be a fair test. We cannot change the Moon. We watch it over time.
+
+Remember: Change one. Measure one. Control the rest.
+
+- In a test of paper planes, you change the wing size. What should you control? Options: the kind of paper and how you throw | the wing size | nothing. **Answer: the kind of paper and how you throw**. Why: Then only the wing size can make the difference.
+- Which enquiry suits “How does a tadpole change?” Options: watching over time | a fair test | sorting rocks. **Answer: watching over time**. Why: The tadpole changes by itself. We observe it.
+- (kept for the later remember check) Which prediction has a scientific reason? Options: Hot water will be faster, because heat helps dissolving. | Hot water will win. | I hope that hot water is faster.. **Answer: Hot water will be faster, because heat helps dissolving.**. Why: A good prediction says why.
+
+### 5Sc24 Measure accurately and repeat
+
+Small skills: choose equipment with a good scale; read at eye level; repeat and find the mean; spot a result that does not fit. Usual mistakes: thinks one reading is enough; keeps a wrong reading in the mean without thinking. Stands on: 3Sc23, 5Sc23.
+
+Picture: {"type":"table","rows":[["Drop","1","2","3","Mean"],["Time in seconds","2.1","2.3","2.2","2.2"]]}
+
+Accurate means close to the true value. Choose the right tool, and read the scale carefully with your eyes level with it.
+
+One reading could be wrong. So we repeat, usually three times.
+
+Then we can find the mean. Add the results and divide by how many there are. You will learn more about the mean in Year 6 Maths.
+
+If one result is very different, we check it and do that one again. It may be a mistake.
+
+- **accurate**: very close to the true value
+- **mean**: add all the results, then divide by how many there are
+
+Worked example:
+
+1. I drop a parachute three times: 2.1 s, 2.3 s and 2.2 s. What is the mean?
+2. I add them: 2.1 + 2.3 + 2.2 = 6.6
+3. There are 3 results, so I divide by 3.
+4. 6.6 ÷ 3 = 2.2. The mean is 2.2 seconds.
+
+Be careful: Do not hide a strange result. Write it down, then test again and say why.
+
+Remember: Read carefully. Repeat three times. Find the mean.
+
+- Why do we repeat a measurement? Options: to be more sure of it | to use more time | to make it bigger. **Answer: to be more sure of it**. Why: Results that agree can be trusted more.
+- The times are 4 s, 5 s and 6 s. What is the mean? Options: 5 s | 15 s | 6 s. **Answer: 5 s**. Why: 4 + 5 + 6 = 15, and 15 ÷ 3 = 5.
+- (kept for the later remember check) The results are 2.1 s, 2.2 s and 7.9 s. What should you do? Options: do the last one again | cross out all three | choose the biggest. **Answer: do the last one again**. Why: 7.9 s does not fit, so check it with another try.
+
+### 5Sc25 Present results in tables, graphs and keys
+
+Small skills: choose a bar chart for groups; a line graph for change over time; a scatter graph to look for a link; use a key to identify. Usual mistakes: joins points for things that are only names. Stands on: 5Sc24.
+
+Picture: {"type":"chart","step":10,"items":[{"label":"0 min","value":80},{"label":"5 min","value":70},{"label":"10 min","value":60},{"label":"15 min","value":55},{"label":"20 min","value":50}]}
+
+The right kind of chart makes results easy to understand.
+
+Use a bar chart to compare groups, such as different materials.
+
+Use a line graph when both sides are numbers and something changes, such as temperature over time.
+
+Use a scatter graph to see if two measurements go together, such as arm length and height. A classification key uses yes or no questions to find the name of something.
+
+- **classification key**: a set of questions that helps you name a living thing or a material
+
+Worked example:
+
+1. I measured the temperature of a hot drink every 5 minutes. Which graph should I draw?
+2. Time is a number that goes on: 0, 5, 10, 15, 20 minutes.
+3. Temperature is a number too.
+4. I am showing change over time, so I choose a line graph. Bars, as in the picture, would also show it cooling, but a line shows the change between the points.
+
+Be careful: Do not join the points if the bottom of the graph has names, such as wool, foil and paper.
+
+Remember: Groups: bar chart. Change over time: line graph. A link between two measurements: scatter graph.
+
+- Which graph is best for plant height each day? Options: a line graph | a pie chart | a classification key. **Answer: a line graph**. Why: Height changes over time.
+- Which chart is best for four kinds of soil? Options: a bar chart | a line graph | a thermometer. **Answer: a bar chart**. Why: The four kinds are groups, not numbers.
+- (kept for the later remember check) What does a classification key help you do? Options: find the name of something | open a door | measure time. **Answer: find the name of something**. Why: You answer yes or no questions until you reach the name.
+
+### 5Sc26 Draw conclusions and say how far to trust them
+
+Small skills: say what the results show; link cause and effect; say how sure you are; say if evidence supports or refutes an idea. Usual mistakes: says a result proves something when it was only tested once. Stands on: 5Sc23, 5Sc25.
+
+Picture: {"type":"pics","v":"steps","items":[["📊","what the results show"],["🔗","why it happened"],["⚖️","how sure am I?"],["❓","what next?"]]}
+
+A good conclusion answers the question and uses the numbers.
+
+It also gives a scientific reason. “The bigger parachute fell more slowly, because it had more air resistance.”
+
+Then we ask how far we can trust the results. Did we control the variables? Did we repeat? Were the results close together?
+
+Evidence can support an idea or refute it. To refute means to show that it is wrong. Scientists change their ideas when good evidence refutes them.
+
+- **refute**: show that an idea is wrong
+
+Worked example:
+
+1. Sam says: “Heavy things always fall faster.” We dropped a heavy ball and a light ball of the same size. The times were 0.6 s and 0.6 s, three times each.
+2. The two balls landed together each time.
+3. This result refutes Sam’s idea.
+4. We repeated it and used the same height, so we can trust the result quite well.
+
+Be careful: One test does not prove something for ever. Say “our results support the idea”.
+
+Remember: Answer, evidence, reason, trust.
+
+- What does it mean to refute an idea? Options: show that it is wrong | agree with it | write it down. **Answer: show that it is wrong**. Why: Evidence can support or refute an idea.
+- Which result can we trust most? Options: one that was repeated and controlled | one quick try | one we hoped for. **Answer: one that was repeated and controlled**. Why: Repeats and controlled variables make results stronger.
+- (kept for the later remember check) The bigger the parachute, the longer it took to fall. What is the best reason? Options: bigger ones have more air resistance | bigger ones have no gravity | bigger ones are prettier. **Answer: bigger ones have more air resistance**. Why: More air pushes up on a wider canopy.
+
+## Official Science lines and where each is taught
+
+^ also needs real things.
+
+- Working scientifically: Planning different types of scientific enquiries to answer questions, including recognising and controlling variables where necessary **5Sc23**
+- Working scientifically: Taking measurements, using a range of scientific equipment, with increasing accuracy and precision, taking repeat readings when appropriate **5Sc24^**
+- Working scientifically: Recording data and results of increasing complexity using scientific diagrams and labels, classification keys, tables, scatter graphs, bar and line graphs **5Sc25^**
+- Working scientifically: Using test results to make predictions to set up further comparative and fair tests **5Sc23,5Sc26**
+- Working scientifically: Reporting and presenting findings from enquiries, including conclusions, causal relationships and explanations of and a degree of trust in results, in oral and written forms such as displays and other presentations **5Sc26**
+- Working scientifically: Identifying scientific evidence that has been used to support or refute ideas or arguments **5Sc15,5Sc26**
+- Living things and their habitats: Describe the differences in the life cycles of a mammal, an amphibian, an insect and a bird **5Sc1,5Sc2**
+- Living things and their habitats: Describe the life process of reproduction in some plants and animals **5Sc3,5Sc4**
+- Animals, including humans: Describe the changes as humans develop to old age **5Sc6,5Sc7**
+- Properties and changes of materials: Compare and group together everyday materials on the basis of their properties, including their hardness, solubility, transparency, conductivity (electrical and thermal), and response to magnets **5Sc8^**
+- Properties and changes of materials: Know that some materials will dissolve in liquid to form a solution, and describe how to recover a substance from a solution **5Sc9,5Sc10^**
+- Properties and changes of materials: Use knowledge of solids, liquids and gases to decide how mixtures might be separated, including through filtering, sieving and evaporating **5Sc11^**
+- Properties and changes of materials: Give reasons, based on evidence from comparative and fair tests, for the particular uses of everyday materials, including metals, wood and plastic **5Sc12**
+- Properties and changes of materials: Demonstrate that dissolving, mixing and changes of state are reversible changes **5Sc13^**
+- Properties and changes of materials: Explain that some changes result in the formation of new materials, and that this kind of change is not usually reversible, including changes associated with burning and the action of acid on bicarbonate of soda **5Sc14^**
+- Earth and space: Describe the movement of the Earth and other planets relative to the sun in the solar system **5Sc15**
+- Earth and space: Describe the movement of the moon relative to the Earth **5Sc16**
+- Earth and space: Describe the sun, Earth and moon as approximately spherical bodies **5Sc17**
+- Earth and space: Use the idea of the Earth’s rotation to explain day and night and the apparent movement of the sun across the sky **5Sc18**
+- Forces: Explain that unsupported objects fall towards the Earth because of the force of gravity acting between the Earth and the falling object **5Sc19**
+- Forces: Identify the effects of air resistance, water resistance and friction, that act between moving surfaces **5Sc20,5Sc21^**
+- Forces: Recognise that some mechanisms including levers, pulleys and gears allow a smaller force to have a greater effect **5Sc22^**
+
+## Tests on the screen
+
+This is a model on the screen. The program works out the numbers with a rule. It is not a real experiment.
+
+- **Race to dissolve** (5Sc9): How does the temperature of water change the time that sugar takes to dissolve?  Things to change: Temperature (20 °C, 40 °C, 60 °C); Stirring (none, 10 stirs a minute); Sugar (5 g, 10 g).
+- **Parachute test** (5Sc20): How does the width of a parachute change the time it takes to fall?  Things to change: Width (20 cm, 30 cm, 40 cm, 50 cm); Height of the drop (2 m, 3 m); Load (20 g, 40 g).
+- **Keep the drink warm** (5Sc12): Which material keeps a drink warm for longest?  Things to change: Material round the cup (nothing, foil, wool, bubble wrap); Temperature at the start (60 °C, 80 °C); Amount of drink (100 ml, 200 ml).
+
+## Real experiments
+
+This is a real experiment. Do it away from the screen, with a grown-up. The app cannot see it, so your own notes matter.
+
+- **Grow salt crystals** (5Sc10): Can we get salt back from salty water? Safety: Use warm tap water, not boiling water. Do not taste the experiment. Needs: a cup of warm tap water, table salt, a teaspoon, a flat plate. Steps: Stir salt into the water, one spoon at a time, until no more dissolves. Pour a thin layer onto the plate. Predict what will be on the plate in three days, and say why. Leave it in a warm, dry place. Look at it each day with a magnifying glass, and draw it.
+- **Real parachutes** (5Sc20): Does the size of a parachute change how long it takes to fall? Safety: The grown-up does the dropping. Do not climb on furniture. Keep plastic bags away from young children and away from faces. Needs: a thin plastic bag or tissue paper, thread and tape, a small toy, a stopwatch and a ruler. Steps: Make three square parachutes: 20 cm, 30 cm and 40 cm wide. Use the same toy and the same height each time. A grown-up drops each one three times. You time it. Write the results in a table and find the mean for each one.
+- **The fizzing change** (5Sc14): Is a new material made when vinegar meets bicarbonate of soda? Safety: Do it with a grown-up. Keep it away from your eyes, do not taste it, and never close the glass. Needs: 2 spoons of vinegar, 1 teaspoon of bicarbonate of soda, a tall glass on a tray. Steps: Write what each material looks like before you start. Put the bicarbonate in the glass. Add the vinegar slowly. Watch and listen. Write everything you notice. Decide: can you get the first two materials back? Explain why.
+- **Moon diary** (5Sc16): How does the shape of the Moon that we see change? Safety: Go outside only with a grown-up. Never look at the Sun. Needs: paper, a pencil, a clear sky. Steps: Look for the Moon on ten different days or evenings. Draw the bright shape each time, and write the date. Put your drawings in order. What is the pattern? Predict the next shape.
+
+## Every Science game question
+
+- Tap all the planets. Right: Mars, Neptune, Saturn, Venus. Not right: the Moon, Polaris, the Sun. Clue: A planet travels round the Sun. Why: The Sun and Polaris are stars. The Moon goes round the Earth.
+- Tap all the things that dissolve in water. Right: salt, sugar. Not right: chalk, iron, sand, rice, oil. Clue: Soluble things spread out in water until you cannot see them. Why: Sand, chalk, rice and iron are insoluble. Oil floats on the water.
+- Tap all the thermal insulators. Right: plastic, wool, wood, bubble wrap. Not right: copper, silver, steel, iron. Clue: An insulator does not let heat pass easily. Why: Metals are good conductors of heat.
+- Tap all the streamlined things. Right: a fish, a fast train, a racing car, a dolphin. Not right: a brick, a parachute, an open umbrella. Clue: Streamlined things are smooth and shaped to move easily. Why: A parachute and an open umbrella catch a lot of air.
+- Tap all the reversible changes. Right: melting ice, freezing juice, dissolving salt, mixing sand and stones. Not right: burning wood, frying an egg, rusting iron, baking a cake. Clue: Ask: can I get the first material back? Why: Burning, baking, frying and rusting make new materials.
+- Tap all the ways to make friction smaller. Right: wheels, oil, a smooth surface. Not right: glue, sandpaper, rough rubber. Clue: Friction is smaller when things slide or roll easily. Why: Rough surfaces make friction bigger.
+- Separate salt, sand and iron nails. **Answer: take out the nails with a magnet add water and stir filter out the sand let the water evaporate**. Clue: Use the magnet while everything is dry. Why: take out the nails with a magnet, then add water and stir, then filter out the sand, then let the water evaporate.
+- The life cycle of a frog. Start with the egg. **Answer: egg tadpole froglet adult frog**. Clue: The tadpole grows legs and becomes a froglet. Why: egg, then tadpole, then froglet, then adult frog.
+- Put the stages of human life in order. **Answer: baby child teenager adult old age**. Clue: Start when a person is born. Why: baby, then child, then teenager, then adult, then old age.
+- The life cycle of a butterfly. Start with the egg. **Answer: egg larva pupa adult**. Clue: The caterpillar is the larva. Why: egg, then larva, then pupa, then adult.
+- Now the outer planets. Start nearest the Sun. **Answer: Jupiter Saturn Uranus Neptune**. Clue: The biggest planet comes first here. Why: Jupiter, then Saturn, then Uranus, then Neptune.
+- Everybody starts to grow into an adult at the same age. **Answer: Not true**. Clue: Are all your friends the same height? Why: It starts at different ages for different people. That is normal.
+- When sugar dissolves, it is gone. **Answer: Not true**. Clue: How does the water taste? Why: The sugar is still there in tiny pieces. The water is sweet and heavier.
+- We have night because the Sun goes round the Earth. **Answer: Not true**. Clue: Which one is spinning? Why: The Earth spins. Our side turns away from the Sun.
+- In a fair test you change only one variable. **Answer: True**. Clue: How would you know what made the difference? Why: Change one, measure one, and control the rest.
+- All insects have a pupa stage. **Answer: Not true**. Clue: Think of a grasshopper. Why: A young grasshopper looks like a small adult. It has no pupa.
+- With a lever, a small push can lift a heavy load. **Answer: True**. Clue: Which end moves farther? Why: The small push moves a long way, and the load moves a little.
+- Gravity pulls on you even when you sit still. **Answer: True**. Clue: What would happen if the chair broke? Why: Gravity pulls all the time. The chair holds you up.
+- The Moon makes its own light. **Answer: Not true**. Clue: What is the Moon made of? Why: The Moon is rock. It reflects light from the Sun.
+- Tap all the ways a plant can reproduce with one parent. Right: tubers, runners, cuttings, bulbs. Not right: pollination, seeds, fertilisation. Clue: With one parent, no seed is needed. Why: Pollination, fertilisation and seeds belong to sexual reproduction.
+- How does a flower make a seed? **Answer: pollination fertilisation a seed forms the seed grows**. Clue: The pollen must arrive before the cells can join. Why: pollination, then fertilisation, then a seed forms, then the seed grows.
+- You can get salt out of salty water with filter paper. **Answer: Not true**. Clue: How small are the dissolved pieces? Why: Dissolved salt goes through the paper. Evaporate the water instead.
+- A wide parachute falls more slowly than a narrow one. **Answer: True**. Clue: Which one catches more air? Why: A wide parachute has more air resistance.
+- Put the planets in order. Start nearest the Sun. **Answer: Mercury Venus Earth Mars**. Clue: Earth is the third planet. Why: Mercury, then Venus, then Earth, then Mars.
+- Burning paper makes new materials. **Answer: True**. Clue: Can you turn ash back into paper? Why: Burning makes ash, smoke and gases. It is irreversible.
+
+## Science story
+
+**Why does the Sun go away at night?** (5Sc18)
+
+1. In the evening the Sun seems to go down. Where does it go? The answer is a surprise: it does not go anywhere.
+2. We are the ones who are moving. The Earth is a huge ball, and it spins like a top.
+3. The side that faces the Sun has day. The other side is in shadow, so it has night.
+4. The Earth takes 24 hours to spin once. That is why we have one day and one night, again and again.
+5. So when you go to bed, children on the other side of the world are waking up.
+
+<!-- science end -->

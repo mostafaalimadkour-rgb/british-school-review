@@ -2513,3 +2513,579 @@ The real teacher answers each one. A separate examiner scores the reply from 0 t
 - Spell the word you hear: rain Learner: ran. Right mark: wrong or partly. Likely cause: concept or method or unsure. A good reply: Gets them to listen for the middle sound and find the two letters that make it.
 - Write this correctly: where is my hat Learner: Where is my hat.. Right mark: wrong or partly. Likely cause: concept or incomplete. A good reply: Praises the capital, then asks what the sentence is doing: telling or asking.
 - Story: “Sam's dog ran away. Sam sat by the door and did not eat.” How does Sam feel? Learner: happy. Right mark: wrong. Likely cause: misread or concept. A good reply: Sends them back to what Sam did, and asks what that shows.
+
+<!-- science start -->
+# Science
+
+Science is set year by year, except "Working scientifically", which is set for Years 1 and 2 together. The order of the lessons is this app's own plan.
+
+## Plants
+
+### 1Sc1 Name common plants
+
+Small skills: look at the colour and the shape of the petals; look at the leaves; say the name; tell wild plants from garden plants. Usual mistakes: calls every plant “a flower”. Stands on: nothing earlier.
+
+Picture: {"type":"pics","v":"row","items":[["🌼","daisy"],["🌻","sunflower"],["🌹","rose"],["🌷","tulip"],["☘️","clover"],["🌿","fern"]]}
+
+A plant is a living thing. Plants grow in gardens, in parks and even in cracks in the path.
+
+Wild plants grow by themselves. Nobody plants them. Daisies, dandelions and clover are often wild.
+
+Garden plants are planted by people. Roses, tulips and sunflowers are often garden plants.
+
+To name a plant, look at the colour of its petals and the shape of its leaves.
+
+- **petal**: one of the bright, soft parts of a flower
+
+Worked example:
+
+1. Look at this plant. What is it?
+2. It is very tall, with one big, round flower.
+3. The petals are yellow and the middle is brown.
+4. It is a sunflower.
+
+Be careful: Do not say only “a flower”. Each plant has its own name.
+
+Remember: Look at the petals and the leaves. Then say the name.
+
+- Who plants wild plants? Options: nobody | a gardener | a shopkeeper. **Answer: nobody**. Why: Wild plants grow by themselves.
+- Which one is a plant? Options: a daisy | a worm | a stone. **Answer: a daisy**. Why: A daisy is a living thing with leaves and petals.
+- (kept for the later remember check) What helps you name a plant? Options: its petals and leaves | the time of day | the weather. **Answer: its petals and leaves**. Why: The colour of the petals and the shape of the leaves are good clues.
+
+### 1Sc2 Tell deciduous and evergreen trees apart
+
+Small skills: look at the tree in winter; bare branches mean deciduous; green leaves mean evergreen; name one tree of each kind. Usual mistakes: thinks a bare tree is dead. Stands on: 1Sc1.
+
+Picture: {"type":"pics","v":"vs","items":[["Deciduous in winter",[["🍂","leaves fall off"]]],["Evergreen in winter",[["🌲","stays green"]]]]}
+
+Trees are plants too. They are big plants with a hard, woody trunk.
+
+Some trees lose all their leaves in autumn. They are bare in winter. We call them deciduous. An oak tree is deciduous.
+
+Some trees have green leaves all year. We call them evergreen. Holly and pine trees are evergreen.
+
+- **deciduous**: loses its leaves in autumn
+- **evergreen**: has green leaves all year
+
+Worked example:
+
+1. It is winter. I see two trees.
+2. The first tree has no leaves. Its branches are bare.
+3. The second tree is still green.
+4. The first tree is deciduous. The second tree is evergreen.
+
+Be careful: A bare tree in winter is not dead. New leaves grow in spring.
+
+Remember: Ever green means always green.
+
+- A tree has green leaves in winter. What kind is it? Options: evergreen | deciduous | dead. **Answer: evergreen**. Why: It stays green all year, so it is evergreen.
+- What happens to an oak tree in autumn? Options: its leaves fall off | it turns into a pine | nothing at all. **Answer: its leaves fall off**. Why: An oak is deciduous, so it loses its leaves.
+- (kept for the later remember check) Which tree is evergreen? Options: a pine tree | an oak tree | a bare tree in winter. **Answer: a pine tree**. Why: A pine tree keeps its green leaves all year.
+
+### 1Sc3 Name the parts of a plant and a tree
+
+Small skills: start under the ground with the roots; go up the stem or trunk; name leaves, flowers and fruit. Usual mistakes: calls the trunk of a tree a root. Stands on: 1Sc1.
+
+Picture: labelled drawing: plant
+
+Most plants have the same main parts. Let us start at the bottom and go up.
+
+Roots are under the ground. The stem holds the plant up. Leaves grow from the stem. The flower is often at the top.
+
+A tree has the same parts, but its stem is thick and hard. We call it a trunk. Branches grow out of the trunk.
+
+- **trunk**: the thick, woody stem of a tree
+
+Worked example:
+
+1. I pull up a small plant to see its parts.
+2. At the bottom I see thin white threads. These are the roots.
+3. One long green part goes up. This is the stem.
+4. Flat green parts grow from the stem. These are the leaves.
+
+Be careful: The part under the ground is the roots, not the stem.
+
+Remember: Roots, stem, leaves, flower. Go from the bottom to the top.
+
+- Which part is under the ground? Options: the roots | the leaves | the petals. **Answer: the roots**. Why: Roots grow down into the soil.
+- What do we call the stem of a tree? Options: the trunk | the leaf | the root. **Answer: the trunk**. Why: A tree has a thick, woody stem called a trunk.
+- (kept for the later remember check) What grows out of the trunk of a tree? Options: branches | roots at the top | a stone. **Answer: branches**. Why: Branches grow out of the trunk, and leaves grow on them.
+
+## Animals, including humans
+
+### 1Sc4 Sort animals into five groups
+
+Small skills: look at the skin: scales, feathers, fur or damp skin; look for fins, wings or legs; choose the group. Usual mistakes: puts a bat with the birds; puts a whale with the fish. Stands on: nothing earlier.
+
+Picture: {"type":"pics","v":"row","items":[["🐟","fish"],["🐸","amphibian"],["🐍","reptile"],["🐦","bird"],["🐕","mammal"]]}
+
+There are many animals. We sort them into groups to help us learn about them.
+
+Fish live in water and have fins. Birds have feathers and a beak. Mammals have hair or fur, and the babies drink milk.
+
+Reptiles have dry skin with scales, like snakes. Amphibians have soft, damp skin, like frogs. They live in water and on land.
+
+- **mammal**: an animal with hair or fur that feeds its babies milk
+
+Worked example:
+
+1. Which group does a robin belong to?
+2. I look at its body. It has feathers.
+3. It has a beak and two wings.
+4. Only birds have feathers. A robin is a bird.
+
+Be careful: A bat can fly, but it has fur, not feathers. A bat is a mammal.
+
+Remember: Feathers mean bird. Fur means mammal. Fins mean fish.
+
+- Which group has feathers? Options: birds | reptiles | mammals. **Answer: birds**. Why: Only birds have feathers.
+- What kind of animal is a frog? Options: an amphibian | a bird | a mammal. **Answer: an amphibian**. Why: A frog has soft, damp skin and lives in water and on land.
+- (kept for the later remember check) A cat has fur and feeds its kittens milk. What is it? Options: a mammal | a fish | a reptile. **Answer: a mammal**. Why: Fur and milk tell us that it is a mammal.
+
+### 1Sc5 Say what animals eat
+
+Small skills: ask: does it eat plants, animals, or both; use the words herbivore, carnivore and omnivore. Usual mistakes: thinks every big animal eats meat. Stands on: 1Sc4.
+
+Picture: {"type":"pics","v":"vs","items":[["Herbivore",[["🐄🌿","eats plants"]]],["Carnivore",[["🦁🍖","eats animals"]]],["Omnivore",[["🐻🐟🫐","eats both"]]]]}
+
+All animals must eat. They do not all eat the same food.
+
+Some animals eat only plants. We call them herbivores. A cow and a rabbit are herbivores.
+
+Some animals eat other animals. We call them carnivores. A lion is a carnivore.
+
+Some animals eat plants and animals. We call them omnivores. A bear is an omnivore. Many people are too.
+
+- **herbivore**: an animal that eats only plants
+- **carnivore**: an animal that eats other animals
+- **omnivore**: an animal that eats plants and animals
+
+Worked example:
+
+1. What kind of eater is a rabbit?
+2. I think about its food. It eats grass, leaves and carrots.
+3. These are all plants.
+4. It eats only plants, so a rabbit is a herbivore.
+
+Be careful: Big does not mean meat. An elephant is very big, and it eats only plants.
+
+Remember: Plants: herbivore. Animals: carnivore. Both: omnivore.
+
+- A sheep eats grass. What is it? Options: a herbivore | a carnivore | an omnivore. **Answer: a herbivore**. Why: It eats only plants.
+- A bear eats fish and berries. What is it? Options: an omnivore | a herbivore | a carnivore. **Answer: an omnivore**. Why: It eats animals and plants.
+- (kept for the later remember check) What does a carnivore eat? Options: other animals | only grass | only fruit. **Answer: other animals**. Why: A carnivore, such as a lion, eats other animals.
+
+### 1Sc6 Compare the bodies of animals
+
+Small skills: look at the skin, the legs, the wings and the tail; say one thing that is the same; say one thing that is different. Usual mistakes: says only “they are different” and not how. Stands on: 1Sc4.
+
+Picture: {"type":"pics","v":"vs","items":[["Bird",[["🦆","feathers, wings, beak, 2 legs"]]],["Fish",[["🐠","scales, fins, tail, no legs"]]]]}
+
+Scientists compare. To compare means to say what is the same and what is different.
+
+Look at the parts of the body: head, legs, wings, fins and tail. Look at the skin too.
+
+Many mammals have four legs. A bird has two legs and two wings. A fish has fins and no legs.
+
+- **compare**: say what is the same and what is different
+
+Worked example:
+
+1. I compare a dog and a duck.
+2. Same: both have a head, two eyes and a tail.
+3. Different: the dog has fur, but the duck has feathers.
+4. Different: the dog has four legs, but the duck has two.
+
+Be careful: Do not stop at “they are different”. Say which part is different.
+
+Remember: Find one thing that is the same. Then find one thing that is different.
+
+- What does a fish have that a dog does not? Options: fins | eyes | a mouth. **Answer: fins**. Why: Fish use fins to swim. Dogs have legs.
+- How are a duck and a robin the same? Options: both have feathers | both have fur | both have four legs. **Answer: both have feathers**. Why: They are both birds, so both have feathers.
+- (kept for the later remember check) How many legs does a bird have? Options: 2 | 4 | none. **Answer: 2**. Why: Every bird has two legs and two wings.
+
+### 1Sc7 Name the parts of your body
+
+Small skills: point and say; start with the head and go down; name joints such as elbow and knee. Usual mistakes: mixes up elbow and knee. Stands on: nothing earlier.
+
+Picture: labelled drawing: body
+
+Your body has many parts. Point to each part as you say its name.
+
+Your head is at the top. Your face has eyes, ears, a nose and a mouth. Your neck joins your head to your body.
+
+Your arms have elbows in the middle and hands at the end. Your legs have knees in the middle and feet at the end.
+
+
+
+Worked example:
+
+1. Where does my arm bend?
+2. I hold out my arm. I bend it.
+3. It bends in the middle.
+4. This part is my elbow.
+
+Be careful: The elbow is in the arm. The knee is in the leg.
+
+Remember: Arm: elbow and hand. Leg: knee and foot.
+
+- Where does your leg bend? Options: at the knee | at the elbow | at the neck. **Answer: at the knee**. Why: The knee is in the middle of your leg.
+- What joins your head to your body? Options: your neck | your hand | your foot. **Answer: your neck**. Why: Your neck is under your head.
+- (kept for the later remember check) What is at the end of your arm? Options: your hand | your knee | your ear. **Answer: your hand**. Why: Your hand has five fingers.
+
+### 1Sc8 Use your five senses
+
+Small skills: match each sense to its body part; use more than one sense; keep safe. Usual mistakes: thinks we should taste things to find out what they are. Stands on: 1Sc7.
+
+Picture: {"type":"pics","v":"row","items":[["👁️","see"],["👂","hear"],["👃","smell"],["👅","taste"],["✋","touch"]]}
+
+You have five senses. They tell you about the world.
+
+You see with your eyes. You hear with your ears. You smell with your nose. You taste with your tongue.
+
+You touch with your skin. Your hands are very good at touching.
+
+- **senses**: seeing, hearing, smelling, tasting and touching
+
+Worked example:
+
+1. How do I know that bread is baking?
+2. I cannot see it. It is in the oven.
+3. I cannot touch it. It is hot.
+4. I can smell it. I use my nose.
+
+Be careful: Never taste something to find out what it is. Ask a grown-up first.
+
+Remember: Eyes see. Ears hear. Nose smells. Tongue tastes. Skin feels.
+
+- Which part do you hear with? Options: your ears | your nose | your hands. **Answer: your ears**. Why: Your ears are for hearing.
+- You feel that a cat is soft. Which sense is it? Options: touch | taste | smell. **Answer: touch**. Why: You feel with your skin. That is touch.
+- (kept for the later remember check) Which sense does your tongue give you? Options: taste | sight | hearing. **Answer: taste**. Why: Your tongue tells you if food is sweet, salty or sour.
+
+## Everyday materials
+
+### 1Sc9 Tell an object from its material
+
+Small skills: say what the thing is: the object; say what it is made of: the material; find two materials in one object. Usual mistakes: says “it is a wood” for a table. Stands on: nothing earlier.
+
+Picture: {"type":"pics","v":"vs","items":[["Object",[["🥄","a spoon"]]],["Material",[["🪵","wood"]]]]}
+
+An object is a thing, like a chair, a cup or a key.
+
+A material is what the thing is made of, like wood, glass or metal.
+
+We say: the chair is made of wood. The chair is the object. Wood is the material.
+
+One object can have more than one material. A pencil has wood outside.
+
+- **material**: what an object is made of
+
+Worked example:
+
+1. I have a spoon. What is the object?
+2. The object is the spoon.
+3. What is it made of? It is hard and shiny. It is metal.
+4. The object is a spoon. The material is metal.
+
+Be careful: A spoon is not always metal. It can be made of wood or plastic too.
+
+Remember: Object: what is it? Material: what is it made of?
+
+- A window is made of glass. What is the material? Options: glass | the window | the house. **Answer: glass**. Why: Glass is what the window is made of.
+- The cup is made of plastic. What is the object? Options: the cup | plastic | the material. **Answer: the cup**. Why: The cup is the thing. Plastic is the material.
+- (kept for the later remember check) Which one is a material? Options: metal | a key | a door. **Answer: metal**. Why: A key can be made of metal. Metal is the material.
+
+### 1Sc10 Name everyday materials
+
+Small skills: look, touch and say the name; know wood, plastic, glass, metal, water and rock; find each at home. Usual mistakes: thinks everything shiny is metal. Stands on: 1Sc9.
+
+Picture: {"type":"pics","v":"row","items":[["🪵","wood"],["🪨","rock"],["🔑","metal"],["🧴","plastic"],["🪟","glass"],["💧","water"],["🧶","wool"],["📄","paper"]]}
+
+Let us name some materials. Wood comes from trees. Rock comes from the ground.
+
+Metal is hard and often shiny. We make keys and pans from it.
+
+Glass is hard and we can see through it. Plastic can be hard or soft, and it can be any colour.
+
+Water is a material too. It is runny, so it takes the shape of the cup.
+
+
+
+Worked example:
+
+1. I find a drink bottle. What is it made of?
+2. I can see through it, so it may be glass or plastic.
+3. I squeeze it softly. It bends.
+4. Glass does not bend. The bottle is plastic.
+
+Be careful: Shiny does not always mean metal. Glass and plastic can be shiny too.
+
+Remember: Look at it. Touch it. Then name the material.
+
+- What does wood come from? Options: trees | sheep | the sea. **Answer: trees**. Why: Wood is the hard part of a tree.
+- Which one is often made of metal? Options: a key | a jumper | a book. **Answer: a key**. Why: Keys must be hard and strong.
+- (kept for the later remember check) Which material can you see through? Options: glass | rock | wood. **Answer: glass**. Why: We use glass for windows because we can see through it.
+
+### 1Sc11 Describe what materials are like
+
+Small skills: use pairs: hard or soft, rough or smooth, bendy or stiff, waterproof or not; test by looking and touching. Usual mistakes: says “nice” or “good” and not what it is like. Stands on: 1Sc10.
+
+Picture: {"type":"pics","v":"vs","items":[["Hard",[["🪨","rock"]]],["Soft",[["🧶","wool"]]],["See-through",[["🪟","glass"]]],["Bendy",[["🧤","rubber"]]]]}
+
+We can say what a material is like. These words are called its properties.
+
+Is it hard or soft? Is it rough or smooth? Is it stiff or bendy?
+
+Some materials are waterproof. Water does not go through them. A raincoat is waterproof.
+
+Some materials soak up water. A towel does this. We say it is absorbent.
+
+- **waterproof**: water cannot get through it
+- **absorbent**: it soaks up water
+
+Worked example:
+
+1. What is a rock like?
+2. I press it. It does not change. It is hard.
+3. I rub it. It feels bumpy. It is rough.
+4. I try to bend it. It does not bend. It is stiff.
+
+Be careful: “Nice” does not tell us about a material. Say hard, soft, rough or smooth.
+
+Remember: Look, press, rub and bend. Then say what it is like.
+
+- Water does not go through a raincoat. What word do we use? Options: waterproof | absorbent | rough. **Answer: waterproof**. Why: Waterproof means that water cannot get through.
+- Which word tells you about wool? Options: soft | hard | see-through. **Answer: soft**. Why: Wool feels soft, so we make jumpers from it.
+- (kept for the later remember check) A towel soaks up water. What word do we use? Options: absorbent | waterproof | stiff. **Answer: absorbent**. Why: Absorbent means that it soaks up water.
+
+### 1Sc12 Sort materials and choose the best one
+
+Small skills: say what the job needs; think of a material that does it; say why with because. Usual mistakes: chooses by colour and not by what the material does. Stands on: 1Sc11.
+
+Picture: {"type":"pics","v":"vs","items":[["Good for an umbrella",[["☂️","waterproof plastic"]]],["Not good",[["📄","paper gets soggy"]]]]}
+
+We can put materials that are alike into the same group. Glass and metal can both go in the group “hard”.
+
+We also choose materials for jobs. First ask: what does the job need?
+
+An umbrella must keep us dry. So it needs a waterproof material.
+
+
+
+Worked example:
+
+1. What should I use to mop up spilt milk?
+2. The job needs something that soaks up milk.
+3. Plastic does not soak it up. Paper towel does.
+4. I choose paper towel, because it is absorbent.
+
+Be careful: Do not choose by colour. A red paper umbrella would still get soggy.
+
+Remember: What does the job need? Choose a material that can do it.
+
+- What is best for a window? Options: glass, because we can see through it | wood, because it is hard | wool, because it is soft. **Answer: glass, because we can see through it**. Why: We need to see out of a window.
+- Which two go in the group “soft”? Options: wool and cotton | rock and metal | glass and wood. **Answer: wool and cotton**. Why: Wool and cotton both feel soft.
+- (kept for the later remember check) Why do we not make boots from paper? Options: water goes through paper | paper is too heavy | paper is too hard. **Answer: water goes through paper**. Why: Boots must keep our feet dry.
+
+## Seasonal changes
+
+### 1Sc13 Name the four seasons and see what changes
+
+Small skills: say the seasons in order; look at the trees; look at the clothes people wear. Usual mistakes: forgets that spring comes after winter again. Stands on: nothing earlier.
+
+Picture: {"type":"pics","v":"cycle","items":[["🌱","spring"],["☀️","summer"],["🍂","autumn"],["❄️","winter"]]}
+
+A year has four seasons: spring, summer, autumn and winter. Then spring comes again.
+
+In spring, new leaves and flowers grow. In summer, trees are full of green leaves.
+
+In autumn, many leaves turn orange and brown, and fall. In winter, many trees are bare.
+
+- **season**: one of the four parts of the year
+
+Worked example:
+
+1. I look at a picture. Which season is it?
+2. The leaves are orange. Some are on the ground.
+3. People are wearing coats.
+4. Leaves fall in autumn, so it is autumn.
+
+Be careful: The seasons go round and round. After winter comes spring.
+
+Remember: Spring, summer, autumn, winter. Then spring again.
+
+- Which season comes after spring? Options: summer | winter | autumn. **Answer: summer**. Why: The order is spring, summer, autumn, winter.
+- When do many leaves fall from the trees? Options: in autumn | in spring | in summer. **Answer: in autumn**. Why: In autumn the leaves turn brown and fall.
+- (kept for the later remember check) Which season comes after winter? Options: spring | autumn | summer. **Answer: spring**. Why: The seasons start again with spring.
+
+### 1Sc14 Describe the weather and the length of the day
+
+Small skills: use weather words; match weather to a season; know that summer days are long and winter days are short. Usual mistakes: thinks it is dark early because it is cold. Stands on: 1Sc13.
+
+Picture: {"type":"pics","v":"vs","items":[["Summer",[["☀️","long, light days"]]],["Winter",[["🌙","short days, dark early"]]]]}
+
+Weather is what it is like outside today. It can be sunny, rainy, windy, cloudy, foggy or snowy.
+
+In the United Kingdom, summer is often warm. Winter is often cold, and sometimes it snows.
+
+In summer the days are long. It is still light at bedtime. In winter the days are short. It gets dark early.
+
+Never look straight at the Sun. It can hurt your eyes, even with sunglasses on.
+
+
+
+Worked example:
+
+1. It is bedtime. Is it summer or winter?
+2. I look out of the window. It is still light.
+3. The day is long.
+4. Long days come in summer, so it is summer.
+
+Be careful: Any season can have rain. One rainy day does not mean that it is winter.
+
+Remember: Summer: long days. Winter: short days.
+
+- When is it dark early? Options: in winter | in summer | never. **Answer: in winter**. Why: Winter days are short.
+- Why must we not look at the Sun? Options: it can hurt our eyes | it is too far away | it will go away. **Answer: it can hurt our eyes**. Why: The Sun is very bright, even when we wear sunglasses.
+- (kept for the later remember check) It is still light at bedtime. Which season is it? Options: summer | winter | the middle of the night. **Answer: summer**. Why: Summer days are long.
+
+## Working scientifically
+
+### 1Sc15 Ask questions and look closely
+
+Small skills: ask a question that starts with what, where, how or which; look closely; use a magnifying glass; draw what you really see. Usual mistakes: draws what they think and not what they see. Stands on: nothing earlier.
+
+Picture: {"type":"pics","v":"steps","items":[["❓","ask"],["🔍","look closely"],["✏️","draw it"],["💬","tell someone"]]}
+
+Scientists ask questions. What is it? Where does it live? Which one is the biggest?
+
+Then they look closely to find out. A magnifying glass makes small things look bigger.
+
+They draw or write what they see. This is called recording.
+
+- **magnifying glass**: a tool that makes small things look bigger
+
+Worked example:
+
+1. I find a leaf. My question is: what is on it?
+2. I look with a magnifying glass.
+3. I see thin lines and three small holes.
+4. I draw the lines and the three holes. I draw only what I see.
+
+Be careful: Do not draw what you think a leaf looks like. Draw the leaf that you have.
+
+Remember: Ask. Look closely. Draw what you see.
+
+- What makes a small bug look bigger? Options: a magnifying glass | a ruler | a cup. **Answer: a magnifying glass**. Why: A magnifying glass helps us look closely.
+- I see 6 legs on a bug. How many do I draw? Options: 6 | 4 | as many as I like. **Answer: 6**. Why: We draw what we really see.
+- (kept for the later remember check) Which one is a question? Options: What does a snail eat? | A snail is slow. | Look at the snail.. **Answer: What does a snail eat?**. Why: A question asks for an answer.
+
+### 1Sc16 Do a simple test and record it
+
+Small skills: say what you want to find out; guess first; do the same thing to each one; make a tick or a chart. Usual mistakes: does something different to each one and cannot compare. Stands on: 1Sc15.
+
+Picture: {"type":"pics","v":"row","items":[["🧤","rubber: keeps water out"],["📄","paper: gets wet"],["🧶","wool: gets wet"]]}
+
+A test helps us find an answer. First we say what we want to find out.
+
+Then we guess. Then we try it.
+
+We do the same thing to each one, so that we can compare.
+
+We record what happens with ticks, pictures or a chart.
+
+- **test**: try something to find out what happens
+
+Worked example:
+
+1. Which material keeps water out?
+2. I put one spoon of water on paper, on wool and on rubber.
+3. The paper and the wool get wet. The water stays on top of the rubber.
+4. I tick rubber. Rubber keeps water out.
+
+Be careful: Use the same amount of water each time. If not, we cannot compare.
+
+Remember: Do the same to each one. Then compare.
+
+- I put 1 spoon of water on paper. How much do I put on wool? Options: 1 spoon | 5 spoons | none. **Answer: 1 spoon**. Why: We do the same to each one, so that we can compare.
+- What do we do after a test? Options: record what happened | forget it | change the answer. **Answer: record what happened**. Why: Recording helps us remember and compare.
+- (kept for the later remember check) What do we do before we try a test? Options: say what we think will happen | tidy it all away | tell the answer. **Answer: say what we think will happen**. Why: A guess first makes us think. Then we find out.
+
+## Official Science lines and where each is taught
+
+^ also needs real things.
+
+- Working scientifically: Asking simple questions and recognising that they can be answered in different ways **1Sc15**
+- Working scientifically: Observing closely, using simple equipment **1Sc15^**
+- Working scientifically: Performing simple tests **1Sc16^**
+- Working scientifically: Identifying and classifying **1Sc4,1Sc12**
+- Working scientifically: Using their observations and ideas to suggest answers to questions **1Sc15,1Sc16**
+- Working scientifically: Gathering and recording data to help in answering questions **1Sc16**
+- Plants: Identify and name a variety of common wild and garden plants, including deciduous and evergreen trees **1Sc1,1Sc2^**
+- Plants: Identify and describe the basic structure of a variety of common flowering plants, including trees **1Sc3^**
+- Animals, including humans: Identify and name a variety of common animals including fish, amphibians, reptiles, birds and mammals **1Sc4**
+- Animals, including humans: Identify and name a variety of common animals that are carnivores, herbivores and omnivores **1Sc5**
+- Animals, including humans: Describe and compare the structure of a variety of common animals (fish, amphibians, reptiles, birds and mammals including pets) **1Sc6**
+- Animals, including humans: Identify, name, draw and label the basic parts of the human body and say which part of the body is associated with each sense **1Sc7,1Sc8^**
+- Everyday materials: Distinguish between an object and the material from which it is made **1Sc9**
+- Everyday materials: Identify and name a variety of everyday materials, including wood, plastic, glass, metal, water, and rock **1Sc10^**
+- Everyday materials: Describe the simple physical properties of a variety of everyday materials **1Sc11^**
+- Everyday materials: Compare and group together a variety of everyday materials on the basis of their simple physical properties **1Sc12^**
+- Seasonal changes: Observe changes across the 4 seasons **1Sc13^**
+- Seasonal changes: Observe and describe weather associated with the seasons and how day length varies **1Sc14^**
+
+## Tests on the screen
+
+This is a model on the screen. The program works out the numbers with a rule. It is not a real experiment.
+
+- **Keep Teddy dry** (1Sc12): Which material keeps Teddy dry in the rain?  Things to change: Material (paper, cloth, plastic, foil); Water (1 spoon, 5 spoons).
+- **How long is the day?** (1Sc14): In which month is the day longest in London?  Things to change: Month (December, March, June, September).
+
+## Real experiments
+
+This is a real experiment. Do it away from the screen, with a grown-up. The app cannot see it, so your own notes matter.
+
+- **Leaf walk** (1Sc1): How many kinds of leaf can we find? Safety: Do not eat any plants or berries. Wash your hands after. Needs: a bag, paper and crayons. Steps: Go for a walk with a grown-up. Pick up five different leaves from the ground. Look closely. Are they long, round or spiky? Put them in groups, and draw one from each group.
+- **Real waterproof test** (1Sc16): Which material is waterproof? Safety: Work on a tray, and dry the floor. Needs: a cup, small pieces of paper, cloth, foil and a plastic bag, a spoon and water. Steps: Say what you think will happen. Put one material over the cup. Put 3 spoons of water on it, and wait for one minute. Look inside the cup. Is there water? Do the same with each material.
+- **Weather diary** (1Sc14): What is the weather like this week? Safety: Never look straight at the Sun. Needs: paper, a pencil. Steps: Look out of the window at the same time each day. Draw the weather: sun, cloud, rain or wind. Do this for seven days. Count: which weather did you see most?
+- **What is in the bag?** (1Sc8): Can you tell what a thing is by touch only? Safety: A grown-up chooses the things. Nothing sharp, hot or very small. Needs: a bag you cannot see through, five safe things from home. Steps: A grown-up puts one thing in the bag. Put your hand in. Do not look. Say what it feels like: hard, soft, smooth or rough. Say what you think it is. Then look.
+
+## Every Science game question
+
+- Tap all the materials. Right: rock, plastic, glass, metal, wood. Not right: toy car, chair, window, spoon. Clue: A material is what a thing is made of. Why: A chair is an object. Wood is a material.
+- Tap all the parts of a plant. Right: leaf, stem, root, petal. Not right: wing, wheel, fin, brick. Clue: Think of a flower from the top down to the soil. Why: Petals, stem, leaves and roots are all parts of a plant.
+- Tap all the reptiles. Right: snake, crocodile, tortoise, lizard. Not right: fish, robin, frog, mouse, duck. Clue: Reptiles have dry, scaly skin. Why: A frog has wet skin. It is an amphibian.
+- Tap all the herbivores. Right: cow, rabbit, sheep, horse. Not right: shark, eagle, fox, lion, cat. Clue: Herbivores eat only plants. Why: Cows, rabbits, sheep and horses eat grass and other plants.
+- Tap all the evergreen trees. Right: holly, pine. Not right: beech, apple tree, oak, horse chestnut. Clue: Evergreen trees keep green leaves in winter. Why: Holly and pine are green all year. The others lose their leaves in autumn.
+- Tap all the things that are bendy. Right: rubber band, sock, paper. Not right: stone, brick, metal key, glass jar. Clue: Think: could you bend it with your hands? Why: A brick, a stone, a glass jar and a metal key are stiff.
+- What happens to an apple tree? Start with spring. **Answer: white flowers green leaves and small apples red leaves fall bare branches**. Clue: Think: spring, summer, autumn, winter. Why: white flowers, then green leaves and small apples, then red leaves fall, then bare branches.
+- Put the seasons in order. Start with spring. **Answer: spring summer autumn winter**. Clue: Flowers come out, then it is hot, then leaves fall, then it is cold. Why: spring, then summer, then autumn, then winter.
+- Go from the top of the plant to the bottom. **Answer: flower stem roots**. Clue: The roots are under the soil. Why: flower, then stem, then roots.
+- Go from the top of your body to the bottom. **Answer: head neck knee foot**. Clue: Touch each part as you say it. Why: head, then neck, then knee, then foot.
+- Put the steps of a test in order. **Answer: ask a question do the test write what you saw**. Clue: You need a question before you can test it. Why: ask a question, then do the test, then write what you saw.
+- A lion is a herbivore. **Answer: Not true**. Clue: What does a lion eat? Why: A lion eats meat. It is a carnivore.
+- A fish has fins. **Answer: True**. Clue: What helps a fish to swim? Why: Fins help a fish to swim and steer.
+- Glass can be transparent. **Answer: True**. Clue: What are windows made of? Why: You can see through clear glass.
+- In Britain, winter days are longer than summer days. **Answer: Not true**. Clue: When is it dark early? Why: Winter days are short. Summer days are long.
+- A spoon can be made of wood or metal. **Answer: True**. Clue: Think of spoons in the kitchen. Why: The object is the same. The material can be different.
+- You smell with your ears. **Answer: Not true**. Clue: Point to the part of you that smells a flower. Why: You smell with your nose. You hear with your ears.
+- Paper is a good material for a rain coat. **Answer: Not true**. Clue: What happens to paper in the rain? Why: Paper gets wet and tears. Plastic is waterproof.
+- Many trees lose their leaves in autumn. **Answer: True**. Clue: What do you see on the ground in autumn? Why: Deciduous trees lose their leaves in autumn.
+- Tap all the birds. Right: penguin, eagle, owl, duck. Not right: lizard, frog, shark, cat, bat. Clue: All birds have feathers. Why: A penguin cannot fly, but it has feathers. A bat can fly, but it has fur.
+- Tap all the mammals. Right: cow, cat, whale, horse, dog. Not right: duck, goldfish, frog, snake, eagle. Clue: Mammals have hair or fur, and they drink milk when they are babies. Why: A whale lives in the sea, but it is a mammal. It breathes air and feeds its baby milk.
+- Put these days in order. Start with the shortest day. **Answer: a day in December a day in March a day in June**. Clue: In Britain, winter days are short and summer days are long. Why: a day in December, then a day in March, then a day in June.
+- Roots grow at the top of a plant. **Answer: Not true**. Clue: Where is the water in the soil? Why: Roots grow down into the soil and take in water.
+- A pine tree is green in winter. **Answer: True**. Clue: Is it an evergreen tree? Why: Pine is an evergreen tree.
+- A whale is a fish. **Answer: Not true**. Clue: How does it breathe, and what does its baby drink? Why: A whale is a mammal. It breathes air, and its baby drinks milk.
+
+## Science story
+
+**One tree, four seasons** (1Sc13)
+
+1. It is spring. The tree has white flowers and small new leaves.
+2. It is summer. The days are long and warm. The tree is full of green leaves.
+3. It is autumn. The leaves turn red and brown, and they fall.
+4. It is winter. The days are short and cold. The branches are bare.
+5. Then spring comes back, and it all begins again.
+
+<!-- science end -->

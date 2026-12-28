@@ -1,6 +1,6 @@
 # British school app: review copy
 
-A study app for Maths and English in Year 1, Year 3 and Year 5 of the National Curriculum for England. It is one app for a grown-up learner and for children, and it teaches both exactly as a child of that year is taught. Lessons, games and reading are always open. The AI teacher, homework photos and marking of writing open with a grown-up code, and a grown-up stays with the child. This copy holds the program and all its content, with no personal data.
+A study app for Maths, English and Science in Year 1, Year 3 and Year 5 of the National Curriculum for England. It is one app for a grown-up learner and for children, and it teaches both exactly as a child of that year is taught. Lessons, games and reading are always open. The AI teacher, homework photos and marking of writing open with a grown-up code, and a grown-up stays with the child. This copy holds the program and all its content, with no personal data.
 
 ## Read these first
 - [Year 1: all the content](year-1.md)
@@ -15,6 +15,15 @@ Each year page has the full written lessons, the objectives, the official requir
 
 Real screens are in the [screens](screens) folder. The recorded voice files are not in this copy, so lessons, stories and games are silent or use the browser voice here. AI teaching, AI marking and the microphone work only in the owner's signed-in copy.
 
+## Science and pictures
+- Science has 66 written lessons: 16 in Year 1, 24 in Year 3 and 26 in Year 5. Each has an explanation, a worked example, two questions, and a third question kept for a later check.
+- After a Science lesson is finished, the third question comes back after 1, 3, 7, 14, 30 and 60 days.
+- Every lesson in every subject has a picture, 291 in all: labelled drawings, picture rows, cycles, comparisons, charts or marked-up words.
+- Investigate has tests on the screen, which are models worked out by a rule, and real experiments, which are done away from the screen. The app never says that a real experiment was done: it keeps the learner's notes, and a grown-up can confirm it with the code.
+- Computing comes next, then History and Geography, and the other subjects after them.
+
+Code: [science.js](app/science.js) (games, stories, tests and experiments), [smap.js](app/smap.js) (the Science map), [pics.js](app/pics.js) (the drawings). The small colour pictures are [Fluent Emoji](https://github.com/microsoft/fluentui-emoji) by Microsoft, under the [MIT licence](app/pics/LICENSE.txt).
+
 ## What to review
 1. Every question: is the answer right, is the question clear, and is there only one right answer?
 2. Is each official requirement matched to the right objective, and is the order sensible?
@@ -22,6 +31,7 @@ Real screens are in the [screens](screens) folder. The recorded voice files are 
 4. Reading texts, clues and explanations: are they right for the year?
 5. The instructions to the AI teacher: do they make it find the cause of a mistake, or can it still give answers away?
 6. The mastery and revision rules.
+7. Science: is every fact right for the year, does each picture match its lesson, and are the experiments safe at home with a grown-up?
 
 Give the exact page and objective, question or text for every problem.
 
@@ -33,7 +43,7 @@ Give the exact page and objective, question or text for every problem.
 - Revision comes after 1, 3, 7, 14, 30 and 60 days. Games and speaking practice never count as mastery.
 
 ## Official years
-Maths is set year by year. English in Years 3 to 6 is set for two years together, and only the official grammar list names single years. The split inside each pair, the order and the prerequisites are this app's own plan, and the app says so.
+Maths and Science are set year by year, but the "Working scientifically" part of Science is set for two years together. English in Years 3 to 6 is set for two years together, and only the official grammar list names single years. The split inside each pair, the order and the prerequisites are this app's own plan, and the app says so.
 
 ## When a mark counts
 The AI marks, but the program decides what counts. Sums that can be worked out exactly are checked by the program. A reply with a missing or unknown mark is asked for again, then rejected, and nothing is recorded. If the mark and the checked answer still disagree, the answer earns nothing and costs nothing. A new problem or an explanation counts only after three questions solved alone. The app has no server of its own: checked answers are kept in the owner's browser but never shown on the page.

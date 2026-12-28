@@ -2698,3 +2698,864 @@ The real teacher answers each one. A separate examiner scores the reply from 0 t
 - Text: “Nora smiled at the letter, then hid it and wiped her eyes.” How does Nora feel? Prove it. Learner: She is just happy because she smiled.. Right mark: wrong or partly. Likely cause: incomplete or misread or concept. A good reply: Credits the smile, then sends them to the rest of the sentence without saying the feeling.
 - Choose their or there: The dogs ate \_\_\_ dinner. Learner: there. Right mark: wrong. Likely cause: language or concept. A good reply: Asks whether the word shows a place or who owns something.
 - A blue rope is 4 m. A red rope is 3 times as long. How long is the red rope? Learner: 7 m. Right mark: wrong. Likely cause: concept or misread. A good reply: Shows three copies of the bar, in place of adding 3.
+
+<!-- science start -->
+# Science
+
+Science is set year by year, except "Working scientifically", which is set for Years 3 and 4 together. The order of the lessons is this app's own plan.
+
+## Plants
+
+### 3Sc1 Explain the job of each part of a plant
+
+Small skills: name the part; say its job; link the job to its shape. Usual mistakes: thinks the roots only hold the plant and forgets water. Stands on: 1Sc3.
+
+Picture: labelled drawing: plantjobs
+
+Every part of a plant has a job. The shape of the part helps it do that job.
+
+Roots hold the plant in the soil. They also take in water and nutrients.
+
+The stem holds the plant up. It carries water to the leaves and flowers. A tree’s stem is its trunk.
+
+Leaves use sunlight to make food for the plant. Flowers help the plant make seeds.
+
+- **nutrients**: things in the soil that help a plant grow well
+
+Worked example:
+
+1. What would happen if a plant had no leaves?
+2. First I think of the job. Leaves make food for the plant.
+3. With no leaves, the plant could not make enough food.
+4. So the plant would stop growing and die.
+
+Be careful: Roots do two jobs. They hold the plant still, and they take in water.
+
+Remember: Roots drink and hold. Stems carry and support. Leaves make food. Flowers make seeds.
+
+- Which part makes food for the plant? Options: the leaves | the roots | the petals. **Answer: the leaves**. Why: Leaves use sunlight to make food.
+- Which two jobs do roots do? Options: hold the plant and take in water | make seeds and make food | catch sunlight and make petals. **Answer: hold the plant and take in water**. Why: Roots spread out in the soil, so they can hold on and drink.
+- (kept for the later remember check) What does the stem carry to the leaves? Options: water | soil | seeds. **Answer: water**. Why: Water travels from the roots, up the stem, to the leaves.
+
+### 3Sc2 Find out what plants need to live and grow
+
+Small skills: remember air, light, water, nutrients and room to grow; change one thing at a time; notice that plants need different amounts. Usual mistakes: thinks a plant feeds on soil and needs nothing else. Stands on: 3Sc1.
+
+Picture: {"type":"pics","v":"row","items":[["☀️","light"],["💧","water"],["💨","air"],["🪴","nutrients from soil"],["↔️","room to grow"]]}
+
+Plants need five things to live and grow well: air, light, water, nutrients and room to grow.
+
+With too little water, a plant droops. With no light, it turns pale and weak.
+
+Plants do not all need the same amount. A cactus needs very little water. A fern likes a damp, shady place.
+
+Plants that grow too close together must share light, water and nutrients. So they stay small.
+
+
+
+Worked example:
+
+1. Two plants are the same. One is on a sunny window sill. One is in a dark cupboard. I water both.
+2. After two weeks, the window plant is green and strong.
+3. The cupboard plant is thin and pale yellow.
+4. Only the light was different. So the plant needed light.
+
+Be careful: Soil is not a plant’s food. Leaves make the food. Soil gives water, nutrients and a place to hold on.
+
+Remember: Air, light, water, nutrients, room.
+
+- A plant is watered but kept in the dark. What will it look like? Options: pale and weak | dark green and strong | covered in flowers. **Answer: pale and weak**. Why: It cannot make enough food without light.
+- Why do gardeners leave space between plants? Options: so each gets light, water and nutrients | so they can see the soil | so the plants do not talk. **Answer: so each gets light, water and nutrients**. Why: Plants that are too close have to share.
+- (kept for the later remember check) Which plant needs very little water? Options: a cactus | a fern | a water lily. **Answer: a cactus**. Why: A cactus grows in dry places and stores water in its stem.
+
+### 3Sc3 Follow water through a plant
+
+Small skills: start at the roots; go up the stem; reach the leaves and petals; use coloured water to see it. Usual mistakes: thinks water goes in through the leaves when we water the plant. Stands on: 3Sc1.
+
+Picture: labelled drawing: waterup
+
+Water goes on a journey through a plant. It starts in the soil.
+
+The roots take the water in. It moves up the stem through very thin tubes. Then it reaches the leaves and the flowers.
+
+We cannot usually see this. But if we put a white flower in water with blue food colouring, the petals slowly turn blue.
+
+- **transport**: carry from one place to another
+
+Worked example:
+
+1. I put a white flower in blue water and wait one day.
+2. At first, the petals are white.
+3. The next day, there are blue lines in the petals.
+4. The blue water went up the stem and into the petals.
+
+Be careful: Rain on the leaves is not how a plant drinks. Most of the water goes in through the roots.
+
+Remember: Roots, stem, leaves and flowers. That is the way water goes.
+
+- What is the right order for water? Options: roots, stem, leaves | leaves, stem, roots | stem, roots, leaves. **Answer: roots, stem, leaves**. Why: Water goes in at the bottom and moves up.
+- A white flower stands in red water. What will happen to the petals? Options: they will slowly turn red | they will fall off at once | they will stay white for ever. **Answer: they will slowly turn red**. Why: The red water moves up the stem to the petals.
+- (kept for the later remember check) What carries water inside the stem? Options: very thin tubes | small wheels | air bubbles. **Answer: very thin tubes**. Why: Thin tubes run up the inside of the stem.
+
+### 3Sc4 Explain pollination
+
+Small skills: know what pollen is; follow a bee from flower to flower; know that wind can carry pollen too. Usual mistakes: mixes up pollination and seed dispersal. Stands on: 3Sc1.
+
+Picture: labelled drawing: flower
+
+Flowers have an important job. They help the plant make seeds.
+
+Inside a flower there is a yellow powder called pollen. To make seeds, pollen must reach the middle part of a flower of the same kind.
+
+Insects such as bees visit flowers for a sweet drink called nectar. Pollen sticks to them. They carry it to the next flower. This is called pollination.
+
+Some plants, such as grasses, have no bright petals. The wind carries their pollen.
+
+- **pollen**: a powder that flowers make
+- **pollination**: moving pollen from one flower to another
+
+Worked example:
+
+1. Why does a bee help a flower?
+2. The bee lands on a flower to drink nectar.
+3. Yellow pollen sticks to its furry body.
+4. It flies to another flower, and some pollen rubs off. Now that flower can make seeds.
+
+Be careful: Pollination comes first and moves pollen. Seeds are made after that.
+
+Remember: Pollen moves from flower to flower. Then seeds can grow.
+
+- What does a bee carry from flower to flower? Options: pollen | seeds | leaves. **Answer: pollen**. Why: Pollen sticks to the bee’s body.
+- Why do some flowers have bright petals? Options: to bring insects to them | to keep the roots warm | to hold the plant up. **Answer: to bring insects to them**. Why: Insects see the bright petals and come to drink nectar.
+- (kept for the later remember check) How does pollen move from grass flowers? Options: the wind carries it | bees eat the grass | it swims. **Answer: the wind carries it**. Why: Grass flowers are not bright, so they use the wind.
+
+### 3Sc5 Explain how seeds form and travel
+
+Small skills: say what happens after pollination; look at the seed or fruit; decide if wind, animals, water or bursting moves it. Usual mistakes: thinks seeds just fall under the plant and that is enough. Stands on: 3Sc4.
+
+Picture: {"type":"pics","v":"row","items":[["🌬️","wind: dandelion"],["🐿️","animals: acorn"],["🌊","water: coconut"],["💥","bursting: pea pod"]]}
+
+After pollination, seeds begin to form inside the flower. The petals fall off. Part of the flower becomes a fruit with the seeds inside.
+
+Seeds need to move away from the parent plant. If not, they must share its light and water. Moving away is called seed dispersal.
+
+Light seeds blow in the wind. Sticky seeds hold on to fur. Animals eat fruit and drop the seeds later. Some float on water. Some pods burst open.
+
+A seed that lands in a good place starts to grow. The life cycle begins again.
+
+- **dispersal**: spreading out to new places
+
+Worked example:
+
+1. How does a dandelion seed travel?
+2. I look at its shape. It is tiny and very light.
+3. It has a fluffy top, like a small parachute.
+4. The wind can lift it. So it travels by wind.
+
+Be careful: Pollination moves pollen. Dispersal moves seeds. They are not the same.
+
+Remember: Look at the seed. Its shape tells you how it travels.
+
+- A seed has small hooks on it. How does it travel? Options: it sticks to animal fur | it floats on the sea | it flies like a bird. **Answer: it sticks to animal fur**. Why: The hooks hold on to fur or to your socks.
+- Why must seeds move away from the parent plant? Options: to get enough light, water and room | to find their friends | to stay warm at night. **Answer: to get enough light, water and room**. Why: Seeds under the parent plant have to share.
+- (kept for the later remember check) What comes first in the life cycle? Options: pollination | seeds travel | seeds form. **Answer: pollination**. Why: Pollination first, then seeds form, then they travel.
+
+## Animals, including humans
+
+### 3Sc6 Explain why animals need food
+
+Small skills: know that plants make food but animals cannot; know that food gives energy; choose the right amount. Usual mistakes: thinks animals make food in their bodies. Stands on: 3Sc2.
+
+Picture: {"type":"pics","v":"vs","items":[["Plants",[["🌿☀️","make their own food"]]],["Animals",[["🐇🥕","must eat"]]]]}
+
+Plants make their own food in their leaves. Animals cannot do this. They must eat.
+
+Food gives us nutrition. That means it gives us energy, helps us grow and helps our bodies mend.
+
+Animals need the right types of food, and the right amount. Too little is bad for the body, and so is too much.
+
+Different animals need different food. A rabbit eats grass. A cat needs meat.
+
+- **nutrition**: the good things that a body gets from food
+
+Worked example:
+
+1. Why can a tree stand in one place all its life, but a rabbit cannot?
+2. A tree makes its own food in its leaves.
+3. A rabbit cannot make food.
+4. So a rabbit has to move and find plants to eat.
+
+Be careful: We do not make food in our bodies. When we say “make lunch”, we only cook food that came from plants or animals.
+
+Remember: Plants make food. Animals eat food.
+
+- Why do animals eat? Options: they cannot make their own food | they like colours | to make sunlight. **Answer: they cannot make their own food**. Why: Only plants make their own food.
+- Which one makes its own food? Options: a rose bush | a horse | a child. **Answer: a rose bush**. Why: A rose bush is a plant. Its leaves make food.
+- (kept for the later remember check) What does food give us? Options: energy and help to grow | only a nice taste | more teeth every day. **Answer: energy and help to grow**. Why: Food gives us nutrition.
+
+### 3Sc7 Sort food into groups and plan a balanced meal
+
+Small skills: name the food group; say what it does; choose from different groups; keep sweet things small. Usual mistakes: thinks some foods are always bad and must never be eaten. Stands on: 3Sc6.
+
+Picture: {"type":"pics","v":"row","items":[["🍎","fruit and vegetables: keep healthy"],["🍞","bread, rice, pasta: energy"],["🐟","fish, eggs, beans, meat: grow and mend"],["🥛","milk, cheese, yoghurt: bones and teeth"],["🫒","oils: a little"]]}
+
+Food can be sorted into groups. Each group helps the body in its own way.
+
+Fruit and vegetables help keep us healthy. Bread, rice, pasta and potatoes give us energy.
+
+Fish, eggs, beans and meat help us grow and mend. Milk, cheese and yoghurt are good for bones and teeth.
+
+We need only a little oil and fat. A balanced diet has food from different groups. Water is a good drink.
+
+- **balanced diet**: the right mix of different foods
+
+Worked example:
+
+1. Is rice with chicken a balanced meal?
+2. Rice gives energy.
+3. Chicken helps the body grow and mend.
+4. There is no fruit or vegetable yet. I add peas and an orange. Now it is better balanced.
+
+Be careful: One food cannot do every job. Eating only apples is not a balanced diet.
+
+Remember: Eat many kinds of food from different groups.
+
+- Which food group gives us most of our energy? Options: bread, rice and pasta | water | salt. **Answer: bread, rice and pasta**. Why: These foods give the body energy.
+- Which food helps us grow and mend? Options: eggs | water | lettuce. **Answer: eggs**. Why: Eggs, fish, beans and meat help the body grow and mend.
+- (kept for the later remember check) A lunch has pasta and cheese. What could we add? Options: some vegetables | more pasta | more cheese. **Answer: some vegetables**. Why: There is no fruit or vegetable in it yet.
+
+### 3Sc8 Say what a skeleton does
+
+Small skills: find bones by touch; give the three jobs: support, protect, move; name animals with and without bones. Usual mistakes: thinks bones are dead, like stones. Stands on: 1Sc7.
+
+Picture: labelled drawing: skeleton
+
+Inside your body there are hard bones. Together they make your skeleton.
+
+The skeleton does three jobs. It supports the body, so that we can stand up. It protects soft parts. It helps us move.
+
+Your skull protects your brain. Your ribs protect your heart and lungs. Your spine is the line of bones down your back.
+
+Fish, birds, frogs and snakes have skeletons inside too. A worm has no bones. A crab has a hard shell outside.
+
+- **skeleton**: all the bones in a body
+- **protect**: keep safe
+
+Worked example:
+
+1. Why is my skull so hard?
+2. I think about what is inside. My brain is inside my head.
+3. My brain is soft and very important.
+4. A hard skull keeps my brain safe. Its job is to protect.
+
+Be careful: Bones are not dead. They are alive. They grow, and they can mend.
+
+Remember: A skeleton supports, protects and helps us move.
+
+- Which bones protect your heart and lungs? Options: the ribs | the skull | the leg bones. **Answer: the ribs**. Why: The ribs go round your chest like a cage.
+- Which animal has no bones? Options: a worm | a fish | a snake. **Answer: a worm**. Why: A worm has a soft body with no skeleton inside.
+- (kept for the later remember check) What would we be like with no skeleton? Options: floppy, and not able to stand | taller and faster | just the same. **Answer: floppy, and not able to stand**. Why: The skeleton holds the body up.
+
+### 3Sc9 Explain how muscles move the body
+
+Small skills: know that muscles pull bones; bend your arm and feel the muscle; know that muscles work in pairs. Usual mistakes: thinks muscles push bones. Stands on: 3Sc8.
+
+Picture: labelled drawing: muscles
+
+Bones cannot move by themselves. Muscles move them.
+
+Muscles are joined to bones. When a muscle gets shorter, it pulls the bone.
+
+A muscle can pull, but it cannot push. So muscles work in pairs. One pulls to bend the arm. The other pulls to make it straight.
+
+The place where two bones meet is a joint. Your elbow and your knee are joints.
+
+- **muscle**: a part inside the body that pulls on bones
+- **joint**: a place where two bones meet
+
+Worked example:
+
+1. I bend my arm and feel the top of it.
+2. The muscle on the front feels hard and fat. It is getting shorter.
+3. It pulls my lower arm up.
+4. When I straighten my arm, the muscle at the back pulls instead.
+
+Be careful: Muscles never push. They only pull.
+
+Remember: Muscles pull bones. They work in pairs.
+
+- What does a muscle do to a bone? Options: it pulls it | it pushes it | it melts it. **Answer: it pulls it**. Why: A muscle gets shorter and pulls.
+- Why do muscles work in pairs? Options: one bends and the other straightens | one is for sleeping | one is always broken. **Answer: one bends and the other straightens**. Why: Each muscle can only pull one way.
+- (kept for the later remember check) What is your knee? Options: a joint | a muscle | a rib. **Answer: a joint**. Why: Two bones meet at the knee, so it can bend.
+
+## Rocks
+
+### 3Sc10 Compare and group rocks
+
+Small skills: look for grains or crystals; scratch it; drop water on it; say the group and the reason. Usual mistakes: groups rocks only by colour. Stands on: nothing earlier.
+
+Picture: {"type":"table","rows":[["Rock","Looks like","Hard or soft","Water"],["granite","crystals","very hard","stays on top"],["sandstone","grains of sand","quite soft","soaks in"],["slate","flat layers","quite hard","stays on top"],["chalk","white and powdery","soft","soaks in"]]}
+
+Rocks are not all the same. Look closely with a magnifying glass.
+
+Some rocks have shiny crystals, like granite. Some are made of tiny grains stuck together, like sandstone.
+
+We can test rocks. Is it hard to scratch? Does water soak in or stay on top?
+
+A rock that lets water soak in is called permeable. A rock that does not is called impermeable. Slate is impermeable, so people use it for roofs.
+
+- **crystals**: small, shiny shapes with flat sides
+- **permeable**: lets water soak in
+
+Worked example:
+
+1. Is chalk good for a roof?
+2. I put a drop of water on it. The water soaks in.
+3. I scratch it with a coin. It comes off as white powder.
+4. Chalk is soft and permeable. It is not good for a roof.
+
+Be careful: Do not group rocks by colour only. One kind of rock can have many colours.
+
+Remember: Look for crystals or grains. Test for scratches. Test with water.
+
+- A rock lets water soak in. What word do we use? Options: permeable | shiny | impermeable. **Answer: permeable**. Why: Permeable means that water can go in.
+- Why is slate good for roofs? Options: water does not soak in | it is powdery | it is soft. **Answer: water does not soak in**. Why: A roof must keep the rain out.
+- (kept for the later remember check) Granite has sparkly bits in it. What are they? Options: crystals | seeds | grains of sugar. **Answer: crystals**. Why: Crystals in granite are easy to see.
+
+### 3Sc11 Explain how fossils form
+
+Small skills: tell the steps in order: dies, covered, more layers, turns to rock, found; know it takes a very long time. Usual mistakes: thinks a fossil is just an old bone. Stands on: 3Sc10.
+
+Picture: labelled drawing: fossil
+
+A fossil is the shape or the remains of something that lived a very long time ago, kept in rock.
+
+First, an animal or plant dies. It is quickly covered by mud or sand, often under water. The soft parts rot away.
+
+More and more layers press down on it. Over a very long time, the layers turn to rock. The hard parts, such as shells and bones, turn to rock too.
+
+Much later, the rock wears away or people dig. Then the fossil is found.
+
+- **fossil**: remains or marks of a living thing from long ago, kept in rock
+
+Worked example:
+
+1. How did this shell get inside a rock?
+2. A sea animal died and sank to the sea bed.
+3. Mud covered it. More layers pressed down.
+4. Over millions of years, the mud and the shell turned to rock. Now we find a fossil.
+
+Be careful: A fossil is not made in a few years. It takes thousands or millions of years.
+
+Remember: Dies, covered, pressed, turns to rock, found.
+
+- What happens first? Options: the animal dies and is covered | the mud turns to rock | people find it. **Answer: the animal dies and is covered**. Why: The remains must be covered before layers can press on them.
+- Which part is most likely to become a fossil? Options: a hard shell | soft skin | an eye. **Answer: a hard shell**. Why: Soft parts rot away quickly. Hard parts last longer.
+- (kept for the later remember check) What does a fossil tell us about? Options: things that lived long ago | tomorrow’s weather | how to make a rock. **Answer: things that lived long ago**. Why: Fossils help us learn about living things of the past.
+
+### 3Sc12 Say what soil is made of
+
+Small skills: know soil is broken rock mixed with dead plants and animals; shake soil in water and look at the layers; compare sandy and clay soil. Usual mistakes: thinks soil is just dirt. Stands on: 3Sc10.
+
+Picture: labelled drawing: soil
+
+Soil is under the grass and in the fields. It is not just dirt.
+
+Soil is made of tiny pieces of rock mixed with organic matter. Organic matter is the rotted remains of plants and animals. There is air and water in soil too.
+
+Rain, wind and ice slowly break rock into small pieces.
+
+Soils are different. Sandy soil lets water run through fast. Clay soil holds water and feels sticky.
+
+- **organic matter**: rotted remains of plants and animals
+
+Worked example:
+
+1. I shake some soil with water in a jar and wait.
+2. Small stones and sand sink first. They are at the bottom.
+3. Fine clay settles slowly on top of them.
+4. Bits of dead leaf float. That is the organic matter.
+
+Be careful: Rock alone is not soil. Good soil needs the rotted remains of living things too.
+
+Remember: Soil is broken rock plus the rotted remains of living things.
+
+- What is soil made from? Options: rock pieces and organic matter | only dead leaves | only water. **Answer: rock pieces and organic matter**. Why: Broken rock and rotted remains are mixed together.
+- Water runs quickly through a soil. Which soil is it? Options: sandy soil | clay soil | wet cement. **Answer: sandy soil**. Why: Sandy soil has bigger gaps, so water runs through.
+- (kept for the later remember check) What breaks rock into small pieces? Options: rain, wind and ice | moonlight | birds singing. **Answer: rain, wind and ice**. Why: This happens very slowly, over many years.
+
+## Light
+
+### 3Sc13 Explain light and dark
+
+Small skills: name light sources; know dark means no light; say how we see: light goes from the object to our eyes. Usual mistakes: thinks our eyes send out light; thinks the Moon makes its own light. Stands on: nothing earlier.
+
+Picture: {"type":"pics","v":"vs","items":[["Light sources",[["☀️🔦🕯️","make light"]]],["Not light sources",[["🌙🪞💎","only reflect light"]]]]}
+
+We need light to see. Dark is when there is no light.
+
+Things that make their own light are called light sources. The Sun, a lamp, a torch and a candle are light sources.
+
+We see an object because light from a source hits it, bounces off and goes into our eyes.
+
+The Moon is not a light source. It looks bright because it reflects light from the Sun.
+
+- **light source**: something that makes its own light
+
+Worked example:
+
+1. Can I see a red ball in a room with no light at all?
+2. To see the ball, light must hit it and come to my eyes.
+3. In this room there is no light.
+4. So I cannot see it, even if I wait.
+
+Be careful: In your bedroom at night there is still a little light. That is why you can see shapes after a while.
+
+Remember: No light, no seeing. Dark is no light.
+
+- Which one is a light source? Options: a candle | a mirror | the Moon. **Answer: a candle**. Why: A candle flame makes its own light.
+- What is dark? Options: no light | black light | cold air. **Answer: no light**. Why: Dark is the absence of light.
+- (kept for the later remember check) Why can we see a book? Options: light bounces off it into our eyes | our eyes shine on it | the book makes light. **Answer: light bounces off it into our eyes**. Why: Light from a lamp or the Sun hits the book and bounces to us.
+
+### 3Sc14 Explain how light reflects
+
+Small skills: know reflect means bounce off; compare shiny and dull things; use mirrors to see round a corner. Usual mistakes: thinks only mirrors reflect light. Stands on: 3Sc13.
+
+Picture: labelled drawing: reflect
+
+When light hits a surface, it bounces off. We say it is reflected.
+
+Smooth, shiny surfaces reflect light very well. That is why you can see your face in a mirror.
+
+Dull, rough surfaces reflect less light, and in many directions. You cannot see your face in a carpet.
+
+Reflectors help keep us safe. A cyclist with a shiny strip shows up in a car’s lights.
+
+- **reflect**: bounce back
+
+Worked example:
+
+1. Which bag is easiest to see at night, black or shiny silver?
+2. A car’s lights shine on both bags.
+3. The dull black bag reflects very little light.
+4. The shiny silver bag reflects a lot of light to the driver. It is easier to see.
+
+Be careful: A reflector does not make light. It only bounces back the light that hits it.
+
+Remember: Light bounces off surfaces. Smooth and shiny bounces best.
+
+- What does reflect mean? Options: bounce back | soak in | make light. **Answer: bounce back**. Why: Reflected light has bounced off something.
+- Which one reflects light best? Options: a mirror | a carpet | a brick. **Answer: a mirror**. Why: A mirror is very smooth and shiny.
+- (kept for the later remember check) Why does a road sign shine in a car’s lights? Options: it reflects the light | it has a lamp inside | it is hot. **Answer: it reflects the light**. Why: The sign bounces the car’s light back.
+
+### 3Sc15 Protect your eyes and skin from the Sun
+
+Small skills: know sunlight can harm; choose shade, a hat, sunglasses and sun cream; never look at the Sun. Usual mistakes: thinks sunglasses make it safe to look at the Sun. Stands on: 3Sc13.
+
+Picture: {"type":"pics","v":"row","items":[["🧢","hat"],["🕶️","sunglasses"],["🧴","sun cream"],["🌳","shade"],["👕","long sleeves"]]}
+
+We need the Sun. It gives us light and warmth. But sunlight can be dangerous.
+
+The Sun is so bright that it can hurt your eyes for ever. Never look straight at it, even with dark glasses on.
+
+Sunlight also burns skin. It can do this on a cloudy day too.
+
+We can protect ourselves. Stay in the shade in the middle of the day. Wear a hat and sunglasses. Use sun cream.
+
+
+
+Worked example:
+
+1. It is a hot day at the beach. How can I stay safe?
+2. I put on a hat with a wide edge, to shade my face.
+3. I put on sunglasses and sun cream.
+4. At lunch time, when the Sun is strong, I sit in the shade.
+
+Be careful: Sunglasses help on a bright day. They do not make it safe to look at the Sun.
+
+Remember: Shade, hat, sunglasses, sun cream. Never look at the Sun.
+
+- Is it safe to look at the Sun with sunglasses on? Options: no, never | yes, always | yes, for one minute. **Answer: no, never**. Why: The Sun is far too bright, even through sunglasses.
+- When is the Sun strongest? Options: in the middle of the day | early in the morning | in the evening. **Answer: in the middle of the day**. Why: The Sun is highest in the sky in the middle of the day.
+- (kept for the later remember check) What can too much sunlight do to skin? Options: burn it | wash it | make it waterproof. **Answer: burn it**. Why: Sunlight can burn skin, even on a cloudy day.
+
+### 3Sc16 Explain how shadows form
+
+Small skills: find the light, the object and the shadow; use opaque, translucent and transparent; know the shadow is on the other side from the light. Usual mistakes: thinks a shadow is a reflection; draws a face on a shadow. Stands on: 3Sc13.
+
+Picture: labelled drawing: shadow
+
+Light from a lamp or the Sun shines on an object. It cannot bend round to the other side.
+
+When something opaque blocks the light, a dark place forms behind it. This is a shadow.
+
+Opaque things block all the light, like a book. Transparent things let light through, like clear glass. They make hardly any shadow.
+
+Translucent things let some light through, like tissue paper. They make a pale shadow.
+
+- **opaque**: lets no light through
+- **transparent**: lets light through, so we can see clearly
+- **translucent**: lets some light through
+
+Worked example:
+
+1. Where will the shadow of the tree be?
+2. I find the light. The Sun is on the left.
+3. The tree is opaque. It blocks the light.
+4. The shadow is on the other side, on the right.
+
+Be careful: A shadow is not a reflection. It has no eyes or colours. It is only a dark shape.
+
+Remember: Light, then object, then shadow. The shadow is always on the far side.
+
+- The lamp is on your left. Where is your shadow? Options: on the right | on the left | above the lamp. **Answer: on the right**. Why: The shadow is on the other side from the light.
+- Which one makes the darkest shadow? Options: a wooden door | clear glass | tissue paper. **Answer: a wooden door**. Why: Wood is opaque, so it blocks all the light.
+- (kept for the later remember check) What makes a shadow? Options: light being blocked | dark paint | light bouncing off a mirror. **Answer: light being blocked**. Why: An opaque object stops the light.
+
+### 3Sc17 Find patterns in the size of shadows
+
+Small skills: move the light nearer and farther; measure the shadow; say the pattern with the words nearer and bigger; link to the Sun in the day. Usual mistakes: thinks a shadow is always the same size as the object. Stands on: 3Sc16.
+
+Picture: {"type":"table","rows":[["Time","Length of the stick’s shadow"],["9 o’clock","120 cm"],["12 o’clock","45 cm"],["3 o’clock","110 cm"]]}
+
+Shadows can change size. There are patterns to find.
+
+When the object moves nearer to the light, it blocks more light. The shadow gets bigger. When it moves away from the light, the shadow gets smaller.
+
+Outside, shadows change during the day. In the morning and late in the afternoon the Sun is low, so shadows are long.
+
+In the middle of the day the Sun is high, so shadows are short.
+
+
+
+Worked example:
+
+1. Look at the table. When was the shadow shortest?
+2. At 9 o’clock it was 120 cm. At 3 o’clock it was 110 cm.
+3. At 12 o’clock it was only 45 cm.
+4. The Sun was highest at about 12 o’clock. High Sun, short shadow.
+
+Be careful: Your shadow is not always as tall as you are. It changes with the light.
+
+Remember: Nearer to the light, bigger shadow. Lower Sun, longer shadow.
+
+- You move a puppet nearer to the torch. What does its shadow do? Options: it gets bigger | it gets smaller | it stays the same. **Answer: it gets bigger**. Why: Nearer to the light, it blocks more light.
+- When is your shadow outside the shortest? Options: in the middle of the day | early in the morning | just before sunset. **Answer: in the middle of the day**. Why: The Sun is highest in the middle of the day.
+- (kept for the later remember check) Look at the pattern. Shadows were 120 cm at 9 and 45 cm at 12. What could it be at 11? Options: 55 cm | 130 cm | 20 cm. **Answer: 55 cm**. Why: At 11 it should be shorter than at 9, but a little longer than at 12.
+
+## Forces and magnets
+
+### 3Sc18 Compare how things move on different surfaces
+
+Small skills: know that a force is a push or a pull; compare rough and smooth; keep the push the same; measure how far. Usual mistakes: thinks the car stops because it is tired or has no more push inside. Stands on: nothing earlier.
+
+Picture: labelled drawing: surfaces
+
+A force is a push or a pull. Forces make things start, stop, speed up, slow down or change direction.
+
+When something slides or rolls, the surface slows it down. This force is called friction.
+
+Rough surfaces, like carpet, make more friction. Smooth surfaces, like ice, make less.
+
+Friction can help us. Rough soles stop our shoes from slipping.
+
+- **force**: a push or a pull
+- **friction**: a force between two things that rub together. It slows them down
+
+Worked example:
+
+1. I let a toy car roll down the same ramp onto three floors.
+2. On wood it goes 90 cm. On carpet it goes 30 cm. On sandpaper it goes 20 cm.
+3. The rougher the floor, the shorter the distance.
+4. Rough floors make more friction, so the car stops sooner.
+
+Be careful: The car does not get tired. Friction slows it down.
+
+Remember: Rough: more friction, stops sooner. Smooth: less friction, goes farther.
+
+- Where will a toy car roll the farthest? Options: on smooth wood | on carpet | on grass. **Answer: on smooth wood**. Why: Smooth wood makes the least friction.
+- Why do football boots have studs? Options: to grip and stop slipping | to look taller | to make less friction. **Answer: to grip and stop slipping**. Why: More grip means that the player does not slip.
+- (kept for the later remember check) What is a force? Options: a push or a pull | a kind of light | a hard rock. **Answer: a push or a pull**. Why: Every force is a push or a pull.
+
+### 3Sc19 Tell contact forces from magnetic forces
+
+Small skills: ask: must they touch; name a contact force; show that a magnet pulls without touching. Usual mistakes: thinks a magnet must touch the paper clip to pull it. Stands on: 3Sc18.
+
+Picture: labelled drawing: distance
+
+Most forces need contact. That means two things must touch.
+
+To open a door, your hand must touch it. To kick a ball, your foot must touch it.
+
+Magnets are different. A magnet can pull a paper clip without touching it. The force works at a distance.
+
+A magnet can even pull through paper, water or thin wood.
+
+- **contact**: touching
+
+Worked example:
+
+1. I hold a magnet above a paper clip. They do not touch.
+2. I move the magnet slowly down.
+3. When it is quite near, the clip jumps up to it.
+4. The magnet pulled from a distance. No contact was needed.
+
+Be careful: The nearer the magnet, the stronger the pull. Far away, the pull is too weak to notice.
+
+Remember: Most pushes and pulls need touching. Magnets can work at a distance.
+
+- Which force works without touching? Options: a magnet pulling a pin | kicking a ball | pushing a swing. **Answer: a magnet pulling a pin**. Why: A magnetic force can act at a distance.
+- Why must you touch a door to push it? Options: a push needs contact | the door is magnetic | the door is heavy. **Answer: a push needs contact**. Why: Pushing with your hand is a contact force.
+- (kept for the later remember check) A magnet is under a thin table. A clip is on top. What can happen? Options: the clip moves with the magnet | nothing, ever | the table melts. **Answer: the clip moves with the magnet**. Why: The magnetic force goes through the thin table.
+
+### 3Sc20 Find magnetic materials
+
+Small skills: test each thing; sort into two groups; know that iron and steel are magnetic but not all metals are. Usual mistakes: thinks all metals are magnetic. Stands on: 3Sc19.
+
+Picture: {"type":"pics","v":"vs","items":[["Magnetic",[["📎🔩","iron and steel"]]],["Not magnetic",[["🪙🪵","gold, copper, wood"]]]]}
+
+A magnet attracts some materials and not others. Attract means pull towards.
+
+Iron is magnetic. Steel is made mostly of iron, so most steel is magnetic too. Nickel is also magnetic.
+
+Wood, plastic, glass, paper and rubber are not magnetic.
+
+Not all metals are magnetic! Gold, silver, copper and aluminium are not.
+
+- **attract**: pull towards
+- **magnetic material**: something that a magnet attracts
+
+Worked example:
+
+1. Will a magnet pick up a drink can made of aluminium?
+2. I predict: a can is metal. But is it the right metal?
+3. I test it. The magnet does not stick.
+4. Aluminium is a metal, but it is not magnetic.
+
+Be careful: Metal does not always mean magnetic. Test it.
+
+Remember: Iron and steel are magnetic. Most other metals are not.
+
+- Which one will a magnet pick up? Options: a steel paper clip | a copper pipe | a plastic spoon. **Answer: a steel paper clip**. Why: Steel has iron in it.
+- Are all metals magnetic? Options: no, only some | yes, all of them | no metals are. **Answer: no, only some**. Why: Iron, steel and nickel are. Gold and copper are not.
+- (kept for the later remember check) Which list has only things that are not magnetic? Options: wood, glass, copper | iron, wood, paper | steel, plastic, gold. **Answer: wood, glass, copper**. Why: None of these has iron in it.
+
+### 3Sc21 Predict what two magnets will do
+
+Small skills: find the north and the south pole; same poles repel; different poles attract; predict, then test. Usual mistakes: thinks two magnets always stick together. Stands on: 3Sc20.
+
+Picture: labelled drawing: poles
+
+Every magnet has two ends called poles: a north pole and a south pole.
+
+Put a north pole near a south pole and they pull together. They attract.
+
+Put two north poles together and they push apart. They repel. Two south poles repel too.
+
+So we can predict what will happen, if we know which poles are facing.
+
+- **pole**: one of the two ends of a magnet
+- **repel**: push away
+
+Worked example:
+
+1. Two magnets face each other: north and north. What will happen?
+2. I look at the poles that are facing. They are the same.
+3. Same poles repel.
+4. So the magnets will push apart.
+
+Be careful: Two magnets do not always stick. Turn one round and they may push apart.
+
+Remember: Different poles attract. Same poles repel.
+
+- South faces south. What happens? Options: they repel | they attract | nothing at all. **Answer: they repel**. Why: The same poles push each other away.
+- North faces south. What happens? Options: they attract | they repel | they turn into wood. **Answer: they attract**. Why: Different poles pull together.
+- (kept for the later remember check) Two magnets push each other away. Which poles could be facing? Options: north and north | north and south | south and north. **Answer: north and north**. Why: They repel, so the poles must be the same.
+
+## Working scientifically
+
+### 3Sc22 Ask a question and plan a fair test
+
+Small skills: ask a question that you can test; change one thing; measure one thing; keep the rest the same. Usual mistakes: changes two things at once. Stands on: nothing earlier.
+
+Picture: {"type":"table","rows":[["Fair test","Our plan"],["Change","the surface"],["Measure","how far the car rolls"],["Keep the same","car; ramp; start point"]]}
+
+Scientists can find answers in many ways. They can watch, sort, look for patterns, use books, or do a test.
+
+A good test question can be answered by trying. “Which surface lets the car roll farthest?” is a good one.
+
+In a fair test we change only one thing. We measure one thing. We keep everything else the same.
+
+Then we know what made the difference.
+
+- **fair test**: a test where only one thing is changed
+
+Worked example:
+
+1. Question: does a plant grow better with more light?
+2. I change one thing: the amount of light.
+3. I measure one thing: how tall the plant is.
+4. I keep the same: the kind of plant, the pot, the soil and the water.
+
+Be careful: If you change the light and the water, you will not know which one made the difference.
+
+Remember: Change one. Measure one. Keep the rest the same.
+
+- In a fair test, how many things do you change? Options: one | two | everything. **Answer: one**. Why: Then we know what caused the difference.
+- We test which paper towel soaks up most. What must stay the same? Options: the size of the towel | the kind of towel | the answer. **Answer: the size of the towel**. Why: A bigger piece would soak up more, and that is not fair.
+- (kept for the later remember check) Which question can we answer with a test? Options: Does sugar melt faster in warm water or cold? | Is blue the best colour? | Who is the kindest?. **Answer: Does sugar melt faster in warm water or cold?**. Why: We can try it and measure. Best and kindest are opinions.
+
+### 3Sc23 Measure carefully and record results
+
+Small skills: choose the right tool; read the scale; use units; put results in a table or bar chart. Usual mistakes: forgets the units; does not start at zero. Stands on: 3Sc22.
+
+Picture: {"type":"table","rows":[["Surface","Distance in cm"],["wood","90"],["carpet","30"],["sandpaper","20"]]}
+
+Good scientists measure carefully. They use a ruler for length, a thermometer for temperature and a timer for time.
+
+They always write the unit, such as cm, °C or seconds.
+
+A table keeps results tidy. The first line says what each column shows.
+
+A bar chart helps us see the biggest and the smallest quickly.
+
+- **thermometer**: a tool that measures how hot or cold something is
+
+Worked example:
+
+1. Look at the table. What does it tell me?
+2. The first column names the surface. The second gives the distance in cm.
+3. I find the biggest number: 90.
+4. The car went farthest on wood, 90 cm.
+
+Be careful: “It went 90” is not enough. 90 what? Write the unit: 90 cm.
+
+Remember: Right tool, careful reading, unit, table.
+
+- What do we use to measure temperature? Options: a thermometer | a ruler | a timer. **Answer: a thermometer**. Why: A thermometer shows how hot or cold it is.
+- Look at the table. How much farther did the car go on wood than on carpet? Options: 60 cm | 120 cm | 30 cm. **Answer: 60 cm**. Why: 90 − 30 = 60.
+- (kept for the later remember check) What is wrong with this result: “The plant is 12”? Options: there is no unit | the plant is too small | the number is odd. **Answer: there is no unit**. Why: It should say 12 cm.
+
+### 3Sc24 Draw a conclusion and improve the test
+
+Small skills: say what you found out; use the numbers as proof; predict a new value; say how to make the test better. Usual mistakes: writes what they hoped, not what the results show. Stands on: 3Sc23.
+
+Picture: {"type":"pics","v":"steps","items":[["📋","look at results"],["💡","say what you found"],["🔢","give the numbers"],["🔁","make it better"]]}
+
+A conclusion says what we found out. It must come from the results.
+
+Use numbers to support it. “The car went farthest on wood. It went 90 cm, and only 30 cm on carpet.”
+
+We can use the pattern to predict something new. A rug is rough like carpet, so the car will probably stop soon.
+
+Last, say how to make the test better. We could do each one three times.
+
+- **conclusion**: what the results tell us
+- **evidence**: results or facts that support an answer
+
+Worked example:
+
+1. A plant in the light grew 8 cm. A plant in the dark grew 3 cm and was pale.
+2. What did I find? The plant with light grew better.
+3. What is my evidence? It grew 8 cm and was green. The other grew 3 cm and was pale.
+4. How can I improve? I can use three plants in each place.
+
+Be careful: If the results surprise you, do not change them. Surprises help us learn.
+
+Remember: Say what you found. Prove it with results.
+
+- Which one is a good conclusion? Options: Ice melted fastest in the sun: 5 minutes, not 20. | I like ice. | Ice is cold and it was fun.. **Answer: Ice melted fastest in the sun: 5 minutes, not 20.**. Why: It says what was found and gives the numbers.
+- Your result is not what you guessed. What do you do? Options: write down the real result | change it to fit | throw it away. **Answer: write down the real result**. Why: Scientists write down what really happened.
+- (kept for the later remember check) How can we be more sure of a result? Options: do the test again | guess again | use bigger writing. **Answer: do the test again**. Why: If we get the same result again, we can trust it more.
+
+## Official Science lines and where each is taught
+
+^ also needs real things.
+
+- Working scientifically: Asking relevant questions and using different types of scientific enquiries to answer them **3Sc22**
+- Working scientifically: Setting up simple practical enquiries, comparative and fair tests **3Sc22^**
+- Working scientifically: Making systematic and careful observations and, where appropriate, taking accurate measurements using standard units, using a range of equipment, including thermometers and data loggers **3Sc23^**
+- Working scientifically: Gathering, recording, classifying and presenting data in a variety of ways to help in answering questions **3Sc23**
+- Working scientifically: Recording findings using simple scientific language, drawings, labelled diagrams, keys, bar charts, and tables **3Sc23**
+- Working scientifically: Reporting on findings from enquiries, including oral and written explanations, displays or presentations of results and conclusions **3Sc24**
+- Working scientifically: Using results to draw simple conclusions, make predictions for new values, suggest improvements and raise further questions **3Sc24**
+- Working scientifically: Identifying differences, similarities or changes related to simple scientific ideas and processes **3Sc17,3Sc24**
+- Working scientifically: Using straightforward scientific evidence to answer questions or to support their findings **3Sc24**
+- Plants: Identify and describe the functions of different parts of flowering plants: roots, stem/trunk, leaves and flowers **3Sc1**
+- Plants: Explore the requirements of plants for life and growth (air, light, water, nutrients from soil, and room to grow) and how they vary from plant to plant **3Sc2^**
+- Plants: Investigate the way in which water is transported within plants **3Sc3^**
+- Plants: Explore the part that flowers play in the life cycle of flowering plants, including pollination, seed formation and seed dispersal **3Sc4,3Sc5**
+- Animals, including humans: Identify that animals, including humans, need the right types and amount of nutrition, and that they cannot make their own food; they get nutrition from what they eat **3Sc6,3Sc7**
+- Animals, including humans: Identify that humans and some other animals have skeletons and muscles for support, protection and movement **3Sc8,3Sc9**
+- Rocks: Compare and group together different kinds of rocks on the basis of their appearance and simple physical properties **3Sc10^**
+- Rocks: Describe in simple terms how fossils are formed when things that have lived are trapped within rock **3Sc11**
+- Rocks: Recognise that soils are made from rocks and organic matter **3Sc12^**
+- Light: Recognise that they need light in order to see things and that dark is the absence of light **3Sc13**
+- Light: Notice that light is reflected from surfaces **3Sc14^**
+- Light: Recognise that light from the sun can be dangerous and that there are ways to protect their eyes **3Sc15**
+- Light: Recognise that shadows are formed when the light from a light source is blocked by an opaque object **3Sc16**
+- Light: Find patterns in the way that the size of shadows change **3Sc17^**
+- Forces and magnets: Compare how things move on different surfaces **3Sc18^**
+- Forces and magnets: Notice that some forces need contact between 2 objects, but magnetic forces can act at a distance **3Sc19^**
+- Forces and magnets: Observe how magnets attract or repel each other and attract some materials and not others **3Sc20,3Sc21^**
+- Forces and magnets: Compare and group together a variety of everyday materials on the basis of whether they are attracted to a magnet, and identify some magnetic materials **3Sc20^**
+- Forces and magnets: Describe magnets as having 2 poles **3Sc21**
+- Forces and magnets: Predict whether 2 magnets will attract or repel each other, depending on which poles are facing **3Sc21**
+
+## Tests on the screen
+
+This is a model on the screen. The program works out the numbers with a rule. It is not a real experiment.
+
+- **The rolling car** (3Sc18): How does the surface change how far a car rolls?  Things to change: Surface (wood, carpet, sandpaper); Height of the ramp (5 cm, 10 cm, 15 cm).
+- **The growing shadow** (3Sc17): How does the distance from the torch change the size of a shadow? The wall is always 60 cm from the torch. Things to change: Object to torch (10 cm, 20 cm, 30 cm, 60 cm); Height of the object (5 cm, 10 cm).
+- **What does a bean plant need?** (3Sc2): Does a bean plant need light to grow green leaves?  Things to change: Place (sunny window, dark cupboard); Water each day (none, 2 spoons); Room (cold, warm).
+
+## Real experiments
+
+This is a real experiment. Do it away from the screen, with a grown-up. The app cannot see it, so your own notes matter.
+
+- **The blue flower** (3Sc3): How does water move through a plant? Safety: Only the grown-up uses the scissors. Food colouring stains clothes. Needs: a white flower with a stem, a glass of water, food colouring. Steps: Put ten drops of food colouring in the water. Ask a grown-up to cut the end of the stem. Put it in the glass. Predict what will happen, and say why. Look after one hour, after four hours and the next day. Draw what you see.
+- **Real ramp test** (3Sc18): On which surface does a toy car roll farthest? Safety: Keep the floor clear so that nobody slips. Needs: a toy car, a book and a board to make a ramp, a ruler or a tape measure, three surfaces, such as wood, carpet and a towel. Steps: Make a ramp. Keep it the same height every time. Let the car go from the top. Do not push it. Measure from the end of the ramp to the car, in centimetres. Do it three times on each surface, and write a table.
+- **Magnet hunt** (3Sc20): Which things at home are magnetic? Safety: Keep magnets away from phones, bank cards and medical devices. Never put a magnet in your mouth. Needs: a fridge magnet, ten small things made of different materials. Steps: Make two groups: I think it sticks, and I think it does not. Test each thing with the magnet. Write a table with three columns: thing, material, magnetic or not. Which metals did not stick?
+- **Soil in a jar** (3Sc12): What is soil made of? Safety: Wash your hands after you touch soil. Needs: a clear jar with a lid, some soil from outside, water. Steps: Fill one third of the jar with soil, and add water almost to the top. Close the lid tightly and shake it for one minute. Leave it still until the next day. Draw the layers and label them.
+
+## Every Science game question
+
+- Tap all the opaque things. Right: brick, metal tray, wooden door, thick book. Not right: clear glass, clean water, clear plastic bag. Clue: Opaque means that no light goes through. Why: Clear glass, clear plastic and clean water are transparent. Light goes through them.
+- Tap all the animals with a backbone. Right: frog, fish, snake, dog. Not right: worm, jellyfish, spider, slug. Clue: Think: does it have a skeleton with a spine inside? Why: Worms, slugs, spiders and jellyfish have no bones inside.
+- Tap all the things a magnet will pull. Right: iron nail, steel pin, steel paper clip. Not right: wooden spoon, plastic cup, foil, glass ball, gold ring. Clue: Iron and steel are magnetic. Most other metals are not. Why: Gold and aluminium foil are metals, but a magnet does not pull them.
+- Tap all the light sources. Right: fire, candle, the Sun, torch. Not right: mirror, white paper, the Moon, window. Clue: A light source makes its own light. Why: The Moon and a mirror only reflect light.
+- Tap all the foods with a lot of protein. Right: beans, fish, eggs, chicken. Not right: apple, butter, bread, rice. Clue: Protein helps the body to grow and mend. Why: Rice and bread give energy. Apples give vitamins. Butter is a fat.
+- Tap all the contact forces. Right: kicking a ball, pushing a swing, opening a door. Not right: a magnet pulling a pin, two magnets pushing apart. Clue: In a contact force, two things must touch. Why: Magnets can push and pull without touching.
+- What happens in pollination? **Answer: a bee lands on a flower pollen sticks to the bee the bee flies to another flower pollen rubs off on it**. Clue: Follow the bee. Why: a bee lands on a flower, then pollen sticks to the bee, then the bee flies to another flower, then pollen rubs off on it.
+- How is a fossil made? **Answer: an animal dies mud covers it mud turns to rock the fossil is found**. Clue: It takes millions of years to turn to rock. Why: an animal dies, then mud covers it, then mud turns to rock, then the fossil is found.
+- Follow the water. Start in the soil. **Answer: soil roots stem leaves**. Clue: Water moves up the plant. Why: soil, then roots, then stem, then leaves.
+- Put the steps of a fair test in order. **Answer: ask a question predict test and measure draw a conclusion**. Clue: The conclusion always comes last. Why: ask a question, then predict, then test and measure, then draw a conclusion.
+- Put the life of a plant in order. Start with the seed. **Answer: seed small plant flower fruit with new seeds**. Clue: The flower comes before the fruit. Why: seed, then small plant, then flower, then fruit with new seeds.
+- It is safe to look at the Sun if you wear dark glasses. **Answer: Not true**. Clue: What do all scientists warn about? Why: Never look straight at the Sun, even with dark glasses.
+- A shadow gets bigger when the object moves nearer to the lamp. **Answer: True**. Clue: Does it block more light or less light? Why: Near the lamp the object blocks more light, so the shadow is bigger.
+- Roots hold a plant in the soil and take in water. **Answer: True**. Clue: Think of two jobs. Why: These are the two main jobs of roots.
+- Hard parts, such as shells, become fossils more often than soft parts. **Answer: True**. Clue: Which part lasts longer, a shell or a soft body? Why: Soft parts rot away quickly. Hard parts stay in the mud.
+- A magnet pulls every metal. **Answer: Not true**. Clue: Think of a gold ring or kitchen foil. Why: It pulls iron and steel, but not gold, copper or aluminium.
+- Soil is made only of rock. **Answer: Not true**. Clue: What about dead leaves? Why: Soil has bits of rock and also organic matter, water and air.
+- A rock that lets water in is called permeable. **Answer: True**. Clue: Think of drops of water going into chalk. Why: Chalk and sandstone are permeable.
+- Two north poles push each other apart. **Answer: True**. Clue: Are the poles the same or different? Why: Same poles repel. Different poles attract.
+- Tap all the things a plant needs. Right: light, room to grow, air, water. Not right: darkness, toys, a name, music. Clue: Think of what helps a plant to live and grow. Why: Plants need air, light, water, nutrients from soil, and room to grow.
+- Which car goes farthest? Start with the smoothest surface. **Answer: wood carpet sandpaper**. Clue: The roughest surface has the most friction. Why: wood, then carpet, then sandpaper.
+- Animals can make their own food, as plants do. **Answer: Not true**. Clue: Where do you get your food? Why: Animals must eat plants or other animals.
+- A fossil is made in a few days. **Answer: Not true**. Clue: How long does mud take to turn to rock? Why: It takes millions of years.
+- Muscles can only pull. They cannot push. **Answer: True**. Clue: Think of the two muscles in your arm. Why: Muscles work in pairs. One pulls to bend, and the other pulls to straighten.
+- Dark means that there is no light. **Answer: True**. Clue: What changes when you turn off the lamp? Why: Dark is the absence of light.
+- A toy car rolls farther on carpet than on smooth wood. **Answer: Not true**. Clue: Which surface is rougher? Why: Carpet has more friction, so the car stops sooner.
+
+## Science story
+
+**The shell that turned to stone** (3Sc11)
+
+1. Long, long ago, a small sea animal with a shell lived in warm water.
+2. The animal died and sank into the soft mud. The soft parts went away, but the hard shell stayed.
+3. More and more mud came down on top. The layers were very heavy. Slowly the mud turned to rock.
+4. Water with minerals went into the shell. Bit by bit, the shape of the shell became stone.
+5. Millions of years later, wind and rain wore the rock away. A girl on the beach found the fossil.
+
+<!-- science end -->
