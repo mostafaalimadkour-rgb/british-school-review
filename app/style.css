@@ -2,7 +2,7 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 [hidden]{display:none!important}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Andika,"Trebuchet MS",sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Andika,NaskhAr,"Trebuchet MS",sans-serif;overflow-x:clip}
 header{background:var(--blue);color:#fff;padding:22px max(5vw,16px) 0}
 header h1{font-size:clamp(28px,5vw,40px);line-height:1.1;margin:0 0 4px}header p{margin:0 0 16px}
 nav{display:flex;overflow-x:auto;gap:4px}
@@ -109,3 +109,16 @@ nav button{flex:none;background:transparent;border:0;color:#fff;border-radius:10
 
 .mbits{display:flex;gap:6px;max-width:560px;margin:14px 0}.mbit{border:2px solid var(--line);border-radius:12px;padding:8px 2px;text-align:center;min-width:0;display:grid;justify-items:center;align-content:center;gap:4px}.mbit svg{max-width:100%;height:auto}.mbit small{font-size:.82rem;line-height:1.2;overflow-wrap:anywhere}.mbit.lit{background:#ffcf3f;color:#14204a}.mdrum{display:grid;justify-items:center;gap:4px;width:100%;max-width:560px;padding:18px;margin:12px 0;touch-action:manipulation;user-select:none;-webkit-user-select:none}
 .mkeys{display:grid;grid-template-columns:repeat(auto-fit,minmax(56px,1fr));gap:8px;max-width:560px;margin:14px 0}.mkeys button{height:110px;font-size:1.3rem;font-weight:700;padding:0;touch-action:manipulation}.mpwrap{overflow-x:auto;margin:14px 0;max-width:100%}.mpiano{position:relative;display:flex;width:720px;height:190px}.wk,.bkey{padding:0;margin:0;border:2px solid #14204a;touch-action:manipulation}.wk{flex:1;background:#fff;color:#14204a;display:flex;align-items:flex-end;justify-content:center;padding-bottom:10px;border-radius:0 0 8px 8px;font-weight:700}.bkey{position:absolute;top:0;width:4.2%;height:112px;min-height:0;min-width:0;background:#14204a;border-radius:0 0 6px 6px}.mkeys .lit,.wk.lit,.bkey.lit{outline:4px solid #e07a10;outline-offset:-4px;background:#ffcf3f!important}
+/* Arabic */
+@font-face{font-family:NaskhAr;src:url(fonts/naskh-400.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0600-06FF,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:NaskhAr;src:url(fonts/naskh-700.woff2) format("woff2");font-weight:700;font-display:swap;unicode-range:U+0600-06FF,U+FB50-FDFF,U+FE70-FEFF}
+main[lang=ar]{font-size:21px;line-height:1.9}main[lang=ar] h2{font-size:32px;line-height:1.6}main[lang=ar] h3{font-size:25px;line-height:1.6}main[lang=ar] .big{font-size:29px;line-height:1.9}main[lang=ar] .tile{font-size:27px;line-height:1.7}main[lang=ar] small{font-size:17px}main[lang=ar] .pic{direction:rtl;font-size:21px}main[lang=ar] input,main[lang=ar] textarea{font-size:21px}
+.arx:not([lang=ar]) :is(p,li,h2,h3,td,b,div,span){unicode-bidi:plaintext}
+.aw{display:inline-flex;flex-direction:column;align-items:center;gap:4px}main[lang=ar] p .pb,main[lang=ar] li .pb{display:inline-flex;vertical-align:middle;margin:0 4px}
+.abr{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch;padding:12px 0;border-bottom:1px solid var(--line)}.abr:last-child{border:0}
+.abl{flex:none;width:92px;display:grid;place-items:center;font-size:58px;line-height:1.35;background:var(--yel);color:#14204a;border-radius:12px;padding-bottom:6px}.abl small{font-size:17px!important;line-height:1.3;font-weight:400}
+.abf{flex:1 1 110px;display:grid;justify-items:center;align-content:start;gap:2px;background:var(--soft);border-radius:12px;padding:6px 6px 10px;text-align:center}.abf i{font-style:normal;font-weight:700;font-size:44px;line-height:1.6;color:var(--ink)}.abf small{font-size:15px!important;line-height:1.4;color:var(--mut)}.abf i.pi{font-size:0}
+.abg{display:grid;grid-template-columns:repeat(auto-fill,minmax(72px,1fr));gap:8px;margin:12px 0}.abg .tile{display:grid;justify-items:center;padding:4px;margin:0}.abg b{font-size:36px;line-height:1.5}
+main[lang=ar] :is(ol,ul){padding:0;padding-inline-start:44px}main[lang=ar] .pic :is(td,th){font-size:20px;line-height:1.7}
+@media(max-width:640px){.abr{display:grid;grid-template-columns:1fr 1fr}.abl{grid-column:1/-1;width:auto;display:flex;justify-content:center;gap:18px;align-items:center}}
+main[lang=ar] .pic :is(figcaption,span):not(.pb,.pi){font-size:19px;line-height:1.6}

@@ -76,7 +76,7 @@ const DIA=(()=>{const K="#14204a",T=(x,y,t,a="middle",s=14,w=700,c=K)=>`<text x=
 // Drawings that belong to one lesson only. The teacher does not use them
 const DIAX=new Set(["equalsbalance","timeline200","joined","joined5","layout","letters","factortree","jugs"]);
 // Draws one of the new picture kinds, or nothing
-function drawPic(p,fmt){const card=(c,h,l="")=>`<figure class="pic ${c}" ${l?`role="img" aria-label="${pEsc(l)}"`:""}>${h}</figure>`,it=([e,t],z=64)=>`<div class="pt">${pBits(String(e??"").slice(0,24),z)}<span>${fmt(t)}</span></div>`;
+function drawPic(p,fmt){if(p.type=="letters")return drawLetters(p);const card=(c,h,l="")=>`<figure class="pic ${c}" ${l?`role="img" aria-label="${pEsc(l)}"`:""}>${h}</figure>`,it=([e,t],z=64)=>`<div class="pt">${pBits(String(e??"").slice(0,24),z)}<span>${fmt(t)}</span></div>`;
  if(p.type=="dia"&&Object.hasOwn(DIA,p.name)){const[w,h,b,l]=DIA[p.name]();return card("dia",`<svg viewBox="${typeof w=="string"?w:`0 0 ${w} ${h}`}" role="img" aria-label="${pEsc(l)}">${b}</svg>`)}
  if(p.type=="code"&&Array.isArray(p.lines)){const L=p.lines.slice(0,14).map(l=>{const m=String(l).match(/^(>*) ?(.*)$/);return[m[1].length,m[2]]}),K=s=>/^(when|define)/.test(s)?"ev":/^repeat/.test(s)?"lp":/^(if|else)/.test(s)?"if":/^(set|change|say score)/.test(s)?"vr":/^draw/.test(s)?"pr":"";let o="",d=0;for(const[n,s]of L){while(d<n){o+='<div class="cb">';d++}while(d>n){o+="</div>";d--}o+=`<div><span class="bk ${K(s)}">${fmt(s)}</span></div>`}return card("cd",o+"</div>".repeat(d))}
  // A time line, from long ago to now

@@ -1,11 +1,11 @@
 // One recorded voice for everything that is not a lesson: questions, words, stories and reading texts.
 // Each clip is a small sound inside a pack. Longer texts are put together from clips. SAYX is the list of clips, in sayx.js
 const SAYM={"?":"question mark",".":"full stop","!":"exclamation mark",",":"comma",":":"colon",";":"semicolon","“ ”":"speech marks","’":"apostrophe","<":"less than",">":"greater than","=":"equals","+":"plus","−":"minus","×":"times","÷":"divided by"};
-const sayClean=t=>String(t).replace(/\*\*/g,"").replace(/[a-z]+_+[a-z]*|_+[a-z]+/gi," ").replace(/(?:_ ?)+/g," blank ").replace(/[“”"]/g,"").replace(/[‘’]/g,"'").replace(/…/g,".").replace(/\s*\n+\s*/g," \n ").replace(/([.?!,])\.(?=\s|$)/g,"$1").replace(/[ \t]+/g," ").trim();
-const sayKey=t=>SAYM[String(t).trim()]||sayClean(t).toLowerCase().replace(/\n/g," ").replace(/\s+/g," ").replace(/[.!,;:\s]+$/,"").trim();
+const sayClean=t=>isAr(t)?arSay(t):String(t).replace(/\*\*/g,"").replace(/[a-z]+_+[a-z]*|_+[a-z]+/gi," ").replace(/(?:_ ?)+/g," blank ").replace(/[“”"]/g,"").replace(/[‘’]/g,"'").replace(/…/g,".").replace(/\s*\n+\s*/g," \n ").replace(/([.?!,])\.(?=\s|$)/g,"$1").replace(/[ \t]+/g," ").trim();
+const sayKey=t=>isAr(t)?arSay(t).replace(/\s+/g," ").replace(/[.!,;:،؛؟\s]+$/,""):SAYM[String(t).trim()]||sayClean(t).toLowerCase().replace(/\n/g," ").replace(/\s+/g," ").replace(/[.!,;:\s]+$/,"").trim();
 // A number, with its money sign, unit, fraction or time, or one sign of a sum
 const SAYN=/£?\d[\d,]*(?:\.\d+)?(?:\/\d+|:\d\d)?(?:\s?(?:cm²|m²|cm³|cm|mm|km|kg|ml|p|m|g|l|°|%)(?![\w²³]))?|[+−×÷=<>]/g;
-const sayParts=t=>sayClean(t).split(/(?<=[.?!])\s+|\s*\n\s*/).map(z=>z.trim()).filter(z=>sayKey(z)||SAYM[z]);
+const sayParts=t=>sayClean(t).split(/(?<=[.?!؟])\s+|\s*\n\s*/).map(z=>z.trim()).filter(z=>sayKey(z)||SAYM[z]);
 // Turns a text into clip names, or null when one part has no recording. need collects what is missing, for the recorder
 function sayPlan(t,has,need){const whole=k=>has(k)?[k]:null,k0=sayKey(t);if(!k0)return null;const w0=whole(k0);if(w0)return w0;
  const num=n=>{const k=sayKey(n);if(has(k))return[k];let m=n.replace(/,/g,"").match(/^(\d+)$/);if(m){const v=+m[1];if(v<=1000)return need?(need(n,k),[k]):null;if(v<1e6){const a=num(String(Math.floor(v/1000))),r=v%1000;if(!a)return null;const c=r?(r<100?"thousand and":"thousand"):"thousand",q=r?num(String(r)):[];need&&!has(c)&&need(c,c);return q&&(has(c)||need)?[...a,c,...q]:null}if(v==1e6){need?.("1 million","1000000");return need||has("1000000")?["1000000"]:null}}

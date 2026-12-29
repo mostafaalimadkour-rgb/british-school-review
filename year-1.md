@@ -2518,6 +2518,10 @@ The real teacher answers each one. A separate examiner scores the reply from 0 t
 
 
 
+
+
+
+
 <!-- science start -->
 # Science
 
@@ -3056,31 +3060,31 @@ This is a real experiment. Do it away from the screen, with a grown-up. The app 
 
 ## Every Science game question
 
-- Tap all the materials. Right: wood, rock, metal, plastic, glass. Not right: toy car, chair, spoon, window. Clue: A material is what a thing is made of. Why: A chair is an object. Wood is a material.
-- Tap all the parts of a plant. Right: leaf, petal, root, stem. Not right: wheel, brick, wing, fin. Clue: Think of a flower from the top down to the soil. Why: Petals, stem, leaves and roots are all parts of a plant.
-- Tap all the things that are bendy. Right: sock, paper, rubber band. Not right: brick, stone, metal key, glass jar. Clue: Think: could you bend it with your hands? Why: A brick, a stone, a glass jar and a metal key are stiff.
-- Tap all the evergreen trees. Right: pine, holly. Not right: oak, horse chestnut, beech, apple tree. Clue: Evergreen trees keep green leaves in winter. Why: Holly and pine are green all year. The others lose their leaves in autumn.
-- Tap all the birds. Right: eagle, owl, duck, penguin. Not right: frog, cat, bat, shark, lizard. Clue: All birds have feathers. Why: A penguin cannot fly, but it has feathers. A bat can fly, but it has fur.
-- Tap all the mammals. Right: whale, cat, dog, cow, horse. Not right: duck, frog, eagle, snake, goldfish. Clue: Mammals have hair or fur, and they drink milk when they are babies. Why: A whale lives in the sea, but it is a mammal. It breathes air and feeds its baby milk.
-- Go from the top of the plant to the bottom. **Answer: flower stem roots**. Clue: The roots are under the soil. Why: flower, then stem, then roots.
-- Go from the top of your body to the bottom. **Answer: head neck knee foot**. Clue: Touch each part as you say it. Why: head, then neck, then knee, then foot.
-- Put the seasons in order. Start with spring. **Answer: spring summer autumn winter**. Clue: Flowers come out, then it is hot, then leaves fall, then it is cold. Why: spring, then summer, then autumn, then winter.
-- Put the steps of a test in order. **Answer: ask a question do the test write what you saw**. Clue: You need a question before you can test it. Why: ask a question, then do the test, then write what you saw.
-- What happens to an apple tree? Start with spring. **Answer: white flowers green leaves and small apples red leaves fall bare branches**. Clue: Think: spring, summer, autumn, winter. Why: white flowers, then green leaves and small apples, then red leaves fall, then bare branches.
-- A whale is a fish. **Answer: Not true**. Clue: How does it breathe, and what does its baby drink? Why: A whale is a mammal. It breathes air, and its baby drinks milk.
-- In Britain, winter days are longer than summer days. **Answer: Not true**. Clue: When is it dark early? Why: Winter days are short. Summer days are long.
-- Glass can be transparent. **Answer: True**. Clue: What are windows made of? Why: You can see through clear glass.
-- A lion is a herbivore. **Answer: Not true**. Clue: What does a lion eat? Why: A lion eats meat. It is a carnivore.
-- A pine tree is green in winter. **Answer: True**. Clue: Is it an evergreen tree? Why: Pine is an evergreen tree.
-- You smell with your ears. **Answer: Not true**. Clue: Point to the part of you that smells a flower. Why: You smell with your nose. You hear with your ears.
-- Paper is a good material for a rain coat. **Answer: Not true**. Clue: What happens to paper in the rain? Why: Paper gets wet and tears. Plastic is waterproof.
-- A spoon can be made of wood or metal. **Answer: True**. Clue: Think of spoons in the kitchen. Why: The object is the same. The material can be different.
-- Tap all the reptiles. Right: snake, crocodile, tortoise, lizard. Not right: fish, robin, duck, mouse, frog. Clue: Reptiles have dry, scaly skin. Why: A frog has wet skin. It is an amphibian.
-- Tap all the herbivores. Right: cow, sheep, horse, rabbit. Not right: lion, cat, shark, fox, eagle. Clue: Herbivores eat only plants. Why: Cows, rabbits, sheep and horses eat grass and other plants.
-- A fish has fins. **Answer: True**. Clue: What helps a fish to swim? Why: Fins help a fish to swim and steer.
-- Roots grow at the top of a plant. **Answer: Not true**. Clue: Where is the water in the soil? Why: Roots grow down into the soil and take in water.
+- Tap all the materials. Right: metal, plastic, wood, rock, glass. Not right: toy car, window, spoon, chair. Clue: A material is what a thing is made of. Why: A chair is an object. Wood is a material.
+- Tap all the reptiles. Right: lizard, tortoise, crocodile, snake. Not right: frog, duck, mouse, fish, robin. Clue: Reptiles have dry, scaly skin. Why: A frog has wet skin. It is an amphibian.
+- Tap all the herbivores. Right: sheep, cow, horse, rabbit. Not right: eagle, lion, fox, cat, shark. Clue: Herbivores eat only plants. Why: Cows, rabbits, sheep and horses eat grass and other plants.
+- Tap all the things that are bendy. Right: rubber band, sock, paper. Not right: brick, glass jar, stone, metal key. Clue: Think: could you bend it with your hands? Why: A brick, a stone, a glass jar and a metal key are stiff.
+- Tap all the birds. Right: penguin, eagle, duck, owl. Not right: frog, cat, bat, lizard, shark. Clue: All birds have feathers. Why: A penguin cannot fly, but it has feathers. A bat can fly, but it has fur.
+- Tap all the evergreen trees. Right: holly, pine. Not right: oak, horse chestnut, beech, apple tree. Clue: Evergreen trees keep green leaves in winter. Why: Holly and pine are green all year. The others lose their leaves in autumn.
 - Put these days in order. Start with the shortest day. **Answer: a day in December a day in March a day in June**. Clue: In Britain, winter days are short and summer days are long. Why: a day in December, then a day in March, then a day in June.
+- Put the steps of a test in order. **Answer: ask a question do the test write what you saw**. Clue: You need a question before you can test it. Why: ask a question, then do the test, then write what you saw.
+- Put the seasons in order. Start with spring. **Answer: spring summer autumn winter**. Clue: Flowers come out, then it is hot, then leaves fall, then it is cold. Why: spring, then summer, then autumn, then winter.
+- Go from the top of the plant to the bottom. **Answer: flower stem roots**. Clue: The roots are under the soil. Why: flower, then stem, then roots.
+- What happens to an apple tree? Start with spring. **Answer: white flowers green leaves and small apples red leaves fall bare branches**. Clue: Think: spring, summer, autumn, winter. Why: white flowers, then green leaves and small apples, then red leaves fall, then bare branches.
+- A pine tree is green in winter. **Answer: True**. Clue: Is it an evergreen tree? Why: Pine is an evergreen tree.
+- A fish has fins. **Answer: True**. Clue: What helps a fish to swim? Why: Fins help a fish to swim and steer.
 - Many trees lose their leaves in autumn. **Answer: True**. Clue: What do you see on the ground in autumn? Why: Deciduous trees lose their leaves in autumn.
+- In Britain, winter days are longer than summer days. **Answer: Not true**. Clue: When is it dark early? Why: Winter days are short. Summer days are long.
+- A whale is a fish. **Answer: Not true**. Clue: How does it breathe, and what does its baby drink? Why: A whale is a mammal. It breathes air, and its baby drinks milk.
+- Roots grow at the top of a plant. **Answer: Not true**. Clue: Where is the water in the soil? Why: Roots grow down into the soil and take in water.
+- You smell with your ears. **Answer: Not true**. Clue: Point to the part of you that smells a flower. Why: You smell with your nose. You hear with your ears.
+- A spoon can be made of wood or metal. **Answer: True**. Clue: Think of spoons in the kitchen. Why: The object is the same. The material can be different.
+- Tap all the mammals. Right: cow, cat, horse, whale, dog. Not right: duck, snake, eagle, goldfish, frog. Clue: Mammals have hair or fur, and they drink milk when they are babies. Why: A whale lives in the sea, but it is a mammal. It breathes air and feeds its baby milk.
+- Tap all the parts of a plant. Right: petal, root, leaf, stem. Not right: wheel, brick, wing, fin. Clue: Think of a flower from the top down to the soil. Why: Petals, stem, leaves and roots are all parts of a plant.
+- Go from the top of your body to the bottom. **Answer: head neck knee foot**. Clue: Touch each part as you say it. Why: head, then neck, then knee, then foot.
+- Paper is a good material for a rain coat. **Answer: Not true**. Clue: What happens to paper in the rain? Why: Paper gets wet and tears. Plastic is waterproof.
+- A lion is a herbivore. **Answer: Not true**. Clue: What does a lion eat? Why: A lion eats meat. It is a carnivore.
+- Glass can be transparent. **Answer: True**. Clue: What are windows made of? Why: You can see through clear glass.
 
 ## Science story
 
@@ -5464,5 +5468,423 @@ Remember: Stop, look, listen. In an emergency, call.
 3. Two children run past. One stops. “Are you sad?” “A bit,” says Lina.
 4. “We need someone for the long rope. Do you want to play?” Lina jumps up.
 5. The next day Lina sees a boy on the bench. She knows what to do. She walks over and says hello.
+
+# Arabic
+
+Arabic is not part of the National Curriculum for England. The lines and the order are this app's own plan, at about the level of an Egyptian school for a child of this age. It is not an official list. This is the only subject that is taught in Arabic, with full vowel marks.
+
+## الْحُرُوفُ
+
+### 1Ab1 الْبَاءُ وَالتَّاءُ وَالثَّاءُ
+
+Small skills: ينظر إلى النقط; يسمع صوت الحرف; يجد الحرف في الكلمة; يكتب الحرف بأشكاله. Usual mistakes: يعد النقط خطأ أو يضعها في غير مكانها. Stands on: nothing earlier.
+
+Picture: {"type":"letters","l":["ب","ت","ث"]}
+
+هَذِهِ ثَلَاثَةُ حُرُوفٍ. جِسْمُهَا وَاحِدٌ، مِثْلُ الطَّبَقِ. النُّقَطُ هِيَ الَّتِي تُفَرِّقُ بَيْنَهَا.
+
+الْبَاءُ تَحْتَهَا نُقْطَةٌ وَاحِدَةٌ. التَّاءُ فَوْقَهَا نُقْطَتَانِ. الثَّاءُ فَوْقَهَا ثَلَاثُ نُقَطٍ.
+
+شَكْلُ الْحَرْفِ يَتَغَيَّرُ. فِي أَوَّلِ الْكَلِمَةِ وَفِي وَسَطِهَا يَكُونُ صَغِيرًا. وَفِي آخِرِ الْكَلِمَةِ يَكُونُ كَامِلًا.
+
+
+
+Worked example:
+
+1. أُرِيدُ أَنْ أَعْرِفَ الْحَرْفَ الْأَوَّلَ فِي كَلِمَةِ: 🦆 بَطَّةٌ.
+2. أَقُولُ الْكَلِمَةَ بِبُطْءٍ، وَأَسْمَعُ أَوَّلَ صَوْتٍ.
+3. أَنْظُرُ إِلَى الْحَرْفِ. تَحْتَهُ نُقْطَةٌ وَاحِدَةٌ.
+4. إِذَنْ هُوَ حَرْفُ الْبَاءِ.
+
+Be careful: لَا تَنْظُرْ إِلَى جِسْمِ الْحَرْفِ فَقَطْ. عُدَّ النُّقَطَ، وَانْظُرْ هَلْ هِيَ فَوْقَ الْحَرْفِ أَمْ تَحْتَهُ.
+
+Remember: الْبَاءُ نُقْطَةٌ تَحْتَهَا. التَّاءُ نُقْطَتَانِ فَوْقَهَا. الثَّاءُ ثَلَاثٌ فَوْقَهَا.
+
+- أَيُّ كَلِمَةٍ تَبْدَأُ بِحَرْفِ الْبَاءِ؟ Options: 🦆 بَطَّةٌ | 🍎 تُفَّاحَةٌ | 🦊 ثَعْلَبٌ. **Answer: 🦆 بَطَّةٌ**. Why: نَسْمَعُ صَوْتَ الْبَاءِ فِي أَوَّلِ كَلِمَةِ بَطَّةٍ.
+- أَيُّ حَرْفٍ فَوْقَهُ نُقْطَتَانِ؟ Options: ت | ب | ث. **Answer: ت**. Why: التَّاءُ فَوْقَهَا نُقْطَتَانِ.
+- (kept for the later remember check) أَيُّ كَلِمَةٍ تَبْدَأُ بِحَرْفِ الثَّاءِ؟ Options: 🦊 ثَعْلَبٌ | 🏠 بَيْتٌ | 👑 تَاجٌ. **Answer: 🦊 ثَعْلَبٌ**. Why: الثَّاءُ فَوْقَهَا ثَلَاثُ نُقَطٍ.
+
+### 1Ab2 الْجِيمُ وَالْحَاءُ وَالْخَاءُ
+
+Small skills: ينظر إلى مكان النقطة; يسمع الصوت; يفرق بين الحاء والخاء; يجد الحرف في وسط الكلمة. Usual mistakes: يخلط بين صوت الحاء وصوت الهاء. Stands on: 1Ab1.
+
+Picture: {"type":"letters","l":["ج","ح","خ"]}
+
+هَذِهِ الْحُرُوفُ لَهَا رَأْسٌ وَبَطْنٌ كَبِيرٌ. الْجِيمُ فِي بَطْنِهَا نُقْطَةٌ. الْحَاءُ بِلَا نُقَطٍ. الْخَاءُ فَوْقَهَا نُقْطَةٌ.
+
+فِي أَوَّلِ الْكَلِمَةِ وَفِي وَسَطِهَا يَخْتَفِي الْبَطْنُ. يَبْقَى الرَّأْسُ فَقَطْ.
+
+صَوْتُ الْحَاءِ مِنَ الْحَلْقِ، كَأَنَّكَ تَنْفُخُ فِي زُجَاجٍ بَارِدٍ. صَوْتُ الْخَاءِ خَشِنٌ.
+
+
+
+Worked example:
+
+1. أَبْحَثُ عَنْ حَرْفِ الْحَاءِ فِي كَلِمَةِ: 🐝 نَحْلَةٌ.
+2. أَقُولُ الْكَلِمَةَ بِبُطْءٍ: نَحْلَةٌ.
+3. الْحَرْفُ الْأَوَّلُ نُونٌ. الْحَرْفُ الثَّانِي بِلَا نُقَطٍ.
+4. إِذَنِ الْحَاءُ فِي وَسَطِ الْكَلِمَةِ.
+
+Be careful: الْحَاءُ لَيْسَتْ هَاءً. صَوْتُ الْحَاءِ أَقْوَى. قُلْ: حِصَانٌ. ثُمَّ قُلْ: هَدِيَّةٌ.
+
+Remember: الْجِيمُ نُقْطَتُهَا فِي الْبَطْنِ. الْحَاءُ بِلَا نُقْطَةٍ. الْخَاءُ نُقْطَتُهَا فَوْقَهَا.
+
+- أَيُّ كَلِمَةٍ تَبْدَأُ بِحَرْفِ الْجِيمِ؟ Options: 🐪 جَمَلٌ | 🐎 حِصَانٌ | 🐑 خَرُوفٌ. **Answer: 🐪 جَمَلٌ**. Why: الْجِيمُ فِي بَطْنِهَا نُقْطَةٌ.
+- أَيُّ حَرْفٍ لَيْسَ لَهُ نُقْطَةٌ؟ Options: ح | ج | خ. **Answer: ح**. Why: الْحَاءُ بِلَا نُقَطٍ.
+- (kept for the later remember check) أَيْنَ حَرْفُ الْخَاءِ فِي كَلِمَةِ: 🌴 نَخْلَةٌ؟ Options: فِي وَسَطِ الْكَلِمَةِ | فِي أَوَّلِ الْكَلِمَةِ | فِي آخِرِ الْكَلِمَةِ. **Answer: فِي وَسَطِ الْكَلِمَةِ**. Why: قَبْلَ الْخَاءِ نُونٌ، وَبَعْدَهَا لَامٌ.
+
+### 1Ab3 الْأَلِفُ وَالدَّالُ وَالذَّالُ
+
+Small skills: يعرف الحروف التي لا تتصل بما بعدها; يسمع الصوت; يفرق بين الدال والذال. Usual mistakes: يصل الدال بالحرف الذي بعدها. Stands on: 1Ab2.
+
+Picture: {"type":"letters","l":["ا","د","ذ"]}
+
+الْأَلِفُ خَطٌّ وَاقِفٌ مِثْلُ الْعَصَا. الدَّالُ خَطٌّ مَائِلٌ صَغِيرٌ. الذَّالُ مِثْلُ الدَّالِ، وَفَوْقَهَا نُقْطَةٌ.
+
+هَذِهِ الْحُرُوفُ لَا تُمْسِكُ يَدَ الْحَرْفِ الَّذِي بَعْدَهَا. لِذَلِكَ لَهَا شَكْلَانِ فَقَطْ.
+
+عِنْدَمَا نَقُولُ الذَّالَ، نَضَعُ طَرَفَ اللِّسَانِ بَيْنَ الْأَسْنَانِ.
+
+
+
+Worked example:
+
+1. أَكْتُبُ كَلِمَةَ: 🐔 دَجَاجَةٌ.
+2. أَبْدَأُ بِالدَّالِ. الدَّالُ لَا تَتَّصِلُ بِمَا بَعْدَهَا.
+3. أَرْفَعُ الْقَلَمَ، ثُمَّ أَكْتُبُ الْجِيمَ وَالْأَلِفَ.
+4. أَرْفَعُ الْقَلَمَ مَرَّةً أُخْرَى، لِأَنَّ الْأَلِفَ لَا تَتَّصِلُ بِمَا بَعْدَهَا.
+
+Be careful: لَا تَصِلِ الدَّالَ بِالْحَرْفِ الَّذِي بَعْدَهَا. اِرْفَعِ الْقَلَمَ أَوَّلًا.
+
+Remember: الْأَلِفُ وَالدَّالُ وَالذَّالُ لَا تَتَّصِلُ بِمَا بَعْدَهَا.
+
+- أَيُّ كَلِمَةٍ تَبْدَأُ بِحَرْفِ الذَّالِ؟ Options: 🌽 ذُرَةٌ | 🐔 دَجَاجَةٌ | 🦁 أَسَدٌ. **Answer: 🌽 ذُرَةٌ**. Why: الذَّالُ فَوْقَهَا نُقْطَةٌ.
+- أَيُّ حَرْفٍ لَا يَتَّصِلُ بِمَا بَعْدَهُ؟ Options: د | ب | ج. **Answer: د**. Why: الدَّالُ لَا تَتَّصِلُ بِمَا بَعْدَهَا.
+- (kept for the later remember check) مَا آخِرُ حَرْفٍ فِي كَلِمَةِ: ✋ يَدٌ؟ Options: د | ي | ذ. **Answer: د**. Why: نَقُولُ: يَدٌ. آخِرُ صَوْتٍ هُوَ الدَّالُ.
+
+### 1Ab4 الرَّاءُ وَالزَّايُ وَالْوَاوُ
+
+Small skills: يعرف الحروف التي تنزل تحت السطر; يفرق بين الراء والزاي; لا يصل الحرف بما بعده. Usual mistakes: يكتب الراء مثل الدال فوق السطر. Stands on: 1Ab3.
+
+Picture: {"type":"letters","l":["ر","ز","و"]}
+
+الرَّاءُ تَنْزِلُ تَحْتَ السَّطْرِ مِثْلَ الْمَوْزَةِ. الزَّايُ مِثْلُ الرَّاءِ، وَفَوْقَهَا نُقْطَةٌ. الْوَاوُ لَهَا رَأْسٌ مُدَوَّرٌ.
+
+هَذِهِ الْحُرُوفُ أَيْضًا لَا تَتَّصِلُ بِمَا بَعْدَهَا.
+
+الْآنَ نَعْرِفُ كُلَّ الْحُرُوفِ الَّتِي لَا تَتَّصِلُ بِمَا بَعْدَهَا. هِيَ سِتَّةٌ: الْأَلِفُ وَالدَّالُ وَالذَّالُ وَالرَّاءُ وَالزَّايُ وَالْوَاوُ.
+
+
+
+Worked example:
+
+1. أُفَرِّقُ بَيْنَ الرَّاءِ وَالزَّايِ فِي كَلِمَةِ: 🍞 خُبْزٌ.
+2. أَقُولُ الْكَلِمَةَ، وَأَسْمَعُ آخِرَ صَوْتٍ. إِنَّهُ مِثْلُ صَوْتِ النَّحْلَةِ.
+3. أَنْظُرُ فَوْقَ الْحَرْفِ. أَجِدُ نُقْطَةً.
+4. إِذَنْ هُوَ حَرْفُ الزَّايِ.
+
+Be careful: الرَّاءُ تَنْزِلُ تَحْتَ السَّطْرِ. أَمَّا الدَّالُ فَتَجْلِسُ فَوْقَ السَّطْرِ.
+
+Remember: الرَّاءُ بِلَا نُقْطَةٍ. الزَّايُ فَوْقَهَا نُقْطَةٌ. الْوَاوُ رَأْسُهَا مُدَوَّرٌ.
+
+- أَيُّ كَلِمَةٍ تَبْدَأُ بِحَرْفِ الزَّايِ؟ Options: 🦒 زَرَافَةٌ | 🪶 رِيشَةٌ | 🌹 وَرْدَةٌ. **Answer: 🦒 زَرَافَةٌ**. Why: الزَّايُ فَوْقَهَا نُقْطَةٌ.
+- مَا آخِرُ حَرْفٍ فِي كَلِمَةِ: 🌙 قَمَرٌ؟ Options: ر | ز | م. **Answer: ر**. Why: نَقُولُ: قَمَرٌ. آخِرُ صَوْتٍ هُوَ الرَّاءُ.
+- (kept for the later remember check) كَمْ حَرْفًا لَا يَتَّصِلُ بِمَا بَعْدَهُ؟ Options: سِتَّةُ حُرُوفٍ | حَرْفٌ وَاحِدٌ | كُلُّ الْحُرُوفِ. **Answer: سِتَّةُ حُرُوفٍ**. Why: هِيَ الْأَلِفُ وَالدَّالُ وَالذَّالُ وَالرَّاءُ وَالزَّايُ وَالْوَاوُ.
+
+### 1Ab5 السِّينُ وَالشِّينُ وَالصَّادُ وَالضَّادُ
+
+Small skills: يعد أسنان السين; يفرق بين الصوت الرقيق والصوت الغليظ; يجد الحرف في الكلمة. Usual mistakes: يخلط بين صوت السين وصوت الصاد. Stands on: 1Ab4.
+
+Picture: {"type":"letters","l":["س","ش","ص","ض"]}
+
+السِّينُ لَهَا أَسْنَانٌ صَغِيرَةٌ. الشِّينُ مِثْلُهَا، وَفَوْقَهَا ثَلَاثُ نُقَطٍ.
+
+الصَّادُ لَهَا بَيْتٌ مُغْلَقٌ. الضَّادُ مِثْلُهَا، وَفَوْقَهَا نُقْطَةٌ وَاحِدَةٌ.
+
+صَوْتُ السِّينِ رَقِيقٌ. صَوْتُ الصَّادِ غَلِيظٌ. نَرْفَعُ اللِّسَانَ عِنْدَمَا نَقُولُ الصَّادَ.
+
+
+
+Worked example:
+
+1. أَسْمَعُ كَلِمَتَيْنِ: ☀️ شَمْسٌ، وَ 👕 قَمِيصٌ.
+2. آخِرُ صَوْتٍ فِي شَمْسٌ رَقِيقٌ. هَذِهِ سِينٌ.
+3. آخِرُ صَوْتٍ فِي قَمِيصٌ غَلِيظٌ. هَذِهِ صَادٌ.
+4. أَنْظُرُ إِلَى الْحُرُوفِ لِأَتَأَكَّدَ.
+
+Be careful: السِّينُ رَقِيقَةٌ، وَالصَّادُ غَلِيظَةٌ. اِسْمَعْ جَيِّدًا قَبْلَ أَنْ تَكْتُبَ.
+
+Remember: السِّينُ وَالشِّينُ لَهُمَا أَسْنَانٌ. الصَّادُ وَالضَّادُ لَهُمَا بَيْتٌ مُغْلَقٌ.
+
+- أَيُّ كَلِمَةٍ تَبْدَأُ بِحَرْفِ الشِّينِ؟ Options: 🌳 شَجَرَةٌ | 🐟 سَمَكَةٌ | 🐸 ضِفْدَعٌ. **Answer: 🌳 شَجَرَةٌ**. Why: الشِّينُ فَوْقَهَا ثَلَاثُ نُقَطٍ.
+- أَيُّ كَلِمَةٍ فِيهَا حَرْفُ الصَّادِ؟ Options: 🐎 حِصَانٌ | 🍯 عَسَلٌ | 🥚 بَيْضَةٌ. **Answer: 🐎 حِصَانٌ**. Why: صَوْتُ الصَّادِ غَلِيظٌ، وَهُوَ فِي وَسَطِ حِصَانٍ.
+- (kept for the later remember check) مَا الْفَرْقُ بَيْنَ الصَّادِ وَالضَّادِ؟ Options: نُقْطَةٌ فَوْقَ الضَّادِ | نُقْطَةٌ تَحْتَ الضَّادِ | لَا فَرْقَ بَيْنَهُمَا. **Answer: نُقْطَةٌ فَوْقَ الضَّادِ**. Why: الضَّادُ فَوْقَهَا نُقْطَةٌ وَاحِدَةٌ.
+
+### 1Ab6 الطَّاءُ وَالظَّاءُ وَالْعَيْنُ وَالْغَيْنُ
+
+Small skills: يعرف شكل العين في كل مكان; يفرق بين التاء والطاء; يسمع الصوت من الحلق. Usual mistakes: يكتب العين في الوسط مثل العين في الأول. Stands on: 1Ab5.
+
+Picture: {"type":"letters","l":["ط","ظ","ع","غ"]}
+
+الطَّاءُ لَهَا بَيْتٌ وَعَصًا. الظَّاءُ مِثْلُهَا، وَفَوْقَهَا نُقْطَةٌ. شَكْلُهُمَا لَا يَتَغَيَّرُ كَثِيرًا.
+
+الْعَيْنُ شَكْلُهَا يَتَغَيَّرُ كَثِيرًا. فِي أَوَّلِ الْكَلِمَةِ فَمُهَا مَفْتُوحٌ. وَفِي وَسَطِهَا رَأْسُهَا مُغْلَقٌ.
+
+الْغَيْنُ مِثْلُ الْعَيْنِ، وَفَوْقَهَا نُقْطَةٌ. صَوْتُهُمَا مِنَ الْحَلْقِ.
+
+
+
+Worked example:
+
+1. أَبْحَثُ عَنِ الْعَيْنِ فِي كَلِمَةِ: 🥄 مِلْعَقَةٌ.
+2. أَقُولُ الْكَلِمَةَ بِبُطْءٍ، وَأَسْمَعُ الْعَيْنَ فِي الْوَسَطِ.
+3. الْعَيْنُ فِي الْوَسَطِ رَأْسُهَا مُغْلَقٌ، وَلَيْسَ فَوْقَهَا نُقْطَةٌ.
+4. أُقَارِنُهَا بِالْعَيْنِ فِي أَوَّلِ كَلِمَةِ: 👁️ عَيْنٌ. فَمُهَا مَفْتُوحٌ.
+
+Be careful: التَّاءُ رَقِيقَةٌ، وَالطَّاءُ غَلِيظَةٌ. قُلْ: تِينٌ. ثُمَّ قُلْ: طِينٌ.
+
+Remember: الْعَيْنُ لَهَا أَرْبَعَةُ أَشْكَالٍ. الْغَيْنُ مِثْلُهَا، وَفَوْقَهَا نُقْطَةٌ.
+
+- أَيُّ كَلِمَةٍ تَبْدَأُ بِحَرْفِ الطَّاءِ؟ Options: ✈️ طَائِرَةٌ | 🍎 تُفَّاحَةٌ | ✉️ ظَرْفٌ. **Answer: ✈️ طَائِرَةٌ**. Why: صَوْتُ الطَّاءِ غَلِيظٌ، وَلَيْسَ فَوْقَهَا نُقْطَةٌ.
+- مَا الشَّكْلُ الصَّحِيحُ لِلْعَيْنِ فِي وَسَطِ الْكَلِمَةِ؟ Options: ـعـ | عـ | ع. **Answer: ـعـ**. Why: فِي وَسَطِ الْكَلِمَةِ رَأْسُ الْعَيْنِ مُغْلَقٌ.
+- (kept for the later remember check) أَيُّ كَلِمَةٍ تَبْدَأُ بِحَرْفِ الْغَيْنِ؟ Options: 🦌 غَزَالٌ | 👁️ عَيْنٌ | 🍇 عِنَبٌ. **Answer: 🦌 غَزَالٌ**. Why: الْغَيْنُ فَوْقَهَا نُقْطَةٌ.
+
+### 1Ab7 الْفَاءُ وَالْقَافُ وَالْكَافُ وَاللَّامُ
+
+Small skills: يعد النقط; يفرق بين الكاف والقاف; يعرف شكل الكاف في الأول والآخر. Usual mistakes: يخلط بين صوت القاف وصوت الكاف. Stands on: 1Ab6.
+
+Picture: {"type":"letters","l":["ف","ق","ك","ل"]}
+
+الْفَاءُ رَأْسُهَا مُدَوَّرٌ وَفَوْقَهَا نُقْطَةٌ. الْقَافُ فَوْقَهَا نُقْطَتَانِ، وَهِيَ تَنْزِلُ تَحْتَ السَّطْرِ.
+
+الْكَافُ فِي آخِرِ الْكَلِمَةِ فِي بَطْنِهَا عَلَامَةٌ صَغِيرَةٌ. وَفِي أَوَّلِ الْكَلِمَةِ لَهَا سَقْفٌ مَائِلٌ.
+
+اللَّامُ عَصًا طَوِيلَةٌ لَهَا بَطْنٌ. لَا تَخْلِطْ بَيْنَهَا وَبَيْنَ الْأَلِفِ.
+
+
+
+Worked example:
+
+1. أُفَرِّقُ بَيْنَ: 🐶 كَلْبٌ، وَ ❤️ قَلْبٌ.
+2. أَسْمَعُ أَوَّلَ صَوْتٍ. الْكَافُ خَفِيفَةٌ. الْقَافُ عَمِيقَةٌ مِنْ آخِرِ الْفَمِ.
+3. أَنْظُرُ إِلَى الْحَرْفِ الْأَوَّلِ فِي قَلْبٌ. فَوْقَهُ نُقْطَتَانِ.
+4. صَوْتٌ وَاحِدٌ يُغَيِّرُ مَعْنَى الْكَلِمَةِ.
+
+Be careful: الْقَافُ لَيْسَتْ كَافًا. إِذَا غَيَّرْتَ الصَّوْتَ تَغَيَّرَ الْمَعْنَى.
+
+Remember: الْفَاءُ نُقْطَةٌ. الْقَافُ نُقْطَتَانِ. الْكَافُ خَفِيفَةٌ، وَالْقَافُ عَمِيقَةٌ.
+
+- أَيُّ كَلِمَةٍ تَبْدَأُ بِحَرْفِ الْقَافِ؟ Options: 🌙 قَمَرٌ | 🐘 فِيلٌ | 🐶 كَلْبٌ. **Answer: 🌙 قَمَرٌ**. Why: الْقَافُ فَوْقَهَا نُقْطَتَانِ.
+- مَا آخِرُ حَرْفٍ فِي كَلِمَةِ: 🐓 دِيكٌ؟ Options: ك | ل | ق. **Answer: ك**. Why: نَقُولُ: دِيكٌ. آخِرُ صَوْتٍ هُوَ الْكَافُ.
+- (kept for the later remember check) أَيْنَ حَرْفُ الْفَاءِ فِي كَلِمَةِ: 🐑 خَرُوفٌ؟ Options: فِي آخِرِ الْكَلِمَةِ | فِي أَوَّلِ الْكَلِمَةِ | فِي وَسَطِ الْكَلِمَةِ. **Answer: فِي آخِرِ الْكَلِمَةِ**. Why: خَرُوفٌ آخِرُهَا فَاءٌ.
+
+### 1Ab8 الْمِيمُ وَالنُّونُ وَالْهَاءُ وَالْيَاءُ
+
+Small skills: يعرف أشكال الهاء; يفرق بين النون والباء; يعد نقط الياء. Usual mistakes: يخلط بين النون والياء في وسط الكلمة. Stands on: 1Ab7.
+
+Picture: {"type":"letters","l":["م","ن","ه","ي"]}
+
+الْمِيمُ رَأْسُهَا صَغِيرٌ مُدَوَّرٌ. النُّونُ مِثْلُ الطَّبَقِ الْعَمِيقِ، وَفَوْقَهَا نُقْطَةٌ.
+
+الْهَاءُ لَهَا أَشْكَالٌ كَثِيرَةٌ. اُنْظُرْ إِلَيْهَا فِي الصُّورَةِ جَيِّدًا.
+
+الْيَاءُ تَحْتَهَا نُقْطَتَانِ. وَهِيَ آخِرُ حُرُوفِ الْهِجَاءِ.
+
+الْآنَ عَرَفْنَا كُلَّ الْحُرُوفِ. عَدَدُهَا ثَمَانِيَةٌ وَعِشْرُونَ حَرْفًا.
+
+
+
+Worked example:
+
+1. أَقْرَأُ كَلِمَةَ: 🏠 بَيْتٌ. فِي وَسَطِهَا حَرْفٌ صَغِيرٌ.
+2. هَلِ النُّقَطُ فَوْقَهُ أَمْ تَحْتَهُ؟ إِنَّهَا تَحْتَهُ.
+3. أَعُدُّ النُّقَطَ: وَاحِدَةٌ، اِثْنَتَانِ.
+4. نُقْطَتَانِ تَحْتَ الْحَرْفِ. إِذَنْ هُوَ يَاءٌ.
+
+Be careful: فِي وَسَطِ الْكَلِمَةِ تَتَشَابَهُ الْبَاءُ وَالتَّاءُ وَالنُّونُ وَالْيَاءُ. النُّقَطُ وَحْدَهَا تُخْبِرُكَ.
+
+Remember: النُّونُ نُقْطَةٌ فَوْقَهَا. الْيَاءُ نُقْطَتَانِ تَحْتَهَا.
+
+- أَيُّ كَلِمَةٍ تَبْدَأُ بِحَرْفِ النُّونِ؟ Options: ⭐ نَجْمَةٌ | 🔑 مِفْتَاحٌ | ✋ يَدٌ. **Answer: ⭐ نَجْمَةٌ**. Why: النُّونُ فَوْقَهَا نُقْطَةٌ وَاحِدَةٌ.
+- مَا الْحَرْفُ الْأَوَّلُ فِي كَلِمَةِ: 🎁 هَدِيَّةٌ؟ Options: هـ | حـ | مـ. **Answer: هـ**. Why: صَوْتُ الْهَاءِ خَفِيفٌ مِثْلُ النَّفَسِ.
+- (kept for the later remember check) كَمْ عَدَدُ حُرُوفِ الْهِجَاءِ؟ Options: ثَمَانِيَةٌ وَعِشْرُونَ | عِشْرُونَ | سِتَّةٌ وَعِشْرُونَ. **Answer: ثَمَانِيَةٌ وَعِشْرُونَ**. Why: أَوَّلُهَا الْأَلِفُ، وَآخِرُهَا الْيَاءُ.
+
+## الْحَرَكَاتُ وَالْكَلِمَاتُ
+
+### 1Ab9 الْفَتْحَةُ وَالضَّمَّةُ وَالْكَسْرَةُ وَالسُّكُونُ
+
+Small skills: يعرف مكان الحركة; يقول صوت الحرف مع الحركة; يقرأ مقطعا. Usual mistakes: يقرأ اسم الحرف بدلا من صوته. Stands on: 1Ab8.
+
+Picture: {"type":"table","rows":[["الْحَرَكَةُ","الشَّكْلُ","كَلِمَةٌ"],["فَتْحَةٌ","بَ","🐄 بَقَرَةٌ"],["ضَمَّةٌ","بُ","🍊 بُرْتُقَالٌ"],["كَسْرَةٌ","بِ","👧 بِنْتٌ"],["سُكُونٌ","بْ","🍞 خُبْزٌ"]]}
+
+الْحَرَكَةُ عَلَامَةٌ صَغِيرَةٌ. هِيَ تُخْبِرُنَا كَيْفَ نَنْطِقُ الْحَرْفَ.
+
+الْفَتْحَةُ خَطٌّ صَغِيرٌ فَوْقَ الْحَرْفِ. نَفْتَحُ الْفَمَ وَنَقُولُ: بَ.
+
+الضَّمَّةُ وَاوٌ صَغِيرَةٌ فَوْقَ الْحَرْفِ. نَضُمُّ الشَّفَتَيْنِ وَنَقُولُ: بُ.
+
+الْكَسْرَةُ خَطٌّ صَغِيرٌ تَحْتَ الْحَرْفِ. نَقُولُ: بِ.
+
+السُّكُونُ دَائِرَةٌ صَغِيرَةٌ. الْحَرْفُ السَّاكِنُ لَا حَرَكَةَ لَهُ.
+
+
+
+Worked example:
+
+1. أَقْرَأُ كَلِمَةَ: 👧 بِنْتٌ.
+2. الْبَاءُ تَحْتَهَا كَسْرَةٌ. أَقُولُ: بِ.
+3. النُّونُ فَوْقَهَا سُكُونٌ. أَقُولُ: بِنْ.
+4. أُضِيفُ التَّاءَ، وَأَقْرَأُ: بِنْتٌ.
+
+Be careful: اِسْمُ الْحَرْفِ بَاءٌ، وَلَكِنَّ صَوْتَهُ مَعَ الْفَتْحَةِ بَ. عِنْدَمَا نَقْرَأُ، نَقُولُ الصَّوْتَ.
+
+Remember: الْفَتْحَةُ فَوْقَ الْحَرْفِ، وَالْكَسْرَةُ تَحْتَهُ، وَالضَّمَّةُ وَاوٌ صَغِيرَةٌ، وَالسُّكُونُ دَائِرَةٌ.
+
+- أَيْنَ نَكْتُبُ الْكَسْرَةَ؟ Options: تَحْتَ الْحَرْفِ | فَوْقَ الْحَرْفِ | بَعْدَ الْحَرْفِ. **Answer: تَحْتَ الْحَرْفِ**. Why: الْكَسْرَةُ خَطٌّ صَغِيرٌ تَحْتَ الْحَرْفِ.
+- مَا حَرَكَةُ الْحَرْفِ الْأَوَّلِ فِي كَلِمَةِ: 🍊 بُرْتُقَالٌ؟ Options: ضَمَّةٌ | فَتْحَةٌ | كَسْرَةٌ. **Answer: ضَمَّةٌ**. Why: نَضُمُّ الشَّفَتَيْنِ فِي أَوَّلِ الْكَلِمَةِ.
+- (kept for the later remember check) أَيُّ كَلِمَةٍ تَبْدَأُ بِحَرْفٍ عَلَيْهِ فَتْحَةٌ؟ Options: 🐪 جَمَلٌ | 👧 بِنْتٌ | 🌽 ذُرَةٌ. **Answer: 🐪 جَمَلٌ**. Why: الْجِيمُ فَوْقَهَا فَتْحَةٌ.
+
+### 1Ab10 الصَّوْتُ الْقَصِيرُ وَالصَّوْتُ الطَّوِيلُ
+
+Small skills: يسمع الصوت الطويل; يعرف حروف المد; يكتب حرف المد. Usual mistakes: ينسى كتابة حرف المد. Stands on: 1Ab9.
+
+Picture: {"type":"pics","v":"vs","items":[["صَوْتٌ قَصِيرٌ",[["🐪","جَمَلٌ"],["🌙","قَمَرٌ"],["✋","يَدٌ"]]],["مَدٌّ",[["🚪","بَابٌ"],["🐘","فِيلٌ"],["🐋","حُوتٌ"]]]]}
+
+أَحْيَانًا يَكُونُ الصَّوْتُ قَصِيرًا، وَأَحْيَانًا يَكُونُ طَوِيلًا. الصَّوْتُ الطَّوِيلُ اسْمُهُ الْمَدُّ.
+
+حُرُوفُ الْمَدِّ ثَلَاثَةٌ: الْأَلِفُ وَالْوَاوُ وَالْيَاءُ.
+
+الْأَلِفُ بَعْدَ الْفَتْحَةِ: 🚪 بَابٌ. الْوَاوُ بَعْدَ الضَّمَّةِ: 🐋 حُوتٌ. الْيَاءُ بَعْدَ الْكَسْرَةِ: 🐘 فِيلٌ.
+
+
+
+Worked example:
+
+1. أُرِيدُ أَنْ أَكْتُبَ كَلِمَةَ: 🐘 فِيلٌ.
+2. أَسْمَعُ صَوْتًا طَوِيلًا بَعْدَ الْفَاءِ.
+3. الْفَاءُ مَكْسُورَةٌ، وَالصَّوْتُ طَوِيلٌ. إِذَنْ أَكْتُبُ يَاءً.
+4. أَكْتُبُ الْفَاءَ، ثُمَّ الْيَاءَ، ثُمَّ اللَّامَ.
+
+Be careful: لَا تَنْسَ حَرْفَ الْمَدِّ. كَتَبَ لَيْسَتْ مِثْلَ كَاتِبٍ.
+
+Remember: حُرُوفُ الْمَدِّ: الْأَلِفُ وَالْوَاوُ وَالْيَاءُ. هِيَ تَجْعَلُ الصَّوْتَ طَوِيلًا.
+
+- أَيُّ كَلِمَةٍ فِيهَا مَدٌّ بِالْأَلِفِ؟ Options: 🚪 بَابٌ | 🐋 حُوتٌ | 🌙 قَمَرٌ. **Answer: 🚪 بَابٌ**. Why: نَسْمَعُ صَوْتًا طَوِيلًا بَعْدَ الْبَاءِ.
+- مَا حَرْفُ الْمَدِّ فِي كَلِمَةِ: 🐋 حُوتٌ؟ Options: و | ا | ي. **Answer: و**. Why: الْوَاوُ بَعْدَ الضَّمَّةِ مَدٌّ.
+- (kept for the later remember check) أَيُّ كَلِمَةٍ لَيْسَ فِيهَا مَدٌّ؟ Options: 🐪 جَمَلٌ | 🐘 فِيلٌ | 📖 كِتَابٌ. **Answer: 🐪 جَمَلٌ**. Why: كُلُّ أَصْوَاتِ جَمَلٌ قَصِيرَةٌ.
+
+### 1Ab11 أُحَلِّلُ الْكَلِمَةَ وَأُرَكِّبُهَا
+
+Small skills: يقول الكلمة ببطء; يفصل الأصوات; يكتب شكل الحرف المناسب; يقرأ ما كتب. Usual mistakes: يكتب الحروف منفصلة. Stands on: 1Ab10.
+
+Picture: {"type":"pics","v":"steps","items":[["🐟","سَمَكٌ"],["🔤","سَـ"],["🔤","ـمَـ"],["🔤","ـك"],["✅","سَمَكٌ"]]}
+
+نُحَلِّلُ الْكَلِمَةَ عِنْدَمَا نَفْصِلُ أَصْوَاتَهَا. نُرَكِّبُ الْكَلِمَةَ عِنْدَمَا نَجْمَعُ الْأَصْوَاتَ.
+
+عِنْدَمَا نُرَكِّبُ، نَخْتَارُ شَكْلَ الْحَرْفِ الْمُنَاسِبَ لِمَكَانِهِ.
+
+تَذَكَّرْ: سِتَّةُ حُرُوفٍ لَا تَتَّصِلُ بِمَا بَعْدَهَا.
+
+
+
+Worked example:
+
+1. أُرَكِّبُ كَلِمَةَ: 🐟 سَمَكٌ.
+2. الْأَصْوَاتُ هِيَ: سَ، مَ، كْ.
+3. السِّينُ فِي الْأَوَّلِ، وَالْمِيمُ فِي الْوَسَطِ، وَالْكَافُ فِي الْآخِرِ.
+4. أَصِلُ الْحُرُوفَ، وَأَقْرَأُ: سَمَكٌ.
+
+Be careful: لَا تَكْتُبِ الْحُرُوفَ مُنْفَصِلَةً. صِلْ كُلَّ حَرْفٍ يَقْبَلُ الْوَصْلَ.
+
+Remember: نَسْمَعُ الْأَصْوَاتَ، ثُمَّ نَخْتَارُ شَكْلَ الْحَرْفِ، ثُمَّ نَصِلُ، ثُمَّ نَقْرَأُ.
+
+- مَا الْكَلِمَةُ الَّتِي نُرَكِّبُهَا مِنْ: قَافٍ، وَمِيمٍ، وَرَاءٍ؟ Options: 🌙 قَمَرٌ | 🐪 جَمَلٌ | ✏️ قَلَمٌ. **Answer: 🌙 قَمَرٌ**. Why: نَصِلُ الْحُرُوفَ الثَّلَاثَةَ، وَنَقْرَأُ: قَمَرٌ.
+- كَمْ حَرْفًا فِي كَلِمَةِ: 🏠 بَيْتٌ؟ Options: ثَلَاثَةٌ | اِثْنَانِ | أَرْبَعَةٌ. **Answer: ثَلَاثَةٌ**. Why: بَاءٌ، ثُمَّ يَاءٌ، ثُمَّ تَاءٌ.
+- (kept for the later remember check) مَا الْحَرْفُ الْأَوَّلُ فِي كَلِمَةِ: 🦁 أَسَدٌ؟ Options: أ | س | د. **Answer: أ**. Why: نَبْدَأُ دَائِمًا مِنَ الْيَمِينِ.
+
+### 1Ab12 أَقْرَأُ جُمْلَةً قَصِيرَةً
+
+Small skills: يقرأ كلمة بعد كلمة; يستعمل هذا وهذه; يفهم الجملة من الصورة بعد القراءة. Usual mistakes: يستعمل هذا مع المؤنث. Stands on: 1Ab11.
+
+Picture: {"type":"pics","v":"vs","items":[["هَذَا",[["👦","وَلَدٌ"],["📖","كِتَابٌ"],["🐪","جَمَلٌ"]]],["هَذِهِ",[["👧","بِنْتٌ"],["🌳","شَجَرَةٌ"],["🐟","سَمَكَةٌ"]]]]}
+
+الْجُمْلَةُ كَلِمَاتٌ لَهَا مَعْنًى تَامٌّ. مِثْلُ: هَذَا وَلَدٌ. 👦
+
+نَقُولُ هَذَا لِلْمُذَكَّرِ: هَذَا كِتَابٌ. 📖 وَنَقُولُ هَذِهِ لِلْمُؤَنَّثِ: هَذِهِ شَجَرَةٌ. 🌳
+
+كَثِيرٌ مِنَ الْكَلِمَاتِ الْمُؤَنَّثَةِ آخِرُهَا تَاءٌ مَرْبُوطَةٌ، مِثْلُ: سَمَكَةٌ. 🐟
+
+
+
+Worked example:
+
+1. أَرَى صُورَةَ 🌹، وَأُرِيدُ أَنْ أَقُولَ جُمْلَةً.
+2. الْكَلِمَةُ هِيَ: وَرْدَةٌ.
+3. آخِرُهَا تَاءٌ مَرْبُوطَةٌ. إِذَنْ هِيَ مُؤَنَّثَةٌ.
+4. أَقُولُ: هَذِهِ وَرْدَةٌ.
+
+Be careful: لَا تَقُلْ: هَذَا شَجَرَةٌ. الشَّجَرَةُ مُؤَنَّثَةٌ، فَنَقُولُ: هَذِهِ شَجَرَةٌ.
+
+Remember: هَذَا لِلْمُذَكَّرِ. هَذِهِ لِلْمُؤَنَّثِ.
+
+- مَا الْجُمْلَةُ الصَّحِيحَةُ؟ Options: 📖 هَذَا كِتَابٌ. | 📖 هَذِهِ كِتَابٌ. | 🌳 هَذَا شَجَرَةٌ.. **Answer: 📖 هَذَا كِتَابٌ.**. Why: الْكِتَابُ مُذَكَّرٌ، فَنَقُولُ: هَذَا.
+- مَا الْكَلِمَةُ الْمُنَاسِبَةُ لِكَلِمَةِ هَذِهِ؟ Options: 👧 بِنْتٌ | 👦 وَلَدٌ | 🐪 جَمَلٌ. **Answer: 👧 بِنْتٌ**. Why: الْبِنْتُ مُؤَنَّثَةٌ.
+- (kept for the later remember check) اِقْرَأْ: شَرِبَ الْقِطُّ اللَّبَنَ. مَنْ شَرِبَ؟ Options: 🐈 الْقِطُّ | 👦 الْوَلَدُ | 🐄 الْبَقَرَةُ. **Answer: 🐈 الْقِطُّ**. Why: الْجُمْلَةُ تَقُولُ: شَرِبَ الْقِطُّ.
+
+## Arabic: the lines and where each is taught
+
+! also needs another person, ^ also needs real things, ~ is planned for the next year.
+
+- الاستماع: يستمع ويميز أصوات الحروف في أول الكلمة ووسطها وآخرها **1Ab1,1Ab2,1Ab3,1Ab4**
+- القراءة: يعرف حروف الهجاء الثمانية والعشرين وأشكالها **1Ab1,1Ab2,1Ab3,1Ab4,1Ab5,1Ab6,1Ab7,1Ab8**
+- القراءة: يقرأ الحرف مع الحركات القصيرة والمد **1Ab9,1Ab10**
+- القراءة: يحلل الكلمة ويركبها ويقرأ جملة قصيرة **1Ab11,1Ab12**
+- الكتابة: يكتب الحروف والكلمات بخط واضح **1Ab11!**
+- التحدث: يتحدث عن صورة بجملة **1Ab12!**
+
+## Arabic: games
+
+- Tap all the الْكَلِمَاتِ الَّتِي تَبْدَأُ بِحَرْفِ الْبَاءِ. Right: 🦆 بَطَّةٌ, 🏠 بَيْتٌ, 🚪 بَابٌ, 🐄 بَقَرَةٌ. Not right: 🍎 تُفَّاحَةٌ, 👑 تَاجٌ, 🦊 ثَعْلَبٌ, ❄️ ثَلْجٌ. Clue: اِبْحَثْ عَنْ نُقْطَةٍ وَاحِدَةٍ تَحْتَ الْحَرْفِ الْأَوَّلِ. Why: الْكَلِمَاتُ الْأُخْرَى تَبْدَأُ بِالتَّاءِ أَوْ بِالثَّاءِ.
+- Tap all the الْكَلِمَاتِ الَّتِي فِيهَا حَرْفُ الْحَاءِ. Right: 🐎 حِصَانٌ, 🐝 نَحْلَةٌ, 🧂 مِلْحٌ, 🔑 مِفْتَاحٌ. Not right: 🐪 جَمَلٌ, 🐑 خَرُوفٌ, 🌳 شَجَرَةٌ, 🌴 نَخْلَةٌ. Clue: الْحَاءُ لَيْسَ لَهَا نُقَطٌ. Why: الْكَلِمَاتُ الْأُخْرَى فِيهَا جِيمٌ أَوْ خَاءٌ.
+- Tap all the الْكَلِمَاتِ الَّتِي فِيهَا حَرْفُ الدَّالِ. Right: 🐔 دَجَاجَةٌ, ✋ يَدٌ, 🌹 وَرْدَةٌ, 🐸 ضِفْدَعٌ. Not right: 🌽 ذُرَةٌ, 🐪 جَمَلٌ, 🏠 بَيْتٌ, 📖 كِتَابٌ. Clue: قُلْ كُلَّ كَلِمَةٍ بِبُطْءٍ. Why: الْكَلِمَاتُ الْأُخْرَى لَيْسَ فِيهَا دَالٌ.
+- Tap all the الْكَلِمَاتِ الَّتِي فِيهَا حَرْفُ الرَّاءِ. Right: 🌙 قَمَرٌ, 🪶 رِيشَةٌ, 🐄 بَقَرَةٌ, 🐇 أَرْنَبٌ. Not right: 🍌 مَوْزٌ, 🐪 جَمَلٌ, 🦆 بَطَّةٌ, 👁️ عَيْنٌ. Clue: الرَّاءُ بِلَا نُقْطَةٍ، وَتَنْزِلُ تَحْتَ السَّطْرِ. Why: الْكَلِمَاتُ الْأُخْرَى لَيْسَ فِيهَا رَاءٌ.
+- Tap all the الْكَلِمَاتِ الَّتِي فِيهَا حَرْفُ السِّينِ. Right: 🐟 سَمَكَةٌ, ☀️ شَمْسٌ, 🍯 عَسَلٌ, 🦁 أَسَدٌ. Not right: 🌳 شَجَرَةٌ, 👕 قَمِيصٌ, 🥚 بَيْضَةٌ, 🐎 حِصَانٌ. Clue: السِّينُ لَهَا أَسْنَانٌ، وَلَيْسَ لَهَا نُقَطٌ. Why: الْكَلِمَاتُ الْأُخْرَى فِيهَا شِينٌ أَوْ صَادٌ أَوْ ضَادٌ.
+- Tap all the الْكَلِمَاتِ الَّتِي فِيهَا حَرْفُ الْعَيْنِ. Right: 👁️ عَيْنٌ, 🥄 مِلْعَقَةٌ, 🍇 عِنَبٌ, 🐸 ضِفْدَعٌ. Not right: 🦌 غَزَالٌ, 🧠 دِمَاغٌ, 🦆 بَطَّةٌ, ✉️ ظَرْفٌ. Clue: الْعَيْنُ لَيْسَ لَهَا نُقَطٌ. Why: الْغَيْنُ فَوْقَهَا نُقْطَةٌ، وَالْكَلِمَاتُ الْأُخْرَى لَيْسَ فِيهَا عَيْنٌ.
+- Tap all the الْكَلِمَاتِ الَّتِي فِيهَا حَرْفُ الْقَافِ. Right: 🌙 قَمَرٌ, 🐄 بَقَرَةٌ, 📦 صُنْدُوقٌ, 👕 قَمِيصٌ. Not right: 🐶 كَلْبٌ, 🐘 فِيلٌ, 🐟 سَمَكَةٌ, 🐓 دِيكٌ. Clue: اِبْحَثْ عَنْ نُقْطَتَيْنِ فَوْقَ رَأْسٍ مُدَوَّرٍ. Why: الْكَلِمَاتُ الْأُخْرَى فِيهَا كَافٌ أَوْ فَاءٌ.
+- Tap all the الْكَلِمَاتِ الَّتِي فِيهَا حَرْفُ الْمِيمِ. Right: 🔑 مِفْتَاحٌ, 🐜 نَمْلَةٌ, 🌙 قَمَرٌ, 🐪 جَمَلٌ. Not right: ✋ يَدٌ, 👁️ عَيْنٌ, 🏠 بَيْتٌ, 🦁 أَسَدٌ. Clue: الْمِيمُ رَأْسُهَا صَغِيرٌ مُدَوَّرٌ. Why: الْكَلِمَاتُ الْأُخْرَى لَيْسَ فِيهَا مِيمٌ.
+- Tap all the الْكَلِمَاتِ الَّتِي تَبْدَأُ بِحَرْفٍ مَفْتُوحٍ. Right: 🐪 جَمَلٌ, 🌙 قَمَرٌ, 🐄 بَقَرَةٌ, 🐶 كَلْبٌ. Not right: 👧 بِنْتٌ, 📖 كِتَابٌ, 🌽 ذُرَةٌ, 🍞 خُبْزٌ. Clue: اِسْمَعْ أَوَّلَ صَوْتٍ، هَلِ الْفَمُ مَفْتُوحٌ؟ Why: الْكَلِمَاتُ الْأُخْرَى تَبْدَأُ بِكَسْرَةٍ أَوْ ضَمَّةٍ.
+- Tap all the الْكَلِمَاتِ الَّتِي فِيهَا حَرْفُ مَدٍّ. Right: 🚪 بَابٌ, 🐘 فِيلٌ, 🐋 حُوتٌ, 📖 كِتَابٌ. Not right: 🐪 جَمَلٌ, 🌙 قَمَرٌ, 🐶 كَلْبٌ, ✋ يَدٌ. Clue: قُلِ الْكَلِمَةَ، وَاسْمَعْ هَلِ الصَّوْتُ طَوِيلٌ. Why: الْكَلِمَاتُ الْأُخْرَى أَصْوَاتُهَا قَصِيرَةٌ.
+- Tap all the الْكَلِمَاتِ الَّتِي نَقُولُ مَعَهَا هَذِهِ. Right: 👧 بِنْتٌ, 🌳 شَجَرَةٌ, 🐟 سَمَكَةٌ, 🌹 وَرْدَةٌ. Not right: 👦 وَلَدٌ, 📖 كِتَابٌ, 🐪 جَمَلٌ, 🏠 بَيْتٌ. Clue: اِبْحَثْ عَنِ الْمُؤَنَّثِ. Why: الْكَلِمَاتُ الْأُخْرَى مُذَكَّرَةٌ، وَنَقُولُ مَعَهَا هَذَا.
+- رَتِّبِ الْحُرُوفَ كَمَا نَحْفَظُهَا. Order: أَلِفٌ > بَاءٌ > تَاءٌ > ثَاءٌ. Clue: تَبْدَأُ حُرُوفُ الْهِجَاءِ بِالْأَلِفِ.
+- رَكِّبْ كَلِمَةَ: 🌙 قَمَرٌ. Order: قَافٌ > مِيمٌ > رَاءٌ. Clue: نَبْدَأُ بِأَوَّلِ صَوْتٍ نَسْمَعُهُ.
+- رَكِّبْ كَلِمَةَ: 🦁 أَسَدٌ. Order: أَلِفٌ > سِينٌ > دَالٌ. Clue: مَا أَوَّلُ صَوْتٍ فِي الْكَلِمَةِ؟
+- رَكِّبْ كَلِمَةَ: 🐶 كَلْبٌ. Order: كَافٌ > لَامٌ > بَاءٌ. Clue: قُلِ الْكَلِمَةَ بِبُطْءٍ.
+- رَتِّبِ الْجُمْلَةَ. Order: شَرِبَ > الْقِطُّ > اللَّبَنَ. Clue: مَاذَا فَعَلَ الْقِطُّ؟
+- حَرْفُ الْبَاءِ تَحْتَهُ نُقْطَةٌ وَاحِدَةٌ. **True**. Clue: اُنْظُرْ تَحْتَ الْحَرْفِ. Why: نَعَمْ، نُقْطَةٌ وَاحِدَةٌ تَحْتَ الْبَاءِ.
+- كَلِمَةُ 👑 تَاجٌ آخِرُهَا جِيمٌ. **True**. Clue: قُلِ الْكَلِمَةَ بِبُطْءٍ، وَاسْمَعْ آخِرَ صَوْتٍ. Why: نَعَمْ، آخِرُهَا حَرْفُ الْجِيمِ.
+- حَرْفُ الْأَلِفِ يَتَّصِلُ بِالْحَرْفِ الَّذِي بَعْدَهُ. **Not true**. Clue: اُنْظُرْ إِلَى كَلِمَةِ: بَابٌ. Why: الْأَلِفُ لَا تَتَّصِلُ بِمَا بَعْدَهَا.
+- حَرْفُ الْوَاوِ فَوْقَهُ نُقْطَةٌ. **Not true**. Clue: اُنْظُرْ إِلَى أَوَّلِ حَرْفٍ فِي كَلِمَةِ: وَرْدَةٌ. Why: الْوَاوُ لَيْسَ لَهَا نُقَطٌ.
+- كَلِمَةُ 🐸 ضِفْدَعٌ تَبْدَأُ بِحَرْفِ الضَّادِ. **True**. Clue: اُنْظُرْ إِلَى النُّقْطَةِ فَوْقَ الْحَرْفِ الْأَوَّلِ. Why: نَعَمْ، أَوَّلُ حَرْفٍ هُوَ الضَّادُ.
+- الْعَيْنُ لَهَا شَكْلٌ وَاحِدٌ دَائِمًا. **Not true**. Clue: قَارِنْ بَيْنَ: عَيْنٌ، وَمِلْعَقَةٌ. Why: شَكْلُ الْعَيْنِ يَتَغَيَّرُ مَعَ مَكَانِهَا.
+- اللَّامُ فِي آخِرِ الْكَلِمَةِ لَهَا بَطْنٌ. **True**. Clue: اُنْظُرْ إِلَى آخِرِ كَلِمَةِ: 🐪 جَمَلٌ. Why: نَعَمْ، وَبِهَذَا نَعْرِفُهَا مِنَ الْأَلِفِ.
+- الضَّمَّةُ تُكْتَبُ تَحْتَ الْحَرْفِ. **Not true**. Clue: تَذَكَّرْ شَكْلَ الْوَاوِ الصَّغِيرَةِ. Why: الضَّمَّةُ وَاوٌ صَغِيرَةٌ فَوْقَ الْحَرْفِ.
+- حُرُوفُ الْمَدِّ هِيَ الْأَلِفُ وَالْوَاوُ وَالْيَاءُ. **True**. Clue: تَذَكَّرْ: بَابٌ، حُوتٌ، فِيلٌ. Why: نَعَمْ، هَذِهِ حُرُوفُ الْمَدِّ الثَّلَاثَةُ.
+- نَكْتُبُ الْعَرَبِيَّةَ مِنَ الْيَمِينِ إِلَى الْيَسَارِ. **True**. Clue: مِنْ أَيْنَ بَدَأَ هَذَا السَّطْرُ؟ Why: نَعَمْ، نَبْدَأُ مِنَ الْيَمِينِ.
+- نَقُولُ: هَذِهِ بَيْتٌ. **Not true**. Clue: هَلِ الْبَيْتُ مُذَكَّرٌ أَمْ مُؤَنَّثٌ؟ Why: الْبَيْتُ مُذَكَّرٌ. نَقُولُ: هَذَا بَيْتٌ.
+
+## Arabic: real tasks
+
+- **أَكْتُبُ الْحُرُوفَ بِالرَّمْلِ** (1Ab1): هَلْ أَسْتَطِيعُ أَنْ أَكْتُبَ الْحَرْفَ بِإِصْبَعِي؟ Needs: صِينِيَّةٌ, رَمْلٌ أَوْ مِلْحٌ, بِطَاقَاتُ الْحُرُوفِ. Steps: اِخْتَرْ حَرْفًا مِنْ لَوْحَةِ الْحُرُوفِ. اُكْتُبْهُ بِإِصْبَعِكَ فِي الرَّمْلِ. قُلْ صَوْتَهُ وَأَنْتَ تَكْتُبُ. هُزَّ الصِّينِيَّةَ، وَابْدَأْ حَرْفًا جَدِيدًا. Safety: لَا تَلْمَسْ عَيْنَيْكَ، وَاغْسِلْ يَدَيْكَ بَعْدَ اللَّعِبِ.
+- **صَيْدُ الْحُرُوفِ فِي الْبَيْتِ** (1Ab8): كَمْ شَيْئًا فِي الْبَيْتِ يَبْدَأُ بِحَرْفِ الْمِيمِ؟ Needs: وَرَقَةٌ, قَلَمٌ. Steps: اِمْشِ فِي الْبَيْتِ مَعَ شَخْصٍ كَبِيرٍ. اِبْحَثْ عَنْ أَشْيَاءَ تَبْدَأُ بِحَرْفِ الْمِيمِ، مِثْلِ الْمِفْتَاحِ. اُرْسُمْ كُلَّ شَيْءٍ، وَاكْتُبِ الْحَرْفَ الْأَوَّلَ. غَدًا، اِخْتَرْ حَرْفًا آخَرَ. Safety: لَا تَفْتَحِ الْأَدْرَاجَ وَحْدَكَ.
+
+## Arabic: story
+
+**الْبَطَّةُ وَالسَّمَكَةُ** (1Ab12)
+
+1. هَذِهِ بَطَّةٌ صَغِيرَةٌ. هِيَ تَعِيشُ قُرْبَ النَّهْرِ.
+2. ذَهَبَتِ الْبَطَّةُ إِلَى الْمَاءِ. رَأَتْ سَمَكَةً حَزِينَةً.
+3. قَالَتِ السَّمَكَةُ: أَنَا وَحْدِي. لَيْسَ لِي صَدِيقٌ.
+4. قَالَتِ الْبَطَّةُ: أَنَا صَدِيقَتُكِ. هَيَّا نَلْعَبْ!
+5. لَعِبَتِ الْبَطَّةُ مَعَ السَّمَكَةِ حَتَّى غَابَتِ الشَّمْسُ.
 
 <!-- subjects end -->

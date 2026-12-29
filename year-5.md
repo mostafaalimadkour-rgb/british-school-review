@@ -3086,6 +3086,10 @@ The real teacher answers each one. A separate examiner scores the reply from 0 t
 
 
 
+
+
+
+
 <!-- science start -->
 # Science
 
@@ -3966,31 +3970,31 @@ This is a real experiment. Do it away from the screen, with a grown-up. The app 
 
 ## Every Science game question
 
-- Tap all the ways to make friction smaller. Right: wheels, a smooth surface, oil. Not right: rough rubber, glue, sandpaper. Clue: Friction is smaller when things slide or roll easily. Why: Rough surfaces make friction bigger.
-- Tap all the things that dissolve in water. Right: sugar, salt. Not right: iron, sand, chalk, oil, rice. Clue: Soluble things spread out in water until you cannot see them. Why: Sand, chalk, rice and iron are insoluble. Oil floats on the water.
-- Tap all the thermal insulators. Right: wool, bubble wrap, plastic, wood. Not right: iron, silver, copper, steel. Clue: An insulator does not let heat pass easily. Why: Metals are good conductors of heat.
-- Tap all the streamlined things. Right: a racing car, a dolphin, a fish, a fast train. Not right: an open umbrella, a brick, a parachute. Clue: Streamlined things are smooth and shaped to move easily. Why: A parachute and an open umbrella catch a lot of air.
-- Tap all the ways a plant can reproduce with one parent. Right: runners, tubers, bulbs, cuttings. Not right: seeds, pollination, fertilisation. Clue: With one parent, no seed is needed. Why: Pollination, fertilisation and seeds belong to sexual reproduction.
-- Tap all the planets. Right: Saturn, Mars, Neptune, Venus. Not right: the Moon, Polaris, the Sun. Clue: A planet travels round the Sun. Why: The Sun and Polaris are stars. The Moon goes round the Earth.
-- The life cycle of a frog. Start with the egg. **Answer: egg tadpole froglet adult frog**. Clue: The tadpole grows legs and becomes a froglet. Why: egg, then tadpole, then froglet, then adult frog.
+- Tap all the ways to make friction smaller. Right: a smooth surface, wheels, oil. Not right: sandpaper, glue, rough rubber. Clue: Friction is smaller when things slide or roll easily. Why: Rough surfaces make friction bigger.
+- Tap all the things that dissolve in water. Right: salt, sugar. Not right: oil, chalk, sand, iron, rice. Clue: Soluble things spread out in water until you cannot see them. Why: Sand, chalk, rice and iron are insoluble. Oil floats on the water.
+- Tap all the ways a plant can reproduce with one parent. Right: bulbs, cuttings, runners, tubers. Not right: pollination, seeds, fertilisation. Clue: With one parent, no seed is needed. Why: Pollination, fertilisation and seeds belong to sexual reproduction.
+- Tap all the thermal insulators. Right: bubble wrap, wood, wool, plastic. Not right: iron, silver, copper, steel. Clue: An insulator does not let heat pass easily. Why: Metals are good conductors of heat.
+- Tap all the reversible changes. Right: dissolving salt, melting ice, freezing juice, mixing sand and stones. Not right: burning wood, rusting iron, baking a cake, frying an egg. Clue: Ask: can I get the first material back? Why: Burning, baking, frying and rusting make new materials.
+- Tap all the streamlined things. Right: a fast train, a fish, a dolphin, a racing car. Not right: a brick, a parachute, an open umbrella. Clue: Streamlined things are smooth and shaped to move easily. Why: A parachute and an open umbrella catch a lot of air.
 - Put the stages of human life in order. **Answer: baby child teenager adult old age**. Clue: Start when a person is born. Why: baby, then child, then teenager, then adult, then old age.
-- Separate salt, sand and iron nails. **Answer: take out the nails with a magnet add water and stir filter out the sand let the water evaporate**. Clue: Use the magnet while everything is dry. Why: take out the nails with a magnet, then add water and stir, then filter out the sand, then let the water evaporate.
-- The life cycle of a butterfly. Start with the egg. **Answer: egg larva pupa adult**. Clue: The caterpillar is the larva. Why: egg, then larva, then pupa, then adult.
-- Put the planets in order. Start nearest the Sun. **Answer: Mercury Venus Earth Mars**. Clue: Earth is the third planet. Why: Mercury, then Venus, then Earth, then Mars.
-- We have night because the Sun goes round the Earth. **Answer: Not true**. Clue: Which one is spinning? Why: The Earth spins. Our side turns away from the Sun.
-- When sugar dissolves, it is gone. **Answer: Not true**. Clue: How does the water taste? Why: The sugar is still there in tiny pieces. The water is sweet and heavier.
-- Everybody starts to grow into an adult at the same age. **Answer: Not true**. Clue: Are all your friends the same height? Why: It starts at different ages for different people. That is normal.
-- With a lever, a small push can lift a heavy load. **Answer: True**. Clue: Which end moves farther? Why: The small push moves a long way, and the load moves a little.
-- Burning paper makes new materials. **Answer: True**. Clue: Can you turn ash back into paper? Why: Burning makes ash, smoke and gases. It is irreversible.
-- You can get salt out of salty water with filter paper. **Answer: Not true**. Clue: How small are the dissolved pieces? Why: Dissolved salt goes through the paper. Evaporate the water instead.
-- The Moon makes its own light. **Answer: Not true**. Clue: What is the Moon made of? Why: The Moon is rock. It reflects light from the Sun.
-- All insects have a pupa stage. **Answer: Not true**. Clue: Think of a grasshopper. Why: A young grasshopper looks like a small adult. It has no pupa.
-- Tap all the reversible changes. Right: dissolving salt, freezing juice, melting ice, mixing sand and stones. Not right: frying an egg, burning wood, rusting iron, baking a cake. Clue: Ask: can I get the first material back? Why: Burning, baking, frying and rusting make new materials.
 - Now the outer planets. Start nearest the Sun. **Answer: Jupiter Saturn Uranus Neptune**. Clue: The biggest planet comes first here. Why: Jupiter, then Saturn, then Uranus, then Neptune.
+- Separate salt, sand and iron nails. **Answer: take out the nails with a magnet add water and stir filter out the sand let the water evaporate**. Clue: Use the magnet while everything is dry. Why: take out the nails with a magnet, then add water and stir, then filter out the sand, then let the water evaporate.
 - How does a flower make a seed? **Answer: pollination fertilisation a seed forms the seed grows**. Clue: The pollen must arrive before the cells can join. Why: pollination, then fertilisation, then a seed forms, then the seed grows.
+- The life cycle of a butterfly. Start with the egg. **Answer: egg larva pupa adult**. Clue: The caterpillar is the larva. Why: egg, then larva, then pupa, then adult.
 - In a fair test you change only one variable. **Answer: True**. Clue: How would you know what made the difference? Why: Change one, measure one, and control the rest.
-- Gravity pulls on you even when you sit still. **Answer: True**. Clue: What would happen if the chair broke? Why: Gravity pulls all the time. The chair holds you up.
+- Everybody starts to grow into an adult at the same age. **Answer: Not true**. Clue: Are all your friends the same height? Why: It starts at different ages for different people. That is normal.
+- You can get salt out of salty water with filter paper. **Answer: Not true**. Clue: How small are the dissolved pieces? Why: Dissolved salt goes through the paper. Evaporate the water instead.
+- Burning paper makes new materials. **Answer: True**. Clue: Can you turn ash back into paper? Why: Burning makes ash, smoke and gases. It is irreversible.
+- We have night because the Sun goes round the Earth. **Answer: Not true**. Clue: Which one is spinning? Why: The Earth spins. Our side turns away from the Sun.
+- All insects have a pupa stage. **Answer: Not true**. Clue: Think of a grasshopper. Why: A young grasshopper looks like a small adult. It has no pupa.
 - A wide parachute falls more slowly than a narrow one. **Answer: True**. Clue: Which one catches more air? Why: A wide parachute has more air resistance.
+- When sugar dissolves, it is gone. **Answer: Not true**. Clue: How does the water taste? Why: The sugar is still there in tiny pieces. The water is sweet and heavier.
+- Tap all the planets. Right: Saturn, Venus, Neptune, Mars. Not right: the Moon, the Sun, Polaris. Clue: A planet travels round the Sun. Why: The Sun and Polaris are stars. The Moon goes round the Earth.
+- Put the planets in order. Start nearest the Sun. **Answer: Mercury Venus Earth Mars**. Clue: Earth is the third planet. Why: Mercury, then Venus, then Earth, then Mars.
+- The life cycle of a frog. Start with the egg. **Answer: egg tadpole froglet adult frog**. Clue: The tadpole grows legs and becomes a froglet. Why: egg, then tadpole, then froglet, then adult frog.
+- Gravity pulls on you even when you sit still. **Answer: True**. Clue: What would happen if the chair broke? Why: Gravity pulls all the time. The chair holds you up.
+- With a lever, a small push can lift a heavy load. **Answer: True**. Clue: Which end moves farther? Why: The small push moves a long way, and the load moves a little.
+- The Moon makes its own light. **Answer: Not true**. Clue: What is the Moon made of? Why: The Moon is rock. It reflects light from the Sun.
 
 ## Science story
 
@@ -7259,5 +7263,373 @@ Remember: Normal, healthy, in your own time. Ask someone you trust.
 3. He remembers the family’s secret question. “Grandma, what is the name of your fish?” Nobody speaks.
 4. The line goes dead. Theo tells his mum, and they call Grandma on her own number.
 5. “Me? I am baking,” says Grandma. “And my fish is called Captain.” They tell the whole family about the trick.
+
+# Arabic
+
+Arabic is not part of the National Curriculum for England. The lines and the order are this app's own plan, at about the level of an Egyptian school for a child of this age. It is not an official list. This is the only subject that is taught in Arabic, with full vowel marks.
+
+## الْجُمْلَةُ وَالْقَوَاعِدُ
+
+### 5Ab1 الْفِعْلُ الْمَاضِي وَالْمُضَارِعُ وَالْأَمْرُ
+
+Small skills: يسأل متى حدث العمل; ينظر إلى أول الفعل; يغير الزمن. Usual mistakes: يظن أن كل كلمة تبدأ بالياء فعل مضارع. Stands on: nothing earlier.
+
+Picture: {"type":"table","rows":[["الزَّمَنُ","الْفِعْلُ","جُمْلَةٌ"],["الْمَاضِي","كَتَبَ","✍️ كَتَبَ عُمَرُ أَمْسِ"],["الْمُضَارِعُ","يَكْتُبُ","✍️ يَكْتُبُ عُمَرُ الْآنَ"],["الْأَمْرُ","اُكْتُبْ","👉 اُكْتُبْ يَا عُمَرُ"]]}
+
+الْفِعْلُ يَدُلُّ عَلَى عَمَلٍ فِي زَمَنٍ. وَأَزْمِنَتُهُ تُسَاعِدُنَا عَلَى فَهْمِ مَتَى حَدَثَ.
+
+الْمَاضِي عَمَلٌ حَدَثَ وَانْتَهَى: لَعِبَ. ⚽ الْمُضَارِعُ عَمَلٌ يَحْدُثُ الْآنَ أَوْ فِي الْمُسْتَقْبَلِ: يَلْعَبُ.
+
+الْأَمْرُ طَلَبٌ: اِلْعَبْ.
+
+يَبْدَأُ الْمُضَارِعُ بِأَحَدِ أَرْبَعَةِ حُرُوفٍ: الْهَمْزَةِ، وَالنُّونِ، وَالْيَاءِ، وَالتَّاءِ. أَكْتُبُ، نَكْتُبُ، يَكْتُبُ، تَكْتُبُ.
+
+
+
+Worked example:
+
+1. الْجُمْلَةُ: شَرِبَ الطِّفْلُ اللَّبَنَ. 🥛 أُرِيدُ أَنْ أَجْعَلَهَا فِي الْمُضَارِعِ.
+2. الْفِعْلُ هُوَ: شَرِبَ. الطِّفْلُ مُذَكَّرٌ غَائِبٌ.
+3. أَضَعُ الْيَاءَ فِي أَوَّلِ الْفِعْلِ: يَشْرَبُ.
+4. الْجُمْلَةُ الْجَدِيدَةُ: يَشْرَبُ الطِّفْلُ اللَّبَنَ.
+
+Be careful: لَيْسَتْ كُلُّ كَلِمَةٍ أَوَّلُهَا يَاءٌ فِعْلًا. كَلِمَةُ ✋ يَدٌ اسْمٌ. اِسْأَلْ: هَلْ هِيَ عَمَلٌ فِي زَمَنٍ؟
+
+Remember: الْمَاضِي انْتَهَى. الْمُضَارِعُ يَحْدُثُ. الْأَمْرُ طَلَبٌ.
+
+- مَا زَمَنُ الْفِعْلِ فِي: 🌙 سَطَعَ الْقَمَرُ؟ Options: الْمَاضِي | الْمُضَارِعُ | الْأَمْرُ. **Answer: الْمَاضِي**. Why: سَطَعَ عَمَلٌ حَدَثَ وَانْتَهَى.
+- مَا الْمُضَارِعُ مِنَ الْفِعْلِ: قَرَأَ؟ 📖 Options: يَقْرَأُ | اِقْرَأْ | قَارِئٌ. **Answer: يَقْرَأُ**. Why: أَضَفْنَا الْيَاءَ فِي أَوَّلِ الْفِعْلِ.
+- (kept for the later remember check) أَيُّ جُمْلَةٍ فِيهَا فِعْلُ أَمْرٍ؟ Options: 🚪 اِفْتَحِ الْبَابَ. | 🚪 فَتَحَ الْبَابَ. | 🚪 يَفْتَحُ الْبَابَ.. **Answer: 🚪 اِفْتَحِ الْبَابَ.**. Why: هَذَا طَلَبٌ مِنْ شَخْصٍ أَمَامَكَ.
+
+### 5Ab2 الْمُبْتَدَأُ وَالْخَبَرُ
+
+Small skills: يجد الاسم الذي نتحدث عنه; يسأل ماذا نقول عنه; يضع الضمة. Usual mistakes: يظن أن كل كلمة ثانية خبر. Stands on: 5Ab1.
+
+Picture: {"type":"pics","v":"vs","items":[["الْمُبْتَدَأُ",[["🌙","الْقَمَرُ"],["🏫","الْمَدْرَسَةُ"]]],["الْخَبَرُ",[["✨","مُنِيرٌ"],["📏","كَبِيرَةٌ"]]]]}
+
+الْجُمْلَةُ الِاسْمِيَّةُ لَهَا رُكْنَانِ: الْمُبْتَدَأُ وَالْخَبَرُ.
+
+الْمُبْتَدَأُ اسْمٌ نَبْدَأُ بِهِ الْكَلَامَ. الْخَبَرُ يُتِمُّ الْمَعْنَى، وَيُخْبِرُنَا عَنِ الْمُبْتَدَأِ.
+
+فِي جُمْلَةِ: الْقَمَرُ مُنِيرٌ 🌙، الْقَمَرُ مُبْتَدَأٌ، وَمُنِيرٌ خَبَرٌ. كِلَاهُمَا مَرْفُوعٌ، وَعَلَامَةُ رَفْعِهِ الضَّمَّةُ.
+
+الْخَبَرُ الْمُفْرَدُ يَتْبَعُ الْمُبْتَدَأَ: الْوَلَدُ نَشِيطٌ 👦، وَالْبِنْتُ نَشِيطَةٌ 👧.
+
+- **مَرْفُوعٌ**: آخِرُهُ ضَمَّةٌ، أَوْ مَا يَحُلُّ مَحَلَّهَا
+
+Worked example:
+
+1. الْجُمْلَةُ: السَّمَاءُ صَافِيَةٌ. 🌤️
+2. عَمَّ نَتَحَدَّثُ؟ عَنِ السَّمَاءِ. إِذَنِ السَّمَاءُ مُبْتَدَأٌ.
+3. مَاذَا نَقُولُ عَنْهَا؟ صَافِيَةٌ. إِذَنْ صَافِيَةٌ خَبَرٌ.
+4. السَّمَاءُ مُؤَنَّثَةٌ، لِذَلِكَ الْخَبَرُ مُؤَنَّثٌ.
+
+Be careful: الْوَلَدُ النَّشِيطُ: هَذِهِ لَيْسَتْ جُمْلَةً تَامَّةً. النَّشِيطُ هُنَا صِفَةٌ. نَنْتَظِرُ الْخَبَرَ.
+
+Remember: الْمُبْتَدَأُ نَتَحَدَّثُ عَنْهُ. الْخَبَرُ يُتِمُّ الْمَعْنَى. كِلَاهُمَا مَرْفُوعٌ.
+
+- مَا الْخَبَرُ فِي جُمْلَةِ: 🌹 الْوَرْدَةُ حَمْرَاءُ؟ Options: حَمْرَاءُ | الْوَرْدَةُ | لَا يُوجَدُ خَبَرٌ. **Answer: حَمْرَاءُ**. Why: حَمْرَاءُ تُخْبِرُنَا عَنِ الْوَرْدَةِ.
+- مَا الْمُبْتَدَأُ فِي جُمْلَةِ: 🌊 الْبَحْرُ هَادِئٌ؟ Options: الْبَحْرُ | هَادِئٌ | لَا يُوجَدُ مُبْتَدَأٌ. **Answer: الْبَحْرُ**. Why: نَتَحَدَّثُ عَنِ الْبَحْرِ.
+- (kept for the later remember check) أَيُّ جُمْلَةٍ صَحِيحَةٌ؟ Options: 👧 الْبِنْتُ نَشِيطَةٌ. | 👧 الْبِنْتُ نَشِيطٌ. | 👧 الْبِنْتَ نَشِيطَةٍ.. **Answer: 👧 الْبِنْتُ نَشِيطَةٌ.**. Why: الْخَبَرُ يَتْبَعُ الْمُبْتَدَأَ، وَكِلَاهُمَا مَرْفُوعٌ.
+
+### 5Ab3 الْفِعْلُ وَالْفَاعِلُ وَالْمَفْعُولُ بِهِ
+
+Small skills: يجد الفعل; يسأل من فعل; يسأل ماذا فعل; يضع الحركة. Usual mistakes: يضبط المفعول به بالضمة. Stands on: 5Ab1, 5Ab2.
+
+Picture: {"type":"pics","v":"steps","items":[["🏃","الْفِعْلُ: رَكَلَ"],["👦","الْفَاعِلُ: الْوَلَدُ"],["⚽","الْمَفْعُولُ بِهِ: الْكُرَةَ"]]}
+
+الْجُمْلَةُ الْفِعْلِيَّةُ تَبْدَأُ بِفِعْلٍ. وَبَعْدَهُ الْفَاعِلُ، وَهُوَ الَّذِي قَامَ بِالْعَمَلِ.
+
+أَحْيَانًا نَجِدُ الْمَفْعُولَ بِهِ. هُوَ الَّذِي وَقَعَ عَلَيْهِ الْعَمَلُ.
+
+فِي جُمْلَةِ: رَكَلَ الْوَلَدُ الْكُرَةَ ⚽، الْوَلَدُ فَاعِلٌ مَرْفُوعٌ بِالضَّمَّةِ، وَالْكُرَةَ مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْفَتْحَةِ.
+
+بَعْضُ الْجُمَلِ بِلَا مَفْعُولٍ بِهِ: نَامَ الطِّفْلُ. 😴
+
+
+
+Worked example:
+
+1. الْجُمْلَةُ: أَكَلَتِ الْفَتَاةُ التُّفَّاحَةَ. 🍎
+2. مَا الْفِعْلُ؟ أَكَلَتْ.
+3. مَنْ أَكَلَ؟ الْفَتَاةُ. هِيَ الْفَاعِلُ، وَآخِرُهَا ضَمَّةٌ.
+4. مَاذَا أَكَلَتْ؟ التُّفَّاحَةَ. هِيَ الْمَفْعُولُ بِهِ، وَآخِرُهَا فَتْحَةٌ.
+
+Be careful: الْحَرَكَةُ تُغَيِّرُ الْمَعْنَى. اِنْتَبِهْ إِلَى آخِرِ الْكَلِمَةِ لِتَعْرِفَ مَنْ فَعَلَ.
+
+Remember: مَنْ فَعَلَ؟ الْفَاعِلُ مَرْفُوعٌ. مَاذَا فَعَلَ؟ الْمَفْعُولُ بِهِ مَنْصُوبٌ.
+
+- مَا الْفَاعِلُ فِي: 📖 قَرَأَتْ سَارَةُ الْقِصَّةَ؟ Options: سَارَةُ | الْقِصَّةَ | قَرَأَتْ. **Answer: سَارَةُ**. Why: سَارَةُ هِيَ الَّتِي قَرَأَتْ.
+- مَا الْمَفْعُولُ بِهِ فِي: 🌳 زَرَعَ الْفَلَّاحُ الشَّجَرَةَ؟ Options: الشَّجَرَةَ | الْفَلَّاحُ | زَرَعَ. **Answer: الشَّجَرَةَ**. Why: الشَّجَرَةُ هِيَ الَّتِي زُرِعَتْ.
+- (kept for the later remember check) مَا حَرَكَةُ آخِرِ الْمَفْعُولِ بِهِ الْمُفْرَدِ؟ Options: الْفَتْحَةُ | الضَّمَّةُ | السُّكُونُ. **Answer: الْفَتْحَةُ**. Why: الْمَفْعُولُ بِهِ مَنْصُوبٌ.
+
+### 5Ab4 حُرُوفُ الْجَرِّ
+
+Small skills: يجد حرف الجر; يجد الاسم بعده; يضع الكسرة; يفهم المعنى. Usual mistakes: يضع ضمة بعد حرف الجر. Stands on: 5Ab2.
+
+Picture: {"type":"pics","v":"row","items":[["📦","فِي"],["⬆️","عَلَى"],["➡️","إِلَى"],["↩️","مِنْ"],["💬","عَنْ"]]}
+
+حُرُوفُ الْجَرِّ كَلِمَاتٌ صَغِيرَةٌ تَرْبِطُ أَجْزَاءَ الْجُمْلَةِ: مِنْ، إِلَى، عَنْ، عَلَى، فِي، وَالْبَاءُ، وَاللَّامُ، وَالْكَافُ.
+
+الِاسْمُ بَعْدَ حَرْفِ الْجَرِّ مَجْرُورٌ. وَعَلَامَةُ جَرِّهِ الْكَسْرَةُ: فِي الْبَيْتِ. 🏠
+
+كُلُّ حَرْفٍ لَهُ مَعْنًى. مِنْ لِلْبِدَايَةِ، وَإِلَى لِلنِّهَايَةِ، وَفِي لِلْمَكَانِ أَوِ الزَّمَانِ.
+
+الْبَاءُ وَاللَّامُ وَالْكَافُ تَتَّصِلُ بِالِاسْمِ: كَتَبْتُ بِالْقَلَمِ. ✏️
+
+
+
+Worked example:
+
+1. الْجُمْلَةُ: سَافَرَ أَبِي مِنَ الْقَاهِرَةِ إِلَى الْإِسْكَنْدَرِيَّةِ. 🚂
+2. أَجِدُ حَرْفَيْنِ: مِنْ، وَإِلَى.
+3. بَعْدَ مِنْ كَلِمَةُ الْقَاهِرَةِ. آخِرُهَا كَسْرَةٌ.
+4. الْبِدَايَةُ الْقَاهِرَةُ، وَالنِّهَايَةُ الْإِسْكَنْدَرِيَّةُ.
+
+Be careful: لَا تَقُلْ: فِي الْبَيْتُ. بَعْدَ حَرْفِ الْجَرِّ نَقُولُ: فِي الْبَيْتِ.
+
+Remember: بَعْدَ حَرْفِ الْجَرِّ يَأْتِي اسْمٌ مَجْرُورٌ، وَعَلَامَتُهُ الْكَسْرَةُ.
+
+- مَا الْجُمْلَةُ الصَّحِيحَةُ؟ Options: 🏫 ذَهَبْتُ إِلَى الْمَدْرَسَةِ. | 🏫 ذَهَبْتُ إِلَى الْمَدْرَسَةُ. | 🏫 ذَهَبْتُ إِلَى الْمَدْرَسَةَ.. **Answer: 🏫 ذَهَبْتُ إِلَى الْمَدْرَسَةِ.**. Why: بَعْدَ إِلَى نَضَعُ الْكَسْرَةَ.
+- الْكِتَابُ 📖 فَوْقَ سَطْحِ الْمَكْتَبِ. أَيُّ حَرْفٍ يُنَاسِبُ هَذَا الْمَعْنَى؟ Options: عَلَى الْمَكْتَبِ | مِنَ الْمَكْتَبِ | عَنِ الْمَكْتَبِ. **Answer: عَلَى الْمَكْتَبِ**. Why: عَلَى تَدُلُّ عَلَى الْمَكَانِ الْعَالِي.
+- (kept for the later remember check) مَا الِاسْمُ الْمَجْرُورُ فِي: 🐟 السَّمَكَةُ فِي الْمَاءِ؟ Options: الْمَاءِ | السَّمَكَةُ | فِي. **Answer: الْمَاءِ**. Why: الْمَاءُ جَاءَ بَعْدَ حَرْفِ الْجَرِّ.
+
+### 5Ab5 أَنْوَاعُ الْجَمْعِ
+
+Small skills: يجد المفرد; ينظر هل تغير شكله; ينظر إلى الحرفين الأخيرين. Usual mistakes: يضيف الواو والنون لكل كلمة. Stands on: 5Ab2.
+
+Picture: {"type":"table","rows":[["نَوْعُ الْجَمْعِ","الْمُفْرَدُ","الْجَمْعُ"],["مُذَكَّرٌ سَالِمٌ","👨‍🏫 مُعَلِّمٌ","مُعَلِّمُونَ"],["مُؤَنَّثٌ سَالِمٌ","👩‍🏫 مُعَلِّمَةٌ","مُعَلِّمَاتٌ"],["تَكْسِيرٌ","📖 كِتَابٌ","كُتُبٌ"]]}
+
+جَمْعُ الْمُذَكَّرِ السَّالِمُ: نُضِيفُ وَاوًا وَنُونًا، أَوْ يَاءً وَنُونًا. مُعَلِّمٌ، مُعَلِّمُونَ. 👨‍🏫
+
+جَمْعُ الْمُؤَنَّثِ السَّالِمُ: نُضِيفُ أَلِفًا وَتَاءً. مُعَلِّمَةٌ، مُعَلِّمَاتٌ. 👩‍🏫
+
+جَمْعُ التَّكْسِيرِ: يَتَغَيَّرُ شَكْلُ الْمُفْرَدِ نَفْسِهِ. كِتَابٌ، كُتُبٌ. 📖
+
+كَلِمَةُ سَالِمٍ مَعْنَاهَا أَنَّ الْمُفْرَدَ بَقِيَ كَمَا هُوَ وَلَمْ يَنْكَسِرْ.
+
+
+
+Worked example:
+
+1. مَا نَوْعُ الْجَمْعِ فِي كَلِمَةِ: ✏️ أَقْلَامٌ؟
+2. الْمُفْرَدُ: قَلَمٌ.
+3. أُقَارِنُ: قَلَمٌ، أَقْلَامٌ. تَغَيَّرَ شَكْلُ الْكَلِمَةِ.
+4. إِذَنْ هُوَ جَمْعُ تَكْسِيرٍ.
+
+Be careful: لَيْسَتْ كُلُّ كَلِمَةٍ آخِرُهَا أَلِفٌ وَتَاءٌ جَمْعَ مُؤَنَّثٍ سَالِمًا. أَصْوَاتٌ مُفْرَدُهَا صَوْتٌ، فَالتَّاءُ أَصْلِيَّةٌ.
+
+Remember: الْوَاوُ وَالنُّونُ لِلْمُذَكَّرِ السَّالِمِ. الْأَلِفُ وَالتَّاءُ لِلْمُؤَنَّثِ السَّالِمِ. وَالتَّكْسِيرُ يُغَيِّرُ الْمُفْرَدَ.
+
+- مَا جَمْعُ كَلِمَةِ: 🧑‍🌾 فَلَّاحٌ؟ Options: فَلَّاحُونَ | فَلَّاحَاتٌ | فَلَّاحَانِ. **Answer: فَلَّاحُونَ**. Why: فَلَّاحٌ مُذَكَّرٌ، فَأَضَفْنَا وَاوًا وَنُونًا.
+- أَيُّ جَمْعٍ هُوَ جَمْعُ تَكْسِيرٍ؟ Options: 🌳 أَشْجَارٌ | 👩‍🏫 مُعَلِّمَاتٌ | 👨‍🏫 مُعَلِّمُونَ. **Answer: 🌳 أَشْجَارٌ**. Why: تَغَيَّرَ شَكْلُ الْمُفْرَدِ شَجَرَةٍ.
+- (kept for the later remember check) مَا مُفْرَدُ كَلِمَةِ: 🚗 سَيَّارَاتٌ؟ Options: سَيَّارَةٌ | سَيْرٌ | سَيَّارَتَانِ. **Answer: سَيَّارَةٌ**. Why: حَذَفْنَا الْأَلِفَ وَالتَّاءَ، وَأَعَدْنَا التَّاءَ الْمَرْبُوطَةَ.
+
+### 5Ab6 الضَّمَائِرُ
+
+Small skills: يعرف عمن نتحدث; يختار الضمير; يطابق الفعل. Usual mistakes: يستعمل هم للمؤنث أو للاثنين. Stands on: 5Ab1.
+
+Picture: {"type":"table","rows":[["مَنْ يَتَكَلَّمُ","الضَّمِيرُ","مِثَالٌ"],["الْمُتَكَلِّمُ","أَنَا وَنَحْنُ","🙋 أَنَا أَقْرَأُ"],["الْمُخَاطَبُ","أَنْتَ وَأَنْتِ","👉 أَنْتَ تَقْرَأُ"],["الْغَائِبُ","هُوَ وَهِيَ","👧 هِيَ تَقْرَأُ"]]}
+
+الضَّمِيرُ كَلِمَةٌ نَسْتَعْمِلُهَا بَدَلًا مِنَ الِاسْمِ، حَتَّى لَا نُكَرِّرَهُ.
+
+لِلْمُتَكَلِّمِ: أَنَا، وَنَحْنُ. 🙋
+
+لِلْمُخَاطَبِ: أَنْتَ لِلْمُذَكَّرِ، وَأَنْتِ لِلْمُؤَنَّثِ، وَأَنْتُمَا لِلِاثْنَيْنِ، وَأَنْتُمْ وَأَنْتُنَّ لِلْجَمْعِ.
+
+لِلْغَائِبِ: هُوَ 👦، وَهِيَ 👧، وَهُمَا لِلِاثْنَيْنِ، وَهُمْ وَهُنَّ لِلْجَمْعِ.
+
+
+
+Worked example:
+
+1. الْجُمْلَةُ: سَارَةُ ذَكِيَّةٌ، وَسَارَةُ تُحِبُّ الْقِرَاءَةَ. 👧
+2. كَرَّرْتُ كَلِمَةَ سَارَةَ مَرَّتَيْنِ.
+3. سَارَةُ مُفْرَدٌ مُؤَنَّثٌ غَائِبٌ. الضَّمِيرُ هُوَ: هِيَ.
+4. أَكْتُبُ: سَارَةُ ذَكِيَّةٌ، وَهِيَ تُحِبُّ الْقِرَاءَةَ.
+
+Be careful: لِلِاثْنَيْنِ ضَمِيرٌ خَاصٌّ: هُمَا. لَا تَقُلْ هُمْ لِشَخْصَيْنِ.
+
+Remember: أَسْأَلُ: مَنْ؟ كَمْ؟ مُذَكَّرٌ أَمْ مُؤَنَّثٌ؟ ثُمَّ أَخْتَارُ الضَّمِيرَ.
+
+- مَا الضَّمِيرُ الْمُنَاسِبُ لِوَلَدَيْنِ غَائِبَيْنِ؟ 👦👦 Options: هُمَا | هُمْ | هُوَ. **Answer: هُمَا**. Why: هُمَا لِلِاثْنَيْنِ.
+- مَا الضَّمِيرُ الْمُنَاسِبُ لِبِنْتٍ أَتَحَدَّثُ مَعَهَا؟ 👧 Options: أَنْتِ | أَنْتَ | هِيَ. **Answer: أَنْتِ**. Why: أَنْتِ لِلْمُخَاطَبَةِ الْمُؤَنَّثَةِ.
+- (kept for the later remember check) أَيُّ جُمْلَةٍ فِيهَا الضَّمِيرُ الْمُنَاسِبُ؟ Options: 👦 هُوَ يَلْعَبُ. | 👦 هُوَ تَلْعَبُ. | 👧 هِيَ يَلْعَبُ.. **Answer: 👦 هُوَ يَلْعَبُ.**. Why: الْفِعْلُ يَتْبَعُ الضَّمِيرَ.
+
+## الْإِمْلَاءُ وَالْكِتَابَةُ وَالْقِرَاءَةُ
+
+### 5Ab7 هَمْزَةُ الْوَصْلِ وَهَمْزَةُ الْقَطْعِ
+
+Small skills: يضع الواو قبل الكلمة; يسمع هل بقيت الهمزة; يكتب الهمزة أو يتركها. Usual mistakes: يكتب همزة فوق ألف كلمة اسم. Stands on: 5Ab1.
+
+Picture: {"type":"pics","v":"vs","items":[["هَمْزَةُ قَطْعٍ",[["🦁","أَسَدٌ"],["🐇","أَرْنَبٌ"],["☝️","إِصْبَعٌ"]]],["هَمْزَةُ وَصْلٍ",[["📖","اِقْرَأْ"],["✍️","اُكْتُبْ"],["👦","اِبْنٌ"]]]]}
+
+بَعْضُ الْكَلِمَاتِ تَبْدَأُ بِهَمْزَةٍ نَنْطِقُهَا دَائِمًا. هَذِهِ هَمْزَةُ قَطْعٍ، وَنَكْتُبُهَا: أَسَدٌ. 🦁
+
+وَبَعْضُهَا يَبْدَأُ بِأَلِفٍ نَنْطِقُهَا فِي أَوَّلِ الْكَلَامِ فَقَطْ. هَذِهِ هَمْزَةُ وَصْلٍ، وَلَا نَكْتُبُ الْهَمْزَةَ: اِسْمٌ.
+
+لِكَيْ نَعْرِفَ الْفَرْقَ، نَضَعُ وَاوًا قَبْلَ الْكَلِمَةِ وَنَسْمَعُ.
+
+وَأَسَدٌ: بَقِيَتِ الْهَمْزَةُ. وَاسْمٌ: اِخْتَفَتِ الْهَمْزَةُ.
+
+
+
+Worked example:
+
+1. هَلْ أَكْتُبُ هَمْزَةً فِي كَلِمَةِ: اِبْنٌ؟ 👦
+2. أَضَعُ وَاوًا قَبْلَهَا، وَأَقُولُ: وَابْنٌ.
+3. لَمْ أَسْمَعِ الْهَمْزَةَ.
+4. إِذَنْ هِيَ هَمْزَةُ وَصْلٍ. لَا أَكْتُبُ هَمْزَةً عَلَى الْأَلِفِ.
+
+Be careful: كَلِمَاتٌ مِثْلُ اِسْمٍ، وَابْنٍ، وَاثْنَيْنِ، هَمْزَتُهَا هَمْزَةُ وَصْلٍ. لَا تَضَعْ عَلَيْهَا هَمْزَةً.
+
+Remember: ضَعْ وَاوًا قَبْلَ الْكَلِمَةِ. إِذَا سَمِعْتَ الْهَمْزَةَ فَاكْتُبْهَا.
+
+- أَيُّ كَلِمَةٍ فِيهَا هَمْزَةُ قَطْعٍ؟ Options: 🐇 أَرْنَبٌ | 👦 اِبْنٌ | 📖 اِقْرَأْ. **Answer: 🐇 أَرْنَبٌ**. Why: نَقُولُ: وَأَرْنَبٌ. بَقِيَتِ الْهَمْزَةُ.
+- كَيْفَ نَعْرِفُ هَمْزَةَ الْوَصْلِ؟ Options: نَضَعُ وَاوًا قَبْلَ الْكَلِمَةِ | نَعُدُّ حُرُوفَ الْكَلِمَةِ | نَنْظُرُ إِلَى آخِرِ الْكَلِمَةِ. **Answer: نَضَعُ وَاوًا قَبْلَ الْكَلِمَةِ**. Why: إِذَا اخْتَفَتِ الْهَمْزَةُ بَعْدَ الْوَاوِ فَهِيَ هَمْزَةُ وَصْلٍ.
+- (kept for the later remember check) مَا نَوْعُ الْهَمْزَةِ فِي كَلِمَةِ: ☝️ إِصْبَعٌ؟ Options: هَمْزَةُ قَطْعٍ | هَمْزَةُ وَصْلٍ | لَيْسَ فِيهَا هَمْزَةٌ. **Answer: هَمْزَةُ قَطْعٍ**. Why: نَقُولُ: وَإِصْبَعٌ. نَسْمَعُ الْهَمْزَةَ.
+
+### 5Ab8 عَلَامَاتُ التَّرْقِيمِ
+
+Small skills: يقرأ الجملة; يعرف نوعها; يختار العلامة. Usual mistakes: يضع الفاصلة في كل مكان. Stands on: 5Ab7.
+
+Picture: {"type":"table","rows":[["الْعَلَامَةُ","اِسْمُهَا","مَتَى نَكْتُبُهَا"],[".","نُقْطَةٌ","🛑 فِي نِهَايَةِ الْجُمْلَةِ التَّامَّةِ"],["،","فَاصِلَةٌ","⏱ بَيْنَ أَجْزَاءِ الْكَلَامِ"],["؟","عَلَامَةُ اسْتِفْهَامٍ","❓ بَعْدَ السُّؤَالِ"],["!","عَلَامَةُ تَعَجُّبٍ","😮 بَعْدَ التَّعَجُّبِ"],[":","نُقْطَتَانِ","💬 بَعْدَ الْقَوْلِ"]]}
+
+عَلَامَاتُ التَّرْقِيمِ تُخْبِرُ الْقَارِئَ أَيْنَ يَقِفُ، وَكَيْفَ يَقْرَأُ.
+
+النُّقْطَةُ فِي نِهَايَةِ الْجُمْلَةِ التَّامَّةِ. الْفَاصِلَةُ بَيْنَ أَجْزَاءِ الْكَلَامِ. عَلَامَةُ الِاسْتِفْهَامِ بَعْدَ السُّؤَالِ.
+
+عَلَامَةُ التَّعَجُّبِ بَعْدَ شُعُورٍ قَوِيٍّ: مَا أَجْمَلَ الْبَحْرَ! 🌊
+
+النُّقْطَتَانِ بَعْدَ الْقَوْلِ: قَالَ الْمُعَلِّمُ: اِجْلِسُوا. 💬
+
+
+
+Worked example:
+
+1. عِنْدِي جُمْلَةٌ بِلَا عَلَامَةٍ: أَيْنَ وَضَعْتَ الْمِفْتَاحَ 🔑
+2. أَقْرَؤُهَا. أَوَّلُهَا أَيْنَ.
+3. هِيَ سُؤَالٌ.
+4. أَضَعُ عَلَامَةَ الِاسْتِفْهَامِ: أَيْنَ وَضَعْتَ الْمِفْتَاحَ؟
+
+Be careful: لَا تَضَعْ نُقْطَةً بَعْدَ السُّؤَالِ. عَلَامَةُ الِاسْتِفْهَامِ تَكْفِي.
+
+Remember: أَسْأَلُ: هَلِ انْتَهَى الْمَعْنَى؟ هَلْ هُوَ سُؤَالٌ؟ هَلْ هُوَ تَعَجُّبٌ؟ ثُمَّ أَضَعُ الْعَلَامَةَ.
+
+- مَا الْعَلَامَةُ بَعْدَ: مَا أَجْمَلَ الْقَمَرَ 🌙 Options: عَلَامَةُ تَعَجُّبٍ | عَلَامَةُ اسْتِفْهَامٍ | فَاصِلَةٌ. **Answer: عَلَامَةُ تَعَجُّبٍ**. Why: نَحْنُ نَتَعَجَّبُ مِنْ جَمَالِ الْقَمَرِ.
+- أَيْنَ نَضَعُ النُّقْطَتَيْنِ؟ Options: بَعْدَ كَلِمَةِ قَالَ | فِي أَوَّلِ السَّطْرِ | بَعْدَ كُلِّ اسْمٍ. **Answer: بَعْدَ كَلِمَةِ قَالَ**. Why: النُّقْطَتَانِ تَأْتِيَانِ بَعْدَ الْقَوْلِ.
+- (kept for the later remember check) مَا الْعَلَامَةُ بَعْدَ: مَتَى يَبْدَأُ الدَّرْسُ ⏰ Options: عَلَامَةُ اسْتِفْهَامٍ | نُقْطَةٌ | عَلَامَةُ تَعَجُّبٍ. **Answer: عَلَامَةُ اسْتِفْهَامٍ**. Why: مَتَى كَلِمَةُ سُؤَالٍ.
+
+### 5Ab9 أَقْرَأُ نَصًّا وَأُحَلِّلُهُ
+
+Small skills: يقرأ النص; يجد الفكرة الرئيسة; يستنتج من الدليل; يفهم الكلمة من السياق. Usual mistakes: يخلط بين الفكرة الرئيسة والتفاصيل. Stands on: 5Ab8.
+
+Picture: {"type":"pics","v":"steps","items":[["📖","أَقْرَأُ كُلَّ النَّصِّ"],["🎯","الْفِكْرَةُ الرَّئِيسَةُ"],["🔎","الدَّلِيلُ"],["💡","أَسْتَنْتِجُ"]]}
+
+النَّصُّ: الْجَمَلُ 🐪 يَعِيشُ فِي الصَّحْرَاءِ 🏜️. يَسْتَطِيعُ أَنْ يَسِيرَ أَيَّامًا بِلَا مَاءٍ. يُخَزِّنُ الدُّهْنَ فِي سَنَامِهِ، وَلَهُ خُفٌّ عَرِيضٌ يُسَاعِدُهُ عَلَى السَّيْرِ فَوْقَ الرِّمَالِ.
+
+الْفِكْرَةُ الرَّئِيسَةُ هِيَ مَا يَتَحَدَّثُ عَنْهُ النَّصُّ كُلُّهُ. هُنَا: جِسْمُ الْجَمَلِ يُنَاسِبُ الصَّحْرَاءَ.
+
+التَّفَاصِيلُ تَشْرَحُ الْفِكْرَةَ: السَّنَامُ، وَالْخُفُّ الْعَرِيضُ.
+
+أَحْيَانًا لَا يَقُولُ النَّصُّ كُلَّ شَيْءٍ. نَسْتَنْتِجُ مِنَ الدَّلِيلِ.
+
+- **السَّنَامُ**: الْجُزْءُ الْمُرْتَفِعُ فَوْقَ ظَهْرِ الْجَمَلِ
+- **الْخُفُّ**: قَدَمُ الْجَمَلِ
+
+Worked example:
+
+1. السُّؤَالُ: لِمَاذَا لَا تَغُوصُ قَدَمُ الْجَمَلِ فِي الرِّمَالِ؟
+2. أَبْحَثُ فِي النَّصِّ عَنِ الرِّمَالِ. أَجِدُ: خُفٌّ عَرِيضٌ.
+3. أُفَكِّرُ: الشَّيْءُ الْعَرِيضُ يُوَزِّعُ الْوَزْنَ.
+4. أَسْتَنْتِجُ: لَا تَغُوصُ لِأَنَّهَا عَرِيضَةٌ.
+
+Be careful: سَنَامُ الْجَمَلِ فِيهِ دُهْنٌ، وَلَيْسَ فِيهِ مَاءٌ. اِقْرَأِ النَّصَّ وَلَا تَعْتَمِدْ عَلَى الظَّنِّ.
+
+Remember: الْفِكْرَةُ الرَّئِيسَةُ لِكُلِّ النَّصِّ. التَّفَاصِيلُ تَشْرَحُهَا. وَالِاسْتِنْتَاجُ يَحْتَاجُ إِلَى دَلِيلٍ.
+
+- مَاذَا يُخَزِّنُ الْجَمَلُ فِي سَنَامِهِ؟ 🐪 Options: الدُّهْنَ | الْمَاءَ | الرِّمَالَ. **Answer: الدُّهْنَ**. Why: النَّصُّ يَقُولُ: يُخَزِّنُ الدُّهْنَ فِي سَنَامِهِ.
+- مَا الْفِكْرَةُ الرَّئِيسَةُ؟ 🎯 Options: جِسْمُ الْجَمَلِ يُنَاسِبُ الصَّحْرَاءَ | الْجَمَلُ لَهُ خُفٌّ | الصَّحْرَاءُ فِيهَا رِمَالٌ. **Answer: جِسْمُ الْجَمَلِ يُنَاسِبُ الصَّحْرَاءَ**. Why: هَذِهِ الْفِكْرَةُ تَجْمَعُ كُلَّ التَّفَاصِيلِ.
+- (kept for the later remember check) مَا مَعْنَى كَلِمَةِ الْخُفِّ فِي النَّصِّ؟ Options: قَدَمُ الْجَمَلِ | رَأْسُ الْجَمَلِ | طَعَامُ الْجَمَلِ. **Answer: قَدَمُ الْجَمَلِ**. Why: النَّصُّ يَقُولُ إِنَّهُ يُسَاعِدُهُ عَلَى السَّيْرِ.
+
+### 5Ab10 أَكْتُبُ فِقْرَةً
+
+Small skills: يختار فكرة واحدة; يكتب جملة البداية; يضيف تفاصيل; يستعمل أدوات الربط; يراجع. Usual mistakes: يكتب أفكارا كثيرة في فقرة واحدة. Stands on: 5Ab8, 5Ab9.
+
+Picture: {"type":"pics","v":"steps","items":[["💡","أُفَكِّرُ"],["📝","أُخَطِّطُ"],["✍️","أَكْتُبُ"],["🔎","أُرَاجِعُ"]]}
+
+الْفِقْرَةُ جُمَلٌ عَنْ فِكْرَةٍ وَاحِدَةٍ. تَبْدَأُ بَعْدَ مَسَافَةٍ صَغِيرَةٍ فِي أَوَّلِ السَّطْرِ.
+
+لَهَا بِدَايَةٌ تُقَدِّمُ الْفِكْرَةَ، ثُمَّ تَفَاصِيلُ، ثُمَّ خَاتِمَةٌ.
+
+أَدَوَاتُ الرَّبْطِ تَجْمَعُ الْجُمَلَ: وَ، ثُمَّ، لِأَنَّ، لِذَلِكَ، لَكِنَّ.
+
+بَعْدَ الْكِتَابَةِ نُرَاجِعُ: الْمَعْنَى، ثُمَّ الْإِمْلَاءَ، ثُمَّ عَلَامَاتِ التَّرْقِيمِ.
+
+
+
+Worked example:
+
+1. أُرِيدُ أَنْ أَكْتُبَ عَنْ رِحْلَةٍ إِلَى الْبَحْرِ. 🌊
+2. الْبِدَايَةُ: ذَهَبْنَا أَمْسِ إِلَى الْبَحْرِ.
+3. التَّفَاصِيلُ: كَانَ الْمَاءُ بَارِدًا، لَكِنَّ الشَّمْسَ كَانَتْ دَافِئَةً. ☀️ بَنَيْنَا قَصْرًا مِنَ الرَّمْلِ. 🏖️
+4. الْخَاتِمَةُ: عُدْنَا إِلَى الْبَيْتِ سُعَدَاءَ، لِأَنَّ الْيَوْمَ كَانَ جَمِيلًا. 😀
+
+Be careful: لَا تَنْتَقِلْ إِلَى فِكْرَةٍ جَدِيدَةٍ فِي الْفِقْرَةِ نَفْسِهَا. اِبْدَأْ فِقْرَةً أُخْرَى.
+
+Remember: فِكْرَةٌ وَاحِدَةٌ، وَبِدَايَةٌ، وَتَفَاصِيلُ، وَخَاتِمَةٌ، ثُمَّ مُرَاجَعَةٌ.
+
+- مَا أَفْضَلُ بِدَايَةٍ لِفِقْرَةٍ عَنِ الْقِطَطِ؟ 🐈 Options: الْقِطَّةُ حَيَوَانٌ أَلِيفٌ يُحِبُّهُ الْأَطْفَالُ. | لِذَلِكَ نِمْتُ مُبَكِّرًا. | السَّيَّارَةُ الْحَمْرَاءُ سَرِيعَةٌ.. **Answer: الْقِطَّةُ حَيَوَانٌ أَلِيفٌ يُحِبُّهُ الْأَطْفَالُ.**. Why: هَذِهِ الْجُمْلَةُ تُقَدِّمُ الْفِكْرَةَ.
+- لَبِسْتُ الْمِعْطَفَ 🧥 … الْجَوُّ بَارِدٌ. مَا أَدَاةُ الرَّبْطِ الْمُنَاسِبَةُ؟ Options: لِأَنَّ | لَكِنَّ | ثُمَّ. **Answer: لِأَنَّ**. Why: الْبَرْدُ هُوَ السَّبَبُ، وَلِأَنَّ تَدُلُّ عَلَى السَّبَبِ.
+- (kept for the later remember check) مَاذَا نَفْعَلُ بَعْدَ كِتَابَةِ الْفِقْرَةِ؟ Options: 🔎 نُرَاجِعُهَا | 🗑️ نَمْحُوهَا | 💡 نَخْتَارُ الْفِكْرَةَ. **Answer: 🔎 نُرَاجِعُهَا**. Why: الْمُرَاجَعَةُ هِيَ الْخُطْوَةُ الْأَخِيرَةُ.
+
+## Arabic: the lines and where each is taught
+
+! also needs another person, ^ also needs real things, ~ is planned for the next year.
+
+- القواعد: يميز الفعل الماضي والمضارع والأمر **5Ab1**
+- القواعد: يعرف ركني الجملة الاسمية وعناصر الجملة الفعلية **5Ab2,5Ab3**
+- القواعد: يستعمل حروف الجر والضمائر وأنواع الجمع **5Ab4,5Ab5,5Ab6**
+- الإملاء: يفرق بين همزة الوصل وهمزة القطع، ويستعمل علامات الترقيم **5Ab7,5Ab8**
+- القراءة: يحدد الفكرة الرئيسة ويستنتج من الدليل **5Ab9**
+- الكتابة: يكتب فقرة منظمة ويراجعها **5Ab10!**
+
+## Arabic: games
+
+- Tap all the الْأَفْعَالِ الْمُضَارِعَةِ. Right: يَكْتُبُ, تَلْعَبُ, نَقْرَأُ, أَشْرَبُ. Not right: كَتَبَ, لَعِبَ, اِقْرَأْ, شَرِبَ. Clue: مَا أَوَّلُ حَرْفٍ فِي الْفِعْلِ؟ Why: الْأَفْعَالُ الْأُخْرَى مَاضِيَةٌ أَوْ أَمْرٌ.
+- Tap all the حُرُوفِ الْجَرِّ. Right: مِنْ, إِلَى, عَلَى, عَنْ. Not right: هُوَ, كَتَبَ, هَذَا, أَيْنَ. Clue: اِبْحَثْ عَنْ كَلِمَاتٍ صَغِيرَةٍ تَرْبِطُ. Why: الْكَلِمَاتُ الْأُخْرَى أَسْمَاءٌ أَوْ أَفْعَالٌ.
+- Tap all the كَلِمَاتِ جَمْعِ التَّكْسِيرِ. Right: كُتُبٌ, أَقْلَامٌ, أَشْجَارٌ, بُيُوتٌ. Not right: مُعَلِّمُونَ, سَيَّارَاتٌ, فَلَّاحُونَ, مُعَلِّمَاتٌ. Clue: هَلْ تَغَيَّرَ شَكْلُ الْمُفْرَدِ؟ Why: الْكَلِمَاتُ الْأُخْرَى جَمْعٌ سَالِمٌ.
+- Tap all the ضَمَائِرِ الْغَائِبِ. Right: هُوَ, هِيَ, هُمَا, هُمْ. Not right: أَنَا, نَحْنُ, أَنْتَ, أَنْتُمْ. Clue: هَلِ الشَّخْصُ مَوْجُودٌ أَمَامَنَا فِي الْكَلَامِ؟ Why: الضَّمَائِرُ الْأُخْرَى لِلْمُتَكَلِّمِ أَوْ لِلْمُخَاطَبِ.
+- Tap all the الْكَلِمَاتِ الَّتِي فِيهَا هَمْزَةُ قَطْعٍ. Right: 🦁 أَسَدٌ, 🐇 أَرْنَبٌ, ☝️ إِصْبَعٌ, أَحْمَدُ. Not right: اِسْمٌ, اِبْنٌ, اُكْتُبْ, اِقْرَأْ. Clue: ضَعْ وَاوًا قَبْلَ الْكَلِمَةِ وَاسْمَعْ. Why: الْكَلِمَاتُ الْأُخْرَى فِيهَا هَمْزَةُ وَصْلٍ.
+- Tap all the الْجُمَلِ الَّتِي آخِرُهَا عَلَامَةُ اسْتِفْهَامٍ. Right: أَيْنَ الْكِتَابُ, مَتَى نَلْعَبُ, كَمْ عُمْرُكَ, مَنْ فَتَحَ الْبَابَ. Not right: الْبَحْرُ وَاسِعٌ, ذَهَبَ أَبِي, الْوَرْدُ جَمِيلٌ, نَامَ الطِّفْلُ. Clue: هَلِ الْجُمْلَةُ سُؤَالٌ؟ Why: الْجُمَلُ الْأُخْرَى آخِرُهَا نُقْطَةٌ.
+- Tap all the التَّفَاصِيلِ الَّتِي ذَكَرَهَا نَصُّ الْجَمَلِ. Right: يُخَزِّنُ الدُّهْنَ, خُفُّهُ عَرِيضٌ, يَعِيشُ فِي الصَّحْرَاءِ, يَسِيرُ أَيَّامًا بِلَا مَاءٍ. Not right: يَطِيرُ عَالِيًا, يَعِيشُ فِي الْبَحْرِ, يَأْكُلُ السَّمَكَ, يَنَامُ فَوْقَ الشَّجَرِ. Clue: اِرْجِعْ إِلَى النَّصِّ. Why: الْجُمَلُ الْأُخْرَى لَيْسَتْ فِي النَّصِّ.
+- رَتِّبِ الْجُمْلَةَ الِاسْمِيَّةَ. Order: الْقَمَرُ > مُنِيرٌ > فِي > السَّمَاءِ. Clue: اِبْدَأْ بِالْمُبْتَدَأِ.
+- رَتِّبِ الْجُمْلَةَ الْفِعْلِيَّةَ. Order: زَرَعَ > الْفَلَّاحُ > الشَّجَرَةَ. Clue: الْفِعْلُ، ثُمَّ الْفَاعِلُ، ثُمَّ الْمَفْعُولُ بِهِ.
+- رَتِّبْ خُطُوَاتِ الْكِتَابَةِ. Order: أَخْتَارُ الْفِكْرَةَ > أُخَطِّطُ > أَكْتُبُ > أُرَاجِعُ. Clue: مَاذَا نَفْعَلُ قَبْلَ الْكِتَابَةِ؟
+- رَتِّبِ الْفِقْرَةَ. Order: زُرْتُ جَدَّتِي يَوْمَ الْجُمُعَةِ. > خَبَزْنَا مَعًا كَعْكَةً كَبِيرَةً. > ثُمَّ أَكَلْنَاهَا مَعَ الشَّايِ. > كَانَ يَوْمًا لَا يُنْسَى.. Clue: أَيُّ جُمْلَةٍ تُقَدِّمُ الْفِكْرَةَ؟
+- كَلِمَةُ يَمِينٍ فِعْلٌ مُضَارِعٌ. **Not true**. Clue: هَلْ هِيَ عَمَلٌ فِي زَمَنٍ؟ Why: الْيَمِينُ اسْمٌ لِجِهَةٍ، وَلَيْسَ عَمَلًا.
+- الْمُبْتَدَأُ وَالْخَبَرُ مَرْفُوعَانِ. **True**. Clue: اُنْظُرْ إِلَى آخِرِ الْكَلِمَتَيْنِ: الْقَمَرُ مُنِيرٌ. Why: نَعَمْ، وَعَلَامَةُ الرَّفْعِ هُنَا الضَّمَّةُ.
+- كُلُّ جُمْلَةٍ فِعْلِيَّةٍ فِيهَا مَفْعُولٌ بِهِ. **Not true**. Clue: فَكِّرْ فِي جُمْلَةِ: نَامَ الطِّفْلُ. Why: بَعْضُ الْأَفْعَالِ لَا تَحْتَاجُ إِلَى مَفْعُولٍ بِهِ.
+- الِاسْمُ بَعْدَ حَرْفِ الْجَرِّ مَجْرُورٌ. **True**. Clue: مَا حَرَكَةُ آخِرِ الْكَلِمَةِ فِي: فِي الْبَيْتِ؟ Why: نَعَمْ، وَعَلَامَتُهُ الْكَسْرَةُ.
+- كَلِمَةُ أَصْوَاتٍ جَمْعُ مُؤَنَّثٍ سَالِمٌ. **Not true**. Clue: مَا الْمُفْرَدُ؟ هَلِ التَّاءُ فِيهِ؟ Why: الْمُفْرَدُ صَوْتٌ، فَهُوَ جَمْعُ تَكْسِيرٍ.
+- نَحْنُ ضَمِيرٌ لِلْمُتَكَلِّمِ. **True**. Clue: مَنْ يَقُولُ: نَحْنُ؟ Why: نَعَمْ، نَقُولُهَا عِنْدَمَا نَتَكَلَّمُ عَنْ أَنْفُسِنَا مَعَ غَيْرِنَا.
+- كَلِمَةُ اِسْمٍ فِيهَا هَمْزَةُ قَطْعٍ. **Not true**. Clue: قُلْ: وَاسْمٌ. هَلْ تَسْمَعُ الْهَمْزَةَ؟ Why: اِخْتَفَتِ الْهَمْزَةُ، فَهِيَ هَمْزَةُ وَصْلٍ.
+- الْفَاصِلَةُ تُوضَعُ فِي نِهَايَةِ الْفِقْرَةِ. **Not true**. Clue: أَيْنَ نَقِفُ وَقْفَةً قَصِيرَةً؟ Why: الْفَاصِلَةُ بَيْنَ أَجْزَاءِ الْكَلَامِ، وَالنُّقْطَةُ فِي النِّهَايَةِ.
+- الْجَمَلُ يُخَزِّنُ الْمَاءَ فِي سَنَامِهِ. **Not true**. Clue: مَاذَا قَالَ النَّصُّ عَنِ السَّنَامِ؟ Why: السَّنَامُ فِيهِ دُهْنٌ.
+- الْفِقْرَةُ الْجَيِّدَةُ فِيهَا أَفْكَارٌ كَثِيرَةٌ مُخْتَلِفَةٌ. **Not true**. Clue: كَمْ فِكْرَةً فِي الْفِقْرَةِ الْوَاحِدَةِ؟ Why: لِكُلِّ فِقْرَةٍ فِكْرَةٌ وَاحِدَةٌ.
+
+## Arabic: real tasks
+
+- **يَوْمِيَّاتِي فِي أُسْبُوعٍ** (5Ab10): كَيْفَ تَتَحَسَّنُ كِتَابَتِي فِي أُسْبُوعٍ؟ Needs: دَفْتَرٌ, قَلَمٌ, قَلَمٌ مُلَوَّنٌ. Steps: اُكْتُبْ كُلَّ يَوْمٍ فِقْرَةً مِنْ خَمْسَةِ أَسْطُرٍ عَنْ يَوْمِكَ. ضَعْ خَطًّا تَحْتَ كُلِّ فِعْلٍ مَاضٍ. رَاجِعِ الْهَمْزَاتِ وَعَلَامَاتِ التَّرْقِيمِ بِالْقَلَمِ الْمُلَوَّنِ. فِي آخِرِ الْأُسْبُوعِ، قَارِنْ بَيْنَ أَوَّلِ فِقْرَةٍ وَآخِرِ فِقْرَةٍ. Safety: لَا تَكْتُبْ عُنْوَانَ بَيْتِكَ، وَاعْرِضْ كِتَابَتَكَ عَلَى شَخْصٍ كَبِيرٍ تَثِقُ بِهِ.
+- **قَارِئُ الْأَخْبَارِ** (5Ab8): كَيْفَ تُغَيِّرُ عَلَامَاتُ التَّرْقِيمِ صَوْتَ الْقَارِئِ؟ Needs: نَصٌّ قَصِيرٌ مِنْ كِتَابٍ, قَلَمٌ مُلَوَّنٌ. Steps: ضَعْ دَائِرَةً حَوْلَ كُلِّ عَلَامَةِ تَرْقِيمٍ فِي النَّصِّ. اِقْرَأِ النَّصَّ بِلَا وُقُوفٍ. مَاذَا حَدَثَ لِلْمَعْنَى؟ اِقْرَأْهُ مَرَّةً أُخْرَى، وَقِفْ عِنْدَ كُلِّ عَلَامَةٍ. اِقْرَأْهُ لِعَائِلَتِكَ كَأَنَّكَ فِي نَشْرَةِ الْأَخْبَارِ. Safety: اِجْلِسْ فِي مَكَانٍ مُضِيءٍ.
+
+## Arabic: story
+
+**سِبَاقُ الْفِعْلِ وَالْفَاعِلِ** (5Ab3)
+
+1. فِي مَدِينَةِ الْكَلِمَاتِ، كَانَ الْفِعْلُ يُحِبُّ أَنْ يَكُونَ أَوَّلَ الْجُمْلَةِ. قَالَ: رَسَمَ!
+2. سَأَلَ النَّاسُ: مَنْ رَسَمَ؟ فَجَاءَ الْفَاعِلُ يَحْمِلُ ضَمَّةً، وَقَالَ: أَنَا عُمَرُ.
+3. سَأَلُوا مَرَّةً أُخْرَى: مَاذَا رَسَمَ عُمَرُ؟ فَجَاءَ الْمَفْعُولُ بِهِ يَحْمِلُ فَتْحَةً: رَسَمَ سَفِينَةً.
+4. وَقَفَ الثَّلَاثَةُ مَعًا، وَصَارَتِ الْجُمْلَةُ: رَسَمَ عُمَرُ سَفِينَةً. وَفِي النِّهَايَةِ جَلَسَتِ النُّقْطَةُ.
 
 <!-- subjects end -->

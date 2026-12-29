@@ -2703,6 +2703,10 @@ The real teacher answers each one. A separate examiner scores the reply from 0 t
 
 
 
+
+
+
+
 <!-- science start -->
 # Science
 
@@ -3526,31 +3530,31 @@ This is a real experiment. Do it away from the screen, with a grown-up. The app 
 ## Every Science game question
 
 - Tap all the contact forces. Right: opening a door, kicking a ball, pushing a swing. Not right: two magnets pushing apart, a magnet pulling a pin. Clue: In a contact force, two things must touch. Why: Magnets can push and pull without touching.
-- Tap all the light sources. Right: torch, candle, fire, the Sun. Not right: window, mirror, white paper, the Moon. Clue: A light source makes its own light. Why: The Moon and a mirror only reflect light.
-- Tap all the opaque things. Right: metal tray, wooden door, thick book, brick. Not right: clear glass, clean water, clear plastic bag. Clue: Opaque means that no light goes through. Why: Clear glass, clear plastic and clean water are transparent. Light goes through them.
-- Tap all the foods with a lot of protein. Right: eggs, chicken, fish, beans. Not right: rice, apple, bread, butter. Clue: Protein helps the body to grow and mend. Why: Rice and bread give energy. Apples give vitamins. Butter is a fat.
-- Tap all the things a magnet will pull. Right: steel paper clip, iron nail, steel pin. Not right: plastic cup, gold ring, foil, wooden spoon, glass ball. Clue: Iron and steel are magnetic. Most other metals are not. Why: Gold and aluminium foil are metals, but a magnet does not pull them.
-- Tap all the animals with a backbone. Right: frog, snake, fish, dog. Not right: jellyfish, spider, slug, worm. Clue: Think: does it have a skeleton with a spine inside? Why: Worms, slugs, spiders and jellyfish have no bones inside.
+- Tap all the foods with a lot of protein. Right: beans, fish, chicken, eggs. Not right: bread, butter, apple, rice. Clue: Protein helps the body to grow and mend. Why: Rice and bread give energy. Apples give vitamins. Butter is a fat.
+- Tap all the things a magnet will pull. Right: iron nail, steel paper clip, steel pin. Not right: wooden spoon, glass ball, foil, gold ring, plastic cup. Clue: Iron and steel are magnetic. Most other metals are not. Why: Gold and aluminium foil are metals, but a magnet does not pull them.
+- Tap all the things a plant needs. Right: water, light, room to grow, air. Not right: darkness, music, a name, toys. Clue: Think of what helps a plant to live and grow. Why: Plants need air, light, water, nutrients from soil, and room to grow.
+- Tap all the opaque things. Right: metal tray, brick, wooden door, thick book. Not right: clear glass, clear plastic bag, clean water. Clue: Opaque means that no light goes through. Why: Clear glass, clear plastic and clean water are transparent. Light goes through them.
+- Tap all the light sources. Right: candle, torch, fire, the Sun. Not right: window, mirror, the Moon, white paper. Clue: A light source makes its own light. Why: The Moon and a mirror only reflect light.
+- Put the steps of a fair test in order. **Answer: ask a question predict test and measure draw a conclusion**. Clue: The conclusion always comes last. Why: ask a question, then predict, then test and measure, then draw a conclusion.
+- How is a fossil made? **Answer: an animal dies mud covers it mud turns to rock the fossil is found**. Clue: It takes millions of years to turn to rock. Why: an animal dies, then mud covers it, then mud turns to rock, then the fossil is found.
+- Which car goes farthest? Start with the smoothest surface. **Answer: wood carpet sandpaper**. Clue: The roughest surface has the most friction. Why: wood, then carpet, then sandpaper.
 - Put the life of a plant in order. Start with the seed. **Answer: seed small plant flower fruit with new seeds**. Clue: The flower comes before the fruit. Why: seed, then small plant, then flower, then fruit with new seeds.
 - What happens in pollination? **Answer: a bee lands on a flower pollen sticks to the bee the bee flies to another flower pollen rubs off on it**. Clue: Follow the bee. Why: a bee lands on a flower, then pollen sticks to the bee, then the bee flies to another flower, then pollen rubs off on it.
-- Which car goes farthest? Start with the smoothest surface. **Answer: wood carpet sandpaper**. Clue: The roughest surface has the most friction. Why: wood, then carpet, then sandpaper.
-- Put the steps of a fair test in order. **Answer: ask a question predict test and measure draw a conclusion**. Clue: The conclusion always comes last. Why: ask a question, then predict, then test and measure, then draw a conclusion.
-- Follow the water. Start in the soil. **Answer: soil roots stem leaves**. Clue: Water moves up the plant. Why: soil, then roots, then stem, then leaves.
-- A fossil is made in a few days. **Answer: Not true**. Clue: How long does mud take to turn to rock? Why: It takes millions of years.
-- Muscles can only pull. They cannot push. **Answer: True**. Clue: Think of the two muscles in your arm. Why: Muscles work in pairs. One pulls to bend, and the other pulls to straighten.
-- A rock that lets water in is called permeable. **Answer: True**. Clue: Think of drops of water going into chalk. Why: Chalk and sandstone are permeable.
 - Hard parts, such as shells, become fossils more often than soft parts. **Answer: True**. Clue: Which part lasts longer, a shell or a soft body? Why: Soft parts rot away quickly. Hard parts stay in the mud.
-- A shadow gets bigger when the object moves nearer to the lamp. **Answer: True**. Clue: Does it block more light or less light? Why: Near the lamp the object blocks more light, so the shadow is bigger.
-- Two north poles push each other apart. **Answer: True**. Clue: Are the poles the same or different? Why: Same poles repel. Different poles attract.
 - Soil is made only of rock. **Answer: Not true**. Clue: What about dead leaves? Why: Soil has bits of rock and also organic matter, water and air.
 - Dark means that there is no light. **Answer: True**. Clue: What changes when you turn off the lamp? Why: Dark is the absence of light.
-- Tap all the things a plant needs. Right: water, air, light, room to grow. Not right: a name, toys, darkness, music. Clue: Think of what helps a plant to live and grow. Why: Plants need air, light, water, nutrients from soil, and room to grow.
-- How is a fossil made? **Answer: an animal dies mud covers it mud turns to rock the fossil is found**. Clue: It takes millions of years to turn to rock. Why: an animal dies, then mud covers it, then mud turns to rock, then the fossil is found.
+- Muscles can only pull. They cannot push. **Answer: True**. Clue: Think of the two muscles in your arm. Why: Muscles work in pairs. One pulls to bend, and the other pulls to straighten.
+- A shadow gets bigger when the object moves nearer to the lamp. **Answer: True**. Clue: Does it block more light or less light? Why: Near the lamp the object blocks more light, so the shadow is bigger.
 - It is safe to look at the Sun if you wear dark glasses. **Answer: Not true**. Clue: What do all scientists warn about? Why: Never look straight at the Sun, even with dark glasses.
-- Animals can make their own food, as plants do. **Answer: Not true**. Clue: Where do you get your food? Why: Animals must eat plants or other animals.
 - Roots hold a plant in the soil and take in water. **Answer: True**. Clue: Think of two jobs. Why: These are the two main jobs of roots.
-- A toy car rolls farther on carpet than on smooth wood. **Answer: Not true**. Clue: Which surface is rougher? Why: Carpet has more friction, so the car stops sooner.
+- A rock that lets water in is called permeable. **Answer: True**. Clue: Think of drops of water going into chalk. Why: Chalk and sandstone are permeable.
+- Tap all the animals with a backbone. Right: fish, dog, snake, frog. Not right: worm, jellyfish, slug, spider. Clue: Think: does it have a skeleton with a spine inside? Why: Worms, slugs, spiders and jellyfish have no bones inside.
+- Follow the water. Start in the soil. **Answer: soil roots stem leaves**. Clue: Water moves up the plant. Why: soil, then roots, then stem, then leaves.
 - A magnet pulls every metal. **Answer: Not true**. Clue: Think of a gold ring or kitchen foil. Why: It pulls iron and steel, but not gold, copper or aluminium.
+- Two north poles push each other apart. **Answer: True**. Clue: Are the poles the same or different? Why: Same poles repel. Different poles attract.
+- A fossil is made in a few days. **Answer: Not true**. Clue: How long does mud take to turn to rock? Why: It takes millions of years.
+- A toy car rolls farther on carpet than on smooth wood. **Answer: Not true**. Clue: Which surface is rougher? Why: Carpet has more friction, so the car stops sooner.
+- Animals can make their own food, as plants do. **Answer: Not true**. Clue: Where do you get your food? Why: Animals must eat plants or other animals.
 
 ## Science story
 
@@ -6581,5 +6585,340 @@ Remember: Danger? Call. Help. Stay.
 3. Kofi kicks a stone, and then he breathes slowly. “I felt cross, because I wanted to see the gate,” he says.
 4. Bea thinks. “I wanted to see the cat,” she says. They both look at the den.
 5. Now the den has two doors, one to the gate and one to the cat. The cat uses both.
+
+# Arabic
+
+Arabic is not part of the National Curriculum for England. The lines and the order are this app's own plan, at about the level of an Egyptian school for a child of this age. It is not an official list. This is the only subject that is taught in Arabic, with full vowel marks.
+
+## الْقِرَاءَةُ وَالْإِمْلَاءُ
+
+### 3Ab1 اللَّامُ الشَّمْسِيَّةُ وَاللَّامُ الْقَمَرِيَّةُ
+
+Small skills: يقرأ الكلمة مع أل; يسمع هل تنطق اللام; ينظر إلى الشدة. Usual mistakes: ينطق اللام في كلمة الشمس. Stands on: nothing earlier.
+
+Picture: {"type":"pics","v":"vs","items":[["اللَّامُ الشَّمْسِيَّةُ",[["☀️","الشَّمْسُ"],["🍎","التُّفَّاحَةُ"],["🐟","السَّمَكَةُ"]]],["اللَّامُ الْقَمَرِيَّةُ",[["🌙","الْقَمَرُ"],["🏠","الْبَيْتُ"],["📖","الْكِتَابُ"]]]]}
+
+نُضِيفُ أَلِفًا وَلَامًا إِلَى أَوَّلِ الِاسْمِ لِيُصْبِحَ مَعْرُوفًا: بَيْتٌ، ثُمَّ الْبَيْتُ. 🏠
+
+فِي كَلِمَةِ الْقَمَرِ 🌙 نَسْمَعُ اللَّامَ. هَذِهِ لَامٌ قَمَرِيَّةٌ. فَوْقَهَا سُكُونٌ.
+
+فِي كَلِمَةِ الشَّمْسِ ☀️ لَا نَسْمَعُ اللَّامَ. هَذِهِ لَامٌ شَمْسِيَّةٌ. الْحَرْفُ بَعْدَهَا عَلَيْهِ شَدَّةٌ.
+
+- **شَدَّةٌ**: عَلَامَةٌ تَدُلُّ عَلَى أَنَّ الْحَرْفَ يُنْطَقُ مَرَّتَيْنِ
+
+Worked example:
+
+1. أَقْرَأُ كَلِمَةَ: 🐟 السَّمَكَةُ.
+2. هَلْ أَسْمَعُ اللَّامَ؟ لَا.
+3. أَنْظُرُ إِلَى السِّينِ. فَوْقَهَا شَدَّةٌ.
+4. إِذَنِ اللَّامُ شَمْسِيَّةٌ. أَكْتُبُهَا وَلَا أَنْطِقُهَا.
+
+Be careful: لَا تَحْذِفِ اللَّامَ عِنْدَ الْكِتَابَةِ. اللَّامُ الشَّمْسِيَّةُ نَكْتُبُهَا دَائِمًا.
+
+Remember: الْقَمَرِيَّةُ نَكْتُبُهَا وَنَنْطِقُهَا. الشَّمْسِيَّةُ نَكْتُبُهَا وَلَا نَنْطِقُهَا.
+
+- أَيُّ كَلِمَةٍ فِيهَا لَامٌ شَمْسِيَّةٌ؟ Options: 🍎 التُّفَّاحَةُ | 🌙 الْقَمَرُ | 📖 الْكِتَابُ. **Answer: 🍎 التُّفَّاحَةُ**. Why: التَّاءُ عَلَيْهَا شَدَّةٌ، وَلَا نَسْمَعُ اللَّامَ.
+- أَيُّ كَلِمَةٍ فِيهَا لَامٌ قَمَرِيَّةٌ؟ Options: 🏠 الْبَيْتُ | ☀️ الشَّمْسُ | 🐟 السَّمَكَةُ. **Answer: 🏠 الْبَيْتُ**. Why: نَسْمَعُ اللَّامَ فِي الْبَيْتِ.
+- (kept for the later remember check) مَاذَا نَفْعَلُ بِاللَّامِ الشَّمْسِيَّةِ؟ Options: نَكْتُبُهَا وَلَا نَنْطِقُهَا | نَنْطِقُهَا وَلَا نَكْتُبُهَا | لَا نَكْتُبُهَا وَلَا نَنْطِقُهَا. **Answer: نَكْتُبُهَا وَلَا نَنْطِقُهَا**. Why: نَكْتُبُ: الشَّمْسُ، وَاللَّامُ لَا تُسْمَعُ.
+
+### 3Ab2 التَّنْوِينُ
+
+Small skills: يسمع النون الزائدة في آخر الكلمة; يعرف أشكال التنوين; يكتب ألفا مع تنوين الفتح. Usual mistakes: يكتب التنوين نونا. Stands on: 3Ab1.
+
+Picture: {"type":"table","rows":[["التَّنْوِينُ","الشَّكْلُ","مِثَالٌ"],["تَنْوِينُ الضَّمِّ","ـٌ","📖 هَذَا كِتَابٌ"],["تَنْوِينُ الْفَتْحِ","ـً","📖 قَرَأْتُ كِتَابًا"],["تَنْوِينُ الْكَسْرِ","ـٍ","📖 نَظَرْتُ إِلَى كِتَابٍ"]]}
+
+التَّنْوِينُ صَوْتُ نُونٍ فِي آخِرِ الِاسْمِ. نَسْمَعُهَا وَلَا نَكْتُبُهَا نُونًا.
+
+نَكْتُبُ التَّنْوِينَ حَرَكَتَيْنِ: ضَمَّتَيْنِ، أَوْ فَتْحَتَيْنِ، أَوْ كَسْرَتَيْنِ.
+
+مَعَ تَنْوِينِ الْفَتْحِ نَكْتُبُ أَلِفًا فِي آخِرِ الْكَلِمَةِ: قَرَأْتُ كِتَابًا. 📖 وَلَا نَكْتُبُ الْأَلِفَ بَعْدَ التَّاءِ الْمَرْبُوطَةِ: رَأَيْتُ شَجَرَةً. 🌳
+
+لَا يَجْتَمِعُ التَّنْوِينُ مَعَ الْأَلِفِ وَاللَّامِ. نَقُولُ: كِتَابٌ، أَوِ الْكِتَابُ.
+
+
+
+Worked example:
+
+1. أُرِيدُ أَنْ أَكْتُبَ: رَأَيْتُ جَمَلًا. 🐪
+2. أَسْمَعُ فَتْحَةً، ثُمَّ نُونًا، فِي آخِرِ الْكَلِمَةِ.
+3. هَذَا تَنْوِينُ فَتْحٍ. أَكْتُبُ فَتْحَتَيْنِ.
+4. آخِرُ حَرْفٍ لَامٌ، فَأُضِيفُ أَلِفًا بَعْدَهَا: جَمَلًا.
+
+Be careful: لَا تَكْتُبِ التَّنْوِينَ نُونًا فِي آخِرِ الْكَلِمَةِ. اُكْتُبْ حَرَكَتَيْنِ.
+
+Remember: التَّنْوِينُ نُونٌ نَسْمَعُهَا وَلَا نَكْتُبُهَا. وَلَا تَنْوِينَ مَعَ الْأَلِفِ وَاللَّامِ.
+
+- مَا الْكِتَابَةُ الصَّحِيحَةُ؟ Options: 📖 قَرَأْتُ كِتَابًا. | 📖 قَرَأْتُ كِتَابَنْ. | 📖 قَرَأْتُ الْكِتَابًا.. **Answer: 📖 قَرَأْتُ كِتَابًا.**. Why: تَنْوِينُ الْفَتْحِ فَتْحَتَانِ وَبَعْدَهُمَا أَلِفٌ.
+- أَيُّ كَلِمَةٍ فِيهَا تَنْوِينٌ؟ Options: وَلَدٌ | الْوَلَدُ | يَلْعَبُ. **Answer: وَلَدٌ**. Why: فَوْقَ الدَّالِ ضَمَّتَانِ.
+- (kept for the later remember check) لِمَاذَا لَا نَكْتُبُ أَلِفًا بَعْدَ كَلِمَةِ شَجَرَةً؟ Options: لِأَنَّ آخِرَهَا تَاءٌ مَرْبُوطَةٌ | لِأَنَّ أَوَّلَهَا شِينٌ | لِأَنَّهَا كَلِمَةٌ طَوِيلَةٌ. **Answer: لِأَنَّ آخِرَهَا تَاءٌ مَرْبُوطَةٌ**. Why: لَا نَكْتُبُ أَلِفًا بَعْدَ التَّاءِ الْمَرْبُوطَةِ.
+
+### 3Ab3 التَّاءُ الْمَرْبُوطَةُ وَالتَّاءُ الْمَفْتُوحَةُ وَالْهَاءُ
+
+Small skills: يقف على آخر الكلمة; يسمع هل صارت هاء; ينون الكلمة ليتأكد; يضع النقطتين. Usual mistakes: ينسى نقطتي التاء المربوطة. Stands on: 3Ab2.
+
+Picture: {"type":"pics","v":"vs","items":[["تَاءٌ مَرْبُوطَةٌ",[["🌳","شَجَرَةٌ"],["🏫","مَدْرَسَةٌ"]]],["تَاءٌ مَفْتُوحَةٌ",[["🏠","بَيْتٌ"],["👧","بِنْتٌ"]]],["هَاءٌ",[["🙂","وَجْهٌ"],["💧","مِيَاهٌ"]]]]}
+
+فِي آخِرِ الْكَلِمَةِ قَدْ نَجِدُ تَاءً مَرْبُوطَةً، أَوْ تَاءً مَفْتُوحَةً، أَوْ هَاءً.
+
+التَّاءُ الْمَرْبُوطَةُ نَنْطِقُهَا هَاءً عِنْدَ الْوُقُوفِ، وَنَنْطِقُهَا تَاءً عِنْدَمَا نُكْمِلُ الْكَلَامَ.
+
+التَّاءُ الْمَفْتُوحَةُ تَبْقَى تَاءً دَائِمًا: 🏠 بَيْتٌ. وَالْهَاءُ تَبْقَى هَاءً دَائِمًا: 🙂 وَجْهٌ.
+
+
+
+Worked example:
+
+1. كَيْفَ أَكْتُبُ آخِرَ كَلِمَةِ: 🏫 مَدْرَسَةٌ؟
+2. أَقِفُ عَلَى الْكَلِمَةِ. أَسْمَعُ هَاءً خَفِيفَةً.
+3. أُكْمِلُ الْكَلَامَ: مَدْرَسَةُ الْبِنْتِ. الْآنَ أَسْمَعُ تَاءً.
+4. الصَّوْتُ تَغَيَّرَ. إِذَنْ هِيَ تَاءٌ مَرْبُوطَةٌ، وَفَوْقَهَا نُقْطَتَانِ.
+
+Be careful: لَا تَنْسَ النُّقْطَتَيْنِ فَوْقَ التَّاءِ الْمَرْبُوطَةِ. الْهَاءُ بِلَا نُقَطٍ.
+
+Remember: قِفْ، ثُمَّ أَكْمِلِ الْكَلَامَ. إِذَا تَغَيَّرَ الصَّوْتُ فَالتَّاءُ مَرْبُوطَةٌ.
+
+- أَيُّ كَلِمَةٍ آخِرُهَا تَاءٌ مَرْبُوطَةٌ؟ Options: 🌳 شَجَرَةٌ | 🏠 بَيْتٌ | 🙂 وَجْهٌ. **Answer: 🌳 شَجَرَةٌ**. Why: نَقِفُ عَلَيْهَا فَنَسْمَعُ هَاءً، وَنُكْمِلُ فَنَسْمَعُ تَاءً.
+- أَيُّ كَلِمَةٍ آخِرُهَا هَاءٌ؟ Options: 🙂 وَجْهٌ | 🏫 مَدْرَسَةٌ | 👧 بِنْتٌ. **Answer: 🙂 وَجْهٌ**. Why: الْهَاءُ أَصْلِيَّةٌ فِي وَجْهٍ، وَلَيْسَ فَوْقَهَا نُقَطٌ.
+- (kept for the later remember check) كَيْفَ تَتَأَكَّدُ مِنَ التَّاءِ الْمَرْبُوطَةِ؟ Options: أُكْمِلُ الْكَلَامَ وَأَسْمَعُ التَّاءَ | أَعُدُّ حُرُوفَ الْكَلِمَةِ | أَنْظُرُ إِلَى أَوَّلِ حَرْفٍ. **Answer: أُكْمِلُ الْكَلَامَ وَأَسْمَعُ التَّاءَ**. Why: عِنْدَمَا نُكْمِلُ الْكَلَامَ نَسْمَعُ التَّاءَ.
+
+## الْكَلِمَةُ
+
+### 3Ab4 الِاسْمُ وَالْفِعْلُ وَالْحَرْفُ
+
+Small skills: يسأل هل هي اسم شخص أو شيء; يسأل هل حدث في زمن; يعرف الحروف. Usual mistakes: يظن أن حرف الجر هو حرف من حروف الهجاء. Stands on: 3Ab3.
+
+Picture: {"type":"pics","v":"vs","items":[["اِسْمٌ",[["👦","وَلَدٌ"],["🐪","جَمَلٌ"],["⚽","كُرَةٌ"]]],["فِعْلٌ",[["✍️","يَكْتُبُ"],["🏃","يَجْرِي"],["😴","نَامَ"]]],["حَرْفٌ",[["➡️","إِلَى"],["📦","فِي"],["↩️","مِنْ"]]]]}
+
+الْكَلِمَةُ ثَلَاثَةُ أَنْوَاعٍ: اِسْمٌ، وَفِعْلٌ، وَحَرْفٌ.
+
+الِاسْمُ يَدُلُّ عَلَى إِنْسَانٍ، أَوْ حَيَوَانٍ، أَوْ نَبَاتٍ، أَوْ شَيْءٍ، أَوْ مَكَانٍ. مِثْلُ: وَلَدٌ 👦، وَجَمَلٌ 🐪، وَشَجَرَةٌ 🌳.
+
+الْفِعْلُ يَدُلُّ عَلَى عَمَلٍ فِي زَمَنٍ. مِثْلُ: كَتَبَ، وَيَكْتُبُ. ✍️
+
+الْحَرْفُ كَلِمَةٌ لَا يَظْهَرُ مَعْنَاهَا إِلَّا مَعَ غَيْرِهَا. مِثْلُ: فِي، وَمِنْ، وَإِلَى.
+
+
+
+Worked example:
+
+1. الْجُمْلَةُ: ذَهَبَ الْوَلَدُ إِلَى الْمَدْرَسَةِ. 🏫
+2. ذَهَبَ: عَمَلٌ حَدَثَ فِي الْمَاضِي. هَذَا فِعْلٌ.
+3. الْوَلَدُ: إِنْسَانٌ. هَذَا اسْمٌ. وَالْمَدْرَسَةُ مَكَانٌ، فَهِيَ اسْمٌ أَيْضًا.
+4. إِلَى: كَلِمَةٌ تَحْتَاجُ إِلَى غَيْرِهَا. هَذَا حَرْفٌ.
+
+Be careful: كَلِمَةُ حَرْفٍ لَهَا مَعْنَيَانِ. الْبَاءُ حَرْفٌ مِنْ حُرُوفِ الْهِجَاءِ. وَفِي نَوْعٌ مِنَ الْكَلِمَاتِ.
+
+Remember: الِاسْمُ يَقْبَلُ الْأَلِفَ وَاللَّامَ. الْفِعْلُ عَمَلٌ فِي زَمَنٍ. الْحَرْفُ يَحْتَاجُ إِلَى غَيْرِهِ.
+
+- أَيُّ كَلِمَةٍ فِعْلٌ؟ Options: 🏃 يَجْرِي | 👦 وَلَدٌ | 📦 فِي. **Answer: 🏃 يَجْرِي**. Why: الْجَرْيُ عَمَلٌ يَحْدُثُ الْآنَ.
+- مَا نَوْعُ كَلِمَةِ: 🌳 شَجَرَةٌ؟ Options: اِسْمٌ | فِعْلٌ | حَرْفٌ. **Answer: اِسْمٌ**. Why: الشَّجَرَةُ نَبَاتٌ، فَهِيَ اسْمٌ.
+- (kept for the later remember check) الْقِطُّ فِي الصُّنْدُوقِ. مَا الْحَرْفُ فِي هَذِهِ الْجُمْلَةِ؟ Options: فِي | الْقِطُّ | الصُّنْدُوقِ. **Answer: فِي**. Why: كَلِمَةُ فِي لَا يَظْهَرُ مَعْنَاهَا وَحْدَهَا.
+
+### 3Ab5 الْمُذَكَّرُ وَالْمُؤَنَّثُ
+
+Small skills: يسأل نقول هذا أم هذه; يضيف التاء المربوطة; يطابق الصفة. Usual mistakes: يصف المؤنث بصفة مذكرة. Stands on: 3Ab4.
+
+Picture: {"type":"pics","v":"vs","items":[["مُذَكَّرٌ",[["👨‍🏫","مُعَلِّمٌ"],["🐈","قِطٌّ"],["🌙","قَمَرٌ"]]],["مُؤَنَّثٌ",[["👩‍🏫","مُعَلِّمَةٌ"],["🐈","قِطَّةٌ"],["☀️","شَمْسٌ"]]]]}
+
+كُلُّ اسْمٍ فِي الْعَرَبِيَّةِ مُذَكَّرٌ أَوْ مُؤَنَّثٌ.
+
+كَثِيرٌ مِنَ الْأَسْمَاءِ نَجْعَلُهَا مُؤَنَّثَةً بِالتَّاءِ الْمَرْبُوطَةِ: مُعَلِّمٌ، مُعَلِّمَةٌ.
+
+وَبَعْضُ الْأَسْمَاءِ مُؤَنَّثَةٌ بِلَا تَاءٍ مَرْبُوطَةٍ، مِثْلُ: ☀️ شَمْسٌ، وَ ✋ يَدٌ، وَ 👁️ عَيْنٌ.
+
+الصِّفَةُ تَتْبَعُ الِاسْمَ: وَلَدٌ طَوِيلٌ 👦، وَبِنْتٌ طَوِيلَةٌ 👧.
+
+
+
+Worked example:
+
+1. أُرِيدُ أَنْ أَصِفَ: ☀️ شَمْسٌ. هَلْ أَقُولُ: جَمِيلٌ، أَمْ جَمِيلَةٌ؟
+2. أُجَرِّبُ: هَذَا شَمْسٌ. لَا، هَذَا خَطَأٌ.
+3. أُجَرِّبُ: هَذِهِ شَمْسٌ. نَعَمْ، فَهِيَ مُؤَنَّثَةٌ.
+4. إِذَنْ أَقُولُ: شَمْسٌ جَمِيلَةٌ.
+
+Be careful: لَيْسَ كُلُّ مُؤَنَّثٍ آخِرُهُ تَاءٌ مَرْبُوطَةٌ. جَرِّبْ كَلِمَةَ هَذِهِ.
+
+Remember: هَذَا لِلْمُذَكَّرِ، وَهَذِهِ لِلْمُؤَنَّثِ. الصِّفَةُ تَتْبَعُ الِاسْمَ.
+
+- مَا مُؤَنَّثُ كَلِمَةِ: 👨‍🏫 مُعَلِّمٌ؟ Options: 👩‍🏫 مُعَلِّمَةٌ | مُعَلِّمُونَ | عِلْمٌ. **Answer: 👩‍🏫 مُعَلِّمَةٌ**. Why: أَضَفْنَا التَّاءَ الْمَرْبُوطَةَ.
+- مَا الْجُمْلَةُ الصَّحِيحَةُ؟ Options: ☀️ هَذِهِ شَمْسٌ جَمِيلَةٌ. | ☀️ هَذَا شَمْسٌ جَمِيلٌ. | ☀️ هَذِهِ شَمْسٌ جَمِيلٌ.. **Answer: ☀️ هَذِهِ شَمْسٌ جَمِيلَةٌ.**. Why: الشَّمْسُ مُؤَنَّثَةٌ، وَالصِّفَةُ تَتْبَعُهَا.
+- (kept for the later remember check) أَيُّ كَلِمَةٍ مُذَكَّرَةٌ؟ Options: 🌙 قَمَرٌ | ✋ يَدٌ | 🌳 شَجَرَةٌ. **Answer: 🌙 قَمَرٌ**. Why: نَقُولُ: هَذَا قَمَرٌ.
+
+### 3Ab6 الْمُفْرَدُ وَالْمُثَنَّى وَالْجَمْعُ
+
+Small skills: يعد; يضيف ألفا ونونا للاثنين; يحفظ الجمع مع مفرده. Usual mistakes: يستعمل الجمع للاثنين. Stands on: 3Ab5.
+
+Picture: {"type":"pics","v":"vs","items":[["وَاحِدٌ",[["📖","كِتَابٌ"],["✏️","قَلَمٌ"]]],["اِثْنَانِ",[["📖📖","كِتَابَانِ"],["✏️✏️","قَلَمَانِ"]]],["كَثِيرٌ",[["📖📖📖","كُتُبٌ"],["✏️✏️✏️","أَقْلَامٌ"]]]]}
+
+الْمُفْرَدُ وَاحِدٌ: كِتَابٌ. الْمُثَنَّى اثْنَانِ: كِتَابَانِ. الْجَمْعُ ثَلَاثَةٌ أَوْ أَكْثَرُ: كُتُبٌ.
+
+الْمُثَنَّى سَهْلٌ. نُضِيفُ أَلِفًا وَنُونًا: قَلَمٌ، قَلَمَانِ.
+
+إِذَا كَانَ آخِرُ الْكَلِمَةِ تَاءً مَرْبُوطَةً، نَفْتَحُهَا: شَجَرَةٌ 🌳، شَجَرَتَانِ 🌳🌳.
+
+الْجَمْعُ لَهُ أَشْكَالٌ كَثِيرَةٌ: وَلَدٌ وَأَوْلَادٌ، وَشَجَرَةٌ وَأَشْجَارٌ، وَمُعَلِّمَةٌ وَمُعَلِّمَاتٌ.
+
+
+
+Worked example:
+
+1. أَرَى تُفَّاحَتَيْنِ: 🍎🍎. مَاذَا أَقُولُ؟
+2. الْمُفْرَدُ: تُفَّاحَةٌ. آخِرُهَا تَاءٌ مَرْبُوطَةٌ.
+3. أَفْتَحُ التَّاءَ، ثُمَّ أُضِيفُ أَلِفًا وَنُونًا.
+4. أَقُولُ: تُفَّاحَتَانِ.
+
+Be careful: فِي الْعَرَبِيَّةِ الِاثْنَانِ لَيْسَا جَمْعًا. لَهُمَا كَلِمَةٌ خَاصَّةٌ هِيَ الْمُثَنَّى.
+
+Remember: وَاحِدٌ مُفْرَدٌ، وَاثْنَانِ مُثَنًّى، وَثَلَاثَةٌ أَوْ أَكْثَرُ جَمْعٌ.
+
+- مَا مُثَنَّى كَلِمَةِ: ✏️ قَلَمٌ؟ Options: ✏️✏️ قَلَمَانِ | أَقْلَامٌ | قَلَمُونَ. **Answer: ✏️✏️ قَلَمَانِ**. Why: أَضَفْنَا أَلِفًا وَنُونًا.
+- مَا جَمْعُ كَلِمَةِ: 📖 كِتَابٌ؟ Options: كُتُبٌ | كِتَابَانِ | كَاتِبٌ. **Answer: كُتُبٌ**. Why: نَحْفَظُ الْجَمْعَ مَعَ مُفْرَدِهِ.
+- (kept for the later remember check) مَا مُثَنَّى كَلِمَةِ: 🌳 شَجَرَةٌ؟ Options: 🌳🌳 شَجَرَتَانِ | أَشْجَارٌ | شَجَرَانِ. **Answer: 🌳🌳 شَجَرَتَانِ**. Why: نَفْتَحُ التَّاءَ، ثُمَّ نُضِيفُ أَلِفًا وَنُونًا.
+
+## الْجُمْلَةُ وَالْقِرَاءَةُ
+
+### 3Ab7 أَسْأَلُ وَأُجِيبُ
+
+Small skills: يفهم ما يريد أن يعرفه; يختار أداة الاستفهام; يضع علامة الاستفهام. Usual mistakes: يستعمل ما للسؤال عن الإنسان. Stands on: 3Ab4.
+
+Picture: {"type":"table","rows":[["أَدَاةُ السُّؤَالِ","تَسْأَلُ عَنْ","مِثَالٌ"],["مَنْ","إِنْسَانٍ","👦 مَنْ هَذَا؟"],["مَا","شَيْءٍ","📦 مَا هَذَا؟"],["أَيْنَ","مَكَانٍ","🏠 أَيْنَ الْبَيْتُ؟"],["مَتَى","زَمَنٍ","⏰ مَتَى تَنَامُ؟"],["كَمْ","عَدَدٍ","🔢 كَمْ كِتَابًا؟"]]}
+
+عِنْدَمَا نُرِيدُ أَنْ نَعْرِفَ شَيْئًا، نَسْأَلُ. كَلِمَةُ السُّؤَالِ تَأْتِي فِي أَوَّلِ الْجُمْلَةِ.
+
+مَنْ لِلْإِنْسَانِ. مَا لِلشَّيْءِ. أَيْنَ لِلْمَكَانِ. مَتَى لِلزَّمَنِ. كَمْ لِلْعَدَدِ. كَيْفَ لِلْحَالِ. لِمَاذَا لِلسَّبَبِ.
+
+هَلْ سُؤَالٌ جَوَابُهُ نَعَمْ أَوْ لَا.
+
+فِي آخِرِ السُّؤَالِ نَضَعُ عَلَامَةَ الِاسْتِفْهَامِ.
+
+
+
+Worked example:
+
+1. الْجَوَابُ هُوَ: الْقِطُّ تَحْتَ الْمِنْضَدَةِ. 🐈 مَا السُّؤَالُ؟
+2. الْجَوَابُ يُخْبِرُنَا عَنْ مَكَانٍ.
+3. لِلْمَكَانِ أَسْتَعْمِلُ: أَيْنَ.
+4. أَكْتُبُ: أَيْنَ الْقِطُّ؟
+
+Be careful: مَنْ لِلْإِنْسَانِ، وَمَا لِلشَّيْءِ. لَا تَقُلْ: مَا هَذَا الْوَلَدُ، إِذَا أَرَدْتَ اسْمَهُ.
+
+Remember: مَاذَا أُرِيدُ أَنْ أَعْرِفَ؟ ثُمَّ أَخْتَارُ كَلِمَةَ السُّؤَالِ.
+
+- الْجَوَابُ: فِي الْمَدْرَسَةِ. 🏫 مَا السُّؤَالُ؟ Options: أَيْنَ سَارَةُ؟ | مَتَى جَاءَتْ سَارَةُ؟ | كَمْ كِتَابًا مَعَ سَارَةَ؟. **Answer: أَيْنَ سَارَةُ؟**. Why: الْجَوَابُ مَكَانٌ، فَنَسْأَلُ بِأَيْنَ.
+- بِأَيِّ كَلِمَةٍ نَسْأَلُ عَنِ الْعَدَدِ؟ 🔢 Options: كَمْ | كَيْفَ | مَنْ. **Answer: كَمْ**. Why: كَمْ لِلْعَدَدِ.
+- (kept for the later remember check) أَيُّ سُؤَالٍ جَوَابُهُ نَعَمْ أَوْ لَا؟ Options: هَلْ تُحِبُّ الْمَوْزَ؟ 🍌 | أَيْنَ الْمَوْزُ؟ 🍌 | كَمْ مَوْزَةً تَأْكُلُ؟ 🍌. **Answer: هَلْ تُحِبُّ الْمَوْزَ؟ 🍌**. Why: هَلْ جَوَابُهَا نَعَمْ أَوْ لَا.
+
+### 3Ab8 أُكَوِّنُ جُمْلَةً مُفِيدَةً
+
+Small skills: يختار البداية; يكمل المعنى; يضع نقطة; يقرأ الجملة. Usual mistakes: يكتب كلمات بلا معنى تام. Stands on: 3Ab4, 3Ab5.
+
+Picture: {"type":"pics","v":"vs","items":[["تَبْدَأُ بِاسْمٍ",[["👦","الْوَلَدُ يَقْرَأُ."]]],["تَبْدَأُ بِفِعْلٍ",[["📖","يَقْرَأُ الْوَلَدُ."]]]]}
+
+الْجُمْلَةُ الْمُفِيدَةُ لَهَا مَعْنًى تَامٌّ. الْوَلَدُ فِي: لَيْسَتْ جُمْلَةً تَامَّةً.
+
+الْجُمْلَةُ الِاسْمِيَّةُ تَبْدَأُ بِاسْمٍ: الْوَلَدُ يَقْرَأُ. 👦
+
+الْجُمْلَةُ الْفِعْلِيَّةُ تَبْدَأُ بِفِعْلٍ: يَقْرَأُ الْوَلَدُ. 📖
+
+فِي آخِرِ الْجُمْلَةِ نَضَعُ نُقْطَةً.
+
+
+
+Worked example:
+
+1. عِنْدِي ثَلَاثُ كَلِمَاتٍ: الْكُرَةَ ⚽، الْبِنْتُ 👧، رَمَتِ.
+2. أَبْدَأُ بِالْفِعْلِ: رَمَتِ.
+3. مَنْ رَمَى؟ الْبِنْتُ. مَاذَا رَمَتْ؟ الْكُرَةَ.
+4. الْجُمْلَةُ: رَمَتِ الْبِنْتُ الْكُرَةَ.
+
+Be careful: اِسْأَلْ نَفْسَكَ: هَلْ تَمَّ الْمَعْنَى؟ إِذَا بَقِيَ سُؤَالٌ، فَالْجُمْلَةُ نَاقِصَةٌ.
+
+Remember: الِاسْمِيَّةُ تَبْدَأُ بِاسْمٍ. الْفِعْلِيَّةُ تَبْدَأُ بِفِعْلٍ. وَفِي الْآخِرِ نُقْطَةٌ.
+
+- أَيُّ جُمْلَةٍ فِعْلِيَّةٌ؟ Options: 😴 نَامَ الطِّفْلُ. | 😴 الطِّفْلُ نَائِمٌ. | 😴 الطِّفْلُ يَنَامُ.. **Answer: 😴 نَامَ الطِّفْلُ.**. Why: الْجُمْلَةُ تَبْدَأُ بِالْفِعْلِ نَامَ.
+- أَيُّ كَلَامٍ جُمْلَةٌ مُفِيدَةٌ؟ Options: ☀️ الشَّمْسُ سَاطِعَةٌ. | ☀️ الشَّمْسُ فِي | ☀️ إِلَى الشَّمْسِ. **Answer: ☀️ الشَّمْسُ سَاطِعَةٌ.**. Why: الْمَعْنَى تَامٌّ.
+- (kept for the later remember check) بِمَ تَبْدَأُ الْجُمْلَةُ الِاسْمِيَّةُ؟ Options: بِاسْمٍ | بِفِعْلٍ | بِنُقْطَةٍ. **Answer: بِاسْمٍ**. Why: اِسْمُهَا يَدُلُّ عَلَيْهَا.
+
+### 3Ab9 أَقْرَأُ قِصَّةً وَأَفْهَمُهَا
+
+Small skills: يقرأ القصة كلها; يحدد الشخصيات والمكان; يجد الدليل في النص; يقول الفكرة بكلماته. Usual mistakes: يجيب من خياله لا من النص. Stands on: 3Ab7, 3Ab8.
+
+Picture: {"type":"pics","v":"steps","items":[["📖","أَقْرَأُ"],["👥","مَنْ؟"],["🗺️","أَيْنَ؟"],["❓","مَاذَا حَدَثَ؟"],["💡","مَاذَا تَعَلَّمْتُ؟"]]}
+
+اِسْمَعِ الْقِصَّةَ: كَانَ أَرْنَبٌ 🐇 يَسْخَرُ مِنْ سُلَحْفَاةٍ 🐢 لِأَنَّهَا بَطِيئَةٌ. فَقَالَتْ لَهُ: هَيَّا نَتَسَابَقْ.
+
+جَرَى الْأَرْنَبُ بِسُرْعَةٍ، ثُمَّ نَامَ تَحْتَ شَجَرَةٍ 🌳. أَمَّا السُّلَحْفَاةُ فَمَشَتْ وَلَمْ تَتَوَقَّفْ. فَوَصَلَتْ أَوَّلًا. 🏁
+
+لِكَيْ نَفْهَمَ الْقِصَّةَ، نَسْأَلُ: مَنْ؟ وَأَيْنَ؟ وَمَاذَا حَدَثَ؟ وَلِمَاذَا؟
+
+ثُمَّ نَبْحَثُ عَنِ الدَّلِيلِ فِي الْقِصَّةِ نَفْسِهَا.
+
+- **يَسْخَرُ**: يَضْحَكُ مِنْ غَيْرِهِ لِيُضَايِقَهُ
+
+Worked example:
+
+1. السُّؤَالُ: لِمَاذَا خَسِرَ الْأَرْنَبُ؟
+2. أَبْحَثُ فِي الْقِصَّةِ عَنِ الْأَرْنَبِ.
+3. أَجِدُ: ثُمَّ نَامَ تَحْتَ شَجَرَةٍ. هَذَا هُوَ الدَّلِيلُ. 😴
+4. أُجِيبُ: خَسِرَ الْأَرْنَبُ لِأَنَّهُ نَامَ.
+
+Be careful: لَا تُجِبْ مِنْ خَيَالِكَ. اِرْجِعْ إِلَى الْقِصَّةِ، وَضَعْ إِصْبَعَكَ عَلَى الدَّلِيلِ.
+
+Remember: أَقْرَأُ، ثُمَّ أَفْهَمُ السُّؤَالَ، ثُمَّ أَجِدُ الدَّلِيلَ، ثُمَّ أُجِيبُ.
+
+- مَنْ فَازَ فِي السِّبَاقِ؟ 🏁 Options: 🐢 السُّلَحْفَاةُ | 🐇 الْأَرْنَبُ | لَمْ يَفُزْ أَحَدٌ. **Answer: 🐢 السُّلَحْفَاةُ**. Why: الْقِصَّةُ تَقُولُ: فَوَصَلَتْ أَوَّلًا.
+- أَيْنَ نَامَ الْأَرْنَبُ؟ 🐇 Options: 🌳 تَحْتَ شَجَرَةٍ | 🏠 فِي بَيْتِهِ | 🏞️ قُرْبَ النَّهْرِ. **Answer: 🌳 تَحْتَ شَجَرَةٍ**. Why: الدَّلِيلُ: نَامَ تَحْتَ شَجَرَةٍ.
+- (kept for the later remember check) مَاذَا نَتَعَلَّمُ مِنَ الْقِصَّةِ؟ Options: مَنْ يُثَابِرْ يَصِلْ | النَّوْمُ أَثْنَاءَ السِّبَاقِ مُفِيدٌ | الْأَرْنَبُ حَيَوَانٌ بَطِيءٌ. **Answer: مَنْ يُثَابِرْ يَصِلْ**. Why: السُّلَحْفَاةُ لَمْ تَتَوَقَّفْ، فَوَصَلَتْ.
+
+## Arabic: the lines and where each is taught
+
+! also needs another person, ^ also needs real things, ~ is planned for the next year.
+
+- القراءة: يقرأ كلمات فيها لام شمسية أو قمرية وتنوين قراءة صحيحة **3Ab1,3Ab2**
+- الإملاء: يفرق بين التاء المربوطة والتاء المفتوحة والهاء **3Ab3**
+- القواعد: يميز الاسم والفعل والحرف، والمذكر والمؤنث، والمفرد والمثنى والجمع **3Ab4,3Ab5,3Ab6**
+- التحدث: يسأل ويجيب بأدوات الاستفهام **3Ab7**
+- الكتابة: يكون جملة مفيدة ويكتبها **3Ab8!**
+- القراءة: يفهم قصة قصيرة ويجد الدليل فيها **3Ab9**
+
+## Arabic: games
+
+- Tap all the الْكَلِمَاتِ الَّتِي فِيهَا لَامٌ شَمْسِيَّةٌ. Right: ☀️ الشَّمْسُ, 🍎 التُّفَّاحَةُ, 🐟 السَّمَكَةُ, 🦒 الزَّرَافَةُ. Not right: 🌙 الْقَمَرُ, 🏠 الْبَيْتُ, 📖 الْكِتَابُ, 🐪 الْجَمَلُ. Clue: اِبْحَثْ عَنِ الشَّدَّةِ بَعْدَ اللَّامِ. Why: الْكَلِمَاتُ الْأُخْرَى نَسْمَعُ فِيهَا اللَّامَ.
+- Tap all the الْكَلِمَاتِ الَّتِي فِيهَا تَنْوِينٌ. Right: وَلَدٌ, شَجَرَةٌ, كِتَابًا, بَيْتٍ. Not right: الْوَلَدُ, الشَّجَرَةُ, الْكِتَابُ, الْبَيْتُ. Clue: هَلْ تَرَى حَرَكَتَيْنِ فِي آخِرِ الْكَلِمَةِ؟ Why: لَا يَجْتَمِعُ التَّنْوِينُ مَعَ الْأَلِفِ وَاللَّامِ.
+- Tap all the الْكَلِمَاتِ الَّتِي آخِرُهَا تَاءٌ مَرْبُوطَةٌ. Right: 🌳 شَجَرَةٌ, 🏫 مَدْرَسَةٌ, 🐟 سَمَكَةٌ, 🌹 وَرْدَةٌ. Not right: 🏠 بَيْتٌ, 👧 بِنْتٌ, 🙂 وَجْهٌ, 🐋 حُوتٌ. Clue: قِفْ عَلَى الْكَلِمَةِ، ثُمَّ أَكْمِلِ الْكَلَامَ. Why: الْكَلِمَاتُ الْأُخْرَى آخِرُهَا تَاءٌ مَفْتُوحَةٌ أَوْ هَاءٌ.
+- Tap all the الْأَفْعَالِ. Right: ✍️ كَتَبَ, 🏃 يَجْرِي, 😴 نَامَ, ⚽ يَلْعَبُ. Not right: 👦 وَلَدٌ, 🌳 شَجَرَةٌ, إِلَى, 🐪 جَمَلٌ. Clue: هَلْ هِيَ عَمَلٌ فِي زَمَنٍ؟ Why: الْكَلِمَاتُ الْأُخْرَى أَسْمَاءٌ، وَإِلَى حَرْفٌ.
+- Tap all the الْأَسْمَاءِ الْمُؤَنَّثَةِ. Right: ☀️ شَمْسٌ, ✋ يَدٌ, 🌳 شَجَرَةٌ, 👩‍🏫 مُعَلِّمَةٌ. Not right: 🌙 قَمَرٌ, 📖 كِتَابٌ, 🏠 بَيْتٌ, 🐪 جَمَلٌ. Clue: جَرِّبْ كَلِمَةَ هَذِهِ مَعَ كُلِّ اسْمٍ. Why: الْأَسْمَاءُ الْأُخْرَى نَقُولُ مَعَهَا هَذَا.
+- Tap all the كَلِمَاتِ الْجَمْعِ. Right: كُتُبٌ, أَقْلَامٌ, أَوْلَادٌ, أَشْجَارٌ. Not right: كِتَابَانِ, قَلَمٌ, وَلَدَانِ, شَجَرَةٌ. Clue: الْجَمْعُ ثَلَاثَةٌ أَوْ أَكْثَرُ. Why: الْكَلِمَاتُ الْأُخْرَى مُفْرَدٌ أَوْ مُثَنًّى.
+- Tap all the كَلِمَاتِ السُّؤَالِ. Right: مَنْ, أَيْنَ, مَتَى, كَيْفَ. Not right: فِي, إِلَى, هَذِهِ, ثُمَّ. Clue: هَلْ نَبْدَأُ بِهَا سُؤَالًا؟ Why: الْكَلِمَاتُ الْأُخْرَى لَا نَسْأَلُ بِهَا.
+- رَتِّبْ مِنَ الْأَقَلِّ إِلَى الْأَكْثَرِ. Order: كِتَابٌ > كِتَابَانِ > كُتُبٌ. Clue: وَاحِدٌ، ثُمَّ اثْنَانِ، ثُمَّ كَثِيرٌ.
+- رَتِّبِ الْجُمْلَةَ. Order: رَمَتِ > الْبِنْتُ > الْكُرَةَ. Clue: اِبْدَأْ بِالْفِعْلِ.
+- رَتِّبِ الْجُمْلَةَ. اِبْدَأْ بِالْفِعْلِ. Order: ذَهَبَ > الْوَلَدُ > إِلَى > الْمَدْرَسَةِ. Clue: مَنْ ذَهَبَ؟ وَإِلَى أَيْنَ؟
+- رَتِّبْ أَحْدَاثَ الْقِصَّةِ. Order: سَخِرَ الْأَرْنَبُ مِنَ السُّلَحْفَاةِ. > جَرَى الْأَرْنَبُ بِسُرْعَةٍ. > نَامَ الْأَرْنَبُ تَحْتَ الشَّجَرَةِ. > وَصَلَتِ السُّلَحْفَاةُ أَوَّلًا.. Clue: كَيْفَ بَدَأَتِ الْقِصَّةُ؟
+- اللَّامُ فِي كَلِمَةِ الْجَمَلِ شَمْسِيَّةٌ. **Not true**. Clue: قُلِ الْكَلِمَةَ. هَلْ تَسْمَعُ اللَّامَ؟ Why: نَسْمَعُ اللَّامَ، فَهِيَ قَمَرِيَّةٌ.
+- نَقُولُ: الْبَيْتُ، بِلَا تَنْوِينٍ. **True**. Clue: هَلْ فِي الْكَلِمَةِ أَلِفٌ وَلَامٌ؟ Why: نَعَمْ، لَا تَنْوِينَ مَعَ الْأَلِفِ وَاللَّامِ.
+- التَّاءُ الْمَفْتُوحَةُ تَصِيرُ هَاءً عِنْدَ الْوُقُوفِ. **Not true**. Clue: قِفْ عَلَى كَلِمَةِ: بَيْتٌ. Why: تَبْقَى تَاءً دَائِمًا.
+- كَلِمَةُ مَدْرَسَةٍ فِعْلٌ. **Not true**. Clue: هَلْ هِيَ عَمَلٌ أَمْ مَكَانٌ؟ Why: الْمَدْرَسَةُ مَكَانٌ، فَهِيَ اسْمٌ.
+- كَلِمَةُ ✋ يَدٌ مُؤَنَّثَةٌ. **True**. Clue: هَلْ نَقُولُ: هَذِهِ يَدٌ؟ Why: نَعَمْ، وَلَيْسَ فِي آخِرِهَا تَاءٌ مَرْبُوطَةٌ.
+- مَتَى تَسْأَلُ عَنِ الزَّمَنِ. **True**. Clue: مَا جَوَابُ: مَتَى تَنَامُ؟ Why: نَعَمْ، الْجَوَابُ وَقْتٌ.
+- الْجُمْلَةُ: يَشْرَبُ الْقِطُّ اللَّبَنَ، جُمْلَةٌ اسْمِيَّةٌ. **Not true**. Clue: مَا أَوَّلُ كَلِمَةٍ؟ Why: أَوَّلُهَا فِعْلٌ، فَهِيَ فِعْلِيَّةٌ.
+- نَامَتِ السُّلَحْفَاةُ أَثْنَاءَ السِّبَاقِ. **Not true**. Clue: مَنِ الَّذِي نَامَ تَحْتَ الشَّجَرَةِ؟ Why: الْأَرْنَبُ هُوَ الَّذِي نَامَ.
+- الدَّلِيلُ نَجِدُهُ فِي الْقِصَّةِ نَفْسِهَا. **True**. Clue: أَيْنَ نَبْحَثُ عَنِ الْجَوَابِ؟ Why: نَعَمْ، نَرْجِعُ دَائِمًا إِلَى النَّصِّ.
+
+## Arabic: real tasks
+
+- **بِطَاقَاتٌ فِي الْبَيْتِ** (3Ab5): أَيُّ شَيْءٍ فِي بَيْتِي مُذَكَّرٌ، وَأَيُّ شَيْءٍ مُؤَنَّثٌ؟ Needs: وَرَقٌ بِلَوْنَيْنِ, قَلَمٌ, شَرِيطٌ لَاصِقٌ. Steps: اِخْتَرْ عَشَرَةَ أَشْيَاءَ فِي الْبَيْتِ. اُكْتُبِ اسْمَ كُلِّ شَيْءٍ عَلَى بِطَاقَةٍ. لَوْنٌ لِلْمُذَكَّرِ، وَلَوْنٌ لِلْمُؤَنَّثِ. قُلْ جُمْلَةً لِكُلِّ بِطَاقَةٍ: هَذَا بَابٌ، هَذِهِ سَاعَةٌ. بَعْدَ أُسْبُوعٍ، اِقْلِبِ الْبِطَاقَاتِ، وَتَذَكَّرِ الْأَسْمَاءَ. Safety: اِسْأَلْ شَخْصًا كَبِيرًا أَيْنَ تَضَعُ الْبِطَاقَاتِ.
+- **مُقَابَلَةٌ مَعَ الْعَائِلَةِ** (3Ab7): مَاذَا أَعْرِفُ عَنْ طُفُولَةِ شَخْصٍ مِنْ عَائِلَتِي؟ Needs: وَرَقَةٌ, قَلَمٌ. Steps: اُكْتُبْ خَمْسَةَ أَسْئِلَةٍ. اِبْدَأْ كُلَّ سُؤَالٍ بِكَلِمَةٍ مُخْتَلِفَةٍ. اِسْأَلْ جَدَّكَ أَوْ جَدَّتَكَ أَوْ شَخْصًا كَبِيرًا تَعْرِفُهُ. اِسْمَعْ جَيِّدًا، وَاكْتُبْ كَلِمَاتٍ مُهِمَّةً. أَخْبِرْ عَائِلَتَكَ بِأَجْمَلِ جَوَابٍ. Safety: اِسْأَلْ أَشْخَاصًا تَعْرِفُهُمْ فَقَطْ.
+
+## Arabic: story
+
+**النَّمْلَةُ وَالْحَمَامَةُ** (3Ab8)
+
+1. كَانَتْ نَمْلَةٌ صَغِيرَةٌ عَطْشَى، فَذَهَبَتْ إِلَى النَّهْرِ.
+2. وَقَعَتِ النَّمْلَةُ فِي الْمَاءِ، وَصَاحَتْ: النَّجْدَةَ!
+3. سَمِعَتْهَا حَمَامَةٌ، فَرَمَتْ لَهَا وَرَقَةَ شَجَرٍ. رَكِبَتِ النَّمْلَةُ الْوَرَقَةَ وَنَجَتْ.
+4. بَعْدَ أَيَّامٍ، جَاءَ صَيَّادٌ، وَأَرَادَ أَنْ يُمْسِكَ الْحَمَامَةَ.
+5. قَرَصَتِ النَّمْلَةُ قَدَمَهُ، فَصَرَخَ. سَمِعَتْهُ الْحَمَامَةُ وَطَارَتْ.
+6. مَنْ يُسَاعِدْ غَيْرَهُ يَجِدْ مَنْ يُسَاعِدُهُ.
 
 <!-- subjects end -->
