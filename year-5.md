@@ -3102,6 +3102,10 @@ The real teacher answers each one. A separate examiner scores the reply from 0 t
 
 
 
+
+
+
+
 <!-- science start -->
 # Science
 
@@ -3982,31 +3986,31 @@ This is a real experiment. Do it away from the screen, with a grown-up. The app 
 
 ## Every Science game question
 
-- Tap all the reversible changes. Right: dissolving salt, freezing juice, mixing sand and stones, melting ice. Not right: baking a cake, rusting iron, frying an egg, burning wood. Clue: Ask: can I get the first material back? Why: Burning, baking, frying and rusting make new materials.
-- Tap all the streamlined things. Right: a fish, a dolphin, a racing car, a fast train. Not right: a brick, an open umbrella, a parachute. Clue: Streamlined things are smooth and shaped to move easily. Why: A parachute and an open umbrella catch a lot of air.
-- Tap all the things that dissolve in water. Right: salt, sugar. Not right: sand, chalk, oil, iron, rice. Clue: Soluble things spread out in water until you cannot see them. Why: Sand, chalk, rice and iron are insoluble. Oil floats on the water.
-- Tap all the planets. Right: Neptune, Saturn, Mars, Venus. Not right: Polaris, the Moon, the Sun. Clue: A planet travels round the Sun. Why: The Sun and Polaris are stars. The Moon goes round the Earth.
-- Tap all the ways to make friction smaller. Right: oil, wheels, a smooth surface. Not right: rough rubber, sandpaper, glue. Clue: Friction is smaller when things slide or roll easily. Why: Rough surfaces make friction bigger.
-- Tap all the ways a plant can reproduce with one parent. Right: tubers, cuttings, bulbs, runners. Not right: seeds, pollination, fertilisation. Clue: With one parent, no seed is needed. Why: Pollination, fertilisation and seeds belong to sexual reproduction.
-- How does a flower make a seed? **Answer: pollination fertilisation a seed forms the seed grows**. Clue: The pollen must arrive before the cells can join. Why: pollination, then fertilisation, then a seed forms, then the seed grows.
-- Put the planets in order. Start nearest the Sun. **Answer: Mercury Venus Earth Mars**. Clue: Earth is the third planet. Why: Mercury, then Venus, then Earth, then Mars.
-- The life cycle of a frog. Start with the egg. **Answer: egg tadpole froglet adult frog**. Clue: The tadpole grows legs and becomes a froglet. Why: egg, then tadpole, then froglet, then adult frog.
-- Now the outer planets. Start nearest the Sun. **Answer: Jupiter Saturn Uranus Neptune**. Clue: The biggest planet comes first here. Why: Jupiter, then Saturn, then Uranus, then Neptune.
-- Separate salt, sand and iron nails. **Answer: take out the nails with a magnet add water and stir filter out the sand let the water evaporate**. Clue: Use the magnet while everything is dry. Why: take out the nails with a magnet, then add water and stir, then filter out the sand, then let the water evaporate.
-- You can get salt out of salty water with filter paper. **Answer: Not true**. Clue: How small are the dissolved pieces? Why: Dissolved salt goes through the paper. Evaporate the water instead.
-- The Moon makes its own light. **Answer: Not true**. Clue: What is the Moon made of? Why: The Moon is rock. It reflects light from the Sun.
-- All insects have a pupa stage. **Answer: Not true**. Clue: Think of a grasshopper. Why: A young grasshopper looks like a small adult. It has no pupa.
-- With a lever, a small push can lift a heavy load. **Answer: True**. Clue: Which end moves farther? Why: The small push moves a long way, and the load moves a little.
-- In a fair test you change only one variable. **Answer: True**. Clue: How would you know what made the difference? Why: Change one, measure one, and control the rest.
-- We have night because the Sun goes round the Earth. **Answer: Not true**. Clue: Which one is spinning? Why: The Earth spins. Our side turns away from the Sun.
-- Burning paper makes new materials. **Answer: True**. Clue: Can you turn ash back into paper? Why: Burning makes ash, smoke and gases. It is irreversible.
-- Gravity pulls on you even when you sit still. **Answer: True**. Clue: What would happen if the chair broke? Why: Gravity pulls all the time. The chair holds you up.
-- Tap all the thermal insulators. Right: wool, wood, plastic, bubble wrap. Not right: steel, silver, iron, copper. Clue: An insulator does not let heat pass easily. Why: Metals are good conductors of heat.
+- Tap all the reversible changes. Right: freezing juice, dissolving salt, mixing sand and stones, melting ice. Not right: baking a cake, rusting iron, frying an egg, burning wood. Clue: Ask: can I get the first material back? Why: Burning, baking, frying and rusting make new materials.
+- Tap all the things that dissolve in water. Right: salt, sugar. Not right: chalk, sand, oil, iron, rice. Clue: Soluble things spread out in water until you cannot see them. Why: Sand, chalk, rice and iron are insoluble. Oil floats on the water.
+- Tap all the ways a plant can reproduce with one parent. Right: runners, bulbs, tubers, cuttings. Not right: seeds, pollination, fertilisation. Clue: With one parent, no seed is needed. Why: Pollination, fertilisation and seeds belong to sexual reproduction.
+- Tap all the streamlined things. Right: a fast train, a fish, a racing car, a dolphin. Not right: a parachute, an open umbrella, a brick. Clue: Streamlined things are smooth and shaped to move easily. Why: A parachute and an open umbrella catch a lot of air.
+- Tap all the thermal insulators. Right: plastic, bubble wrap, wool, wood. Not right: iron, steel, copper, silver. Clue: An insulator does not let heat pass easily. Why: Metals are good conductors of heat.
+- Tap all the planets. Right: Venus, Neptune, Saturn, Mars. Not right: the Sun, Polaris, the Moon. Clue: A planet travels round the Sun. Why: The Sun and Polaris are stars. The Moon goes round the Earth.
 - Put the stages of human life in order. **Answer: baby child teenager adult old age**. Clue: Start when a person is born. Why: baby, then child, then teenager, then adult, then old age.
+- The life cycle of a frog. Start with the egg. **Answer: egg tadpole froglet adult frog**. Clue: The tadpole grows legs and becomes a froglet. Why: egg, then tadpole, then froglet, then adult frog.
 - The life cycle of a butterfly. Start with the egg. **Answer: egg larva pupa adult**. Clue: The caterpillar is the larva. Why: egg, then larva, then pupa, then adult.
+- How does a flower make a seed? **Answer: pollination fertilisation a seed forms the seed grows**. Clue: The pollen must arrive before the cells can join. Why: pollination, then fertilisation, then a seed forms, then the seed grows.
+- Now the outer planets. Start nearest the Sun. **Answer: Jupiter Saturn Uranus Neptune**. Clue: The biggest planet comes first here. Why: Jupiter, then Saturn, then Uranus, then Neptune.
+- The Moon makes its own light. **Answer: Not true**. Clue: What is the Moon made of? Why: The Moon is rock. It reflects light from the Sun.
+- In a fair test you change only one variable. **Answer: True**. Clue: How would you know what made the difference? Why: Change one, measure one, and control the rest.
+- You can get salt out of salty water with filter paper. **Answer: Not true**. Clue: How small are the dissolved pieces? Why: Dissolved salt goes through the paper. Evaporate the water instead.
+- We have night because the Sun goes round the Earth. **Answer: Not true**. Clue: Which one is spinning? Why: The Earth spins. Our side turns away from the Sun.
+- A wide parachute falls more slowly than a narrow one. **Answer: True**. Clue: Which one catches more air? Why: A wide parachute has more air resistance.
+- Burning paper makes new materials. **Answer: True**. Clue: Can you turn ash back into paper? Why: Burning makes ash, smoke and gases. It is irreversible.
+- With a lever, a small push can lift a heavy load. **Answer: True**. Clue: Which end moves farther? Why: The small push moves a long way, and the load moves a little.
+- Gravity pulls on you even when you sit still. **Answer: True**. Clue: What would happen if the chair broke? Why: Gravity pulls all the time. The chair holds you up.
+- Tap all the ways to make friction smaller. Right: a smooth surface, wheels, oil. Not right: sandpaper, glue, rough rubber. Clue: Friction is smaller when things slide or roll easily. Why: Rough surfaces make friction bigger.
+- Put the planets in order. Start nearest the Sun. **Answer: Mercury Venus Earth Mars**. Clue: Earth is the third planet. Why: Mercury, then Venus, then Earth, then Mars.
+- Separate salt, sand and iron nails. **Answer: take out the nails with a magnet add water and stir filter out the sand let the water evaporate**. Clue: Use the magnet while everything is dry. Why: take out the nails with a magnet, then add water and stir, then filter out the sand, then let the water evaporate.
+- All insects have a pupa stage. **Answer: Not true**. Clue: Think of a grasshopper. Why: A young grasshopper looks like a small adult. It has no pupa.
 - Everybody starts to grow into an adult at the same age. **Answer: Not true**. Clue: Are all your friends the same height? Why: It starts at different ages for different people. That is normal.
 - When sugar dissolves, it is gone. **Answer: Not true**. Clue: How does the water taste? Why: The sugar is still there in tiny pieces. The water is sweet and heavier.
-- A wide parachute falls more slowly than a narrow one. **Answer: True**. Clue: Which one catches more air? Why: A wide parachute has more air resistance.
 
 ## Science story
 

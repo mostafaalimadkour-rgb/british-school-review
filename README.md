@@ -18,11 +18,11 @@ Real screens are in the [screens](screens) folder. The recorded voice files are 
 ## Science and pictures
 - Science has 66 written lessons: 16 in Year 1, 24 in Year 3 and 26 in Year 5. Each has an explanation, a worked example, two questions, and a third question kept for a later check.
 - After a Science lesson is finished, the third question comes back after 1, 3, 7, 14, 30 and 60 days.
-- Every lesson in every subject has a picture, 758 in all: labelled drawings, picture rows, cycles, comparisons, charts or marked-up words.
+- Every lesson in every subject has a picture, 766 in all: labelled drawings, picture rows, cycles, comparisons, charts or marked-up words.
 - Investigate has tests on the screen, which are models worked out by a rule, and real experiments, which are done away from the screen. The app never says that a real experiment was done: it keeps the learner's notes, and a grown-up can confirm it with the code.
 
 ## The other eleven subjects
-- Written lessons for Years 1, 3 and 5: Computing 31, History 33, Geography 34, Art and Design 20, Design and Technology 20, Music 20, PE 20, Religious Education 20, Relationships and Health 20, German 41 (Years 3 and 5 only), and Arabic 38.
+- Written lessons for Years 1, 3 and 5: Computing 31, History 33, Geography 34, Art and Design 20, Design and Technology 20, Music 20, PE 20, Religious Education 20, Relationships and Health 20, German 49 (8 of them an early start for Year 1), and Arabic 38.
 - They have the same form as Science: explanation, worked example, questions, a later check, games, a story and real tasks. Real tasks are never counted as done by the app itself.
 - Arabic is the only subject taught in Arabic, with full vowel marks and right to left. Year 1 teaches all 28 letters with their shapes at the start, in the middle and at the end of a word, each with a picture word. A Letters page shows and says every letter. The plan is this app's own, at about the level of an Egyptian school, and not an official list. The font is Noto Naskh Arabic (Open Font License).
 - Computing has a page with blocks for a robot, History a time line and sources, Geography maps, and Music a page for rhythm, listening and tunes.
@@ -31,7 +31,7 @@ Real screens are in the [screens](screens) folder. The recorded voice files are 
 ## My school books
 - Years 1, 3 and 5 have a page that lists the school books unit by unit. Year 1 follows the publisher's free contents pages of Cambridge Primary Maths, English and Science 1, with 41 lessons written for topics that were missing. Years 3 and 5: Cambridge Primary Maths, English and Science, a German book, and an Arabic book (Year 3) or a Social Studies book (Year 5).
 - A blue book marks a lesson that is in the school book. A star marks an extra lesson. Subjects without a known school book have no marks.
-- 129 lessons were written for topics of these books that the app did not have (3Bk and 5Bk), and more German and Arabic lessons. No text or picture was copied from the books.
+- 170 lessons were written for topics of these books that the app did not have (1Bk, 3Bk and 5Bk), and more German and Arabic lessons. No text or picture was copied from the books.
 - Social Studies has maps of the Arab countries of Asia, and lessons about law, peace, work and old Mesopotamia. Please check that they are right, fair and neutral.
 
 Code: [books.js](app/books.js) (the list of books and the marks), [draw5.js](app/draw5.js) and [draw6.js](app/draw6.js) (drawings), [science.js](app/science.js) (games, stories, tests and experiments), [smap.js](app/smap.js) (the Science map), [pics.js](app/pics.js) (the drawings), and one m- file for each of the other subjects. The small colour pictures are [Fluent Emoji](https://github.com/microsoft/fluentui-emoji) by Microsoft, under the [MIT licence](app/pics/LICENSE.txt).

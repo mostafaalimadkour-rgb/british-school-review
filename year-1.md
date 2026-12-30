@@ -2534,6 +2534,10 @@ The real teacher answers each one. A separate examiner scores the reply from 0 t
 
 
 
+
+
+
+
 <!-- science start -->
 # Science
 
@@ -3072,31 +3076,31 @@ This is a real experiment. Do it away from the screen, with a grown-up. The app 
 
 ## Every Science game question
 
-- Tap all the herbivores. Right: rabbit, horse, cow, sheep. Not right: shark, cat, lion, fox, eagle. Clue: Herbivores eat only plants. Why: Cows, rabbits, sheep and horses eat grass and other plants.
-- Tap all the reptiles. Right: crocodile, snake, tortoise, lizard. Not right: mouse, duck, robin, fish, frog. Clue: Reptiles have dry, scaly skin. Why: A frog has wet skin. It is an amphibian.
-- Tap all the materials. Right: glass, plastic, wood, rock, metal. Not right: spoon, toy car, window, chair. Clue: A material is what a thing is made of. Why: A chair is an object. Wood is a material.
-- Tap all the parts of a plant. Right: petal, leaf, root, stem. Not right: brick, fin, wing, wheel. Clue: Think of a flower from the top down to the soil. Why: Petals, stem, leaves and roots are all parts of a plant.
-- Tap all the evergreen trees. Right: holly, pine. Not right: beech, oak, horse chestnut, apple tree. Clue: Evergreen trees keep green leaves in winter. Why: Holly and pine are green all year. The others lose their leaves in autumn.
-- Tap all the birds. Right: eagle, duck, owl, penguin. Not right: frog, shark, bat, cat, lizard. Clue: All birds have feathers. Why: A penguin cannot fly, but it has feathers. A bat can fly, but it has fur.
-- What happens to an apple tree? Start with spring. **Answer: white flowers green leaves and small apples red leaves fall bare branches**. Clue: Think: spring, summer, autumn, winter. Why: white flowers, then green leaves and small apples, then red leaves fall, then bare branches.
+- Tap all the evergreen trees. Right: holly, pine. Not right: oak, apple tree, horse chestnut, beech. Clue: Evergreen trees keep green leaves in winter. Why: Holly and pine are green all year. The others lose their leaves in autumn.
+- Tap all the birds. Right: penguin, owl, eagle, duck. Not right: lizard, shark, bat, cat, frog. Clue: All birds have feathers. Why: A penguin cannot fly, but it has feathers. A bat can fly, but it has fur.
+- Tap all the materials. Right: wood, glass, metal, rock, plastic. Not right: window, chair, toy car, spoon. Clue: A material is what a thing is made of. Why: A chair is an object. Wood is a material.
+- Tap all the parts of a plant. Right: root, stem, petal, leaf. Not right: fin, wheel, brick, wing. Clue: Think of a flower from the top down to the soil. Why: Petals, stem, leaves and roots are all parts of a plant.
+- Tap all the herbivores. Right: rabbit, horse, cow, sheep. Not right: shark, cat, eagle, lion, fox. Clue: Herbivores eat only plants. Why: Cows, rabbits, sheep and horses eat grass and other plants.
+- Tap all the things that are bendy. Right: rubber band, sock, paper. Not right: stone, metal key, brick, glass jar. Clue: Think: could you bend it with your hands? Why: A brick, a stone, a glass jar and a metal key are stiff.
 - Put the steps of a test in order. **Answer: ask a question do the test write what you saw**. Clue: You need a question before you can test it. Why: ask a question, then do the test, then write what you saw.
-- Go from the top of your body to the bottom. **Answer: head neck knee foot**. Clue: Touch each part as you say it. Why: head, then neck, then knee, then foot.
-- Go from the top of the plant to the bottom. **Answer: flower stem roots**. Clue: The roots are under the soil. Why: flower, then stem, then roots.
 - Put the seasons in order. Start with spring. **Answer: spring summer autumn winter**. Clue: Flowers come out, then it is hot, then leaves fall, then it is cold. Why: spring, then summer, then autumn, then winter.
-- You smell with your ears. **Answer: Not true**. Clue: Point to the part of you that smells a flower. Why: You smell with your nose. You hear with your ears.
-- In Britain, winter days are longer than summer days. **Answer: Not true**. Clue: When is it dark early? Why: Winter days are short. Summer days are long.
-- Paper is a good material for a rain coat. **Answer: Not true**. Clue: What happens to paper in the rain? Why: Paper gets wet and tears. Plastic is waterproof.
-- Roots grow at the top of a plant. **Answer: Not true**. Clue: Where is the water in the soil? Why: Roots grow down into the soil and take in water.
-- Many trees lose their leaves in autumn. **Answer: True**. Clue: What do you see on the ground in autumn? Why: Deciduous trees lose their leaves in autumn.
-- A spoon can be made of wood or metal. **Answer: True**. Clue: Think of spoons in the kitchen. Why: The object is the same. The material can be different.
-- A whale is a fish. **Answer: Not true**. Clue: How does it breathe, and what does its baby drink? Why: A whale is a mammal. It breathes air, and its baby drinks milk.
-- A fish has fins. **Answer: True**. Clue: What helps a fish to swim? Why: Fins help a fish to swim and steer.
-- Tap all the things that are bendy. Right: rubber band, paper, sock. Not right: glass jar, brick, metal key, stone. Clue: Think: could you bend it with your hands? Why: A brick, a stone, a glass jar and a metal key are stiff.
-- Tap all the mammals. Right: horse, dog, cat, whale, cow. Not right: eagle, goldfish, frog, duck, snake. Clue: Mammals have hair or fur, and they drink milk when they are babies. Why: A whale lives in the sea, but it is a mammal. It breathes air and feeds its baby milk.
 - Put these days in order. Start with the shortest day. **Answer: a day in December a day in March a day in June**. Clue: In Britain, winter days are short and summer days are long. Why: a day in December, then a day in March, then a day in June.
+- Go from the top of the plant to the bottom. **Answer: flower stem roots**. Clue: The roots are under the soil. Why: flower, then stem, then roots.
+- Go from the top of your body to the bottom. **Answer: head neck knee foot**. Clue: Touch each part as you say it. Why: head, then neck, then knee, then foot.
+- A spoon can be made of wood or metal. **Answer: True**. Clue: Think of spoons in the kitchen. Why: The object is the same. The material can be different.
+- Paper is a good material for a rain coat. **Answer: Not true**. Clue: What happens to paper in the rain? Why: Paper gets wet and tears. Plastic is waterproof.
+- Many trees lose their leaves in autumn. **Answer: True**. Clue: What do you see on the ground in autumn? Why: Deciduous trees lose their leaves in autumn.
 - A pine tree is green in winter. **Answer: True**. Clue: Is it an evergreen tree? Why: Pine is an evergreen tree.
+- A fish has fins. **Answer: True**. Clue: What helps a fish to swim? Why: Fins help a fish to swim and steer.
 - Glass can be transparent. **Answer: True**. Clue: What are windows made of? Why: You can see through clear glass.
+- You smell with your ears. **Answer: Not true**. Clue: Point to the part of you that smells a flower. Why: You smell with your nose. You hear with your ears.
 - A lion is a herbivore. **Answer: Not true**. Clue: What does a lion eat? Why: A lion eats meat. It is a carnivore.
+- Tap all the mammals. Right: dog, whale, horse, cow, cat. Not right: goldfish, duck, frog, snake, eagle. Clue: Mammals have hair or fur, and they drink milk when they are babies. Why: A whale lives in the sea, but it is a mammal. It breathes air and feeds its baby milk.
+- Roots grow at the top of a plant. **Answer: Not true**. Clue: Where is the water in the soil? Why: Roots grow down into the soil and take in water.
+- In Britain, winter days are longer than summer days. **Answer: Not true**. Clue: When is it dark early? Why: Winter days are short. Summer days are long.
+- Tap all the reptiles. Right: tortoise, crocodile, lizard, snake. Not right: mouse, fish, robin, frog, duck. Clue: Reptiles have dry, scaly skin. Why: A frog has wet skin. It is an amphibian.
+- What happens to an apple tree? Start with spring. **Answer: white flowers green leaves and small apples red leaves fall bare branches**. Clue: Think: spring, summer, autumn, winter. Why: white flowers, then green leaves and small apples, then red leaves fall, then bare branches.
+- A whale is a fish. **Answer: Not true**. Clue: How does it breathe, and what does its baby drink? Why: A whale is a mammal. It breathes air, and its baby drinks milk.
 
 ## Science story
 
@@ -6423,6 +6427,296 @@ Remember: Space, pass, fair. Beat, moves, repeat.
 3. Freddie looked at the cat. She jumped from the wall and made no sound.
 4. “Bend your legs when you land,” said the cat. “Be soft, like a spring.”
 5. Freddie bent his legs. He jumped just as far, and nobody heard him. The baby birds slept.
+
+# German
+
+A foreign language is set for Years 3 to 6. German is this family's choice, and the split into years is this app's own plan.
+
+## Hello in German
+
+### 1De1 Say hello and goodbye
+
+Small skills: listen; say it slowly; wave and say it to someone; choose hello or goodbye. Usual mistakes: mixes up hello and goodbye. Stands on: nothing earlier.
+
+Picture: {"type":"pics","v":"vs","items":[["Hello",[["👋","Hallo"],["🌅","Guten Morgen"]]],["Goodbye",[["🚪","Tschüss"],["🌙","Gute Nacht"]]]]}
+
+German is a language. Many people in Germany and Austria speak it.
+
+When you meet a friend, say Hallo. In the morning, say Guten Morgen.
+
+When you go away, say Tschüss. Before you go to sleep, say Gute Nacht.
+
+- **Hallo**: hello
+- **Tschüss**: bye
+
+Worked example:
+
+1. I come to school in the morning. I say, Guten Morgen!
+2. I see my friend Mia. I say, Hallo, Mia!
+3. We play all day.
+4. Then I go home. I say, Tschüss, Mia!
+
+Be careful: Tschüss is not hello. Say it when you go away.
+
+Remember: Hallo when I come. Tschüss when I go.
+
+- You meet a friend. What do you say? Options: Hallo | Tschüss | Gute Nacht. **Answer: Hallo**. Why: Hallo is hello.
+- You go home. What do you say? Options: Tschüss | Hallo | Guten Morgen. **Answer: Tschüss**. Why: Tschüss is bye.
+- (kept for the later remember check) It is bedtime. What do you say? Options: Gute Nacht | Guten Morgen | Hallo. **Answer: Gute Nacht**. Why: Gute Nacht means good night.
+
+### 1De2 Say your name
+
+Small skills: listen to the question; say ich heiße; add your name; ask your friend. Usual mistakes: says only the name. Stands on: 1De1.
+
+Picture: {"type":"pics","v":"steps","items":[["❓","Wie heißt du?"],["🙋","Ich heiße Ben"],["👋","Hallo, Ben!"]]}
+
+Somebody asks: Wie heißt du? That means: What is your name?
+
+You say: Ich heiße, and then your name. Ich heiße Ben.
+
+The letter ß sounds like s in sun.
+
+- **ich**: I
+- **du**: you
+
+Worked example:
+
+1. A girl says, Hallo! Ich heiße Lena. Wie heißt du?
+2. I think: she wants to know my name.
+3. I say, Ich heiße Ben.
+4. She says, Hallo, Ben!
+
+Be careful: Ich ends with a soft sound, like a quiet cat. It is not “ick”.
+
+Remember: Wie heißt du? Ich heiße …
+
+- What does Wie heißt du? ask? Options: What is your name? | How old are you? | Where is the cat?. **Answer: What is your name?**. Why: You answer with your name.
+- How do you say your name? Options: Ich heiße Ben. | Tschüss, Ben. | Wie heißt du?. **Answer: Ich heiße Ben.**. Why: Ich heiße comes before the name.
+- (kept for the later remember check) What does ich mean? Options: I | you | bye. **Answer: I**. Why: Ich is I, and du is you.
+
+### 1De3 Say please, thank you, yes and no
+
+Small skills: listen; think what happens; choose the word; say it with a smile. Usual mistakes: says danke when they ask for something. Stands on: 1De1.
+
+Picture: {"type":"pics","v":"row","items":[["🙏","bitte"],["🎁","danke"],["👍","ja"],["👎","nein"]]}
+
+Bitte means please. Say it when you want something.
+
+Danke means thank you. Say it when you get something.
+
+Ja means yes, and nein means no.
+
+- **bitte**: please
+- **danke**: thank you
+
+Worked example:
+
+1. I want an apple. I say, Einen Apfel, bitte!
+2. Mum gives me the apple. I say, Danke!
+3. She asks if I want milk too. I do not want milk.
+4. I say, Nein, danke!
+
+Be careful: The j in ja sounds like y in yes.
+
+Remember: Bitte when I ask. Danke when I get.
+
+- Somebody gives you a present. What do you say? Options: Danke | Bitte | Nein. **Answer: Danke**. Why: Danke is thank you.
+- What is yes in German? Options: ja | nein | danke. **Answer: ja**. Why: Ja is yes, and nein is no.
+- (kept for the later remember check) You want some water. Which word is polite? Options: bitte | tschüss | nein. **Answer: bitte**. Why: Bitte is please.
+
+## Numbers and colours in German
+
+### 1De4 Count from one to ten
+
+Small skills: listen to five numbers; say them; learn the next five; count things. Usual mistakes: mixes up zwei and drei. Stands on: 1De3.
+
+Picture: {"type":"table","rows":[["Number","German","Number","German"],["1","eins","6","sechs"],["2","zwei","7","sieben"],["3","drei","8","acht"],["4","vier","9","neun"],["5","fünf","10","zehn"]]}
+
+Let us count: eins, zwei, drei, vier, fünf. That is one hand.
+
+Now the other hand: sechs, sieben, acht, neun, zehn.
+
+Show a finger for each number, and say it aloud.
+
+- **eins**: one
+- **zehn**: ten
+
+Worked example:
+
+1. How many apples are there? I see three apples.
+2. I point to each apple and count.
+3. Eins, zwei, drei.
+4. So there are drei apples.
+
+Be careful: Zwei and drei sound alike. Zwei is 2, and drei is 3.
+
+Remember: Eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn.
+
+- What is drei? Options: 3 | 2 | 4. **Answer: 3**. Why: Eins, zwei, drei is 1, 2, 3.
+- What comes after vier? Options: fünf | drei | zehn. **Answer: fünf**. Why: 4, 5. Vier, fünf.
+- (kept for the later remember check) How many fingers do two hands have? Options: zehn | acht | fünf. **Answer: zehn**. Why: Two hands have 10 fingers.
+
+### 1De5 Say the colours
+
+Small skills: look at the colour; listen; say the German word; find something with that colour. Usual mistakes: mixes up blau and braun. Stands on: 1De4.
+
+Picture: {"type":"pics","v":"row","items":[["🔴","rot"],["🔵","blau"],["🟢","grün"],["🟡","gelb"],["🟤","braun"]]}
+
+Rot is red. Blau is blue. Grün is green.
+
+Gelb is yellow. Braun is brown.
+
+Look around you. Can you find something that is rot?
+
+- **rot**: red
+- **gelb**: yellow
+
+Worked example:
+
+1. I see a banana. What colour is it?
+2. It is yellow.
+3. Yellow is gelb in German.
+4. So the banana is gelb.
+
+Be careful: Blau is blue, and braun is brown. Both start with b, so listen to the end.
+
+Remember: Rot, blau, grün, gelb, braun.
+
+- What colour is grass? Options: grün | rot | blau. **Answer: grün**. Why: Grass is green, and green is grün.
+- What colour is the Sun in a drawing? Options: gelb | blau | braun. **Answer: gelb**. Why: We draw it yellow, and yellow is gelb.
+- (kept for the later remember check) What is rot? Options: red | blue | green. **Answer: red**. Why: Rot is red.
+
+## My family and animals in German
+
+### 1De6 Say Mama, Papa and more
+
+Small skills: point to a person; say the German word; say das ist; add the word. Usual mistakes: leaves out das ist. Stands on: 1De2.
+
+Picture: {"type":"pics","v":"row","items":[["👩","Mama"],["👨","Papa"],["👧","Schwester"],["👦","Bruder"],["👵","Oma"],["👴","Opa"]]}
+
+Mum is Mama, and Dad is Papa. That is easy!
+
+A sister is Schwester, and a brother is Bruder.
+
+Grandma is Oma, and Grandpa is Opa.
+
+To show somebody, say Das ist. Das ist Oma means: That is Grandma.
+
+- **Schwester**: sister
+- **Bruder**: brother
+
+Worked example:
+
+1. I show a photo of my family to Lena.
+2. I point to my dad and say, Das ist Papa.
+3. I point to my grandma and say, Das ist Oma.
+4. Lena says, Hallo, Oma!
+
+Be careful: Oma is Grandma, and Opa is Grandpa. Opa has a p, like in Papa.
+
+Remember: Mama, Papa, Schwester, Bruder, Oma, Opa.
+
+- Who is Oma? Options: Grandma | Grandpa | sister. **Answer: Grandma**. Why: Oma is Grandma, and Opa is Grandpa.
+- What is a brother in German? Options: Bruder | Schwester | Mama. **Answer: Bruder**. Why: Bruder sounds a little like brother.
+- (kept for the later remember check) What does Das ist Papa mean? Options: That is Dad. | Bye, Dad. | Where is Dad?. **Answer: That is Dad.**. Why: Das ist means that is.
+
+### 1De7 Name the animals
+
+Small skills: look at the animal; listen; say der, die or das with the word; say what colour it is. Usual mistakes: says the name with no little word. Stands on: 1De5.
+
+Picture: {"type":"pics","v":"row","items":[["🐶","der Hund"],["🐱","die Katze"],["🐦","der Vogel"],["🐟","der Fisch"],["🐴","das Pferd"]]}
+
+Der Hund is the dog, and die Katze is the cat.
+
+Der Vogel is the bird, and der Fisch is the fish. Das Pferd is the horse.
+
+German has three words for the: der, die and das. Learn the little word with the animal.
+
+- **der Hund**: the dog
+- **die Katze**: the cat
+
+Worked example:
+
+1. I hear miaow! Which animal is it?
+2. It is a cat.
+3. In German, I say die Katze.
+4. The cat is brown. I say, Die Katze ist braun.
+
+Be careful: Do not say only Hund. Say der Hund. The little word belongs to it.
+
+Remember: Der Hund, die Katze, der Vogel, der Fisch, das Pferd.
+
+- Which animal is der Hund? Options: the dog | the cat | the fish. **Answer: the dog**. Why: Der Hund says woof.
+- Which animal lives in water? Options: der Fisch | die Katze | das Pferd. **Answer: der Fisch**. Why: Der Fisch is the fish.
+- (kept for the later remember check) Which one can fly? Options: der Vogel | der Hund | das Pferd. **Answer: der Vogel**. Why: Der Vogel is the bird.
+
+### 1De8 Say what you like
+
+Small skills: think of something; say ich mag; add the word; ask a friend. Usual mistakes: says ich heiße for I like. Stands on: 1De5, 1De7.
+
+Picture: {"type":"pics","v":"steps","items":[["🤔","think of it"],["😊","Ich mag …"],["🐶","Hunde"],["⭐","Ich mag Hunde!"]]}
+
+To say that you like something, say Ich mag. Ich mag Blau means: I like blue.
+
+Ich mag Hunde means: I like dogs. Ich mag Eis means: I like ice cream.
+
+When you talk about many dogs, Hund changes to Hunde.
+
+- **ich mag**: I like
+- **Eis**: ice cream
+
+Worked example:
+
+1. Lena says, Ich mag Rot. She likes red.
+2. I like ice cream. I start with Ich mag.
+3. Then I add Eis.
+4. I say, Ich mag Eis!
+
+Be careful: Ich mag is not ich heiße. Ich heiße comes before your name.
+
+Remember: Ich mag … and then the thing that I like.
+
+- What does Ich mag Eis mean? Options: I like ice cream. | I am cold. | My name is Ice.. **Answer: I like ice cream.**. Why: Ich mag means I like.
+- You like blue. What do you say? Options: Ich mag Blau. | Ich heiße Blau. | Tschüss, Blau.. **Answer: Ich mag Blau.**. Why: Ich mag comes first.
+- (kept for the later remember check) What does Lena like? Ich mag Hunde. Options: dogs | cats | birds. **Answer: dogs**. Why: Hunde are dogs.
+
+## German: the lines and where each is taught
+
+! also needs another person, ^ also needs real things, ~ is planned for the next year.
+
+
+
+## German: games
+
+- Tap all the German colours. Right: rot, blau, gelb, grün. Not right: drei, Hallo, danke, nein. Clue: Can you paint with it? Why: The others are a number, hello, thank you and no.
+- Tap all the family words. Right: Mama, Bruder, Oma, Schwester. Not right: gelb, zehn, bitte, Tschüss. Clue: Is it a person? Why: The others are a colour, a number, please and bye.
+- Tap all the animals with four legs. Right: der Hund, die Katze, das Pferd, die Maus. Not right: der Vogel, der Fisch, die Banane, der Ball. Clue: Count the legs. Why: A bird has two legs. The others have none.
+- A day with German words. Order: Guten Morgen > Hallo, Mia > Tschüss, Mia > Gute Nacht. Clue: Start in the morning and end in bed.
+- Meet a new friend. Order: Hallo! > Wie heißt du? > Ich heiße Lena. > Tschüss, Lena!. Clue: Hello first, goodbye last.
+- Count up. Order: eins > zwei > drei > vier > fünf. Clue: Start with one.
+- Hallo means hello. **True**. Clue: It sounds a little like the English word. Why: Hallo and hello mean the same.
+- Ich heiße Mia tells us a name. **True**. Clue: Who is speaking? Why: The girl says that her name is Mia.
+- Nein means yes. **Not true**. Clue: It starts like the English word no. Why: Nein means no. Yes is ja.
+- Acht is 8. **True**. Clue: It sounds a little like eight. Why: Sieben is 7, and acht is 8.
+- A frog can be grün. **True**. Clue: What colour is grass? Why: Many frogs are green, and green is grün.
+- Opa is a man. **True**. Clue: Think of the p in Papa. Why: Opa is Grandpa.
+- Die Katze is the cat. **True**. Clue: It starts with the same sound. Why: Die Katze says miaow.
+- Ich mag Rot means: I like red. **True**. Clue: What is rot? Why: Rot is red, and ich mag is I like.
+
+## German: real tasks
+
+- **A German colour hunt** (1De5): Can I find five colours at home? Needs: five small pieces of paper, coloured pencils. Steps: Colour each paper: red, blue, green, yellow and brown. Say each colour in German. Put each paper on something with the same colour. Walk round again and say all the colours. Safety: Ask before you touch things that can break.
+- **Speak German for one minute** (1De8): Can I tell somebody about me in German? Needs: your voice, somebody who listens. Steps: Say hello and say your name. Count to five. Say one colour that you like. Say thank you and bye. Safety: It does not have to be perfect. Try it, and smile.
+
+## German: story
+
+**Where is the cat?** (1De7)
+
+1. Ben cannot find his cat. He goes into the garden. Hallo, Katze! he calls. No answer.
+2. He sees something brown. Is it the cat? No! It is der Hund. Woof!
+3. He hears something in the tree. Is it the cat? No! It is der Vogel. Tweet!
+4. Ben goes home. He is sad. Then he looks at his bed.
+5. There she is, asleep! Die Katze! says Ben. He smiles and whispers, Gute Nacht, Katze.
 
 # Religious Education
 

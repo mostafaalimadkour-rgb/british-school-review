@@ -268,6 +268,10 @@ These are the exact instructions the app sends to the AI model, copied while the
 
 
 
+
+
+
+
 <!-- science start -->
 # Science: the extra instruction
 
