@@ -2707,6 +2707,10 @@ The real teacher answers each one. A separate examiner scores the reply from 0 t
 
 
 
+
+
+
+
 <!-- science start -->
 # Science
 
@@ -3529,32 +3533,32 @@ This is a real experiment. Do it away from the screen, with a grown-up. The app 
 
 ## Every Science game question
 
-- Tap all the contact forces. Right: opening a door, kicking a ball, pushing a swing. Not right: two magnets pushing apart, a magnet pulling a pin. Clue: In a contact force, two things must touch. Why: Magnets can push and pull without touching.
-- Tap all the foods with a lot of protein. Right: beans, fish, chicken, eggs. Not right: bread, butter, apple, rice. Clue: Protein helps the body to grow and mend. Why: Rice and bread give energy. Apples give vitamins. Butter is a fat.
-- Tap all the things a magnet will pull. Right: iron nail, steel paper clip, steel pin. Not right: wooden spoon, glass ball, foil, gold ring, plastic cup. Clue: Iron and steel are magnetic. Most other metals are not. Why: Gold and aluminium foil are metals, but a magnet does not pull them.
-- Tap all the things a plant needs. Right: water, light, room to grow, air. Not right: darkness, music, a name, toys. Clue: Think of what helps a plant to live and grow. Why: Plants need air, light, water, nutrients from soil, and room to grow.
-- Tap all the opaque things. Right: metal tray, brick, wooden door, thick book. Not right: clear glass, clear plastic bag, clean water. Clue: Opaque means that no light goes through. Why: Clear glass, clear plastic and clean water are transparent. Light goes through them.
-- Tap all the light sources. Right: candle, torch, fire, the Sun. Not right: window, mirror, the Moon, white paper. Clue: A light source makes its own light. Why: The Moon and a mirror only reflect light.
+- Tap all the animals with a backbone. Right: frog, fish, dog, snake. Not right: spider, jellyfish, slug, worm. Clue: Think: does it have a skeleton with a spine inside? Why: Worms, slugs, spiders and jellyfish have no bones inside.
+- Tap all the things a magnet will pull. Right: steel paper clip, steel pin, iron nail. Not right: gold ring, wooden spoon, glass ball, foil, plastic cup. Clue: Iron and steel are magnetic. Most other metals are not. Why: Gold and aluminium foil are metals, but a magnet does not pull them.
+- Tap all the contact forces. Right: pushing a swing, opening a door, kicking a ball. Not right: a magnet pulling a pin, two magnets pushing apart. Clue: In a contact force, two things must touch. Why: Magnets can push and pull without touching.
+- Tap all the opaque things. Right: wooden door, metal tray, thick book, brick. Not right: clean water, clear plastic bag, clear glass. Clue: Opaque means that no light goes through. Why: Clear glass, clear plastic and clean water are transparent. Light goes through them.
+- Tap all the foods with a lot of protein. Right: fish, chicken, eggs, beans. Not right: bread, butter, rice, apple. Clue: Protein helps the body to grow and mend. Why: Rice and bread give energy. Apples give vitamins. Butter is a fat.
+- Tap all the things a plant needs. Right: water, light, room to grow, air. Not right: a name, music, toys, darkness. Clue: Think of what helps a plant to live and grow. Why: Plants need air, light, water, nutrients from soil, and room to grow.
+- What happens in pollination? **Answer: a bee lands on a flower pollen sticks to the bee the bee flies to another flower pollen rubs off on it**. Clue: Follow the bee. Why: a bee lands on a flower, then pollen sticks to the bee, then the bee flies to another flower, then pollen rubs off on it.
+- Which car goes farthest? Start with the smoothest surface. **Answer: wood carpet sandpaper**. Clue: The roughest surface has the most friction. Why: wood, then carpet, then sandpaper.
 - Put the steps of a fair test in order. **Answer: ask a question predict test and measure draw a conclusion**. Clue: The conclusion always comes last. Why: ask a question, then predict, then test and measure, then draw a conclusion.
 - How is a fossil made? **Answer: an animal dies mud covers it mud turns to rock the fossil is found**. Clue: It takes millions of years to turn to rock. Why: an animal dies, then mud covers it, then mud turns to rock, then the fossil is found.
-- Which car goes farthest? Start with the smoothest surface. **Answer: wood carpet sandpaper**. Clue: The roughest surface has the most friction. Why: wood, then carpet, then sandpaper.
-- Put the life of a plant in order. Start with the seed. **Answer: seed small plant flower fruit with new seeds**. Clue: The flower comes before the fruit. Why: seed, then small plant, then flower, then fruit with new seeds.
-- What happens in pollination? **Answer: a bee lands on a flower pollen sticks to the bee the bee flies to another flower pollen rubs off on it**. Clue: Follow the bee. Why: a bee lands on a flower, then pollen sticks to the bee, then the bee flies to another flower, then pollen rubs off on it.
-- Hard parts, such as shells, become fossils more often than soft parts. **Answer: True**. Clue: Which part lasts longer, a shell or a soft body? Why: Soft parts rot away quickly. Hard parts stay in the mud.
+- Follow the water. Start in the soil. **Answer: soil roots stem leaves**. Clue: Water moves up the plant. Why: soil, then roots, then stem, then leaves.
+- Animals can make their own food, as plants do. **Answer: Not true**. Clue: Where do you get your food? Why: Animals must eat plants or other animals.
+- Roots hold a plant in the soil and take in water. **Answer: True**. Clue: Think of two jobs. Why: These are the two main jobs of roots.
+- Two north poles push each other apart. **Answer: True**. Clue: Are the poles the same or different? Why: Same poles repel. Different poles attract.
+- A toy car rolls farther on carpet than on smooth wood. **Answer: Not true**. Clue: Which surface is rougher? Why: Carpet has more friction, so the car stops sooner.
 - Soil is made only of rock. **Answer: Not true**. Clue: What about dead leaves? Why: Soil has bits of rock and also organic matter, water and air.
+- A magnet pulls every metal. **Answer: Not true**. Clue: Think of a gold ring or kitchen foil. Why: It pulls iron and steel, but not gold, copper or aluminium.
+- A fossil is made in a few days. **Answer: Not true**. Clue: How long does mud take to turn to rock? Why: It takes millions of years.
+- It is safe to look at the Sun if you wear dark glasses. **Answer: Not true**. Clue: What do all scientists warn about? Why: Never look straight at the Sun, even with dark glasses.
+- Tap all the light sources. Right: fire, the Sun, candle, torch. Not right: the Moon, white paper, mirror, window. Clue: A light source makes its own light. Why: The Moon and a mirror only reflect light.
+- Put the life of a plant in order. Start with the seed. **Answer: seed small plant flower fruit with new seeds**. Clue: The flower comes before the fruit. Why: seed, then small plant, then flower, then fruit with new seeds.
+- A shadow gets bigger when the object moves nearer to the lamp. **Answer: True**. Clue: Does it block more light or less light? Why: Near the lamp the object blocks more light, so the shadow is bigger.
+- A rock that lets water in is called permeable. **Answer: True**. Clue: Think of drops of water going into chalk. Why: Chalk and sandstone are permeable.
+- Hard parts, such as shells, become fossils more often than soft parts. **Answer: True**. Clue: Which part lasts longer, a shell or a soft body? Why: Soft parts rot away quickly. Hard parts stay in the mud.
 - Dark means that there is no light. **Answer: True**. Clue: What changes when you turn off the lamp? Why: Dark is the absence of light.
 - Muscles can only pull. They cannot push. **Answer: True**. Clue: Think of the two muscles in your arm. Why: Muscles work in pairs. One pulls to bend, and the other pulls to straighten.
-- A shadow gets bigger when the object moves nearer to the lamp. **Answer: True**. Clue: Does it block more light or less light? Why: Near the lamp the object blocks more light, so the shadow is bigger.
-- It is safe to look at the Sun if you wear dark glasses. **Answer: Not true**. Clue: What do all scientists warn about? Why: Never look straight at the Sun, even with dark glasses.
-- Roots hold a plant in the soil and take in water. **Answer: True**. Clue: Think of two jobs. Why: These are the two main jobs of roots.
-- A rock that lets water in is called permeable. **Answer: True**. Clue: Think of drops of water going into chalk. Why: Chalk and sandstone are permeable.
-- Tap all the animals with a backbone. Right: fish, dog, snake, frog. Not right: worm, jellyfish, slug, spider. Clue: Think: does it have a skeleton with a spine inside? Why: Worms, slugs, spiders and jellyfish have no bones inside.
-- Follow the water. Start in the soil. **Answer: soil roots stem leaves**. Clue: Water moves up the plant. Why: soil, then roots, then stem, then leaves.
-- A magnet pulls every metal. **Answer: Not true**. Clue: Think of a gold ring or kitchen foil. Why: It pulls iron and steel, but not gold, copper or aluminium.
-- Two north poles push each other apart. **Answer: True**. Clue: Are the poles the same or different? Why: Same poles repel. Different poles attract.
-- A fossil is made in a few days. **Answer: Not true**. Clue: How long does mud take to turn to rock? Why: It takes millions of years.
-- A toy car rolls farther on carpet than on smooth wood. **Answer: Not true**. Clue: Which surface is rougher? Why: Carpet has more friction, so the car stops sooner.
-- Animals can make their own food, as plants do. **Answer: Not true**. Clue: Where do you get your food? Why: Animals must eat plants or other animals.
 
 ## Science story
 
@@ -3570,6 +3574,1682 @@ This is a real experiment. Do it away from the screen, with a grown-up. The app 
 
 <!-- subjects start -->
 # The other subjects
+
+# My school books
+
+These lessons follow the unit titles of the learner’s own school books: Cambridge Primary Maths, English and Science in Years 3 and 5, and in Year 5 also an Egyptian Social Studies book. The app has a page, My school books, that lists each book by unit, with the German books and the Year 3 Arabic book too. In the other subjects a blue book marks a lesson that is in the school book, and a star marks an extra one. No text or picture was copied from the books: every explanation, question and picture was written for this app.
+
+## Science book: living things and materials
+
+### 3Bk1 Tell if something is alive
+
+Small skills: ask if it grows; ask if it feeds; ask if it has young; think about things that were alive once. Usual mistakes: thinks that everything that moves is alive. Stands on: nothing earlier.
+
+Picture: {"type":"pics","v":"vs","items":[["Alive",[["🌳","tree"],["🐈","cat"],["🍄","mushroom"]]],["Not alive",[["🚗","car"],["🪨","stone"],["☁️","cloud"]]]]}
+
+Living things do certain things. They grow, feed, breathe, move, sense what is around them, get rid of waste, and make new living things.
+
+A plant is alive too. It moves very slowly: its leaves turn to the light.
+
+A car moves, but it does not grow, feed or have baby cars. So a car is not alive.
+
+Some things were alive once and are dead now, such as a dry leaf or a wooden spoon. A stone was never alive.
+
+- **living**: alive now
+
+Worked example:
+
+1. Is a candle flame alive?
+2. It moves, and it can get bigger. So it looks alive.
+3. But it does not sense things, and it is not made by parents.
+4. It does not do all the things that living things do. A flame is not alive.
+
+Be careful: Moving is not enough. A living thing does all the things on the list.
+
+Remember: Living things grow, feed, breathe, move, sense, get rid of waste, and have young.
+
+- Which one is alive? Options: a daisy | a robot | a river. **Answer: a daisy**. Why: A daisy grows, feeds and makes seeds.
+- What can we say about a wooden chair? Options: The wood was alive once. | The chair is alive. | The wood was never alive.. **Answer: The wood was alive once.**. Why: Wood comes from a tree, and a tree is alive.
+- (kept for the later remember check) Why is a car not alive? Options: It does not grow or have young. | It does not move. | It is too big.. **Answer: It does not grow or have young.**. Why: It moves, but moving is only one thing on the list.
+
+### 3Bk2 Sort solids, liquids and gases
+
+Small skills: ask if it keeps its shape; ask if it flows; ask if it fills all the space; watch out for powders. Usual mistakes: thinks sand is a liquid because it pours. Stands on: 3Bk1.
+
+Picture: labelled drawing: states
+
+Every material around us is a solid, a liquid or a gas.
+
+A solid keeps its shape. Wood, stone and ice are solids.
+
+A liquid flows, and takes the shape of its container. Water, milk and oil are liquids.
+
+A gas spreads out and fills all the space it has. Air is made of gases. Most gases cannot be seen.
+
+- **container**: something that holds other things, such as a cup
+
+Worked example:
+
+1. Is honey a solid or a liquid?
+2. I tip the jar. The honey flows, but slowly.
+3. In a bowl, it takes the shape of the bowl.
+4. It flows and changes its shape, so honey is a liquid.
+
+Be careful: Sand pours, but look at one grain. It keeps its shape. So sand is made of tiny solids.
+
+Remember: Solids keep their shape. Liquids flow. Gases spread out everywhere.
+
+- What happens when you pour milk into a tall glass? Options: It takes the shape of the glass. | It keeps the shape of the bottle. | It fills the whole room.. **Answer: It takes the shape of the glass.**. Why: Milk is a liquid.
+- Which one is a gas? Options: the air in a balloon | the water in a bath | the ice in a drink. **Answer: the air in a balloon**. Why: The air spreads out and fills the balloon.
+- (kept for the later remember check) Why is sand a solid? Options: Each grain keeps its shape. | It is yellow. | It feels warm.. **Answer: Each grain keeps its shape.**. Why: Look at one grain, not at the whole heap.
+
+### 3Bk3 Separate a mixture
+
+Small skills: look at what is mixed; find one difference; choose the tool that uses the difference. Usual mistakes: picks a tool before looking at the mixture. Stands on: 3Bk2.
+
+Picture: labelled drawing: separate
+
+When we put two or more materials together, and they do not become a new material, we have a mixture. A fruit salad is a mixture.
+
+We can often get the parts back. First ask: what is different about them?
+
+If the pieces are different sizes, use a sieve. Small pieces fall through the holes, and big ones stay.
+
+If one part is magnetic, use a magnet. If the pieces are big, just pick them out with your fingers.
+
+- **mixture**: two or more materials put together
+- **sieve**: a tool with small holes
+
+Worked example:
+
+1. I have dry beans mixed with flour.
+2. What is different? Beans are big, and flour is very fine.
+3. So I use a sieve.
+4. The flour falls through, and the beans stay in the sieve.
+
+Be careful: A sieve does not work if all the pieces are the same size. Look for another difference.
+
+Remember: Find the difference first. Then choose the tool.
+
+- How can you take steel paper clips out of sand? Options: with a magnet | by adding more sand | by blowing hard. **Answer: with a magnet**. Why: Steel is magnetic, and sand is not.
+- What falls through a sieve? Options: the small pieces | the big pieces | nothing. **Answer: the small pieces**. Why: The pieces must be smaller than the holes.
+- (kept for the later remember check) What should you ask first? Options: What is different about the parts? | What colour is the bowl? | Who made the mixture?. **Answer: What is different about the parts?**. Why: The difference tells you which tool will work.
+
+### 3Bk4 Find out what dissolves in water
+
+Small skills: add a little; stir; look through the water; say soluble or insoluble. Usual mistakes: says that the sugar has disappeared. Stands on: 3Bk3.
+
+Picture: labelled drawing: dissolve
+
+Stir some salt into warm water. Soon you cannot see it. The salt has dissolved.
+
+It is still there. The water tastes salty. The salt has broken into pieces that are too small to see.
+
+A solid that dissolves is soluble. Salt and sugar are soluble in water.
+
+A solid that does not dissolve is insoluble. Sand is insoluble. It sinks, and you can still see it.
+
+- **dissolve**: mix into a liquid so well that you cannot see it
+- **soluble**: able to dissolve
+
+Worked example:
+
+1. I want to know if sugar dissolves faster in warm water.
+2. I take two cups with the same amount of water. One is warm and one is cold.
+3. I add one spoon of sugar to each and stir in the same way.
+4. The sugar in the warm water dissolves first.
+
+Be careful: Dissolving is not melting. Melting needs only heat. Dissolving needs a liquid.
+
+Remember: It has not gone. It is spread out in the water.
+
+- Sugar is stirred into tea until you cannot see it. Where is it? Options: It is in the tea. | It has gone for ever. | It turned into air.. **Answer: It is in the tea.**. Why: The tea tastes sweet, so the sugar is still there.
+- Which one is insoluble in water? Options: sand | salt | sugar. **Answer: sand**. Why: Sand sinks, and you can still see it.
+- (kept for the later remember check) How can you make sugar dissolve faster? Options: Use warm water and stir. | Use colder water. | Use bigger lumps.. **Answer: Use warm water and stir.**. Why: Warm water and stirring both help.
+
+### 3Bk5 Filter a solid from water
+
+Small skills: put the paper in the funnel; pour slowly; look at the paper; look at the water. Usual mistakes: thinks that a filter can take out dissolved salt. Stands on: 3Bk4.
+
+Picture: {"type":"pics","v":"steps","items":[["🥛","muddy water"],["📄","filter paper"],["💧","clear water"],["🟤","mud stays"]]}
+
+Filtering separates an insoluble solid from a liquid. It works like a sieve with very tiny holes.
+
+Fold the filter paper into a cone and put it in a funnel. Then pour the mixture in slowly.
+
+The water goes through the tiny holes. The solid pieces are too big, so they stay on the paper.
+
+Dissolved salt goes through with the water, because its pieces are too small. To get salt back, let the water evaporate.
+
+- **filter**: to pass a liquid through tiny holes to take the solid out
+- **evaporate**: turn from a liquid into a gas
+
+Worked example:
+
+1. I have water with sand and salt in it.
+2. I filter it. The sand stays on the paper.
+3. The salt is dissolved, so it goes through with the water.
+4. I leave the water in a warm, sunny place. It evaporates, and I find the salt.
+
+Be careful: Clear does not mean clean. Never drink water from a test, even if you filtered it.
+
+Remember: Insoluble solids stay on the filter. Dissolved solids go through.
+
+- You filter muddy water. What stays on the paper? Options: the mud | the water | nothing. **Answer: the mud**. Why: The pieces of mud are too big for the tiny holes.
+- Why does salt go through a filter with the water? Options: It is dissolved. | It is heavy. | It is white.. **Answer: It is dissolved.**. Why: The pieces are too small for the paper to stop.
+- (kept for the later remember check) How do you get salt back from salty water? Options: Let the water evaporate. | Filter it twice. | Use a magnet.. **Answer: Let the water evaporate.**. Why: The water goes into the air, and the salt stays.
+
+### 3Bk6 Know how we get materials from rocks
+
+Small skills: name the material; say which rock it is in; say how it is taken out; think about waste. Usual mistakes: thinks metal is found as ready-made objects in the ground. Stands on: 3Bk3.
+
+Picture: {"type":"pics","v":"steps","items":[["⛏️","dig the ore"],["🔨","crush it"],["🔥","heat it"],["🔩","shape the metal"]]}
+
+Many useful materials come out of the ground.
+
+Most metals are hidden inside rocks. A rock with enough metal in it is called an ore. Iron comes from iron ore.
+
+People dig up the ore, crush it and heat it until it is very hot. The liquid metal can then be taken out.
+
+Coal, oil and natural gas come from the ground too. We burn them as fuels. They will run out one day, and burning them harms the air.
+
+- **ore**: a rock that we can get metal from
+- **fuel**: something we burn to get heat or energy
+
+Worked example:
+
+1. Where did my steel spoon come from?
+2. Steel is made mostly from iron.
+3. Iron was inside a rock, called iron ore.
+4. The ore was dug up, crushed and heated. So my spoon began as a rock.
+
+Be careful: Metals and fuels do not grow back. When we recycle a can, we save ore and fuel.
+
+Remember: Dig, crush, heat, shape.
+
+- What is an ore? Options: a rock that has metal in it | a kind of wood | a machine that digs. **Answer: a rock that has metal in it**. Why: We take the metal out of the ore.
+- How do people get iron out of its ore? Options: by heating it a lot | by leaving it in the sun | by painting it. **Answer: by heating it a lot**. Why: It needs a very hot fire, called a furnace.
+- (kept for the later remember check) Why is it good to recycle metal cans? Options: We need to dig less ore. | Cans are heavy. | Metal grows back.. **Answer: We need to dig less ore.**. Why: The old metal can be used again.
+
+### 3Bk7 Sort transparent, translucent and opaque materials
+
+Small skills: hold it up to the light; ask if you see clearly; look at its shadow. Usual mistakes: mixes up transparent and translucent. Stands on: 3Sc16.
+
+Picture: {"type":"pics","v":"vs","items":[["Transparent",[["🪟","window glass"],["💧","clean water"]]],["Translucent",[["🧻","thin tissue"],["🥛","frosted glass"]]],["Opaque",[["🚪","wooden door"],["🪨","stone"]]]]}
+
+Light can pass through some materials and not through others.
+
+Transparent materials let light through, and you can see clearly through them. A window is transparent.
+
+Translucent materials let some light through, but they scatter it. You see light, but no clear picture. Thin tissue paper is translucent.
+
+Opaque materials do not let light through. You cannot see through them, and they make a dark shadow.
+
+- **transparent**: you can see clearly through it
+- **translucent**: light comes through, but you cannot see clearly
+
+Worked example:
+
+1. A bathroom needs light, but people must not see in.
+2. Clear glass is transparent. People could see in.
+3. Wood is opaque. No light would come in.
+4. Frosted glass is translucent. It lets light in and hides you. That is the best choice.
+
+Be careful: Coloured glass can be transparent. If you see clearly through it, the colour does not matter.
+
+Remember: Clear view: transparent. Only a glow: translucent. No light: opaque.
+
+- Which word fits a clean window? Options: transparent | translucent | opaque. **Answer: transparent**. Why: You can see clearly through it.
+- Which material makes the darkest shadow? Options: cardboard | clear plastic | tissue paper. **Answer: cardboard**. Why: Cardboard is opaque, so it blocks the light.
+- (kept for the later remember check) You see light through a lampshade, but not the shape of the bulb. What is the shade? Options: translucent | transparent | opaque. **Answer: translucent**. Why: It scatters the light, so the picture is not clear.
+
+## Science book: bodies and animals
+
+### 3Bk8 Know the main organs of the body
+
+Small skills: name the organ; say where it is; say its job. Usual mistakes: thinks that food goes into the lungs. Stands on: nothing earlier.
+
+Picture: labelled drawing: organs
+
+An organ is a part of the body with a special job. Many organs are inside you, where you cannot see them.
+
+The brain controls your body. You use it to think, to remember and to move.
+
+The heart is a strong muscle that pumps blood all round the body. The lungs take in air when you breathe.
+
+The stomach mixes food and breaks it down. Then the intestines take the useful parts into your blood.
+
+- **organ**: a part of the body with a special job
+
+Worked example:
+
+1. What happens in my body when I run?
+2. My muscles need more oxygen from the air.
+3. So my lungs breathe faster.
+4. My heart beats faster too, to carry the oxygen in my blood to the muscles.
+
+Be careful: Food goes to the stomach. Air goes to the lungs. They use different pipes.
+
+Remember: Brain controls, heart pumps, lungs breathe, stomach breaks down food.
+
+- Which organ pumps blood? Options: the heart | the stomach | the brain. **Answer: the heart**. Why: You can feel it beat in your chest.
+- What do the lungs do? Options: They take in air. | They break down food. | They help you think.. **Answer: They take in air.**. Why: When you breathe in, your lungs fill with air.
+- (kept for the later remember check) Where does food go after the stomach? Options: to the intestines | to the lungs | to the heart. **Answer: to the intestines**. Why: There the useful parts go into the blood.
+
+### 3Bk9 Sort animals into groups
+
+Small skills: ask if it has a backbone; look at its skin; ask how it has young; name the group. Usual mistakes: puts every sea animal with the fish. Stands on: 1Sc7.
+
+Picture: {"type":"table","rows":[["Group","Skin","Example"],["mammals","hair or fur","🐎 horse"],["birds","feathers","🦉 owl"],["reptiles","dry scales","🐍 snake"],["amphibians","smooth and damp","🐸 frog"],["fish","wet scales","🐠 fish"],["insects","hard outside","🐜 ant"]]}
+
+Scientists put animals into groups. Animals in a group are alike in important ways.
+
+Mammals have hair or fur, and feed their babies with milk. Birds have feathers and lay eggs.
+
+Reptiles have dry scales. Amphibians, such as frogs, have damp skin, and live in water when they are young. Fish have fins, and breathe with gills in water.
+
+Insects have six legs and no backbone inside.
+
+- **gills**: the parts that fish use to breathe in water
+
+Worked example:
+
+1. Is a dolphin a fish?
+2. It lives in the sea and has fins. That looks like a fish.
+3. But it breathes air with lungs, and it feeds its baby with milk.
+4. So a dolphin is a mammal.
+
+Be careful: Look at the body and the young, not only at the place where the animal lives.
+
+Remember: Fur and milk, feathers, dry scales, damp skin, fins and gills, six legs.
+
+- Which group has feathers? Options: birds | reptiles | mammals. **Answer: birds**. Why: Only birds have feathers.
+- Why is a bat a mammal? Options: It has fur and feeds its babies with milk. | It can fly. | It comes out at night.. **Answer: It has fur and feeds its babies with milk.**. Why: Flying does not make it a bird.
+- (kept for the later remember check) How many legs does an insect have? Options: 6 | 8 | 4. **Answer: 6**. Why: A spider has 8, so a spider is not an insect.
+
+### 3Bk10 Compare the life cycles of animals
+
+Small skills: find the start; put the stages in order; see if the young look like the parent; join the end to the start. Usual mistakes: stops at the adult and forgets the new eggs. Stands on: 3Bk9.
+
+Picture: labelled drawing: lifecycles
+
+A life cycle shows how an animal begins, grows, and has young of its own. Then it starts again.
+
+A bird hatches from an egg. The chick looks a little like its parents.
+
+A frog changes a lot. Eggs in water become tadpoles with tails. They grow legs, lose their tails, and become frogs.
+
+A butterfly changes even more: egg, caterpillar, pupa, butterfly. A mammal, such as a cat, grows inside its mother and is born.
+
+- **tadpole**: a very young frog that lives in water
+- **pupa**: the stage when a caterpillar changes into a butterfly
+
+Worked example:
+
+1. I put the life of a butterfly in order.
+2. It starts as an egg on a leaf.
+3. A caterpillar comes out. It eats and grows. Then it becomes a pupa.
+4. A butterfly comes out, and lays new eggs. So I draw the last arrow back to the egg.
+
+Be careful: It is a circle, not a line. The adult has young, and it begins again.
+
+Remember: Begin, grow, have young, begin again.
+
+- What comes after the caterpillar? Options: the pupa | the egg | the butterfly. **Answer: the pupa**. Why: Inside the pupa, the body changes.
+- What is a tadpole? Options: a young frog | a small fish | a baby bird. **Answer: a young frog**. Why: It has a tail and lives in water.
+- (kept for the later remember check) Which animal is born, and does not hatch from an egg? Options: a kitten | a chick | a tadpole. **Answer: a kitten**. Why: A cat is a mammal, so its young grow inside the mother.
+
+### 3Bk11 Read and draw a food chain
+
+Small skills: start with a plant; ask who eats it; draw the arrow to the eater; name producer and consumers. Usual mistakes: draws the arrows the wrong way. Stands on: 3Bk9.
+
+Picture: {"type":"pics","v":"steps","items":[["🌿","grass"],["🦗","grasshopper"],["🐸","frog"],["🐍","snake"]]}
+
+A food chain shows who eats what.
+
+It nearly always starts with a plant. A plant makes its own food with sunlight, so it is called a producer.
+
+Animals cannot make their own food. They eat plants or other animals, so they are called consumers.
+
+The arrow means: is eaten by. It shows the way the energy goes.
+
+- **producer**: a living thing that makes its own food
+- **consumer**: a living thing that eats other living things
+
+Worked example:
+
+1. I make a chain with a fox, a carrot and a rabbit.
+2. I start with the plant: carrot.
+3. The rabbit eats the carrot, and the fox eats the rabbit.
+4. I write: carrot, arrow, rabbit, arrow, fox.
+
+Be careful: The arrow points to the eater. Read it as: is eaten by.
+
+Remember: Plant first. The arrow goes to the one that eats.
+
+- What is the producer in this chain: leaf, snail, bird? Options: the leaf | the snail | the bird. **Answer: the leaf**. Why: The leaf makes its food with sunlight.
+- What does the arrow mean? Options: is eaten by | is bigger than | lives with. **Answer: is eaten by**. Why: The energy goes to the animal that eats.
+- (kept for the later remember check) All the grass in a field dies. What happens to the rabbits first? Options: They have less food. | They eat more foxes. | Nothing changes.. **Answer: They have less food.**. Why: Each part of the chain needs the part before it.
+
+## Science book: forces, the Earth and the Moon
+
+### 3Bk12 Measure a force with a forcemeter
+
+Small skills: know that a force is a push or a pull; hook the object; pull slowly; read the scale in newtons. Usual mistakes: pulls with a jerk and reads the highest number. Stands on: 3Sc18.
+
+Picture: {"type":"table","rows":[["What I pull","Force"],["📕 a book","3 N"],["🎒 a school bag","20 N"],["👟 a shoe","4 N"]]}
+
+A force is a push or a pull. A force can make something start, stop, go faster, slow down, turn or change its shape.
+
+We measure forces with a forcemeter. It has a spring inside. A bigger force stretches the spring more.
+
+The unit of force is the newton. We write a big N. You need about 1 N to hold up a small apple.
+
+- **force**: a push or a pull
+- **newton**: the unit for measuring a force
+
+Worked example:
+
+1. I want to know what force moves my shoe over the table.
+2. I hook the forcemeter to the shoe and check that it shows zero.
+3. I pull slowly and evenly, and read the scale while the shoe is moving.
+4. It shows 4. So the force is 4 newtons.
+
+Be careful: Read the scale at eye level, while you pull evenly. A jerk gives a wrong number.
+
+Remember: Push or pull. A forcemeter shows newtons.
+
+- Look at the table. Which one needs the biggest force? Options: the school bag | the book | the shoe. **Answer: the school bag**. Why: 20 is the largest number.
+- What unit do we use for force? Options: newtons | litres | metres. **Answer: newtons**. Why: We write N for short.
+- (kept for the later remember check) What is inside a forcemeter? Options: a spring | water | a magnet. **Answer: a spring**. Why: A bigger force stretches the spring more.
+
+### 3Bk13 Explain gravity and weight
+
+Small skills: say which way things fall; remember that gravity pulls to the centre of the Earth; measure weight in newtons. Usual mistakes: thinks there is no gravity when a thing lies still. Stands on: 3Bk12.
+
+Picture: labelled drawing: gravity
+
+Let go of a ball. It falls. A force called gravity pulls it down.
+
+The Earth pulls everything towards its centre. So down means towards the middle of the Earth, for people everywhere on Earth.
+
+Weight is the pull of gravity on an object. It is a force, so we measure it in newtons.
+
+The Moon is smaller and has weaker gravity. You would weigh less there and could jump higher.
+
+- **gravity**: the force that pulls things towards the centre of the Earth
+- **weight**: how strongly gravity pulls on an object
+
+Worked example:
+
+1. I throw a ball straight up. Why does it come back?
+2. My hand pushes it up.
+3. After that, gravity pulls it down all the time.
+4. It gets slower, stops at the top, and falls back to me.
+
+Be careful: Gravity also pulls on you when you sit still. The chair pushes up, so you do not fall.
+
+Remember: Gravity pulls everything to the centre of the Earth.
+
+- What pulls an apple down from a tree? Options: gravity | the wind | a magnet. **Answer: gravity**. Why: Gravity pulls it towards the centre of the Earth.
+- Why can people jump higher on the Moon? Options: Gravity is weaker there. | There is more air there. | Their legs get longer.. **Answer: Gravity is weaker there.**. Why: The Moon pulls less than the Earth does.
+- (kept for the later remember check) A book lies still on a table. Is gravity pulling it? Options: Yes, all the time. | No, only when it falls. | Only at night.. **Answer: Yes, all the time.**. Why: The table pushes up and holds it.
+
+### 3Bk14 Describe the shape of the Earth, Sun and Moon
+
+Small skills: say that all three are like balls; say which is biggest; say how far they are; never look at the Sun. Usual mistakes: thinks the Earth is flat like a plate. Stands on: 3Bk13.
+
+Picture: labelled drawing: spheres
+
+The Earth, the Sun and the Moon are all shaped like balls. This shape is called a sphere.
+
+The Sun is a star. It is by far the biggest of the three. The Earth is much smaller, and the Moon is smaller than the Earth.
+
+The Sun looks about as big as the Moon in the sky. That is because the Sun is much further away.
+
+Photos from space show that the Earth is round. When a ship sails away, its lower part goes out of sight first, because the sea curves.
+
+- **sphere**: a shape like a ball
+
+Worked example:
+
+1. The Sun and the Moon look the same size to me. Are they?
+2. I hold a small coin near my eye. It can hide a big house far away.
+3. Near things look bigger, and far things look smaller.
+4. The Sun is huge but very far away. So it only looks as small as the Moon.
+
+Be careful: Never look straight at the Sun, not even with sunglasses. It can harm your eyes for ever.
+
+Remember: Three spheres: a huge Sun, a small Earth, a smaller Moon.
+
+- What shape is the Earth? Options: a sphere | a flat circle | a cube. **Answer: a sphere**. Why: A sphere is a shape like a ball.
+- Which one is the biggest? Options: the Sun | the Moon | the Earth. **Answer: the Sun**. Why: More than one million Earths would fit inside it.
+- (kept for the later remember check) Why does the Sun look small in the sky? Options: It is very far away. | It is smaller than the Moon. | It is hidden by clouds.. **Answer: It is very far away.**. Why: Things far away look smaller.
+
+### 3Bk15 Describe how the Moon moves
+
+Small skills: say what an orbit is; follow the Moon round the Earth; follow the Earth round the Sun; know that the Moon has no light of its own. Usual mistakes: thinks the Moon makes its own light. Stands on: 3Bk14.
+
+Picture: labelled drawing: moon
+
+The Moon travels round the Earth. Its path is called an orbit. One trip takes about a month.
+
+The Earth travels round the Sun at the same time. That takes one year.
+
+The Moon does not make light. We see it because sunlight shines on it and bounces back to us.
+
+The Moon is made of rock. It has craters. Rocks from space hit it and made them. There is no air to breathe there.
+
+- **orbit**: the path of one thing round another in space
+- **crater**: a round hollow made when a rock from space hits
+
+Worked example:
+
+1. I use a lamp, a big ball and a small ball to show it.
+2. The lamp is the Sun, the big ball is the Earth, and the small ball is the Moon.
+3. I move the small ball round the big ball. That is about a month.
+4. Then I move both balls slowly round the lamp. That is a year.
+
+Be careful: You can sometimes see the Moon in the day. It does not come out only at night.
+
+Remember: The Moon goes round the Earth. The Earth goes round the Sun.
+
+- How long does the Moon take to go round the Earth? Options: about a month | one day | one year. **Answer: about a month**. Why: The words Moon and month belong together.
+- Why does the Moon shine? Options: Sunlight bounces off it. | It is on fire. | It is a star.. **Answer: Sunlight bounces off it.**. Why: It has no light of its own.
+- (kept for the later remember check) What made the craters? Options: rocks from space | rain | the wind. **Answer: rocks from space**. Why: There is no rain or wind on the Moon.
+
+### 3Bk16 Name the phases of the Moon
+
+Small skills: start at the new moon; watch the light part grow; find the full moon; watch it shrink. Usual mistakes: thinks the Moon really changes its shape. Stands on: 3Bk15.
+
+Picture: {"type":"pics","v":"cycle","items":[["🌑","new moon"],["🌒","crescent"],["🌓","half moon"],["🌕","full moon"],["🌗","half moon"],["🌘","crescent"]]}
+
+The Moon seems to change its shape during a month. These shapes are called phases.
+
+The Moon is always a ball, and the Sun always lights half of it. As it goes round us, we see more or less of the light half.
+
+At new moon we see no light part. Then comes a thin crescent, then a half, and then the full moon, a bright circle.
+
+While the light part grows, we say the Moon is waxing. After the full moon it gets smaller: it is waning.
+
+- **phase**: one of the shapes that the Moon seems to have
+- **crescent**: a thin curved shape, like a banana
+
+Worked example:
+
+1. Tonight I see a thin crescent. In a few nights it is wider.
+2. The light part is growing, so the Moon is waxing.
+3. About one week after new moon, I see a half.
+4. About two weeks after new moon, the Moon will be full.
+
+Be careful: It is not the shadow of the Earth. We just see the light half from the side.
+
+Remember: New, crescent, half, full, and back again.
+
+- What do we call the Moon when we see a whole bright circle? Options: full moon | new moon | crescent. **Answer: full moon**. Why: The light half is turned to us.
+- The light part gets bigger each night. What is the Moon doing? Options: waxing | waning | setting. **Answer: waxing**. Why: Waxing means growing.
+- (kept for the later remember check) Does the Moon really change its shape? Options: No, we see different amounts of the light half. | Yes, pieces fall off. | Yes, it melts in the Sun.. **Answer: No, we see different amounts of the light half.**. Why: The Moon is always a sphere.
+
+## Maths book: number
+
+### 3Bk17 Round to the nearest 10 and 100
+
+Small skills: find the two tens it is between; look at the ones digit; 5 or more goes up; use it to estimate. Usual mistakes: looks at the wrong digit. Stands on: 3N4.
+
+Picture: {"type":"line","min":40,"max":50,"marks":[47]}
+
+Rounding makes a number easier to use. We go to the nearest ten or the nearest hundred.
+
+To round to the nearest 10, look at the ones. 1, 2, 3 and 4 go down. 5, 6, 7, 8 and 9 go up.
+
+To round to the nearest 100, look at the tens in the same way.
+
+A rounded number is about right. We can use it to estimate an answer.
+
+- **round**: change a number to one near it that is easier to use
+
+Worked example:
+
+1. I round 368 to the nearest 100.
+2. It is between 300 and 400.
+3. I look at the tens digit. It is 6. That is 5 or more, so I go up.
+4. 368 rounds to 400.
+
+Be careful: For the nearest 100, look at the tens digit, not at the ones.
+
+Remember: 5 or more goes up. 4 or less goes down.
+
+- What is 47 rounded to the nearest 10? Options: 50 | 40 | 47. **Answer: 50**. Why: There are 7 ones, so we go up.
+- What is 234 rounded to the nearest 100? Options: 200 | 300 | 230. **Answer: 200**. Why: The tens digit is 3, so we go down.
+- (kept for the later remember check) Which sum helps to estimate 198 + 305? Options: 200 + 300 | 100 + 300 | 200 + 400. **Answer: 200 + 300**. Why: 198 is near 200, and 305 is near 300.
+
+### 3Bk18 Make tally charts and frequency tables
+
+Small skills: make one line for each thing; cross the fifth line; count in fives; write the total. Usual mistakes: makes five lines and forgets to cross them. Stands on: 3D1.
+
+Picture: labelled drawing: tally
+
+A tally chart helps you to count things as you see them. You make one line for each thing.
+
+The fifth line goes across the other four. That makes a bundle of five, so you can count in fives.
+
+Frequency means how many times something happens. A frequency table shows the totals as numbers.
+
+- **tally**: a mark for each thing that you count
+- **frequency**: how many times something happens
+
+Worked example:
+
+1. I count birds in the garden and make a line for each bird.
+2. I have three bundles of five, and two more lines.
+3. I count: 5, 10, 15, and then 16, 17.
+4. I write 17 in the frequency table.
+
+Be careful: Do not draw five lines side by side. The fifth line crosses the others.
+
+Remember: One line for each. The fifth goes across. Count in fives.
+
+- You have two bundles of five and three more lines. How many is that? Options: 13 | 10 | 5. **Answer: 13**. Why: 5, 10, and then 11, 12, 13.
+- Look at the table. Which fruit was chosen the most? Options: banana | apple | orange. **Answer: banana**. Why: 12 is the largest frequency.
+- (kept for the later remember check) Look at the table. How many more people chose apple than orange? Options: 4 | 10 | 3. **Answer: 4**. Why: 7 − 3 = 4.
+
+### 3Bk19 Connect the 3, 6 and 9 times tables
+
+Small skills: start with the 3s; double them for the 6s; add the 3s and 6s for the 9s; check the digits of the 9s. Usual mistakes: learns each table as if it had nothing to do with the others. Stands on: 3M1.
+
+Picture: {"type":"table","rows":[["×","3","6","9"],["2","6","12","18"],["3","9","18","27"],["4","12","24","36"],["5","15","30","45"],["6","18","36","54"]]}
+
+The 6 times table is double the 3 times table. 4 × 3 is 12, so 4 × 6 is 24.
+
+The 9 times table is the 3s and the 6s together. 4 × 3 is 12, and 4 × 6 is 24. 12 + 24 is 36, and that is 4 × 9.
+
+Another way for 9: take ten and go back one group. 4 × 10 is 40, and 40 − 4 is 36.
+
+Up to 10 × 9, the digits of the answer add up to 9: 27 has 2 and 7.
+
+
+
+Worked example:
+
+1. What is 7 × 9?
+2. 7 × 10 is 70.
+3. That is one group of 7 too many. 70 − 7 = 63.
+4. I check: 6 and 3 make 9. So 7 × 9 = 63.
+
+Be careful: To go from 10 × 7 to 9 × 7, take away 7, not 1.
+
+Remember: Double the 3s to get the 6s. Take ten, less one group, to get the 9s.
+
+- 8 × 3 = 24. What is 8 × 6? Options: 48 | 27 | 30. **Answer: 48**. Why: Double 24 is 48.
+- What is 6 × 9? Options: 54 | 56 | 45. **Answer: 54**. Why: 60 − 6 = 54.
+- (kept for the later remember check) What is 27 ÷ 9? Options: 3 | 4 | 9. **Answer: 3**. Why: 3 × 9 = 27.
+
+### 3Bk20 Find the area of a shape by counting squares
+
+Small skills: look for the space inside; count whole squares; use rows; say square units. Usual mistakes: counts the edge and not the inside. Stands on: 3E4.
+
+Picture: {"type":"array","rows":3,"cols":5}
+
+Area is how much flat space a shape covers. Think of tiles on a floor.
+
+To find it, count the squares inside the shape. The answer is in square units, such as square centimetres.
+
+A rectangle has equal rows. So you can multiply: 3 rows of 5 squares are 15 squares.
+
+Two half squares make one whole square.
+
+- **area**: how much flat space a shape covers
+
+Worked example:
+
+1. A rectangle has 4 rows, and each row has 6 squares.
+2. I could count every square, but there is a faster way.
+3. 4 rows of 6 is 4 × 6 = 24.
+4. The area is 24 square units.
+
+Be careful: Perimeter is the way round the edge. Area is the space inside.
+
+Remember: Count the squares inside, or multiply rows by squares in a row.
+
+- A shape has 2 rows of 7 squares. What is its area? Options: 14 square units | 9 square units | 18 square units. **Answer: 14 square units**. Why: 2 × 7 = 14.
+- You want to put tiles on a floor. What do you need to know? Options: the area | the perimeter | the height of the room. **Answer: the area**. Why: The tiles cover the space inside.
+- (kept for the later remember check) A shape has 5 whole squares and 2 half squares. What is its area? Options: 6 square units | 7 square units | 5 square units. **Answer: 6 square units**. Why: Two halves make one whole. 5 + 1 = 6.
+
+### 3Bk21 Find complements to 100 and 1,000
+
+Small skills: make the ones up to ten; make the tens up to 100; check by adding. Usual mistakes: makes 100 with the tens and forgets the ten from the ones. Stands on: 3A3.
+
+Picture: {"type":"bar","whole":"100","parts":[{"label":"64","size":64},{"label":"?","size":36}]}
+
+Two numbers that make 100 together are complements to 100. 64 and 36 are complements, because 64 + 36 = 100.
+
+To find one, first go up to the next ten. Then go up to 100.
+
+It works for 1,000 too. 700 and 300 make 1,000, because 7 and 3 make 10.
+
+Complements help you to give change from £1.
+
+- **complement**: what you add to reach a whole number such as 100
+
+Worked example:
+
+1. What goes with 38 to make 100?
+2. From 38 to 40 is 2.
+3. From 40 to 100 is 60.
+4. 60 + 2 = 62. I check: 38 + 62 = 100.
+
+Be careful: The tens do not add up to 10. They add up to 9, because the ones make the last ten.
+
+Remember: Up to the next ten, then up to 100. Then check.
+
+- What goes with 75 to make 100? Options: 25 | 35 | 15. **Answer: 25**. Why: 75 + 25 = 100.
+- What goes with 600 to make 1,000? Options: 400 | 500 | 40. **Answer: 400**. Why: 6 and 4 make 10, so 600 and 400 make 1,000.
+- (kept for the later remember check) You pay with £1 for a pencil that costs 45p. How much change do you get? Options: 55p | 65p | 45p. **Answer: 55p**. Why: £1 is 100p, and 45 + 55 = 100.
+
+## Maths book: data, measures and shape
+
+### 3Bk22 Use Venn and Carroll diagrams
+
+Small skills: read the labels; take one number at a time; ask yes or no for each label; put it in the right place. Usual mistakes: leaves out the things that fit no label. Stands on: 3Bk18.
+
+Picture: labelled drawing: venn
+
+We can sort things with two rules at the same time.
+
+A Venn diagram has circles that overlap. Things that fit both rules go in the middle, where the circles overlap. Things that fit no rule stay outside.
+
+A Carroll diagram is a table with yes and no: even and not even, for example. Every number has exactly one box.
+
+- **overlap**: to cover a part of each other
+
+Worked example:
+
+1. The rules are: in the 5 times table, and even. Where does 20 go in a Venn diagram?
+2. Is it in the 5 times table? Yes, 4 × 5 is 20.
+3. Is it even? Yes.
+4. Two times yes. So 20 goes in the middle.
+
+Be careful: Do not forget the outside. 7 is not even and not in the 5 times table, so it goes outside both circles.
+
+Remember: Ask yes or no for each rule. Two yes answers go in the middle.
+
+- The circles are: even, and more than 10. Where does 14 go? Options: in the middle | outside | only in the even circle. **Answer: in the middle**. Why: 14 is even, and it is more than 10.
+- A Carroll diagram has the rules even and more than 10. Which box is right for 6? Options: even, not more than 10 | even, more than 10 | not even, more than 10. **Answer: even, not more than 10**. Why: 6 is even and smaller than 10.
+- (kept for the later remember check) How many boxes can one number have in a Carroll diagram? Options: only one | two | four. **Answer: only one**. Why: Each rule has yes or no, so there is one place.
+
+### 3Bk23 Read a thermometer
+
+Small skills: find zero; look what each mark is worth; read the top of the colour; say degrees Celsius. Usual mistakes: reads every mark as 1. Stands on: 3E1.
+
+Picture: labelled drawing: thermo
+
+Temperature tells us how hot or cold something is. We measure it with a thermometer, in degrees Celsius.
+
+Water freezes at 0 degrees and boils at 100 degrees. A warm room is about 20 degrees. A healthy body is about 37 degrees.
+
+The marks on a thermometer are like a number line. First find out how much each mark is worth.
+
+When it gets colder than zero, we count down below zero.
+
+- **temperature**: how hot or cold something is
+
+Worked example:
+
+1. The numbers on my thermometer are 0, 10, 20 and 30.
+2. There are five small steps between 10 and 20. So each step is 2 degrees.
+3. The red line is three steps above 10.
+4. 10 + 6 = 16. It is 16 degrees.
+
+Be careful: Do not think that each mark is 1. Look at the numbers on both sides.
+
+Remember: Find what one mark is worth. Then read the top of the line.
+
+- At what temperature does water freeze? Options: 0 degrees | 10 degrees | 100 degrees. **Answer: 0 degrees**. Why: Below that it is ice.
+- It is 18 degrees in the morning and 25 degrees at noon. How much warmer is it at noon? Options: 7 degrees | 13 degrees | 43 degrees. **Answer: 7 degrees**. Why: 25 − 18 = 7.
+- (kept for the later remember check) Which temperature fits a hot summer day? Options: 35 degrees | 3 degrees | 95 degrees. **Answer: 35 degrees**. Why: 3 degrees is cold, and 95 degrees is nearly boiling water.
+
+### 3Bk24 Read a timetable
+
+Small skills: find the right row; go along to the time; compare with the clock; work out how long. Usual mistakes: reads the time from the wrong row. Stands on: 3E9.
+
+Picture: {"type":"table","rows":[["Stop","Bus A","Bus B"],["School","3:15","3:45"],["Park","3:25","3:55"],["Library","3:40","4:10"]]}
+
+A timetable tells you when things happen, such as buses, trains or lessons.
+
+Find your place in the first column. Then go along that row to find the time.
+
+Go down one column to follow one bus. The times get later and later.
+
+To find how long a trip takes, count on from the start time to the end time.
+
+- **timetable**: a table that shows the times when things happen
+
+Worked example:
+
+1. I look at the table. I want to go from School to the Library with Bus A.
+2. I find School. Bus A leaves at 3:15.
+3. I go down the same column to Library: 3:40.
+4. From 3:15 to 3:40 is 25 minutes.
+
+Be careful: Stay in one column. If you jump to the next one, you follow another bus.
+
+Remember: One row for a place. One column for a bus.
+
+- Look at the table. When does Bus B leave the Park? Options: 3:55 | 3:25 | 4:10. **Answer: 3:55**. Why: Find Park, and then go along to Bus B.
+- Look at the table. How long does Bus A take from School to the Park? Options: 10 minutes | 15 minutes | 25 minutes. **Answer: 10 minutes**. Why: From 3:15 to 3:25 is 10 minutes.
+- (kept for the later remember check) Look at the table. You reach the School stop at 3:30. Which bus can you catch? Options: Bus B | Bus A | no bus. **Answer: Bus B**. Why: Bus A left at 3:15. Bus B leaves at 3:45.
+
+### 3Bk25 Describe position, direction and turns
+
+Small skills: face the right way; say clockwise or anticlockwise; count quarter turns; count the squares. Usual mistakes: mixes up left and right when facing another way. Stands on: 3S3.
+
+Picture: labelled drawing: compass4
+
+To guide somebody, say which way to turn and how far to go.
+
+Clockwise is the way the hands of a clock move. Anticlockwise is the other way.
+
+A quarter turn is a right angle. Two quarter turns make a half turn. Four make a whole turn, and you face the same way again.
+
+The four compass points are north, east, south and west. Going clockwise, you meet them in that order.
+
+- **clockwise**: the way the hands of a clock turn
+- **anticlockwise**: the opposite way
+
+Worked example:
+
+1. I face north and make a quarter turn clockwise.
+2. Clockwise from north comes east. So I face east.
+3. I walk 3 squares forward. Then I make a half turn.
+4. Now I face west.
+
+Be careful: Turn first in your mind, or stand up and do it. Left and right change when you turn.
+
+Remember: A quarter turn is one compass point. A half turn is two.
+
+- You face south and make a half turn. Where do you face? Options: north | east | south. **Answer: north**. Why: A half turn makes you face the opposite way.
+- You face east and make a quarter turn clockwise. Where do you face? Options: south | north | west. **Answer: south**. Why: North, east, south, west.
+- (kept for the later remember check) How many right angles are in a whole turn? Options: 4 | 2 | 1. **Answer: 4**. Why: Each quarter turn is one right angle.
+
+### 3Bk26 Say how likely something is
+
+Small skills: think about all that can happen; ask if it must, can or cannot happen; choose the right word. Usual mistakes: says that unlikely means impossible. Stands on: 3D2.
+
+Picture: {"type":"pics","v":"steps","items":[["❌","will not happen"],["🤏","unlikely"],["🎲","may happen"],["👍","likely"],["✅","will happen"]]}
+
+Chance is about how likely something is.
+
+Some things will happen: the day after Monday will be Tuesday. Some things will not happen: a stone will not learn to swim.
+
+Many things may happen. If you toss a coin, it may show heads or tails. Both have the same chance.
+
+Likely means that it will probably happen. Unlikely means that it probably will not, but it still can.
+
+- **chance**: how likely it is that something happens
+
+Worked example:
+
+1. A bag has 9 red balls and 1 blue ball. I take one without looking.
+2. There are many more red balls. So red is likely.
+3. Blue is unlikely, but it can happen.
+4. There is no green ball. So green will not happen.
+
+Be careful: Unlikely is not the same as impossible. The blue ball can still come out.
+
+Remember: Will happen, likely, may happen, unlikely, will not happen.
+
+- You roll a dice with the numbers 1 to 6. Which one will not happen? Options: You get a 7. | You get a 3. | You get an even number.. **Answer: You get a 7.**. Why: There is no 7 on the dice.
+- You toss a coin. What is true? Options: Heads and tails have the same chance. | Heads will always come. | Tails is impossible.. **Answer: Heads and tails have the same chance.**. Why: The coin has two sides, and each can come up.
+- (kept for the later remember check) A bag has 8 yellow sweets and 2 green ones. What is likely? Options: You take a yellow one. | You take a green one. | You take a red one.. **Answer: You take a yellow one.**. Why: Most of the sweets are yellow.
+
+### 3Bk27 Find lines of symmetry and make patterns
+
+Small skills: fold in your mind; check that both sides match; look for more lines; draw the other half square by square. Usual mistakes: thinks that every line through the middle is a line of symmetry. Stands on: 3S4.
+
+Picture: labelled drawing: folds
+
+A shape is symmetrical if you can fold it so that both halves match exactly. The fold line is the line of symmetry.
+
+You can test it with a mirror. Put the mirror on the line. The shape looks whole.
+
+Some shapes have more than one line. A square has 4 lines of symmetry, and a rectangle has 2.
+
+Patterns can be symmetrical too. The colours must match on both sides, not only the shapes.
+
+- **symmetrical**: with two halves that match like a picture and its mirror image
+
+Worked example:
+
+1. Is a rectangle symmetrical along the line from corner to corner?
+2. I cut out a paper rectangle and fold it from corner to corner.
+3. The edges do not meet. So it is not a line of symmetry.
+4. I fold it in the middle, side to side. Now both halves match.
+
+Be careful: A line can cut a shape into two equal parts and still not be a line of symmetry. Both halves must match when you fold.
+
+Remember: Fold it. If both halves match, it is a line of symmetry.
+
+- How many lines of symmetry does a square have? Options: 4 | 2 | 1. **Answer: 4**. Why: Two go side to side, and two go corner to corner.
+- You draw the other half of a pattern. A red square is 2 squares left of the mirror line. Where does its partner go? Options: 2 squares right of the line | 2 squares left of the line | on the line. **Answer: 2 squares right of the line**. Why: Both must be the same distance from the line.
+- (kept for the later remember check) Which capital letter has a line of symmetry? Options: A | F | G. **Answer: A**. Why: You can fold A down the middle.
+
+## English book: words
+
+### 3Bk28 Know nouns, adjectives, verbs and noun phrases
+
+Small skills: ask what the word does; find the thing; find the word that describes it; find the action. Usual mistakes: thinks that a word is always the same kind. Stands on: nothing earlier.
+
+Picture: {"type":"pics","v":"vs","items":[["Nouns",[["🐉","dragon"],["🏠","house"]]],["Adjectives",[["🔥","hot"],["📏","tall"]]],["Verbs",[["🏃","run"],["😴","sleep"]]]]}
+
+A noun names a person, a place, an animal or a thing: girl, park, cat, spoon.
+
+An adjective tells us more about a noun: a rusty spoon, a lonely girl.
+
+A verb tells what someone does or is: run, think, is.
+
+A noun phrase is a noun with the words that belong to it. In “the old wooden boat”, the most important word is the noun “boat”.
+
+- **noun phrase**: a noun together with the words that describe it
+
+Worked example:
+
+1. I look at this sentence: The tiny mouse nibbled the cheese.
+2. Mouse and cheese are things I can name. They are nouns.
+3. What was the mouse like? Tiny. That is an adjective.
+4. What did it do? It nibbled. That is a verb. “The tiny mouse” is a noun phrase.
+
+Be careful: One word can do two jobs. In “I walk”, walk is a verb. In “a long walk”, it is a noun.
+
+Remember: Noun: who or what. Adjective: what it is like. Verb: what it does.
+
+- Which word is the adjective: The brave knight laughed? Options: brave | knight | laughed. **Answer: brave**. Why: It tells us what the knight is like.
+- Which one is a noun phrase? Options: the noisy green parrot | ran very quickly | under and over. **Answer: the noisy green parrot**. Why: The main word is the noun “parrot”.
+- (kept for the later remember check) Which word is the verb: Two owls watched the farm? Options: watched | owls | farm. **Answer: watched**. Why: It tells what the owls did.
+
+### 3Bk29 Write clear instructions
+
+Small skills: say what we are making; list what you need; start each step with a command verb; put the steps in order. Usual mistakes: tells a story and not what to do. Stands on: 3W1.
+
+Picture: {"type":"pics","v":"steps","items":[["📋","what you need"],["✂️","first, cut"],["🥄","next, mix"],["🏁","finally"]]}
+
+Instructions tell somebody how to do or make something. Recipes and rules for games are instructions.
+
+Begin with a title that says what it is. Then list what you need.
+
+Start each step with a command verb: cut, mix, fold, pour.
+
+Words that show the order help the reader: first, next, then, after that, finally.
+
+- **command verb**: a verb that tells someone to do something
+
+Worked example:
+
+1. I want to explain how to make a cheese sandwich.
+2. I do not write: I took some bread. That is a story.
+3. I write: First, spread butter on two slices of bread.
+4. Next, put the cheese on one slice. Finally, put the other slice on top.
+
+Be careful: Leave out nothing. The reader cannot see what is in your head.
+
+Remember: Title, list, command verbs, right order.
+
+- Which sentence is an instruction? Options: Stir the soup slowly. | The soup was hot. | I like soup.. **Answer: Stir the soup slowly.**. Why: It starts with a command verb.
+- Which word shows the last step? Options: finally | first | next. **Answer: finally**. Why: Finally means at the end.
+- (kept for the later remember check) What comes before the steps in a recipe? Options: a list of what you need | the end of the story | a joke. **Answer: a list of what you need**. Why: The cook gets everything ready first.
+
+### 3Bk30 Add -ing and -ed to verbs
+
+Small skills: look at the end of the word; decide: just add, drop the e, double the letter, or change y to i; check -ing again. Usual mistakes: writes makeing or hoped with two p. Stands on: 3H1.
+
+Picture: {"type":"table","rows":[["Verb","-ing","-ed"],["jump","jumping","jumped"],["hope","hoping","hoped"],["stop","stopping","stopped"],["cry","crying","cried"]]}
+
+Many verbs just take the ending: jump, jumping, jumped.
+
+If a verb ends in e, drop the e before -ing: hope, hoping. With -ed there is only one e: hoped.
+
+In a short word with one short vowel and one consonant at the end, double the last letter: stop, stopping, stopped.
+
+If a consonant comes before the y, change y to i before -ed: cry, cried. Keep the y before -ing: crying.
+
+
+
+Worked example:
+
+1. I want to write skip with -ed.
+2. It is short. It has one vowel, i, and one consonant at the end, p.
+3. So I double the p.
+4. I write skipped.
+
+Be careful: Hoping comes from hope. Hopping comes from hop. One letter changes the meaning.
+
+Remember: Just add, drop the e, double it, or change y to i.
+
+- How do you write bake with -ing? Options: baking | bakeing | bakking. **Answer: baking**. Why: Drop the e before -ing.
+- How do you write carry with -ed? Options: carried | carryed | carryied. **Answer: carried**. Why: A consonant comes before the y, so y changes to i.
+- (kept for the later remember check) How do you write clap with -ing? Options: clapping | claping | clapeing. **Answer: clapping**. Why: One short vowel and one consonant, so double the p.
+
+### 3Bk31 Use contents and index pages, and scan
+
+Small skills: decide what you need; choose contents or index; use the alphabet; scan for the key word. Usual mistakes: reads the whole book to find one fact. Stands on: 3R7.
+
+Picture: {"type":"pics","v":"vs","items":[["Contents page",[["📖","at the front"],["🔢","in page order"]]],["Index",[["📕","at the back"],["🔤","in alphabetical order"]]]]}
+
+An information book has two helpers that show you where to look.
+
+The contents page is at the front. It lists the chapters in the order of the pages.
+
+The index is at the back. It lists small topics in alphabetical order, with page numbers.
+
+When you reach the page, scan it. Move your eyes quickly and look only for your key word.
+
+- **scan**: to look quickly for one piece of information
+
+Worked example:
+
+1. I want to know what penguins eat. I have a book about cold places.
+2. I go to the index and look under P. It says: penguins 14, 22.
+3. I open page 14 and scan for the word food or eat.
+4. I find it, and then I read that part slowly.
+
+Be careful: If two words begin with the same letter, look at the second letter. Pale comes before pea.
+
+Remember: Front: contents, in page order. Back: index, in alphabetical order.
+
+- Where is the index? Options: at the back of the book | on the front cover | in the middle. **Answer: at the back of the book**. Why: It comes after the last chapter.
+- Which word comes first in an index? Options: seal | snow | swim. **Answer: seal**. Why: They all begin with s, so look at the second letter: e, n, w.
+- (kept for the later remember check) What does scanning mean? Options: looking quickly for one fact | reading every word aloud | copying the page. **Answer: looking quickly for one fact**. Why: Your eyes hunt for the key word.
+
+## English book: poems and stories
+
+### 3Bk32 Use words that sound like their meaning
+
+Small skills: say the word aloud; ask what makes that sound; choose the best one; put it in a line of a poem. Usual mistakes: thinks every loud word is a sound word. Stands on: 3R8.
+
+Picture: {"type":"pics","v":"row","items":[["🐝","buzz"],["💥","bang"],["💧","drip"],["🔥","crackle"]]}
+
+Some words sound like the thing they name. Say “buzz”. You can hear the bee.
+
+This is called onomatopoeia. Splash, sizzle, whoosh and tick-tock are more examples.
+
+Poets use these words so that we hear the poem and do not only read it.
+
+- **onomatopoeia**: a word that sounds like what it means
+
+Worked example:
+
+1. I write about rain: The rain fell on the roof.
+2. It is correct, but I cannot hear it.
+3. What does it sound like? Small drops: pitter-patter.
+4. I write: Pitter-patter went the rain on the roof. Now I hear it.
+
+Be careful: Loud is not a sound word. It tells us about a sound. Bang is the sound itself.
+
+Remember: Say it. If you hear the thing, it is a sound word.
+
+- Which word sounds like its meaning? Options: sizzle | sausage | supper. **Answer: sizzle**. Why: You can hear the pan.
+- Which sound word fits a fire? Options: crackle | splash | moo. **Answer: crackle**. Why: Burning wood goes crack, crack.
+- (kept for the later remember check) Why do poets use sound words? Options: to help us hear the poem | to make it longer | to hide the title. **Answer: to help us hear the poem**. Why: The sounds bring it to life.
+
+### 3Bk33 Count syllables and write a haiku
+
+Small skills: clap each beat; count the claps; plan three lines; check 5, 7, 5. Usual mistakes: counts letters or words and not beats. Stands on: 3Bk32.
+
+Picture: {"type":"table","rows":[["Line","Syllables"],["first","5"],["second","7"],["third","5"]]}
+
+A syllable is one beat in a word. Clap while you say it: cat has one, rab-bit has two, el-e-phant has three.
+
+Each syllable has a vowel sound. The vowels are a, e, i, o and u, and sometimes y. The other letters are consonants.
+
+A haiku is a short poem that began in Japan. It has three lines, and is often about nature.
+
+When we write a haiku in English, we often use 5, 7 and 5 syllables.
+
+- **syllable**: one beat in a word
+- **haiku**: a short poem with three lines
+
+Worked example:
+
+1. My first line is: Snow falls on the roof.
+2. I clap: snow, falls, on, the, roof. Five syllables. Good.
+3. My second line needs seven: A small bird looks for some seeds. I clap seven.
+4. My third line needs five: Then it flies away. I clap five. It is ready.
+
+Be careful: A long word can have few beats. Stretched has nine letters, but only one syllable.
+
+Remember: Clap the beats. Haiku: 5, 7, 5.
+
+- How many syllables are in butterfly? Options: 3 | 2 | 9. **Answer: 3**. Why: but-ter-fly
+- How many lines does a haiku have? Options: 3 | 5 | 17. **Answer: 3**. Why: The lines often have 5, 7 and 5 syllables.
+- (kept for the later remember check) Which line has 5 syllables? Options: The moon is asleep. | The moon. | The big yellow moon is sleeping.. **Answer: The moon is asleep.**. Why: The, moon, is, a, sleep.
+
+### 3Bk34 Know a myth from a legend
+
+Small skills: ask what the story explains; ask if the hero may have lived; find the parts that cannot be true; plan the main scenes. Usual mistakes: thinks that myth and legend mean the same. Stands on: 3R9.
+
+Picture: {"type":"pics","v":"vs","items":[["Myth",[["⚡","gods and magic"],["🌍","how something began"]]],["Legend",[["🛡️","a hero"],["🏰","may have some truth"]]]]}
+
+Myths and legends are very old stories. People told them aloud for many years before they were written down.
+
+A myth often explains how something in the world began: why there is thunder, or how people first got fire. It has gods, magic or strange creatures.
+
+A legend is about a hero, such as King Arthur or Robin Hood. It may have begun with a real person, but people added more and more to it.
+
+A storyboard helps you to plan your own. Draw the main scenes in boxes and write a short note under each.
+
+- **storyboard**: a plan of a story in pictures
+
+Worked example:
+
+1. A story says: the first giraffe stretched its neck to reach the stars.
+2. It explains how something in nature began.
+3. It cannot really have happened.
+4. So I call it a myth.
+
+Be careful: The same myth can be told in different ways. No version is wrong: people changed it as they told it.
+
+Remember: Myth: how something began. Legend: a hero who may have lived.
+
+- A story tells why the sea is salty. What is it most likely to be? Options: a myth | a recipe | a letter. **Answer: a myth**. Why: It explains how something in nature began.
+- What is special about a legend? Options: The hero may have been a real person. | It always has a talking animal. | It is only one line long.. **Answer: The hero may have been a real person.**. Why: People added wonderful things to the story later.
+- (kept for the later remember check) What do you draw in a storyboard? Options: the main scenes | only the title | the alphabet. **Answer: the main scenes**. Why: Each box shows one part of the story.
+
+### 3Bk35 Use pronouns
+
+Small skills: find the noun; ask if it is one or more; choose the pronoun; check that the reader knows who it is. Usual mistakes: uses he and him so often that nobody knows who is meant. Stands on: 3Bk28.
+
+Picture: {"type":"table","rows":[["For","Doing it","Having it done"],["a boy","he","him"],["a girl","she","her"],["a thing","it","it"],["you and I","we","us"],["other people","they","them"]]}
+
+A pronoun takes the place of a noun. We use pronouns so that we do not say the same name again and again.
+
+“Mia found a kitten. Mia fed the kitten.” It is better to write: “Mia found a kitten. She fed it.”
+
+I, you, he, she, it, we and they do the action. Me, you, him, her, it, us and them come after the verb or a preposition.
+
+- **pronoun**: a word that takes the place of a noun
+
+Worked example:
+
+1. I read: Omar called Ben. He was happy.
+2. Who was happy, Omar or Ben? I cannot tell.
+3. So the pronoun is not clear here.
+4. I write the name again: Omar called Ben. Ben was happy.
+
+Be careful: Say “my sister and I went”, but “she saw my sister and me”. Try it without your sister: I went, she saw me.
+
+Remember: Swap the name for a pronoun, but only if it stays clear.
+
+- Which pronoun fits: The dogs were hungry, so _ _ _ barked? Options: they | it | he. **Answer: they**. Why: There is more than one dog.
+- Which pronoun fits: Dad cooked soup and gave _ _ _ to us? Options: it | them | she. **Answer: it**. Why: Soup is one thing.
+- (kept for the later remember check) Which sentence is right? Options: She gave the book to me. | Her gave the book to me. | She gave the book to I.. **Answer: She gave the book to me.**. Why: She does the action, and me comes after to.
+
+### 3Bk36 Write contractions with an apostrophe
+
+Small skills: say both words; push them together; put the apostrophe where the letters went; check it’s and its. Usual mistakes: puts the apostrophe between the two words. Stands on: 3G4.
+
+Picture: {"type":"table","rows":[["Two words","One word"],["do not","don’t"],["I am","I’m"],["we will","we’ll"],["she is","she’s"],["cannot","can’t"]]}
+
+When we speak, we often push two words together. “Do not” becomes “don’t”. This is a contraction.
+
+An apostrophe shows where letters are missing. In “don’t” the o of not is missing.
+
+We use contractions in speech, in stories and in letters to friends. In formal writing we use the full words.
+
+A few are strange: “will not” becomes “won’t”.
+
+- **contraction**: two words made into one shorter word
+
+Worked example:
+
+1. I want to shorten “they are”.
+2. I push the words together. The letter a goes away.
+3. I put the apostrophe where the a was.
+4. I write: they’re.
+
+Be careful: It’s with an apostrophe means it is. Its without one shows belonging: the dog wagged its tail.
+
+Remember: The apostrophe stands where the letters went.
+
+- What is the short form of “is not”? Options: isn’t | is’nt | isnt’. **Answer: isn’t**. Why: The o is missing, between n and t.
+- What does “we’ve” mean? Options: we have | we are | we will. **Answer: we have**. Why: The letters h and a are missing.
+- (kept for the later remember check) Which sentence is right? Options: It’s raining. | Its raining. | Its’ raining.. **Answer: It’s raining.**. Why: It is raining, so we need the apostrophe.
+
+## English book: letters, plays and adventure
+
+### 3Bk37 Write formal and informal letters
+
+Small skills: decide who will read it; choose hello; write in paragraphs; choose goodbye. Usual mistakes: writes to an office as if to a friend. Stands on: 3W3.
+
+Picture: {"type":"pics","v":"vs","items":[["To a friend",[["👋","Hi Lily"],["😊","Can’t wait to see you"],["❤️","Love, Sam"]]],["To someone you do not know",[["🤝","Dear Mrs Hall"],["📝","I am writing to ask"],["✍️","Yours sincerely"]]]]}
+
+Before you write a letter, ask: who will read it? That changes your words.
+
+To family and friends we write informally. We can use contractions, jokes and exclamation marks.
+
+To somebody we do not know well, or to say that something is wrong, we write formally: full words, polite sentences, no slang.
+
+A letter has parts: your address and the date, a greeting, the message in paragraphs, an ending, and your name.
+
+- **formal**: polite and careful, for people you do not know well
+- **informal**: friendly and relaxed
+
+Worked example:
+
+1. The new swing in the park is broken. I write to the town office.
+2. I do not know the reader, so I write formally: Dear Sir or Madam.
+3. I say why I write: I am writing to tell you that the swing is broken.
+4. I say what I would like: Please could you repair it? Then I end politely.
+
+Be careful: You can complain and still be polite. Say what is wrong and what you would like. Do not be rude.
+
+Remember: Who reads it? Then choose your words.
+
+- You write to your cousin. Which start fits? Options: Hi Zara! | Dear Sir or Madam, | To whom it may concern,. **Answer: Hi Zara!**. Why: Your cousin is family, so it can be informal.
+- Which sentence is formal? Options: I would like to thank you for your help. | Thanks loads! | You’re the best, mate!. **Answer: I would like to thank you for your help.**. Why: It uses full words and no slang.
+- (kept for the later remember check) What comes first in a letter? Options: your address and the date | your name at the end | the goodbye. **Answer: your address and the date**. Why: Then the reader knows where and when it was written.
+
+### 3Bk38 Choose better words with synonyms
+
+Small skills: find the tired word; think of words close to it; test each in the sentence; choose the best. Usual mistakes: swaps the word without checking the meaning. Stands on: 3R3.
+
+Picture: {"type":"pics","v":"steps","items":[["🙂","pleased"],["😀","happy"],["😄","delighted"],["🤩","thrilled"]]}
+
+Synonyms are words with nearly the same meaning: big, large, huge.
+
+Nearly is important. Huge is bigger than big. Whisper is quieter than say.
+
+Writers use them to be exact, and so as not to use the same word again and again. A thesaurus is a book of synonyms.
+
+- **synonym**: a word with nearly the same meaning as another
+
+Worked example:
+
+1. I wrote: The giant said, “Who is there?”
+2. Said is fine, but how did the giant say it?
+3. I try whispered. No, a giant is loud. I try roared.
+4. The giant roared, “Who is there?” Now I can hear him.
+
+Be careful: Do not take the longest word. Take the word that fits.
+
+Remember: Nearly the same, but not quite. Test it in the sentence.
+
+- Which word is a synonym of cold? Options: chilly | sunny | wet. **Answer: chilly**. Why: Chilly means a little cold.
+- Which word is the strongest? Options: terrified | nervous | worried. **Answer: terrified**. Why: Terrified means very, very frightened.
+- (kept for the later remember check) The mouse _ _ _ across the floor. Which word fits best? Options: scurried | marched | stomped. **Answer: scurried**. Why: A mouse is small and quick.
+
+### 3Bk39 Read and write a playscript
+
+Small skills: write who is in it; write the name and a colon; write only the spoken words; put actions in brackets. Usual mistakes: uses speech marks and he said in a play. Stands on: 3G4.
+
+Picture: {"type":"table","rows":[["Part","Example"],["setting","A kitchen at night"],["speaker","FOX:"],["spoken words","Who ate my pie?"],["stage direction","(looks under the table)"]]}
+
+A play is a story for people to act. Its written form is a playscript.
+
+It starts with a list of the characters and with the setting.
+
+Each line begins with the name of the speaker and a colon. We do not use speech marks, and we do not write “he said”.
+
+Stage directions tell the actors what to do or how to speak. They often stand in brackets. A narrator may tell parts of the story.
+
+- **stage direction**: a note that tells an actor what to do
+- **narrator**: the person who tells the story
+
+Worked example:
+
+1. I turn a story into a play: “I am hungry,” said the wolf sadly.
+2. First I write the speaker: WOLF, and then a colon.
+3. How does he speak? Sadly. I put that in brackets.
+4. I write: WOLF: (sadly) I am hungry.
+
+Be careful: Do not read the stage directions aloud. Do them.
+
+Remember: Name, colon, spoken words. Actions in brackets.
+
+- Which line belongs in a playscript? Options: HEN: Who will help me? | “Who will help me?” said the hen. | The hen asked for help.. **Answer: HEN: Who will help me?**. Why: It has the name, a colon and only the spoken words.
+- What does (whispers) tell the actor? Options: how to speak | what to wear | the name of the play. **Answer: how to speak**. Why: It is a stage direction.
+- (kept for the later remember check) Who tells the parts between the scenes? Options: the narrator | the author’s friend | the audience. **Answer: the narrator**. Why: Narrator means story teller.
+
+### 3Bk40 Read hard c and soft c
+
+Small skills: look at the letter after c; e, i or y makes it soft; any other letter leaves it hard; try the word. Usual mistakes: reads every c as in cat. Stands on: 3R2.
+
+Picture: {"type":"pics","v":"vs","items":[["Hard c, like k",[["🐈","cat"],["🎂","cake"],["👑","crown"]]],["Soft c, like s",[["🏙️","city"],["⭕","circle"],["🚲","cycle"]]]]}
+
+The letter c has two sounds. In cat it sounds like k. This is the hard c. In city it sounds like s. This is the soft c.
+
+Look at the next letter. Before e, i and y, the c is nearly always soft: cell, city, cycle.
+
+Before a, o, u or a consonant, the c is hard: cat, cot, cup, clap.
+
+Some words have both. In circus, the first c is soft and the second is hard.
+
+
+
+Worked example:
+
+1. I meet a new word: cement.
+2. I look at the letter after c. It is e.
+3. So the c is soft. It sounds like s.
+4. I read: cement.
+
+Be careful: Do not spell by the sound only. City sounds as if it begins with s, but it begins with c.
+
+Remember: Soft before e, i and y. Hard before the rest.
+
+- Which word begins with a soft c? Options: circle | castle | cup. **Answer: circle**. Why: The letter after c is i.
+- Which word begins with a hard c? Options: coat | centre | cycle. **Answer: coat**. Why: The letter after c is o.
+- (kept for the later remember check) Why is the c in pencil soft? Options: The next letter is i. | It is at the end. | The word has six letters.. **Answer: The next letter is i.**. Why: E, i and y make it soft.
+
+### 3Bk41 Write similes
+
+Small skills: choose what to describe; think of something like it; join them with like or as; check that it fits. Usual mistakes: compares two things that have nothing in common. Stands on: 3Bk32.
+
+Picture: {"type":"pics","v":"row","items":[["🦁","as brave as a lion"],["🪶","as light as a feather"],["🐟","swims like a fish"]]}
+
+A simile says that one thing is like another. It paints a picture in the reader’s mind.
+
+We make it with the words as or like: as cold as ice, he ran like the wind.
+
+Everybody knows “as brave as a lion”. A new one of your own is more fun: as quiet as snow at midnight.
+
+- **simile**: words that compare two things with as or like
+
+Worked example:
+
+1. I want to describe a dragon’s eyes.
+2. What are they like? Big, round and bright orange.
+3. What else is big, round and orange? A setting sun.
+4. I write: Its eyes glowed like two setting suns.
+
+Be careful: Not every “like” makes a simile. “I like pizza” compares nothing.
+
+Remember: As … as …, or like … Paint a picture.
+
+- Which one is a simile? Options: Her hands were as cold as ice. | Her hands were cold. | I like cold drinks.. **Answer: Her hands were as cold as ice.**. Why: It compares her hands with ice.
+- Which ending fits best: The old man was as slow as …? Options: a snail | a cheetah | a rocket. **Answer: a snail**. Why: A snail is slow too.
+- (kept for the later remember check) Which two words often make a simile? Options: as and like | and and but | he and she. **Answer: as and like**. Why: They join the two things.
+
+### 3Bk42 Use irregular verbs in the past
+
+Small skills: think: did it happen before; try -ed; listen if it sounds right; learn the odd ones in groups. Usual mistakes: says goed and buyed. Stands on: 3Bk30.
+
+Picture: {"type":"table","rows":[["Now","Past","Now","Past"],["go","went","see","saw"],["buy","bought","bring","brought"],["sing","sang","swim","swam"],["tell","told","sell","sold"]]}
+
+When we tell a story, we often use the past tense. Many verbs just take -ed: walk, walked.
+
+Some very common verbs change in their own way. We call them irregular: go becomes went, and see becomes saw.
+
+Learn them in groups that sound alike: sing and sang, ring and rang; tell and told, sell and sold.
+
+A few do not change at all: Today I cut, and yesterday I cut.
+
+- **irregular**: not following the usual rule
+
+Worked example:
+
+1. I want to say what I did with my money yesterday: I … a kite.
+2. The verb is buy. I try buyed. That sounds wrong.
+3. Buy is irregular. It goes with bring and brought.
+4. I write: Yesterday I bought a kite.
+
+Be careful: Never use both changes. It is went, not wented.
+
+Remember: Try -ed. If it is an odd one, use its own past form.
+
+- What is the past of swim? Options: swam | swimmed | swimming. **Answer: swam**. Why: Swim and swam go with sing and sang.
+- Which sentence is right? Options: We went to the sea. | We goed to the sea. | We wented to the sea.. **Answer: We went to the sea.**. Why: Went is the past of go.
+- (kept for the later remember check) What is the past of tell? Options: told | telled | tolded. **Answer: told**. Why: Tell and told go with sell and sold.
+
+### 3Bk43 Write a review of a book or a poem
+
+Small skills: give the title and author; say what it is about; say what you liked and why; say who will enjoy it. Usual mistakes: tells the whole story with the ending. Stands on: 3R6.
+
+Picture: {"type":"pics","v":"steps","items":[["📕","title and author"],["📝","what it is about"],["❤️","what I think, and why"],["👥","who will like it"]]}
+
+A review helps other people to choose. It tells them about a book or a poem, and what you think of it.
+
+Start with the title and the author. Then say in two or three sentences what it is about.
+
+Next give your opinion with a reason: I liked the pirate, because he was funny and kind.
+
+Finish by saying who would enjoy it. You can give it stars.
+
+- **opinion**: what somebody thinks or feels about something
+
+Worked example:
+
+1. I write a review of a book about a dragon.
+2. I do not write only: It was good. Why was it good?
+3. I write: The best part was the cave, because I did not know what would come out.
+4. I end: Children who like adventures will enjoy it. Four stars.
+
+Be careful: Do not give the ending away. Leave a surprise for the reader.
+
+Remember: What it is, what I think, why, and for whom.
+
+- Which sentence gives a reason? Options: I liked it because the jokes were clever. | I liked it. | It has 40 pages.. **Answer: I liked it because the jokes were clever.**. Why: The word because brings the reason.
+- What should you not tell? Options: the ending | the title | the author. **Answer: the ending**. Why: The next reader wants a surprise.
+- (kept for the later remember check) Who is a review for? Options: people who are choosing what to read | only the author | nobody. **Answer: people who are choosing what to read**. Why: It helps them to decide.
+
+## English book: information and fun with words
+
+### 3Bk44 Write sentences with if
+
+Small skills: write what may happen; add what follows; put a comma if you start with if; read it aloud. Usual mistakes: forgets the comma, or leaves the sentence half finished. Stands on: 3G1.
+
+Picture: {"type":"pics","v":"vs","items":[["If …",[["🌧️","If it rains"],["🌞","If it is hot"]]],["then …",[["☂️","we take an umbrella"],["🍦","we eat ice cream"]]]]}
+
+A sentence with if has two parts. One part says what may happen. The other part says what follows.
+
+If it rains, we will play inside. We will only play inside when it rains.
+
+You can turn it round: We will play inside if it rains.
+
+When the if part comes first, put a comma after it.
+
+
+
+Worked example:
+
+1. I start: If you heat ice.
+2. That is not a whole sentence. The reader waits. What happens then?
+3. I add the second part: it melts.
+4. I write: If you heat ice, it melts.
+
+Be careful: “If I find my key.” is only half a sentence. Always tell what follows.
+
+Remember: If this, then that. A comma when if comes first.
+
+- Which one is a whole sentence? Options: If you are late, we will wait. | If you are late. | If late you.. **Answer: If you are late, we will wait.**. Why: It has both parts.
+- Where does the comma go: If the bell rings we go home? Options: after rings | after If | after go. **Answer: after rings**. Why: The if part ends after rings.
+- (kept for the later remember check) Which ending fits: If you water the seeds, …? Options: they will grow | they are red | because of rain. **Answer: they will grow**. Why: It says what follows.
+
+### 3Bk45 Tell facts from opinions
+
+Small skills: ask if you can check it; look for feeling words; decide; find both in a text. Usual mistakes: thinks an opinion that many people share is a fact. Stands on: 3R7.
+
+Picture: {"type":"pics","v":"vs","items":[["Fact",[["📏","can be measured"],["🔎","can be checked"]]],["Opinion",[["❤️","what I like"],["🤔","what I think"]]]]}
+
+A fact is something that you can check. Norway is a country in Europe. You can look at a map.
+
+An opinion is what somebody thinks or feels. Norway is the most beautiful country. Another person may think something else.
+
+Words such as best, beautiful, boring, I think and should often show an opinion.
+
+Information texts use facts. If they also give an opinion, notice it.
+
+- **fact**: something that you can check and show to be true
+
+Worked example:
+
+1. I read: Dogs are better pets than cats.
+2. Can I check it with a book or a ruler? No.
+3. The word better shows what somebody thinks.
+4. It is an opinion, even if all my friends agree.
+
+Be careful: A sentence with a mistake in it is not an opinion. “A spider has six legs” can be checked, and it is wrong.
+
+Remember: Can I check it? Yes: fact. No, it is a feeling: opinion.
+
+- Which one is a fact? Options: A week has seven days. | Monday is the worst day. | Holidays are too short.. **Answer: A week has seven days.**. Why: You can check it on a calendar.
+- Which word shows an opinion? Options: boring | seven | metal. **Answer: boring**. Why: It tells what somebody feels.
+- (kept for the later remember check) “This is the best film ever.” What is it? Options: an opinion | a fact | an instruction. **Answer: an opinion**. Why: Another person may like a different film best.
+
+### 3Bk46 Understand jokes, riddles and puns
+
+Small skills: read it slowly; find the word with two meanings; think of both; say why it is funny. Usual mistakes: looks for only one meaning. Stands on: 3H2.
+
+Picture: {"type":"table","rows":[["Kind","Example"],["joke","makes you laugh"],["riddle","a puzzle in words"],["pun","one word with two meanings"]]}
+
+Many jokes play with words. A pun uses a word that has two meanings, or two words that sound the same.
+
+What has hands but cannot clap? A clock! The word hands has two meanings.
+
+A riddle describes something in a tricky way, and you must guess what it is.
+
+The last line of a joke is called the punch line. It is the surprise that makes us laugh.
+
+- **pun**: a joke that plays with two meanings of a word
+- **punch line**: the last part of a joke, that makes it funny
+
+Worked example:
+
+1. Why did the banana go to the doctor? Because it was not peeling well.
+2. I look for the word with two sounds in it: peeling.
+3. It sounds like feeling. People say: I am not feeling well.
+4. But a banana has a peel. That is why it is funny.
+
+Be careful: A good joke does not hurt anybody. Laugh with people, not at them.
+
+Remember: Find the word that means two things.
+
+- What has a neck but no head? Options: a bottle | a giraffe | a shirt button. **Answer: a bottle**. Why: The word neck has two meanings.
+- What do we call the last line of a joke? Options: the punch line | the title | the index. **Answer: the punch line**. Why: It brings the surprise.
+- (kept for the later remember check) “The bank was full of ducks.” Which word can have two meanings? Options: bank | ducks | full. **Answer: bank**. Why: It can be a place for money or the side of a river.
+
+### 3Bk47 Enjoy limericks and calligrams
+
+Small skills: clap the beat; listen for the rhymes; look at the shape; try your own. Usual mistakes: thinks every poem must look the same. Stands on: 3Bk33.
+
+Picture: {"type":"table","rows":[["Limerick line","Rhyme","Length"],["1","A","long"],["2","A","long"],["3","B","short"],["4","B","short"],["5","A","long"]]}
+
+A limerick is a funny poem with five lines. Lines 1, 2 and 5 rhyme with each other. Lines 3 and 4 are shorter, and they rhyme with each other.
+
+It often begins with a person: There was a young lady from Leeds.
+
+A calligram is a poem or a word that you draw. Its shape shows its meaning. You can write the word tall with very tall letters.
+
+A mnemonic is another game with words. It helps you to remember. For the spelling of because: big elephants can always understand small elephants.
+
+- **limerick**: a funny poem with five lines
+- **calligram**: writing in the shape of its meaning
+- **mnemonic**: a trick to help you remember
+
+Worked example:
+
+1. I listen: There was a small cat in a hat, who sat all day long on a mat.
+2. Hat and mat rhyme. These are lines 1 and 2.
+3. It heard a loud bark, and hid in the dark. Bark and dark rhyme. These are lines 3 and 4.
+4. Now I need a word that rhymes with hat: And that was the end of all that!
+
+Be careful: A calligram must still be easy to read. Do not hide the word in the drawing.
+
+Remember: Limerick: A, A, B, B, A. Calligram: the shape shows the meaning.
+
+- How many lines does a limerick have? Options: 5 | 3 | 14. **Answer: 5**. Why: Three long lines and two short ones.
+- Look at the table. Which lines rhyme with line 1? Options: 2 and 5 | 3 and 4 | only 3. **Answer: 2 and 5**. Why: They all have the letter A.
+- (kept for the later remember check) How could you draw the word snake as a calligram? Options: with long, curved letters | with a price on it | upside down in a box. **Answer: with long, curved letters**. Why: The shape shows a long body that bends.
+
+### 3Bk48 Make nouns plural
+
+Small skills: look at the end of the noun; add s or es, or change y to ies; learn the odd ones. Usual mistakes: adds s to every noun. Stands on: 3H1.
+
+Picture: {"type":"table","rows":[["One","More than one"],["dog","dogs"],["box","boxes"],["baby","babies"],["leaf","leaves"],["child","children"]]}
+
+Singular means one. Plural means more than one. Most nouns just take s: dog, dogs.
+
+After s, x, z, ch and sh, add es: buses, boxes, beaches. You can hear the extra beat.
+
+If a consonant comes before the y, change y to ies: baby, babies. If a vowel comes before it, just add s: toys.
+
+Many nouns with f at the end take ves: leaf, leaves. Some nouns have their own plural: child, children; mouse, mice; one sheep, two sheep.
+
+- **singular**: only one
+- **plural**: more than one
+
+Worked example:
+
+1. I need the plural of brush.
+2. It ends in sh. If I say it, I hear an extra beat: brush-es.
+3. So I add es.
+4. I write brushes.
+
+Be careful: Never use an apostrophe to make a plural. It is two dogs, not two dog’s.
+
+Remember: Add s, add es, y to ies, or learn the odd ones.
+
+- What is the plural of city? Options: cities | citys | cityes. **Answer: cities**. Why: A consonant comes before the y.
+- What is the plural of fox? Options: foxes | foxs | foxies. **Answer: foxes**. Why: After x, add es.
+- (kept for the later remember check) What is the plural of tooth? Options: teeth | tooths | toothes. **Answer: teeth**. Why: It is an odd one, like foot and feet.
+
+### 3Bk49 Join two words to make a compound word
+
+Small skills: find the first word; find the second; think what they mean together; keep both spellings. Usual mistakes: drops a letter where the two words meet. Stands on: 3Bk28.
+
+Picture: {"type":"table","rows":[["First","Second","Together"],["rain","coat","raincoat"],["foot","ball","football"],["tooth","brush","toothbrush"],["sun","flower","sunflower"]]}
+
+A compound word is made of two smaller words: rain and coat make raincoat.
+
+The parts help you to find the meaning. A raincoat is a coat for the rain.
+
+They help you with spelling too. If you can spell the parts, you can spell the whole word.
+
+- **compound word**: a word made of two smaller words
+
+Worked example:
+
+1. I meet a long word: toothbrush.
+2. I look for smaller words inside it: tooth and brush.
+3. So it is a brush for teeth.
+4. To spell it, I write tooth, and then brush. All the letters stay.
+
+Be careful: Not every long word is a compound word. Carpet has car and pet in it, but it has nothing to do with cars or pets.
+
+Remember: Two words, one new meaning. Keep all the letters.
+
+- Which one is a compound word? Options: snowman | winter | carrot. **Answer: snowman**. Why: Snow and man.
+- Which word goes with butter to make an insect? Options: fly | bee | milk. **Answer: fly**. Why: Butter and fly make butterfly.
+- (kept for the later remember check) How do you spell a light that you see in the sky at night? Options: moonlight | monlight | moonligt. **Answer: moonlight**. Why: Write moon and then light, and keep all the letters.
+
+## My school books: the lines and where each is taught
+
+! also needs another person, ^ also needs real things, ~ is planned for the next year.
+
+
+
+## My school books: games
+
+- Tap all the living things. Right: 🌳 tree, 🐈 cat, 🍄 mushroom, 🐝 bee. Not right: 🚗 car, 🪨 stone, ☁️ cloud, 🤖 robot. Clue: Does it grow, feed and have young? Why: The others may move, but they do not grow, feed and have young.
+- Tap all the solids. Right: 🪨 stone, 🧊 ice, 🪵 wood, 🔑 key. Not right: 🥛 milk, 🍯 honey, 💧 water, 💨 air. Clue: Does it keep its shape? Why: Milk, honey and water flow. Air spreads out.
+- Tap all the things that dissolve in water. Right: sugar, salt, instant coffee, honey. Not right: sand, stones, rice, pepper. Clue: Can you still see pieces after a long stir? Why: The others stay in the water as pieces.
+- Tap all the opaque things. Right: 🚪 a wooden door, 🪨 a stone, 📕 a thick book, 🧱 a brick. Not right: 🪟 a clean window, 💧 clean water, 👓 glasses for reading, 🧻 thin tissue. Clue: Does any light come through? Why: Light comes through the others.
+- Tap all the mammals. Right: 🐎 horse, 🐬 dolphin, 🦇 bat, 🐘 elephant. Not right: 🐍 snake, 🦉 owl, 🐸 frog, 🐠 fish. Clue: Which ones feed their babies with milk? Why: The others are a reptile, a bird, an amphibian and a fish.
+- Tap all the pulls. Right: opening a drawer, lifting a bucket on a rope, pulling up a sock, picking an apple from a tree. Not right: kicking a ball, pressing a doorbell, pushing a swing, rolling out dough. Clue: Does the force bring the thing towards you? Why: The others are pushes: the force goes away from you.
+- Tap all the things that gravity makes happen. Right: rain falls to the ground, a ball rolls down a hill, a dropped spoon hits the floor, water runs down a waterfall. Not right: a magnet picks up a nail, a lamp gives light, a drum makes a sound, ice melts in the sun. Clue: Which ones go down? Why: The others need magnets, electricity, movement or heat.
+- Tap all the true things about the Moon. Right: it is made of rock, it has craters, it goes round the Earth, it has no air to breathe. Not right: it makes its own light, it is bigger than the Sun, it has trees, it goes round the Earth each hour. Clue: Think about what we find there. Why: The others do not fit the Moon.
+- Tap all the numbers that round to 70. Right: 68, 71, 65, 74. Not right: 64, 76, 60, 79. Clue: Is it nearer to 70 than to 60 or 80? Why: The others are nearer to 60 or to 80.
+- Tap all the numbers in the 9 times table. Right: 18, 27, 45, 72. Not right: 21, 33, 40, 56. Clue: Do the digits add up to 9? Why: The digits of the others do not add up to 9.
+- Tap all the jobs where you need the area. Right: cover a table with paper, put grass on a garden, paint a wall, lay a carpet. Not right: put a fence round a field, sew ribbon round a scarf, frame a picture, run round a playground. Clue: Do you cover the inside, or go round the edge? Why: The others go round the edge. They need the perimeter.
+- Tap all the numbers that are even and in the 5 times table. Right: 10, 20, 30, 40. Not right: 15, 25, 12, 8. Clue: Both answers must be yes. Why: 15 and 25 are not even. 12 and 8 are not in the 5 times table.
+- Tap all the things that will not happen. Right: a cat reads a newspaper to you, you roll a 9 on one normal dice, the Sun rises at midnight in London, a stone lays an egg. Not right: it rains next month, you see a bird today, you get heads with a coin, a friend laughs today. Clue: Is there any way that it can happen? Why: The others can happen.
+- Tap all the capital letters with a line of symmetry. Right: A, M, T, H. Not right: F, G, J, P. Clue: Imagine a fold down the middle or across. Why: The halves of the others do not match.
+- Tap all the verbs. Right: jump, whisper, build, climb. Not right: table, purple, river, happy. Clue: Can you do it? Why: The others are nouns and adjectives.
+- Tap all the command verbs. Right: fold, pour, cut, mix. Not right: bowl, yellow, slowly, flour. Clue: Does it tell you to do something? Why: The others name things or describe.
+- Tap all the words with the right spelling. Right: running, smiled, tried, making. Not right: runing, smileed, tryed, makeing. Clue: Think of the four rules. Why: Runing needs two n. Smileed has one e too many. Tryed needs an i. Makeing must drop the e.
+- Tap all the words that sound like their meaning. Right: buzz, splash, hiss, pop. Not right: quiet, music, noise, loud. Clue: Can you hear the thing in the word? Why: The others tell us about sounds, but do not copy a sound.
+- Tap all the words with two syllables. Right: rabbit, window, yellow, garden. Not right: cat, elephant, dog, banana. Clue: Clap while you say them. Why: Cat and dog have one beat. Elephant and banana have three.
+- Tap all the pronouns. Right: she, them, we, it. Not right: table, quickly, Mia, blue. Clue: Which words can take the place of a name? Why: Table and Mia are nouns, blue is an adjective, and quickly tells how.
+- Tap all the right contractions. Right: don’t, I’m, she’ll, can’t. Not right: do’nt, Im, shell, ca’nt. Clue: Is the apostrophe where the letters are missing? Why: In the others the apostrophe is missing or in the wrong place.
+- Tap all the informal words. Right: Hi!, See you soon!, Thanks a lot!, Can’t wait!. Not right: Dear Sir or Madam, Yours sincerely, I am writing to ask, I would be grateful. Clue: Would you say it to a friend? Why: The others are for people you do not know well.
+- Tap all the synonyms of happy. Right: glad, cheerful, joyful, pleased. Not right: gloomy, miserable, upset, tearful. Clue: How would your face look? Why: The others are close to sad.
+- Tap all the words with a soft c. Right: city, ice, dance, pencil. Not right: cat, cold, crab, clock. Clue: Look at the letter after c. Why: In the others the c sounds like k.
+- Tap all the similes. Right: as light as a feather, ran like the wind, as busy as a bee, shone like a star. Not right: I like swimming, a heavy bag, as soon as you can, the wind blew. Clue: Does it compare two things? Why: The others compare nothing.
+- Tap all the verbs in the past. Right: went, saw, brought, ran. Not right: go, see, bring, run. Clue: Can you say it after the word yesterday? Why: The others are in the present.
+- Tap all the whole sentences. Right: If you run, you will get there., We can go if you like., If it is dark, take a torch., Call me if you need help.. Not right: If the dog barks, If we had a boat, If I were you, If it snows a lot. Clue: Do you know what follows? Why: The others stop too early.
+- Tap all the opinions. Right: Pizza tastes better than soup., Winter is horrible., Everybody should learn chess., Blue is the nicest colour.. Not right: Ice melts when it gets warm., London is in England., A triangle has three sides., Cows eat grass.. Clue: Can you check it? Why: The others are facts, because you can check them.
+- Tap all the words with two meanings. Right: bat, bark, ring, wave. Not right: Tuesday, elephant, spoon, Africa. Clue: Can it be two different things? Why: The others have only one common meaning.
+- Tap all the plural nouns. Right: mice, children, boxes, leaves. Not right: mouse, child, box, leaf. Clue: Are there more than one? Why: The others mean only one.
+- Tap all the compound words. Right: football, sunflower, bedroom, pancake. Not right: elephant, orange, happy, table. Clue: Can you find two whole words that give the meaning? Why: The others are not made of two words like that.
+- Separate rice and flour. Order: look at the size of the pieces > choose a sieve > shake the sieve over a bowl > keep the rice that stays on top. Clue: You need to know the difference before you choose a tool.
+- Get clean sand out of sandy water. Order: fold the filter paper > put it in the funnel > pour the sandy water slowly > let the sand on the paper dry. Clue: Get the paper ready before you pour.
+- From rock to spoon Order: dig up the ore > crush the rock > heat it until the metal is liquid > shape the metal into a spoon. Clue: The rock must come out of the ground first.
+- Follow a sandwich through the body. Order: the mouth chews it > it goes down to the stomach > the stomach breaks it down > the intestines take in the useful parts. Clue: Start where you put the food in.
+- Grow from an egg to a butterfly. Order: egg > caterpillar > pupa > butterfly. Clue: The caterpillar must eat and grow before it changes.
+- Make a food chain. Order: 🥕 carrot > 🐇 rabbit > 🦊 fox. Clue: Which one makes its own food?
+- Measure the force that moves a shoe. Order: check that the scale shows zero > hook the forcemeter to the shoe > pull slowly and evenly > read the number in newtons. Clue: Get the tool ready first.
+- Put them in order, from smallest to biggest. Order: 🌙 the Moon > 🌍 the Earth > ☀️ the Sun. Clue: The nearest one to us is the smallest.
+- From new moon to full moon Order: 🌑 new moon > 🌒 thin crescent > 🌓 half moon > 🌕 full moon. Clue: The light part grows.
+- Find the favourite colour of your class. Order: write the colours in a list > ask each child and make a line > count the lines in fives > write the totals in a table. Clue: You need a list before you ask.
+- Find what goes with 46 to make 100. Order: go from 46 to 50, that is 4 > go from 50 to 100, that is 50 > add 50 and 4 > check that 46 + 54 = 100. Clue: Go to the next ten first.
+- Put them in order, from coldest to hottest. Order: 🧊 ice > 🏠 a warm room > 🙂 your body > ♨️ boiling water. Clue: Ice is at 0 degrees or below.
+- Use a bus timetable. Order: find your stop > go along the row to the next bus > follow that bus down to your last stop > count on to find how long it takes. Clue: You must know where you start.
+- Turn clockwise. Start at north. Order: north > east > south > west. Clue: Never eat soggy waffles.
+- Test a paper shape. Order: cut out the shape > fold it in half > look if the edges meet > open it and draw the fold line. Clue: You need the shape in your hand first.
+- Make a paper card. Order: fold the paper in half > draw a picture on the front > write a message inside > put the card in an envelope. Clue: What must you do before you can draw on the front?
+- Put the words in alphabetical order. Order: bear > camel > crab > deer. Clue: For the two words with c, look at the second letter.
+- Plan your own myth. Order: choose something in nature to explain > think who made it happen > draw the main scenes > write the story from your pictures. Clue: First you need an idea.
+- Put the parts of a letter in order. Order: address and date > greeting > message in paragraphs > ending > your name. Clue: The greeting comes before the message.
+- From smallest to biggest Order: tiny > small > large > enormous. Clue: Think of an ant and of a whale.
+- Turn a story into a play. Order: list the characters > write the setting > write each speaker with a colon > add stage directions in brackets. Clue: The reader must know who is in it first.
+- Write a review. Order: write the title and the author > say what the book is about > give your opinion with a reason > say who will enjoy it. Clue: The reader needs to know which book it is.
+- Write a limerick. Order: choose a funny person or animal > write two long lines that rhyme > write two short lines that rhyme > finish with a long line that rhymes with the first. Clue: Start with who it is about.
+- A plant is a living thing. **True**. Clue: Does it grow and make seeds? Why: It grows, uses light to make food, and makes seeds.
+- A gas keeps its own shape. **Not true**. Clue: What does air do in a room? Why: A gas spreads out and fills the space.
+- A fruit salad is a mixture. **True**. Clue: Can you still pick out one kind of fruit? Why: The pieces of fruit are together, but each one is still the same fruit.
+- When salt dissolves, it disappears for ever. **Not true**. Clue: What does the water taste like? Why: It is still in the water. You can taste it, or let the water dry up and find the salt.
+- Filter paper has tiny holes. **True**. Clue: How does the water get through? Why: The holes let water pass, but stop the bigger pieces.
+- Iron grows on trees. **Not true**. Clue: Think of ore. Why: Iron comes from rocks in the ground.
+- You can see clearly through a translucent material. **Not true**. Clue: What do you see through frosted glass? Why: You see light, but no clear picture.
+- The brain is inside the chest. **Not true**. Clue: What does your skull protect? Why: The brain is in the head. The skull protects it.
+- A frog is a reptile. **Not true**. Clue: Is its skin dry or damp? Why: A frog has damp skin, so it is an amphibian.
+- A chick hatches from an egg. **True**. Clue: Think of a hen. Why: Birds lay eggs, and the young hatch from them.
+- A food chain nearly always starts with an animal. **Not true**. Clue: Who makes food with sunlight? Why: It nearly always starts with a plant.
+- People on the other side of the Earth fall off. **Not true**. Clue: Which way does gravity pull them? Why: Gravity pulls everybody to the centre of the Earth, so they stand safely on the ground.
+- The Sun is a star. **True**. Clue: What gives out its own light? Why: It is the star nearest to us.
+- The Moon goes round the Earth. **True**. Clue: What is its path called? Why: Its path round the Earth is called an orbit.
+- At new moon, we see a bright circle. **Not true**. Clue: How much of the light part do we see then? Why: At new moon we see no light part.
+- 35 rounds to 40, to the nearest 10. **True**. Clue: How many ones are there? Why: 5 ones go up.
+- Frequency means how fast something is. **Not true**. Clue: What number do we write in the table? Why: It means how many times something happens.
+- All the numbers in the 6 times table are in the 3 times table too. **True**. Clue: Try 6, 12 and 18. Why: 6 is two 3s, so each group of 6 is made of 3s.
+- Two different shapes can have the same area. **True**. Clue: Think of 2 rows of 6, and 3 rows of 4. Why: Both have 12 squares, but they look different.
+- 27 and 83 make 100. **Not true**. Clue: Add the ones, and then the tens. Why: 27 + 83 = 110. The complement of 27 is 73.
+- Things that fit no rule go in the middle of a Venn diagram. **Not true**. Clue: What does the middle mean? Why: They stay outside. The middle is for things that fit both rules.
+- A thermometer measures how heavy something is. **Not true**. Clue: What unit does it use? Why: It measures how hot or cold something is, in degrees.
+- In one column, the times get later as you go down. **True**. Clue: Where is the bus at 3:40? Why: The bus reaches one stop after the other.
+- A quarter turn is a right angle. **True**. Clue: Look at the corner of a book. Why: It is the same turn as the corner of a book.
+- If something is unlikely, it can never happen. **Not true**. Clue: Think of the one blue ball. Why: It can happen, but not often.
+- In “a shiny coin”, shiny is an adjective. **True**. Clue: What does it tell us about the coin? Why: It tells us what the coin is like.
+- Hopping comes from the verb hope. **Not true**. Clue: Listen to the vowel: hop or hope? Why: Hopping comes from hop. Hoping comes from hope.
+- The contents page is in alphabetical order. **Not true**. Clue: Look at the page numbers. Why: It is in the order of the pages. The index is in alphabetical order.
+- Whoosh is a sound word. **True**. Clue: Say it like the wind. Why: It sounds like something that rushes past.
+- Every syllable has a vowel sound. **True**. Clue: Try to say a beat with no vowel sound. Why: Without a vowel sound there is no beat.
+- Legends were often told aloud before they were written. **True**. Clue: How did people share stories long ago? Why: They passed from person to person by mouth.
+- The word they is a pronoun. **True**. Clue: What could it stand for? Why: It can stand for the children, the cats or the cars.
+- “Won’t” means will not. **True**. Clue: Try it: I will not go. Why: It is a strange one, so learn it by heart.
+- In a playscript, we put speech marks round the spoken words. **Not true**. Clue: What comes after the name? Why: There is only a colon after the name of the speaker.
+- The first c in circus is hard. **Not true**. Clue: What letter comes after it? Why: An i comes after it, so it is soft.
+- “I like apples” is a simile. **Not true**. Clue: What is compared with what? Why: Nothing is compared. Here like tells us what somebody enjoys.
+- The past of cut is cutted. **Not true**. Clue: Say: Yesterday I … the paper. Why: Cut does not change: Yesterday I cut the paper.
+- “It was good” is enough for a review. **Not true**. Clue: What will the reader ask next? Why: The reader wants to know why.
+- In “We will swim if it is warm”, we need a comma before if. **Not true**. Clue: Which part comes first? Why: The comma is needed only when the if part comes first.
+- If all your friends agree, an opinion becomes a fact. **Not true**. Clue: Can you check it now? Why: It is still what people think.
+- In a pun, a word can mean two things at once. **True**. Clue: Think of the hands of a clock. Why: The two meanings make it funny.
+- In a limerick, lines 3 and 4 are shorter. **True**. Clue: Clap the lines. Why: They have fewer beats than the others.
+- The plural of toy is toies. **Not true**. Clue: What letter comes before the y? Why: A vowel comes before the y, so just add s: toys.
+- Raincoat is made of rain and coat. **True**. Clue: Cover one half of the word. Why: It is a coat for the rain.
+
+## My school books: real tasks
+
+- **My Moon diary** (3Bk16): How does the Moon change in two weeks? Needs: paper, a pencil, a ruler. Steps: Draw a table with 14 boxes, and write a date in each one. Look for the Moon each evening from a window or with a grown-up. Draw the light part that you see. If it is cloudy, write cloudy. Look at your pictures. Is the light part growing or shrinking? Safety: Go outside in the dark only with a grown-up. Never look at the Sun.
+- **Clean the muddy water** (3Bk5): Which filter makes the water clearest? Needs: muddy water, two clear cups, kitchen paper, a piece of cloth, a funnel. Steps: Put the cloth in the funnel and pour in half of the muddy water. Do the same with the kitchen paper and the other cup. Hold both cups to the light. Which water is clearer? Write one sentence with the word because. Safety: Never drink the water, even if it looks clean. Wash your hands afterwards.
+- **My own survey** (3Bk18): What do people in my family like best? Needs: paper, a pencil. Steps: Choose a question with four answers, such as the best fruit. Ask at least eight people, and make a tally mark for each answer. Count the marks in fives and write the totals. Tell your family two things that your table shows. Safety: Ask only people that you know.
+
+## My school books: story
+
+**Who eats whom?** (3Bk11)
+
+1. In a sunny meadow, a little plant opens its leaves. It makes its own food from light, so it is a producer.
+2. A grasshopper comes along. Munch, munch! It eats the leaves. It is a consumer.
+3. A frog sits very still. Then, snap! The grasshopper is gone.
+4. High above, an owl has seen the frog move.
+5. Now imagine there is no plant. Then the grasshopper has no food, the frog has no food, and the owl goes hungry.
+
+**The lost words** (3Bk28)
+
+1. Mia opens her book. All the words have run away! Only one word is left on the page: the.
+2. First she calls the nouns. Dragon, castle and key jump back. Now she knows who and what.
+3. Then she calls the adjectives. Tiny, golden and sleepy come home. The sleepy dragon has a golden key!
+4. But nothing happens in the story. Why not? The verbs are missing.
+5. “Come back, verbs!” she shouts. Snore, open and run race onto the page. The dragon snores, the castle opens, and Mia runs in.
 
 # Computing
 
@@ -5999,22 +7679,276 @@ Remember: Know, guess, check, write.
 - What animal does Max have? Options: a dog | a cat | a bird. **Answer: a dog**. Why: Hund means dog.
 - (kept for the later remember check) What do you do first with a new text? Options: find the words that you know | look up every word | close it. **Answer: find the words that you know**. Why: Known words help you to guess the rest.
 
+## From your German book
+
+### 3De8 Say the alphabet and spell your name
+
+Small skills: say the letters in groups; listen for the odd ones; learn ä, ö, ü and ß; spell your name slowly. Usual mistakes: says the letters with their English names. Stands on: 3De1.
+
+Picture: {"type":"table","rows":[["Letter","How to say it","Word"],["ä","like e in bed","🐻 Bär"],["ö","say ay with round lips","🥄 Löffel"],["ü","say ee with round lips","🚪 Tür"],["ß","a sharp s","🦶 Fuß"]]}
+
+German has the same 26 letters as English, but many have other names. For A we say A, nearly like ah. For E we say E, nearly like ay. For I we say I, nearly like ee.
+
+Three vowels can have two dots: Ä, Ö and Ü. The dots change the sound: Apfel is one apple, and Äpfel are apples.
+
+The letter ß is called Eszett. It sounds like a sharp s, as in Fuß.
+
+To ask for the spelling, say: Wie schreibt man das?
+
+- **Buchstabe**: letter
+- **Alphabet**: alphabet
+
+Worked example:
+
+1. I want to spell the name Anna in German.
+2. I say each letter slowly: A, N, N, A.
+3. Two of the same letter? A German child can say Doppel-N.
+4. So I say: A, Doppel-N, A.
+
+Be careful: The German E sounds a little like the English name of the letter A. The German I sounds like the English name of the letter E.
+
+Remember: The dots change the sound. ß is a sharp s.
+
+- What does Wie schreibt man das? ask? Options: How do you spell that? | What is your name? | How old are you?. **Answer: How do you spell that?**. Why: Schreiben means to write.
+- Which word has two dots on a vowel? Options: Tür | Fuß | Apfel. **Answer: Tür**. Why: The dots stand on the u.
+- (kept for the later remember check) What do we call the letter ß? Options: Eszett | Doppel-N | Umlaut. **Answer: Eszett**. Why: It sounds like a sharp s.
+
+### 3De9 Say what you like doing
+
+Small skills: choose the verb; put ich in front; change the end to e; add gern. Usual mistakes: puts gern before the verb. Stands on: 3De4, 3De8.
+
+Picture: {"type":"pics","v":"row","items":[["⚽","Fußball"],["🏊","schwimmen"],["🎨","malen"],["🎵","singen"]]}
+
+A hobby is something you like doing. To say it in German, use the verb and the little word gern.
+
+Ich schwimme gern. I like swimming. Ich male gern. I like painting.
+
+The verb changes with the person: ich spiele, du spielst, er spielt, sie spielt.
+
+To ask a friend, say: Was machst du gern?
+
+- **spielen**: to play
+- **gern**: gladly, with pleasure
+
+Worked example:
+
+1. I want to say that I like playing football.
+2. To play is spielen. With ich, the end becomes e: ich spiele.
+3. I add gern after the verb, and then the game.
+4. Ich spiele gern Fußball.
+
+Be careful: Put gern after the verb. Say Ich singe gern, not Ich gern singe.
+
+Remember: ich …e, du …st, er …t. And then gern.
+
+- How do you say “I like singing”? Options: Ich singe gern. | Ich gern singe. | Ich singst gern.. **Answer: Ich singe gern.**. Why: The verb comes second, and then gern.
+- What does Was machst du gern? ask? Options: What do you like doing? | Where do you live? | How old are you?. **Answer: What do you like doing?**. Why: Machen means to do.
+- (kept for the later remember check) Which ending goes with du? Options: du spielst | du spiele | du spielt. **Answer: du spielst**. Why: With du, the verb ends in st.
+
+### 3De10 Ask who and what, and use sein
+
+Small skills: choose Wer or Was; find the person; choose the right form of sein; answer in a sentence. Usual mistakes: uses bin for everybody. Stands on: 3De9.
+
+Picture: {"type":"table","rows":[["Person","Form","English"],["ich","bin","I am"],["du","bist","you are"],["er","ist","he is"],["sie","ist","she is"],["wir","sind","we are"],["ihr","seid","you are"],["sie (more than one)","sind","they are"]]}
+
+Wer? asks about a person: Wer ist das? Das ist Lena.
+
+Was? asks about a thing: Was ist das? Das ist ein Ball.
+
+The verb sein means to be. It changes a lot, like am, is and are in English: ich bin, du bist, er ist.
+
+For more than one person: wir sind, ihr seid, sie sind.
+
+- **sein**: to be
+
+Worked example:
+
+1. Someone points to a boy and asks: Wer ist das?
+2. It is about a person, so I say his name.
+3. Das ist Tim. For one other person, I use ist.
+4. Er ist acht. He is eight.
+
+Be careful: Wer sounds like the English word where, but it means who.
+
+Remember: Wer? is who. Was? is what. Ich bin, du bist, er ist.
+
+- Which word asks about a person? Options: Wer? | Was? | Wie?. **Answer: Wer?**. Why: Wer ist das? means: who is that?
+- Which form fits: Wir … Freunde? Options: sind | bin | ist. **Answer: sind**. Why: With wir we say sind.
+- (kept for the later remember check) What does Du bist nett mean? Options: You are nice. | I am nice. | We are nice.. **Answer: You are nice.**. Why: Du bist means you are.
+
+### 3De11 Use ein and eine
+
+Small skills: find der, die or das; choose ein or eine; go back to der, die or das the second time. Usual mistakes: uses ein with every word. Stands on: 3De5.
+
+Picture: {"type":"pics","v":"vs","items":[["ein",[["🐶","der Hund, ein Hund"],["🏠","das Haus, ein Haus"]]],["eine",[["🐱","die Katze, eine Katze"],["🌸","die Blume, eine Blume"]]]]}
+
+English has a and an. German has ein and eine.
+
+With a der word or a das word, say ein: ein Hund, ein Haus.
+
+With a die word, say eine: eine Katze.
+
+The first time we speak of a thing, we say ein or eine. After that we say der, die or das: Das ist ein Hund. Der Hund ist braun.
+
+- **Blume**: flower
+
+Worked example:
+
+1. I see a cat and want to say: that is a cat.
+2. The word is die Katze.
+3. With die, I need eine.
+4. Das ist eine Katze. Die Katze ist weiß.
+
+Be careful: Learn the word with its der, die or das. Then you also know if it takes ein or eine.
+
+Remember: der and das take ein. die takes eine.
+
+- Die Blume: how do you say “a flower”? Options: eine Blume | ein Blume | der Blume. **Answer: eine Blume**. Why: It is a die word.
+- Das Buch: how do you say “a book”? Options: ein Buch | eine Buch | die Buch. **Answer: ein Buch**. Why: Das words take ein.
+- (kept for the later remember check) Which word fits: Das ist ein Hund. … Hund ist groß? Options: Der | Ein | Eine. **Answer: Der**. Why: We know the dog now, and it is a der word.
+
+### 3De12 Say where you come from and what you speak
+
+Small skills: ask Woher; answer with ich komme aus; name the country; name the language. Usual mistakes: mixes up the country and the language. Stands on: 3De10.
+
+Picture: {"type":"table","rows":[["Country","Name","Language"],["🐪 Egypt","Ägypten","Arabisch"],["🥨 Germany","Deutschland","Deutsch"],["🏰 England","England","Englisch"],["🥐 France","Frankreich","Französisch"]]}
+
+Woher kommst du? means: where do you come from? Answer: Ich komme aus Ägypten.
+
+Wo wohnst du? means: where do you live? Answer: Ich wohne in Kairo.
+
+For languages, use sprechen: Ich spreche Arabisch und Englisch.
+
+Many names of languages end in -isch: Arabisch, Englisch, Spanisch.
+
+- **Land**: country
+- **Sprache**: language
+
+Worked example:
+
+1. A boy asks me: Woher kommst du?
+2. I start with Ich komme aus, and add my country: Ägypten.
+3. Then he asks what I speak.
+4. I say: Ich spreche Arabisch, Englisch und ein bisschen Deutsch.
+
+Be careful: Woher asks where you come from. Wo asks where you are or where you live.
+
+Remember: Ich komme aus … Ich wohne in … Ich spreche …
+
+- What does Ich komme aus Ägypten mean? Options: I come from Egypt. | I speak Arabic. | I am going to Egypt.. **Answer: I come from Egypt.**. Why: aus means from.
+- Which question asks where you come from? Options: Woher kommst du? | Wo wohnst du? | Wie heißt du?. **Answer: Woher kommst du?**. Why: Woher means where from.
+- (kept for the later remember check) Which one is a language? Options: Deutsch | Deutschland | Kairo. **Answer: Deutsch**. Why: People in Deutschland speak Deutsch.
+
+### 3De13 Count to one hundred
+
+Small skills: learn the tens; say the ones first; add und; say the ten. Usual mistakes: says the tens first, as in English. Stands on: 3De3.
+
+Picture: {"type":"table","rows":[["Number","German","Number","German"],["20","zwanzig","60","sechzig"],["30","dreißig","70","siebzig"],["40","vierzig","80","achtzig"],["50","fünfzig","100","hundert"]]}
+
+The tens mostly end in -zig: zwanzig, vierzig, fünfzig. Thirty is special: dreißig.
+
+In between, German says the ones first: 21 is einundzwanzig, which means one and twenty.
+
+It is all one long word: 45 is fünfundvierzig.
+
+One hundred is hundert.
+
+- **Zahl**: number
+
+Worked example:
+
+1. I want to say 36.
+2. First I take the ones: sechs.
+3. Then I say und, and then the ten: dreißig.
+4. Sechsunddreißig.
+
+Be careful: When you hear a number, wait for the end before you write it. Vierundfünfzig is 54, not 45.
+
+Remember: Ones, und, tens.
+
+- What is dreiundzwanzig? Options: 23 | 32 | 30. **Answer: 23**. Why: Three and twenty.
+- How do you say 40? Options: vierzig | vierzehn | vier. **Answer: vierzig**. Why: vierzehn is 14.
+- (kept for the later remember check) How do you say 65? Options: fünfundsechzig | sechsundfünfzig | sechzig. **Answer: fünfundsechzig**. Why: The ones come first: five and sixty.
+
+### 3De14 Name school things, and say what you have and need
+
+Small skills: name the thing; choose habe or brauche; use einen, eine or ein; say kein if you have none. Usual mistakes: says nicht and not kein before a noun. Stands on: 3De11, 3De10.
+
+Picture: {"type":"pics","v":"row","items":[["🎒","Rucksack"],["✏️","Bleistift"],["📏","Lineal"],["✂️","Schere"]]}
+
+In my bag there is ein Bleistift, ein Lineal, eine Schere and ein Heft.
+
+To say what you have, use Ich habe. To say what you need, use Ich brauche.
+
+After these verbs, the der words change: Ich habe einen Bleistift. The others stay the same: Ich brauche eine Schere. Ich habe ein Heft.
+
+If you have none, use kein: Ich habe kein Lineal. Ich habe keine Schere. Ich habe keinen Bleistift.
+
+- **Heft**: exercise book
+- **brauchen**: to need
+
+Worked example:
+
+1. I want to say: I have no pencil. I need a pencil.
+2. Pencil is der Bleistift, so I need the ending -en.
+3. Ich habe keinen Bleistift.
+4. Ich brauche einen Bleistift, bitte.
+
+Be careful: Before a noun, say kein, not nicht ein. Kein gets the same endings as ein.
+
+Remember: einen, eine, ein and keinen, keine, kein.
+
+- How do you say “I need scissors”? Options: Ich brauche eine Schere. | Ich brauche einen Schere. | Ich habe eine Schere.. **Answer: Ich brauche eine Schere.**. Why: It is die Schere, and brauchen means to need.
+- What does Ich habe kein Heft mean? Options: I have no exercise book. | I need an exercise book. | I have two exercise books.. **Answer: I have no exercise book.**. Why: kein means no or not a.
+- (kept for the later remember check) Which one is right for der Bleistift? Options: Ich habe einen Bleistift. | Ich habe eine Bleistift. | Ich habe ein Bleistift.. **Answer: Ich habe einen Bleistift.**. Why: Der words change to einen.
+
+### 3De15 Say more than one, and ask how many
+
+Small skills: learn the word with its plural; use die; ask Wie viele; answer with a number. Usual mistakes: adds s to every word as in English. Stands on: 3De13, 3De14.
+
+Picture: {"type":"table","rows":[["One","More than one"],["📚 das Buch","die Bücher"],["📓 das Heft","die Hefte"],["✂️ die Schere","die Scheren"],["🖍️ der Stift","die Stifte"]]}
+
+English mostly adds s. German has several ways: Heft, Hefte, Schere, Scheren, Buch, Bücher. A few words take s: Auto, Autos.
+
+The good news: for more than one, it is always die: der Stift, die Stifte.
+
+To ask how many, say Wie viele?: Wie viele Stifte hast du?
+
+Answer with a number: Ich habe fünf Stifte.
+
+- **wie viele**: how many
+
+Worked example:
+
+1. Someone asks: Wie viele Bücher hast du?
+2. Bücher is the plural of Buch, so they ask about books.
+3. I count them: 1, 2, 3.
+4. Ich habe drei Bücher.
+
+Be careful: There is no single rule. Learn each new word with its plural, like a pair.
+
+Remember: For more than one, always die. Ask Wie viele?
+
+- What is the plural of Buch? Options: Bücher | Buchs | Buche. **Answer: Bücher**. Why: The u gets dots, and we add er.
+- What does Wie viele Hefte? ask? Options: How many exercise books? | How old? | Which exercise book?. **Answer: How many exercise books?**. Why: Wie viele means how many.
+- (kept for the later remember check) Which little word goes with every plural? Options: die | der | das. **Answer: die**. Why: Der Stift becomes die Stifte.
+
 ## German: the lines and where each is taught
 
 ! also needs another person, ^ also needs real things, ~ is planned for the next year.
 
 - Listening: Listen attentively to spoken language and show understanding by joining in and responding **3De1,3De3**
-- Listening: Explore the patterns and sounds of language through songs and rhymes, and link the spelling, sound and meaning of words **3De2,3De4**
+- Listening: Explore the patterns and sounds of language through songs and rhymes, and link the spelling, sound and meaning of words **3De2,3De4,3De8**
 - Speaking: Engage in conversations; ask and answer questions; express opinions and respond to those of others **3De2!,3De4!**
-- Speaking: Speak in sentences, using familiar vocabulary, phrases and basic language structures **3De4,3De6**
+- Speaking: Speak in sentences, using familiar vocabulary, phrases and basic language structures **3De4,3De6,3De9,3De12,3De14**
 - Speaking: Develop accurate pronunciation and intonation, so that others understand **3De1!**
 - Speaking: Present ideas and information orally to a range of audiences **~**
 - Reading: Read carefully and show understanding of words, phrases and simple writing **3De7**
 - Reading: Appreciate stories, songs, poems and rhymes in the language **~**
-- Reading: Broaden vocabulary, and understand new words, including through using a dictionary **3De7**
+- Reading: Broaden vocabulary, and understand new words, including through using a dictionary **3De7,3De13**
 - Writing: Write phrases from memory, and adapt these to make new sentences **3De7^**
 - Writing: Describe people, places, things and actions orally and in writing **3De6**
-- Grammar: Understand basic grammar: masculine, feminine and neuter forms, common verbs, and key patterns **3De5,3De6**
+- Grammar: Understand basic grammar: masculine, feminine and neuter forms, common verbs, and key patterns **3De5,3De6,3De10,3De11,3De15**
 
 ## German: games
 
@@ -6023,17 +7957,33 @@ Remember: Know, guess, check, write.
 - Tap all the colours in German. Right: rot, blau, gelb, schwarz. Not right: drei, Hallo, Jahre, danke. Clue: Can you paint with it? Why: The others are a number, a greeting, years and thank you.
 - Tap all the words that go with das. Right: Buch, Haus, Mädchen, Auto. Not right: Hund, Katze, Schule, Ball. Clue: Think of the green group. Why: Hund and Ball take der. Katze and Schule take die.
 - Tap all the women and girls in the family. Right: Mutter, Schwester, Oma, Tante. Not right: Vater, Bruder, Opa, Onkel. Clue: Which ones take meine? Why: Vater, Bruder, Opa and Onkel are men or boys.
+- Tap all the words with dots on a vowel. Right: Bär, Tür, Löffel, Äpfel. Not right: Fuß, Haus, Hund, Apfel. Clue: Look above the vowels. Why: The others have no dots.
+- Tap all the hobbies. Right: schwimmen, malen, singen, Fußball spielen. Not right: rot, acht, Mutter, danke. Clue: What can you do in your free time? Why: The others are a colour, a number, a person and a polite word.
+- Tap all the forms of sein. Right: bin, bist, ist, sind. Not right: spiele, singt, heiße, mag. Clue: Which ones mean am, is or are? Why: The others come from play, sing, be called and like.
+- Tap all the words with eine. Right: Katze, Blume, Schule, Lampe. Not right: Hund, Haus, Buch, Ball. Clue: Which ones are die words? Why: The others are der words or das words, so they take ein.
+- Tap all the languages. Right: Arabisch, Englisch, Französisch, Spanisch. Not right: Ägypten, Frankreich, England, Deutschland. Clue: Look at the end of the word. Why: The others are countries.
+- Tap all the things in a school bag. Right: Bleistift, Lineal, Heft, Schere. Not right: Hund, Oma, Baum, Bett. Clue: What do you use in lessons? Why: The others are a dog, a grandma, a tree and a bed.
+- Tap all the words for more than one. Right: Bücher, Hefte, Stifte, Scheren. Not right: Buch, Heft, Stift, Schere. Clue: Could you say drei in front? Why: The others mean only one.
 - Buy bread in Berlin. Order: say Guten Morgen > ask for the bread > say danke > say Auf Wiedersehen. Clue: You greet people first.
 - Meet a new friend. Order: Hallo! > Wie heißt du? > Ich heiße Jonas. > Tschüss!. Clue: Hello first, goodbye last.
 - Count up. Order: zwei > vier > sieben > neun > zwölf. Clue: 2, 4, 7, 9, 12.
 - Show a photo of your brother. Order: Das ist mein Bruder. > Er heißt Tim. > Er ist fünf Jahre alt. > Er mag Blau.. Clue: First say who it is.
 - Write about yourself. Order: Hallo! > Ich heiße Sara. > Ich bin neun Jahre alt. > Ich mag Musik. > Tschüss!. Clue: Greeting, name, age, likes, goodbye.
+- Say the sentence. Order: Ich > spiele > gern > Fußball. Clue: The verb comes second.
+- Introduce yourself. Order: Hallo, ich heiße Omar. > Ich komme aus Ägypten. > Ich wohne in Kairo. > Ich spreche Arabisch.. Clue: Name, country, town, language.
+- From smallest to biggest Order: zwanzig > dreißig > fünfzig > hundert. Clue: Count in tens.
 - Tschüss means hello. **Not true**. Clue: When do friends say it? Why: It means goodbye.
 - Wie heißt du? asks for your name. **True**. Clue: How would you answer? Why: You answer Ich heiße and your name.
 - Vierzehn is forty. **Not true**. Clue: Which two numbers can you hear in it? Why: It is four and ten, so 14.
 - Ich mag Blau nicht means: I do not like blue. **True**. Clue: What does the last word mean? Why: Nicht means not.
 - In German, only names of people have a capital letter. **Not true**. Clue: Look at der Hund. Why: All nouns have one.
 - Musik is close to the English word. **True**. Clue: Say it aloud. Why: It means music.
+- Apfel and Äpfel mean the same. **Not true**. Clue: How many apples are there? Why: Apfel is one apple. Äpfel means more than one.
+- Wer means where. **Not true**. Clue: Wer ist das? Das ist Lena. Why: It means who, because the answer is a person.
+- Das words take ein. **True**. Clue: Think of das Haus. Why: We say ein Haus.
+- Einundzwanzig is 12. **Not true**. Clue: One and twenty. Why: It is 21.
+- Ich brauche means I have. **Not true**. Clue: What do you say when something is missing? Why: It means I need.
+- In the plural, all words take die. **True**. Clue: der Stift, and then … Why: Der, die and das words all take die in the plural.
 
 ## German: real tasks
 
@@ -6871,10 +8821,232 @@ Remember: أَقْرَأُ، ثُمَّ أَفْهَمُ السُّؤَالَ، 
 - أَيْنَ نَامَ الْأَرْنَبُ؟ 🐇 Options: 🌳 تَحْتَ شَجَرَةٍ | 🏠 فِي بَيْتِهِ | 🏞️ قُرْبَ النَّهْرِ. **Answer: 🌳 تَحْتَ شَجَرَةٍ**. Why: الدَّلِيلُ: نَامَ تَحْتَ شَجَرَةٍ.
 - (kept for the later remember check) مَاذَا نَتَعَلَّمُ مِنَ الْقِصَّةِ؟ Options: مَنْ يُثَابِرْ يَصِلْ | النَّوْمُ أَثْنَاءَ السِّبَاقِ مُفِيدٌ | الْأَرْنَبُ حَيَوَانٌ بَطِيءٌ. **Answer: مَنْ يُثَابِرْ يَصِلْ**. Why: السُّلَحْفَاةُ لَمْ تَتَوَقَّفْ، فَوَصَلَتْ.
 
+## مِنْ كِتَابِ الْمَدْرَسَةِ
+
+### 3Ab10 الْمَقَاطِعُ الصَّوْتِيَّةُ
+
+Small skills: ينطق الكلمة ببطء; يصفق مع كل مقطع; يميز المقطع القصير من الطويل; يعد المقاطع. Usual mistakes: يعد الحروف لا المقاطع. Stands on: 3Ab2.
+
+Picture: {"type":"table","rows":[["الْكَلِمَةُ","الْمَقَاطِعُ","الْعَدَدُ"],["✍️ كَتَبَ","كَ - تَ - بَ","3"],["🚪 بَابٌ","بَا - بٌ","2"],["📖 كِتَابٌ","كِ - تَا - بٌ","3"]]}
+
+الْمَقْطَعُ جُزْءٌ مِنَ الْكَلِمَةِ نَنْطِقُهُ مَرَّةً وَاحِدَةً. نُصَفِّقُ مَرَّةً لِكُلِّ مَقْطَعٍ. 👏
+
+الْمَقْطَعُ الْقَصِيرُ حَرْفٌ مَعَ حَرَكَةٍ قَصِيرَةٍ: كَ، تَ، بَ.
+
+الْمَقْطَعُ الطَّوِيلُ حَرْفٌ مَعَ حَرْفِ مَدٍّ: بَا، بُو، بِي.
+
+وَالْحَرْفُ السَّاكِنُ لَا يَقِفُ وَحْدَهُ. نَضُمُّهُ إِلَى مَا قَبْلَهُ: مَكْتَبٌ: مَكْ - تَ - بٌ.
+
+- **حَرْفُ الْمَدِّ**: الْأَلِفُ وَالْوَاوُ وَالْيَاءُ بَعْدَ حَرَكَةٍ تُنَاسِبُهَا
+
+Worked example:
+
+1. أُرِيدُ أَنْ أَعُدَّ مَقَاطِعَ كَلِمَةِ: سَمَكَةٌ 🐟.
+2. أَنْطِقُهَا بِبُطْءٍ: سَ - مَ - كَ - ةٌ.
+3. أُصَفِّقُ مَعَ كُلِّ جُزْءٍ: أَرْبَعَ مَرَّاتٍ. 👏
+4. فِي الْكَلِمَةِ أَرْبَعَةُ مَقَاطِعَ.
+
+Be careful: لَا تَعُدَّ الْحُرُوفَ. فِي كَلِمَةِ بَابٌ ثَلَاثَةُ حُرُوفٍ، وَلَكِنْ مَقْطَعَانِ فَقَطْ.
+
+Remember: أَنْطِقُ بِبُطْءٍ، وَأُصَفِّقُ، ثُمَّ أَعُدُّ.
+
+- كَمْ مَقْطَعًا فِي كَلِمَةِ كَتَبَ؟ ✍️ Options: ثَلَاثَةٌ | اِثْنَانِ | وَاحِدٌ. **Answer: ثَلَاثَةٌ**. Why: كَ - تَ - بَ.
+- أَيُّ مَقْطَعٍ طَوِيلٌ؟ Options: نُو | نَ | نِ. **Answer: نُو**. Why: بَعْدَ النُّونِ حَرْفُ مَدٍّ.
+- (kept for the later remember check) أَيُّ تَقْطِيعٍ صَحِيحٌ لِكَلِمَةِ مَكْتَبٌ؟ Options: مَكْ - تَ - بٌ | مَ - كْ - تَبٌ | مَكْتَ - بٌ. **Answer: مَكْ - تَ - بٌ**. Why: الْكَافُ سَاكِنَةٌ، فَنَضُمُّهَا إِلَى الْمِيمِ.
+
+### 3Ab11 هَؤُلَاءِ وَأُولَئِكَ
+
+Small skills: يسأل قريب أم بعيد; يسأل واحد أم كثير; يختار اسم الإشارة; يقول الجملة. Usual mistakes: يستعمل هذا مع الجمع. Stands on: 3Ab5, 3Ab6.
+
+Picture: {"type":"table","rows":[["الْمَكَانُ","وَاحِدٌ","وَاحِدَةٌ","جَمْعٌ"],["قَرِيبٌ","هَذَا","هَذِهِ","هَؤُلَاءِ"],["بَعِيدٌ","ذَلِكَ","تِلْكَ","أُولَئِكَ"]]}
+
+نُشِيرُ بِالْكَلِمَةِ كَمَا نُشِيرُ بِالْيَدِ. 👉
+
+لِلْقَرِيبِ نَقُولُ: هَذَا وَلَدٌ 👦، هَذِهِ بِنْتٌ 👧. وَلِلْبَعِيدِ: ذَلِكَ وَلَدٌ، تِلْكَ بِنْتٌ.
+
+لِجَمْعِ النَّاسِ الْقَرِيبِ نَقُولُ: هَؤُلَاءِ أَوْلَادٌ، هَؤُلَاءِ بَنَاتٌ. 👥
+
+وَلِجَمْعِ النَّاسِ الْبَعِيدِ نَقُولُ: أُولَئِكَ أَوْلَادٌ، أُولَئِكَ بَنَاتٌ.
+
+- **نُشِيرُ إِلَى**: نُبَيِّنُ مَكَانَ شَيْءٍ أَوْ شَخْصٍ
+
+Worked example:
+
+1. أَرَى أَطِبَّاءَ بَعِيدِينَ عَنِّي. 👩‍⚕️
+2. هَلْ هُمْ قَرِيبُونَ؟ لَا، هُمْ بَعِيدُونَ.
+3. هَلْ هُوَ وَاحِدٌ؟ لَا، هُمْ جَمْعٌ.
+4. أَقُولُ: أُولَئِكَ أَطِبَّاءُ.
+
+Be careful: جَمْعُ الْأَشْيَاءِ يَأْخُذُ هَذِهِ أَوْ تِلْكَ: هَذِهِ كُتُبٌ 📚، وَلَا نَقُولُ: هَؤُلَاءِ كُتُبٌ.
+
+Remember: هَؤُلَاءِ لِلْقَرِيبِ، وَأُولَئِكَ لِلْبَعِيدِ، وَكِلَاهُمَا لِجَمْعِ النَّاسِ.
+
+- … مُعَلِّمُونَ، وَهُمْ قُرْبِي. Options: هَؤُلَاءِ | أُولَئِكَ | هَذَا. **Answer: هَؤُلَاءِ**. Why: هُمْ جَمْعٌ قَرِيبٌ.
+- أَيُّ كَلِمَةٍ لِلْجَمْعِ الْبَعِيدِ؟ Options: أُولَئِكَ | هَؤُلَاءِ | تِلْكَ. **Answer: أُولَئِكَ**. Why: نَقُولُ: أُولَئِكَ أَوْلَادٌ.
+- (kept for the later remember check) أَيُّ جُمْلَةٍ صَحِيحَةٌ؟ 📚 Options: هَذِهِ كُتُبٌ. | هَؤُلَاءِ كُتُبٌ. | هَذَا كُتُبٌ.. **Answer: هَذِهِ كُتُبٌ.**. Why: الْكُتُبُ أَشْيَاءُ، فَنَقُولُ هَذِهِ.
+
+### 3Ab12 النَّفْيُ: لَمْ، لَنْ
+
+Small skills: يحدد الزمن; يختار لم للماضي ولن للمستقبل; يضع بعدها فعلا مضارعا; يقرأ الجملة. Usual mistakes: يضع بعد لم فعلا ماضيا. Stands on: 3Ab4, 3Ab8.
+
+Picture: {"type":"pics","v":"vs","items":[["لَمْ لِلْمَاضِي",[["⬅️","لَمْ أَلْعَبْ أَمْسِ."]]],["لَنْ لِلْمُسْتَقْبَلِ",[["➡️","لَنْ أَلْعَبَ غَدًا."]]]]}
+
+النَّفْيُ يَعْنِي أَنَّ الشَّيْءَ لَا يَحْدُثُ. ❌
+
+لَمْ تَنْفِي مَا مَضَى: لَمْ أَلْعَبْ أَمْسِ.
+
+لَنْ تَنْفِي مَا سَيَأْتِي: لَنْ أَلْعَبَ غَدًا.
+
+بَعْدَ لَمْ وَلَنْ يَأْتِي فِعْلٌ مُضَارِعٌ. بَعْدَ لَمْ آخِرُهُ سُكُونٌ: لَمْ يَكْتُبْ. وَبَعْدَ لَنْ آخِرُهُ فَتْحَةٌ: لَنْ يَكْتُبَ.
+
+- **نَنْفِي**: نَقُولُ إِنَّ الشَّيْءَ لَمْ يَحْدُثْ أَوْ لَنْ يَحْدُثَ
+
+Worked example:
+
+1. أُرِيدُ أَنْ أَنْفِيَ: كَذَبَ الْوَلَدُ.
+2. هَذَا فِي الْمَاضِي، فَأَخْتَارُ: لَمْ.
+3. أُحَوِّلُ الْفِعْلَ إِلَى الْمُضَارِعِ: يَكْذِبُ، وَأَضَعُ سُكُونًا فِي آخِرِهِ.
+4. أَقُولُ: لَمْ يَكْذِبِ الْوَلَدُ. جَاءَتِ الْكَسْرَةُ لِأَنَّ بَعْدَهَا أَلْ.
+
+Be careful: لَا نَقُولُ: لَمْ كَتَبَ. بَلْ نَقُولُ: لَمْ يَكْتُبْ.
+
+Remember: لَمْ لِلْمَاضِي مَعَ السُّكُونِ. لَنْ لِلْمُسْتَقْبَلِ مَعَ الْفَتْحَةِ.
+
+- … أَذْهَبَ إِلَى الْحَدِيقَةِ غَدًا. Options: لَنْ | لَمْ | هَلْ. **Answer: لَنْ**. Why: غَدًا فِي الْمُسْتَقْبَلِ.
+- أَيُّ جُمْلَةٍ صَحِيحَةٌ؟ Options: لَمْ يَأْكُلْ. | لَمْ أَكَلَ. | لَمْ يَأْكُلَ.. **Answer: لَمْ يَأْكُلْ.**. Why: بَعْدَ لَمْ فِعْلٌ مُضَارِعٌ آخِرُهُ سُكُونٌ.
+- (kept for the later remember check) مَا نَفْيُ: شَرِبَتِ الْقِطَّةُ؟ 🐈 Options: لَمْ تَشْرَبِ الْقِطَّةُ. | لَنْ تَشْرَبَ الْقِطَّةُ. | تَشْرَبُ الْقِطَّةُ.. **Answer: لَمْ تَشْرَبِ الْقِطَّةُ.**. Why: شَرِبَتْ فِعْلٌ فِي الْمَاضِي.
+
+### 3Ab13 حُرُوفُ الْجَرِّ: عَنْ، عَلَى
+
+Small skills: يفهم المعنى; يختار عن أو على; يضع كسرة في آخر الاسم; يقرأ الجملة. Usual mistakes: يخلط بين عن وعلى. Stands on: 3Ab4.
+
+Picture: {"type":"pics","v":"vs","items":[["عَلَى",[["📖","الْكِتَابُ عَلَى الْمَكْتَبِ"],["🐦","الطَّائِرُ عَلَى الشَّجَرَةِ"]]],["عَنْ",[["🗣️","أَتَحَدَّثُ عَنْ مِصْرَ"],["❓","أَسْأَلُ عَنِ الدَّرْسِ"]]]]}
+
+حَرْفُ الْجَرِّ يَأْتِي قَبْلَ الِاسْمِ وَيَرْبِطُهُ بِالْجُمْلَةِ.
+
+عَلَى تُبَيِّنُ أَنَّ شَيْئًا فَوْقَ شَيْءٍ: الْكِتَابُ عَلَى الْمَكْتَبِ. 📖
+
+عَنْ تُبَيِّنُ مَوْضُوعَ الْكَلَامِ أَوِ السُّؤَالِ: أَتَحَدَّثُ عَنْ وَطَنِي. 🗣️
+
+الِاسْمُ بَعْدَ حَرْفِ الْجَرِّ مَجْرُورٌ، وَعَلَامَتُهُ الْكَسْرَةُ غَالِبًا: عَلَى الشَّجَرَةِ.
+
+- **اِسْمٌ مَجْرُورٌ**: اِسْمٌ يَأْتِي بَعْدَ حَرْفِ الْجَرِّ
+
+Worked example:
+
+1. أُكْمِلُ: وَقَفَ الطَّائِرُ … الْغُصْنِ. 🐦
+2. أَيْنَ الطَّائِرُ؟ هُوَ فَوْقَ الْغُصْنِ.
+3. أَخْتَارُ: عَلَى.
+4. وَقَفَ الطَّائِرُ عَلَى الْغُصْنِ. وَفِي آخِرِ كَلِمَةِ الْغُصْنِ كَسْرَةٌ.
+
+Be careful: نَقُولُ: أَسْأَلُ عَنْ صَدِيقِي، أَيْ أُرِيدُ أَنْ أَعْرِفَ أَخْبَارَهُ. وَنَقُولُ: أُسَلِّمُ عَلَى صَدِيقِي.
+
+Remember: عَلَى: فَوْقَ. عَنْ: مَوْضُوعُ الْكَلَامِ. وَبَعْدَهُمَا كَسْرَةٌ.
+
+- الْكُوبُ … الْمَائِدَةِ. 🥛 Options: عَلَى | عَنْ | هَلْ. **Answer: عَلَى**. Why: الْكُوبُ فَوْقَ الْمَائِدَةِ.
+- قَرَأْتُ قِصَّةً … الْأَسَدِ. 🦁 Options: عَنِ | عَلَى | لَمْ. **Answer: عَنِ**. Why: الْأَسَدُ هُوَ مَوْضُوعُ الْقِصَّةِ.
+- (kept for the later remember check) مَا الصَّحِيحُ؟ Options: عَلَى الْبَابِ | عَلَى الْبَابُ | عَلَى الْبَابَ. **Answer: عَلَى الْبَابِ**. Why: الِاسْمُ بَعْدَ حَرْفِ الْجَرِّ مَجْرُورٌ.
+
+### 3Ab14 حُرُوفُ الْعَطْفِ: ثُمَّ، الْفَاءُ
+
+Small skills: يرتب الحدثين; يسأل كم مر من الوقت; يختار الفاء أو ثم; يقرأ الجملة. Usual mistakes: يستعمل ثم لما حدث فورا. Stands on: 3Ab13, 3Ab8.
+
+Picture: {"type":"pics","v":"vs","items":[["الْفَاءُ بِسُرْعَةٍ",[["🔔","رَنَّ الْجَرَسُ فَخَرَجْنَا"]]],["ثُمَّ بَعْدَ وَقْتٍ",[["🌱","زَرَعْنَا ثُمَّ حَصَدْنَا"]]]]}
+
+حَرْفُ الْعَطْفِ يَرْبِطُ بَيْنَ كَلِمَتَيْنِ أَوْ جُمْلَتَيْنِ.
+
+الْوَاوُ تَجْمَعُ فَقَطْ: أَكَلْتُ خُبْزًا وَجُبْنًا. 🧀
+
+الْفَاءُ لِلتَّرْتِيبِ بِسُرْعَةٍ: رَنَّ الْجَرَسُ فَخَرَجْنَا. 🔔
+
+ثُمَّ لِلتَّرْتِيبِ بَعْدَ وَقْتٍ: زَرَعْنَا الْقَمْحَ ثُمَّ حَصَدْنَاهُ. 🌾
+
+- **التَّرْتِيبُ**: شَيْءٌ أَوَّلًا وَشَيْءٌ بَعْدَهُ
+
+Worked example:
+
+1. أُرِيدُ أَنْ أَرْبِطَ: سَقَطَ الْكُوبُ. اِنْكَسَرَ. 🥛
+2. مَاذَا حَدَثَ أَوَّلًا؟ سَقَطَ الْكُوبُ.
+3. هَلْ مَرَّ وَقْتٌ طَوِيلٌ؟ لَا، اِنْكَسَرَ فَوْرًا.
+4. أَسْتَعْمِلُ الْفَاءَ: سَقَطَ الْكُوبُ فَانْكَسَرَ.
+
+Be careful: نَكْتُبُ الْفَاءَ مُتَّصِلَةً بِالْكَلِمَةِ: فَخَرَجَ. وَنَكْتُبُ ثُمَّ وَحْدَهَا.
+
+Remember: الْوَاوُ تَجْمَعُ. الْفَاءُ تُرَتِّبُ بِسُرْعَةٍ. ثُمَّ تُرَتِّبُ بَعْدَ وَقْتٍ.
+
+- كُنْتُ طِفْلًا … صِرْتُ شَابًّا. Options: ثُمَّ | فَ | هَلْ. **Answer: ثُمَّ**. Why: مَرَّتْ سَنَوَاتٌ كَثِيرَةٌ.
+- أَيُّ حَرْفٍ يُرَتِّبُ بِسُرْعَةٍ؟ Options: الْفَاءُ | ثُمَّ | الْوَاوُ. **Answer: الْفَاءُ**. Why: نَقُولُ: رَنَّ الْجَرَسُ فَخَرَجْنَا.
+- (kept for the later remember check) أَيُّ جُمْلَةٍ صَحِيحَةُ الْكِتَابَةِ؟ Options: نَادَانِي أَبِي فَذَهَبْتُ. | نَادَانِي أَبِي فَ ذَهَبْتُ. | نَادَانِي أَبِي ذَهَبْتُ فَ.. **Answer: نَادَانِي أَبِي فَذَهَبْتُ.**. Why: الْفَاءُ تَتَّصِلُ بِالْكَلِمَةِ بَعْدَهَا.
+
+### 3Ab15 أَكْتُبُ قِصَّةً مِنَ الصُّوَرِ
+
+Small skills: ينظر إلى كل الصور; يكتب جملة لكل صورة; يربط الجمل; يختار عنوانا. Usual mistakes: يصف صورة واحدة ويترك الباقي. Stands on: 3Ab9, 3Ab14.
+
+Picture: {"type":"pics","v":"steps","items":[["🐱","قِطَّةٌ صَغِيرَةٌ"],["🌳","فَوْقَ الشَّجَرَةِ"],["🪜","سُلَّمٌ"],["🏠","فِي الْبَيْتِ"]]}
+
+فِي الْقِصَّةِ الْمُصَوَّرَةِ تَحْكِي الصُّوَرُ مَا حَدَثَ.
+
+نَنْظُرُ أَوَّلًا إِلَى كُلِّ الصُّوَرِ، ثُمَّ نَكْتُبُ جُمْلَةً لِكُلِّ صُورَةٍ.
+
+نَرْبِطُ الْجُمَلَ بِكَلِمَاتٍ مِثْلِ: فِي يَوْمٍ مِنَ الْأَيَّامِ، ثُمَّ، بَعْدَ ذَلِكَ، وَأَخِيرًا.
+
+وَلِكُلِّ قِصَّةٍ عُنْوَانٌ قَصِيرٌ يُنَاسِبُهَا.
+
+- **عُنْوَانٌ**: اِسْمُ الْقِصَّةِ
+
+Worked example:
+
+1. الصُّورَةُ الْأُولَى: فِي يَوْمٍ مِنَ الْأَيَّامِ، خَرَجَتْ قِطَّةٌ صَغِيرَةٌ. 🐱
+2. الصُّورَةُ الثَّانِيَةُ: صَعِدَتْ فَوْقَ شَجَرَةٍ، وَلَمْ تَسْتَطِعِ النُّزُولَ. 🌳
+3. الصُّورَةُ الثَّالِثَةُ: أَحْضَرَ أَبِي سُلَّمًا وَأَنْزَلَهَا. 🪜
+4. وَأَخِيرًا عَادَتِ الْقِطَّةُ إِلَى الْبَيْتِ سَعِيدَةً. الْعُنْوَانُ: الْقِطَّةُ وَالشَّجَرَةُ. 🏠
+
+Be careful: لَا تَكْتُبْ: هَذِهِ قِطَّةٌ، هَذِهِ شَجَرَةٌ. اُكْتُبْ مَاذَا حَدَثَ.
+
+Remember: أَنْظُرُ، أَكْتُبُ جُمْلَةً لِكُلِّ صُورَةٍ، أَرْبِطُ، ثُمَّ أَخْتَارُ الْعُنْوَانَ.
+
+- بِمَ نَبْدَأُ قَبْلَ الْكِتَابَةِ؟ Options: نَنْظُرُ إِلَى كُلِّ الصُّوَرِ | نَكْتُبُ النِّهَايَةَ | نُغْلِقُ الْكِتَابَ. **Answer: نَنْظُرُ إِلَى كُلِّ الصُّوَرِ**. Why: هَكَذَا نَفْهَمُ الْقِصَّةَ كُلَّهَا.
+- أَيُّ جُمْلَةٍ تَحْكِي مَا حَدَثَ؟ Options: صَعِدَتِ الْقِطَّةُ فَوْقَ الشَّجَرَةِ. | هَذِهِ شَجَرَةٌ. | قِطَّةٌ صَغِيرَةٌ. **Answer: صَعِدَتِ الْقِطَّةُ فَوْقَ الشَّجَرَةِ.**. Why: فِيهَا فِعْلٌ يُبَيِّنُ مَا حَدَثَ.
+- (kept for the later remember check) أَيُّ كَلِمَةٍ تُنَاسِبُ نِهَايَةَ الْقِصَّةِ؟ Options: وَأَخِيرًا | فِي يَوْمٍ مِنَ الْأَيَّامِ | لِمَاذَا. **Answer: وَأَخِيرًا**. Why: وَأَخِيرًا تَأْتِي مَعَ آخِرِ حَدَثٍ.
+
+### 3Ab16 أَكْتُبُ نِهَايَةً جَدِيدَةً لِقِصَّةٍ
+
+Small skills: يقرأ القصة; يحدد المشكلة; يفكر في حل آخر; يكتب نهاية تناسب الشخصيات. Usual mistakes: يكتب نهاية لا علاقة لها بالقصة. Stands on: 3Ab15.
+
+Picture: {"type":"pics","v":"steps","items":[["📖","أَقْرَأُ"],["❓","مَا الْمُشْكِلَةُ؟"],["💡","حَلٌّ جَدِيدٌ"],["✍️","أَكْتُبُ"]]}
+
+اِسْمَعِ الْقِصَّةَ: وَجَدَ سَامِي 👦 مِحْفَظَةً فِي الطَّرِيقِ، وَفِيهَا نُقُودٌ. فَكَّرَ قَلِيلًا، ثُمَّ أَعْطَاهَا لِلشُّرْطِيِّ. 👮
+
+لِلْقِصَّةِ بِدَايَةٌ وَمُشْكِلَةٌ وَنِهَايَةٌ. نَسْتَطِيعُ أَنْ نُغَيِّرَ النِّهَايَةَ، وَتَبْقَى الْبِدَايَةُ كَمَا هِيَ.
+
+نَسْأَلُ: مَاذَا يُمْكِنُ أَنْ يَحْدُثَ أَيْضًا؟ 💡
+
+النِّهَايَةُ الْجَيِّدَةُ تَحُلُّ الْمُشْكِلَةَ، وَتُنَاسِبُ الشَّخْصِيَّاتِ.
+
+- **مِحْفَظَةٌ**: شَيْءٌ صَغِيرٌ نَضَعُ فِيهِ النُّقُودَ
+
+Worked example:
+
+1. الْبِدَايَةُ: وَجَدَ سَامِي مِحْفَظَةً. 👛
+2. الْمُشْكِلَةُ: مَنْ صَاحِبُهَا؟
+3. الْحَلُّ الْجَدِيدُ: وَجَدَ سَامِي فِيهَا رَقْمَ هَاتِفٍ. 📱
+4. النِّهَايَةُ: اِتَّصَلَتْ أُمُّهُ بِصَاحِبِ الْمِحْفَظَةِ، فَجَاءَ وَشَكَرَهُ.
+
+Be careful: لَا تَكْتُبْ نِهَايَةً بَعِيدَةً عَنِ الْقِصَّةِ. يَجِبُ أَنْ نَعْرِفَ مَاذَا حَدَثَ لِلْمِحْفَظَةِ.
+
+Remember: الْبِدَايَةُ كَمَا هِيَ، وَالْمُشْكِلَةُ كَمَا هِيَ، وَالْحَلُّ جَدِيدٌ.
+
+- مَا الْمُشْكِلَةُ فِي قِصَّةِ سَامِي؟ Options: مَنْ صَاحِبُ الْمِحْفَظَةِ؟ | أَيْنَ بَيْتُ سَامِي؟ | مَا لَوْنُ الطَّرِيقِ؟. **Answer: مَنْ صَاحِبُ الْمِحْفَظَةِ؟**. Why: الْمِحْفَظَةُ لَيْسَتْ لَهُ.
+- أَيُّ نِهَايَةٍ تُنَاسِبُ الْقِصَّةَ؟ Options: وَجَدَ صَاحِبَهَا وَأَعَادَهَا إِلَيْهِ. | لَعِبَتِ الْقِطَّةُ بِالْكُرَةِ. | نَزَلَ الْمَطَرُ.. **Answer: وَجَدَ صَاحِبَهَا وَأَعَادَهَا إِلَيْهِ.**. Why: هِيَ تَحُلُّ مُشْكِلَةَ الْمِحْفَظَةِ.
+- (kept for the later remember check) مَاذَا نُغَيِّرُ عِنْدَمَا نَكْتُبُ نِهَايَةً جَدِيدَةً؟ Options: النِّهَايَةَ فَقَطْ | الْبِدَايَةَ فَقَطْ | اِسْمَ الْكَاتِبِ. **Answer: النِّهَايَةَ فَقَطْ**. Why: تَبْقَى الْبِدَايَةُ كَمَا هِيَ.
+
 ## Arabic: the lines and where each is taught
 
 ! also needs another person, ^ also needs real things, ~ is planned for the next year.
 
+- القراءة: يقسم الكلمات إلى مقاطع صوتية **3Ab10**
+- القواعد: يستعمل أسماء الإشارة وأدوات النفي وحروف الجر والعطف **3Ab11,3Ab12,3Ab13,3Ab14**
+- الكتابة: يكتب قصة من الصور ويكتب نهاية جديدة **3Ab15!,3Ab16!**
 - القراءة: يقرأ كلمات فيها لام شمسية أو قمرية وتنوين قراءة صحيحة **3Ab1,3Ab2**
 - الإملاء: يفرق بين التاء المربوطة والتاء المفتوحة والهاء **3Ab3**
 - القواعد: يميز الاسم والفعل والحرف، والمذكر والمؤنث، والمفرد والمثنى والجمع **3Ab4,3Ab5,3Ab6**
@@ -6891,10 +9063,17 @@ Remember: أَقْرَأُ، ثُمَّ أَفْهَمُ السُّؤَالَ، 
 - Tap all the الْأَسْمَاءِ الْمُؤَنَّثَةِ. Right: ☀️ شَمْسٌ, ✋ يَدٌ, 🌳 شَجَرَةٌ, 👩‍🏫 مُعَلِّمَةٌ. Not right: 🌙 قَمَرٌ, 📖 كِتَابٌ, 🏠 بَيْتٌ, 🐪 جَمَلٌ. Clue: جَرِّبْ كَلِمَةَ هَذِهِ مَعَ كُلِّ اسْمٍ. Why: الْأَسْمَاءُ الْأُخْرَى نَقُولُ مَعَهَا هَذَا.
 - Tap all the كَلِمَاتِ الْجَمْعِ. Right: كُتُبٌ, أَقْلَامٌ, أَوْلَادٌ, أَشْجَارٌ. Not right: كِتَابَانِ, قَلَمٌ, وَلَدَانِ, شَجَرَةٌ. Clue: الْجَمْعُ ثَلَاثَةٌ أَوْ أَكْثَرُ. Why: الْكَلِمَاتُ الْأُخْرَى مُفْرَدٌ أَوْ مُثَنًّى.
 - Tap all the كَلِمَاتِ السُّؤَالِ. Right: مَنْ, أَيْنَ, مَتَى, كَيْفَ. Not right: فِي, إِلَى, هَذِهِ, ثُمَّ. Clue: هَلْ نَبْدَأُ بِهَا سُؤَالًا؟ Why: الْكَلِمَاتُ الْأُخْرَى لَا نَسْأَلُ بِهَا.
+- Tap all the الْكَلِمَاتِ الَّتِي فِيهَا مَقْطَعٌ طَوِيلٌ. Right: 🚪 بَابٌ, 🐘 فِيلٌ, 🐋 حُوتٌ, 📖 كِتَابٌ. Not right: ✏️ قَلَمٌ, 👦 وَلَدٌ, 🌳 شَجَرَةٌ, 🐟 سَمَكَةٌ. Clue: هَلْ تَسْمَعُ حَرْفَ مَدٍّ؟ Why: الْبَاقِي مَقَاطِعُهُ قَصِيرَةٌ، لِأَنَّهُ بِلَا مَدٍّ.
+- Tap all the كَلِمَاتٌ لِلْقَرِيبِ. Right: هَذَا, هَذِهِ, هَؤُلَاءِ. Not right: ذَلِكَ, تِلْكَ, أُولَئِكَ. Clue: تَخَيَّلْ أَنَّ الشَّخْصَ بِجَانِبِكَ. Why: الْبَاقِي لِلْبَعِيدِ.
+- Tap all the جُمَلٌ عَنِ الْمُسْتَقْبَلِ. Right: لَنْ أَتَأَخَّرَ., لَنْ نَلْعَبَ., لَنْ يَنَامَ.. Not right: لَمْ أَتَأَخَّرْ., لَمْ نَلْعَبْ., لَمْ يَنَمْ.. Clue: اُنْظُرْ إِلَى أَدَاةِ النَّفْيِ. Why: لَمْ تَنْفِي مَا مَضَى.
+- Tap all the جُمَلٌ نَضَعُ فِيهَا: عَلَى. Right: 🐈 الْقِطُّ … السَّرِيرِ, 🎩 الْقُبَّعَةُ … الرَّأْسِ, 🍎 التُّفَّاحَةُ … الطَّبَقِ. Not right: 📰 خَبَرٌ … الْمُبَارَاةِ, 📖 كِتَابٌ … الْبَحْرِ, 🎬 فِيلْمٌ … الْفَضَاءِ. Clue: هَلِ الشَّيْءُ فَوْقَ شَيْءٍ آخَرَ؟ Why: فِي الْبَاقِي نَضَعُ عَنْ، لِأَنَّهَا تُبَيِّنُ الْمَوْضُوعَ.
+- Tap all the جُمَلٌ حَدَثَتْ بِسُرْعَةٍ. Right: سَقَطَ فَبَكَى, رَنَّ الْهَاتِفُ فَأَجَبْتُ, نَادَيْتُهُ فَالْتَفَتَ. Not right: زَرَعْنَا ثُمَّ حَصَدْنَا, كَانَ صَغِيرًا ثُمَّ كَبِرَ, سَافَرَ ثُمَّ عَادَ بَعْدَ سَنَةٍ. Clue: كَمْ مَرَّ مِنَ الْوَقْتِ؟ Why: فِي الْبَاقِي مَرَّ وَقْتٌ طَوِيلٌ، فَاسْتَعْمَلْنَا ثُمَّ.
 - رَتِّبْ مِنَ الْأَقَلِّ إِلَى الْأَكْثَرِ. Order: كِتَابٌ > كِتَابَانِ > كُتُبٌ. Clue: وَاحِدٌ، ثُمَّ اثْنَانِ، ثُمَّ كَثِيرٌ.
 - رَتِّبِ الْجُمْلَةَ. Order: رَمَتِ > الْبِنْتُ > الْكُرَةَ. Clue: اِبْدَأْ بِالْفِعْلِ.
 - رَتِّبِ الْجُمْلَةَ. اِبْدَأْ بِالْفِعْلِ. Order: ذَهَبَ > الْوَلَدُ > إِلَى > الْمَدْرَسَةِ. Clue: مَنْ ذَهَبَ؟ وَإِلَى أَيْنَ؟
 - رَتِّبْ أَحْدَاثَ الْقِصَّةِ. Order: سَخِرَ الْأَرْنَبُ مِنَ السُّلَحْفَاةِ. > جَرَى الْأَرْنَبُ بِسُرْعَةٍ. > نَامَ الْأَرْنَبُ تَحْتَ الشَّجَرَةِ. > وَصَلَتِ السُّلَحْفَاةُ أَوَّلًا.. Clue: كَيْفَ بَدَأَتِ الْقِصَّةُ؟
+- رَتِّبِ الْقِصَّةَ. Order: خَرَجَتِ الْقِطَّةُ. > صَعِدَتْ فَوْقَ الشَّجَرَةِ. > أَحْضَرَ أَبِي سُلَّمًا. > عَادَتْ إِلَى الْبَيْتِ.. Clue: مَاذَا حَدَثَ أَوَّلًا؟
+- رَتِّبْ خُطُوَاتِ الْعَمَلِ. Order: أَقْرَأُ الْقِصَّةَ. > أَجِدُ الْمُشْكِلَةَ. > أُفَكِّرُ فِي حَلٍّ جَدِيدٍ. > أَكْتُبُ النِّهَايَةَ.. Clue: يَجِبُ أَنْ أَعْرِفَ الْقِصَّةَ أَوَّلًا.
 - اللَّامُ فِي كَلِمَةِ الْجَمَلِ شَمْسِيَّةٌ. **Not true**. Clue: قُلِ الْكَلِمَةَ. هَلْ تَسْمَعُ اللَّامَ؟ Why: نَسْمَعُ اللَّامَ، فَهِيَ قَمَرِيَّةٌ.
 - نَقُولُ: الْبَيْتُ، بِلَا تَنْوِينٍ. **True**. Clue: هَلْ فِي الْكَلِمَةِ أَلِفٌ وَلَامٌ؟ Why: نَعَمْ، لَا تَنْوِينَ مَعَ الْأَلِفِ وَاللَّامِ.
 - التَّاءُ الْمَفْتُوحَةُ تَصِيرُ هَاءً عِنْدَ الْوُقُوفِ. **Not true**. Clue: قِفْ عَلَى كَلِمَةِ: بَيْتٌ. Why: تَبْقَى تَاءً دَائِمًا.
@@ -6904,6 +9083,13 @@ Remember: أَقْرَأُ، ثُمَّ أَفْهَمُ السُّؤَالَ، 
 - الْجُمْلَةُ: يَشْرَبُ الْقِطُّ اللَّبَنَ، جُمْلَةٌ اسْمِيَّةٌ. **Not true**. Clue: مَا أَوَّلُ كَلِمَةٍ؟ Why: أَوَّلُهَا فِعْلٌ، فَهِيَ فِعْلِيَّةٌ.
 - نَامَتِ السُّلَحْفَاةُ أَثْنَاءَ السِّبَاقِ. **Not true**. Clue: مَنِ الَّذِي نَامَ تَحْتَ الشَّجَرَةِ؟ Why: الْأَرْنَبُ هُوَ الَّذِي نَامَ.
 - الدَّلِيلُ نَجِدُهُ فِي الْقِصَّةِ نَفْسِهَا. **True**. Clue: أَيْنَ نَبْحَثُ عَنِ الْجَوَابِ؟ Why: نَعَمْ، نَرْجِعُ دَائِمًا إِلَى النَّصِّ.
+- عَدَدُ الْمَقَاطِعِ يُسَاوِي دَائِمًا عَدَدَ الْحُرُوفِ. **Not true**. Clue: اِنْظُرْ إِلَى كَلِمَةِ بَابٌ. Why: فِي كَلِمَةِ بَابٌ ثَلَاثَةُ حُرُوفٍ وَمَقْطَعَانِ.
+- نَقُولُ: هَؤُلَاءِ بَنَاتٌ. **True**. Clue: هَلِ الْبَنَاتُ جَمْعٌ؟ Why: نَعَمْ. هَؤُلَاءِ لِجَمْعِ الْأَوْلَادِ وَالْبَنَاتِ.
+- نَقُولُ: لَمْ أَلْعَبْ غَدًا. **Not true**. Clue: مَتَى يَأْتِي غَدٌ؟ Why: غَدًا فِي الْمُسْتَقْبَلِ، فَنَقُولُ: لَنْ أَلْعَبَ غَدًا.
+- الِاسْمُ بَعْدَ حَرْفِ الْجَرِّ مَجْرُورٌ. **True**. Clue: اُنْظُرْ إِلَى آخِرِ الِاسْمِ: عَلَى الشَّجَرَةِ. Why: نَعَمْ، وَعَلَامَتُهُ الْكَسْرَةُ غَالِبًا.
+- الْوَاوُ تَجْمَعُ بَيْنَ شَيْئَيْنِ. **True**. Clue: أَكَلْتُ خُبْزًا وَجُبْنًا. Why: نَعَمْ، الْوَاوُ تَجْمَعُ، وَلَا تُبَيِّنُ مَنْ جَاءَ أَوَّلًا.
+- الْعُنْوَانُ هُوَ اسْمُ الْقِصَّةِ. **True**. Clue: أَيْنَ نَجِدُ الْعُنْوَانَ؟ Why: نَعَمْ، وَنَكْتُبُهُ فَوْقَ الْقِصَّةِ.
+- النِّهَايَةُ الْجَيِّدَةُ تَحُلُّ الْمُشْكِلَةَ. **True**. Clue: مَاذَا يُرِيدُ الْقَارِئُ أَنْ يَعْرِفَ؟ Why: نَعَمْ، الْقَارِئُ يُرِيدُ أَنْ يَعْرِفَ كَيْفَ انْتَهَتِ الْمُشْكِلَةُ.
 
 ## Arabic: real tasks
 

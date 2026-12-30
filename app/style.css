@@ -122,3 +122,6 @@ main[lang=ar]{font-size:21px;line-height:1.9}main[lang=ar] h2{font-size:32px;lin
 main[lang=ar] :is(ol,ul){padding:0;padding-inline-start:44px}main[lang=ar] .pic :is(td,th){font-size:20px;line-height:1.7}
 @media(max-width:640px){.abr{display:grid;grid-template-columns:1fr 1fr}.abl{grid-column:1/-1;width:auto;display:flex;justify-content:center;gap:18px;align-items:center}}
 main[lang=ar] .pic :is(figcaption,span):not(.pb,.pi){font-size:19px;line-height:1.6}
+/* My school books: the marks beside a lesson, and a topic of a book */
+small.tag{display:table;margin-top:5px;padding:2px 10px;border-radius:99px;color:#14204a;font-weight:700}small.tag.inb{background:#cfe8d5}small.tag.xt{background:#ffe9a8}
+.bkr{margin:14px 0;padding:4px 14px;border:2px solid var(--line);border-radius:14px}.bkr>p{margin:8px 0 0}.bkr .slot:last-child{border-bottom:0}

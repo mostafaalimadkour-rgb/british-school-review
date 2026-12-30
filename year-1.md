@@ -2522,6 +2522,10 @@ The real teacher answers each one. A separate examiner scores the reply from 0 t
 
 
 
+
+
+
+
 <!-- science start -->
 # Science
 
@@ -3060,31 +3064,31 @@ This is a real experiment. Do it away from the screen, with a grown-up. The app 
 
 ## Every Science game question
 
-- Tap all the materials. Right: metal, plastic, wood, rock, glass. Not right: toy car, window, spoon, chair. Clue: A material is what a thing is made of. Why: A chair is an object. Wood is a material.
-- Tap all the reptiles. Right: lizard, tortoise, crocodile, snake. Not right: frog, duck, mouse, fish, robin. Clue: Reptiles have dry, scaly skin. Why: A frog has wet skin. It is an amphibian.
-- Tap all the herbivores. Right: sheep, cow, horse, rabbit. Not right: eagle, lion, fox, cat, shark. Clue: Herbivores eat only plants. Why: Cows, rabbits, sheep and horses eat grass and other plants.
-- Tap all the things that are bendy. Right: rubber band, sock, paper. Not right: brick, glass jar, stone, metal key. Clue: Think: could you bend it with your hands? Why: A brick, a stone, a glass jar and a metal key are stiff.
-- Tap all the birds. Right: penguin, eagle, duck, owl. Not right: frog, cat, bat, lizard, shark. Clue: All birds have feathers. Why: A penguin cannot fly, but it has feathers. A bat can fly, but it has fur.
-- Tap all the evergreen trees. Right: holly, pine. Not right: oak, horse chestnut, beech, apple tree. Clue: Evergreen trees keep green leaves in winter. Why: Holly and pine are green all year. The others lose their leaves in autumn.
+- Tap all the things that are bendy. Right: paper, sock, rubber band. Not right: metal key, stone, glass jar, brick. Clue: Think: could you bend it with your hands? Why: A brick, a stone, a glass jar and a metal key are stiff.
+- Tap all the reptiles. Right: tortoise, snake, lizard, crocodile. Not right: duck, mouse, frog, robin, fish. Clue: Reptiles have dry, scaly skin. Why: A frog has wet skin. It is an amphibian.
+- Tap all the mammals. Right: cat, cow, horse, whale, dog. Not right: frog, snake, eagle, duck, goldfish. Clue: Mammals have hair or fur, and they drink milk when they are babies. Why: A whale lives in the sea, but it is a mammal. It breathes air and feeds its baby milk.
+- Tap all the materials. Right: glass, metal, plastic, wood, rock. Not right: window, spoon, chair, toy car. Clue: A material is what a thing is made of. Why: A chair is an object. Wood is a material.
+- Tap all the birds. Right: duck, eagle, owl, penguin. Not right: lizard, frog, shark, bat, cat. Clue: All birds have feathers. Why: A penguin cannot fly, but it has feathers. A bat can fly, but it has fur.
+- Tap all the parts of a plant. Right: leaf, root, petal, stem. Not right: wing, fin, brick, wheel. Clue: Think of a flower from the top down to the soil. Why: Petals, stem, leaves and roots are all parts of a plant.
+- Go from the top of your body to the bottom. **Answer: head neck knee foot**. Clue: Touch each part as you say it. Why: head, then neck, then knee, then foot.
+- What happens to an apple tree? Start with spring. **Answer: white flowers green leaves and small apples red leaves fall bare branches**. Clue: Think: spring, summer, autumn, winter. Why: white flowers, then green leaves and small apples, then red leaves fall, then bare branches.
+- Put the seasons in order. Start with spring. **Answer: spring summer autumn winter**. Clue: Flowers come out, then it is hot, then leaves fall, then it is cold. Why: spring, then summer, then autumn, then winter.
 - Put these days in order. Start with the shortest day. **Answer: a day in December a day in March a day in June**. Clue: In Britain, winter days are short and summer days are long. Why: a day in December, then a day in March, then a day in June.
 - Put the steps of a test in order. **Answer: ask a question do the test write what you saw**. Clue: You need a question before you can test it. Why: ask a question, then do the test, then write what you saw.
-- Put the seasons in order. Start with spring. **Answer: spring summer autumn winter**. Clue: Flowers come out, then it is hot, then leaves fall, then it is cold. Why: spring, then summer, then autumn, then winter.
-- Go from the top of the plant to the bottom. **Answer: flower stem roots**. Clue: The roots are under the soil. Why: flower, then stem, then roots.
-- What happens to an apple tree? Start with spring. **Answer: white flowers green leaves and small apples red leaves fall bare branches**. Clue: Think: spring, summer, autumn, winter. Why: white flowers, then green leaves and small apples, then red leaves fall, then bare branches.
-- A pine tree is green in winter. **Answer: True**. Clue: Is it an evergreen tree? Why: Pine is an evergreen tree.
-- A fish has fins. **Answer: True**. Clue: What helps a fish to swim? Why: Fins help a fish to swim and steer.
-- Many trees lose their leaves in autumn. **Answer: True**. Clue: What do you see on the ground in autumn? Why: Deciduous trees lose their leaves in autumn.
-- In Britain, winter days are longer than summer days. **Answer: Not true**. Clue: When is it dark early? Why: Winter days are short. Summer days are long.
-- A whale is a fish. **Answer: Not true**. Clue: How does it breathe, and what does its baby drink? Why: A whale is a mammal. It breathes air, and its baby drinks milk.
-- Roots grow at the top of a plant. **Answer: Not true**. Clue: Where is the water in the soil? Why: Roots grow down into the soil and take in water.
-- You smell with your ears. **Answer: Not true**. Clue: Point to the part of you that smells a flower. Why: You smell with your nose. You hear with your ears.
 - A spoon can be made of wood or metal. **Answer: True**. Clue: Think of spoons in the kitchen. Why: The object is the same. The material can be different.
-- Tap all the mammals. Right: cow, cat, horse, whale, dog. Not right: duck, snake, eagle, goldfish, frog. Clue: Mammals have hair or fur, and they drink milk when they are babies. Why: A whale lives in the sea, but it is a mammal. It breathes air and feeds its baby milk.
-- Tap all the parts of a plant. Right: petal, root, leaf, stem. Not right: wheel, brick, wing, fin. Clue: Think of a flower from the top down to the soil. Why: Petals, stem, leaves and roots are all parts of a plant.
-- Go from the top of your body to the bottom. **Answer: head neck knee foot**. Clue: Touch each part as you say it. Why: head, then neck, then knee, then foot.
+- Many trees lose their leaves in autumn. **Answer: True**. Clue: What do you see on the ground in autumn? Why: Deciduous trees lose their leaves in autumn.
+- Roots grow at the top of a plant. **Answer: Not true**. Clue: Where is the water in the soil? Why: Roots grow down into the soil and take in water.
+- A fish has fins. **Answer: True**. Clue: What helps a fish to swim? Why: Fins help a fish to swim and steer.
 - Paper is a good material for a rain coat. **Answer: Not true**. Clue: What happens to paper in the rain? Why: Paper gets wet and tears. Plastic is waterproof.
-- A lion is a herbivore. **Answer: Not true**. Clue: What does a lion eat? Why: A lion eats meat. It is a carnivore.
+- You smell with your ears. **Answer: Not true**. Clue: Point to the part of you that smells a flower. Why: You smell with your nose. You hear with your ears.
 - Glass can be transparent. **Answer: True**. Clue: What are windows made of? Why: You can see through clear glass.
+- In Britain, winter days are longer than summer days. **Answer: Not true**. Clue: When is it dark early? Why: Winter days are short. Summer days are long.
+- Go from the top of the plant to the bottom. **Answer: flower stem roots**. Clue: The roots are under the soil. Why: flower, then stem, then roots.
+- A lion is a herbivore. **Answer: Not true**. Clue: What does a lion eat? Why: A lion eats meat. It is a carnivore.
+- A whale is a fish. **Answer: Not true**. Clue: How does it breathe, and what does its baby drink? Why: A whale is a mammal. It breathes air, and its baby drinks milk.
+- A pine tree is green in winter. **Answer: True**. Clue: Is it an evergreen tree? Why: Pine is an evergreen tree.
+- Tap all the evergreen trees. Right: pine, holly. Not right: beech, apple tree, horse chestnut, oak. Clue: Evergreen trees keep green leaves in winter. Why: Holly and pine are green all year. The others lose their leaves in autumn.
+- Tap all the herbivores. Right: horse, cow, sheep, rabbit. Not right: cat, lion, shark, eagle, fox. Clue: Herbivores eat only plants. Why: Cows, rabbits, sheep and horses eat grass and other plants.
 
 ## Science story
 

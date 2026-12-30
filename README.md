@@ -18,17 +18,23 @@ Real screens are in the [screens](screens) folder. The recorded voice files are 
 ## Science and pictures
 - Science has 66 written lessons: 16 in Year 1, 24 in Year 3 and 26 in Year 5. Each has an explanation, a worked example, two questions, and a third question kept for a later check.
 - After a Science lesson is finished, the third question comes back after 1, 3, 7, 14, 30 and 60 days.
-- Every lesson in every subject has a picture, 554 in all: labelled drawings, picture rows, cycles, comparisons, charts or marked-up words.
+- Every lesson in every subject has a picture, 717 in all: labelled drawings, picture rows, cycles, comparisons, charts or marked-up words.
 - Investigate has tests on the screen, which are models worked out by a rule, and real experiments, which are done away from the screen. The app never says that a real experiment was done: it keeps the learner's notes, and a grown-up can confirm it with the code.
 
 ## The other eleven subjects
-- Written lessons for Years 1, 3 and 5: Computing 31, History 33, Geography 34, Art and Design 20, Design and Technology 20, Music 20, PE 20, Religious Education 20, Relationships and Health 20, German 14 (Years 3 and 5 only), and Arabic 31.
+- Written lessons for Years 1, 3 and 5: Computing 31, History 33, Geography 34, Art and Design 20, Design and Technology 20, Music 20, PE 20, Religious Education 20, Relationships and Health 20, German 41 (Years 3 and 5 only), and Arabic 38.
 - They have the same form as Science: explanation, worked example, questions, a later check, games, a story and real tasks. Real tasks are never counted as done by the app itself.
 - Arabic is the only subject taught in Arabic, with full vowel marks and right to left. Year 1 teaches all 28 letters with their shapes at the start, in the middle and at the end of a word, each with a picture word. A Letters page shows and says every letter. The plan is this app's own, at about the level of an Egyptian school, and not an official list. The font is Noto Naskh Arabic (Open Font License).
 - Computing has a page with blocks for a robot, History a time line and sources, Geography maps, and Music a page for rhythm, listening and tunes.
 - Most of these subjects are set for a whole key stage; the split into years is this app's own plan. Religious Education has no national list. Relationships and Health follows the statutory guidance in force from 1 September 2026. The lesson on puberty (5Rh7) stays closed until a grown-up opens it with the code, and there is no sex education.
 
-Code: [science.js](app/science.js) (games, stories, tests and experiments), [smap.js](app/smap.js) (the Science map), [pics.js](app/pics.js) (the drawings), and one m- file for each of the other subjects. The small colour pictures are [Fluent Emoji](https://github.com/microsoft/fluentui-emoji) by Microsoft, under the [MIT licence](app/pics/LICENSE.txt).
+## My school books
+- Years 3 and 5 have a page that lists the learner's own school books unit by unit: Cambridge Primary Maths, English and Science, a German book, and an Arabic book (Year 3) or a Social Studies book (Year 5).
+- A blue book marks a lesson that is in the school book. A star marks an extra lesson. Subjects without a known school book have no marks.
+- 129 lessons were written for topics of these books that the app did not have (3Bk and 5Bk), and more German and Arabic lessons. No text or picture was copied from the books.
+- Social Studies has maps of the Arab countries of Asia, and lessons about law, peace, work and old Mesopotamia. Please check that they are right, fair and neutral.
+
+Code: [books.js](app/books.js) (the list of books and the marks), [draw5.js](app/draw5.js) (drawings), [science.js](app/science.js) (games, stories, tests and experiments), [smap.js](app/smap.js) (the Science map), [pics.js](app/pics.js) (the drawings), and one m- file for each of the other subjects. The small colour pictures are [Fluent Emoji](https://github.com/microsoft/fluentui-emoji) by Microsoft, under the [MIT licence](app/pics/LICENSE.txt).
 
 ## What to review
 1. Every question: is the answer right, is the question clear, and is there only one right answer?
