@@ -575,7 +575,9 @@ async function boot(hot){if(hot?.D)D=hot.D;if(hot?.hw)T.hw=hot.hw;const use=n=>w
    // The code. The children's part that was here before kept it in "kids", together with the lessons finished there
    const gd=db.doc("data/users/"+id+"/grown"),pd=db.doc("data/users/"+id+"/people"),[g1,k1,p1]=await Promise.race([Promise.all([gd.get(),db.doc("data/users/"+id+"/kids").get(),pd.get()]),late]);if([g1,k1,p1].some(x=>!x.exists&&x.metadata?.fromCache))throw 0;
    const old=k1.exists?cp(k1.data()):{};GK.pin=g1.exists?g1.data().pin||"":old.pin||"";GK.reset=g1.exists?g1.data().reset||"":"";GK.save=()=>{gd.set({pin:GK.pin,reset:GK.reset}).catch(()=>{note="The code is not saved yet. Reload the page and try again.";draw()})};
-   pickW(p1.exists?cp(p1.data()).list:[]);WH.save=()=>{pd.set({list:cp(WH.list)}).catch(()=>{note="The list of learners is not saved yet. Reload the page and try again.";draw()})};
+   pickW(p1.exists?cp(p1.data()).list:[]);let saving=0;WH.save=()=>{saving++;pd.set({list:cp(WH.list)}).catch(()=>{note="The list of learners is not saved yet. Reload the page and try again.";draw()}).finally(()=>saving--)};
+   // Names and pictures changed on another device show here at once, without opening the page again
+   pd.onSnapshot?.(s=>{if(saving||!s.exists||s.metadata?.fromCache)return;const l=cp(s.data()).list;if(Array.isArray(l)&&l.some(w=>w.id==WH.id)&&JSON.stringify(l)!=JSON.stringify(WH.list)){WH.list=l;if(!YR)draw()}},()=>{});
    WH.load=async w=>{const N=fresh3(),slow=new Promise((_,r)=>setTimeout(()=>r("late"),12000)),got=await Promise.race([Promise.all([1,3,5].map(async y=>[y,await at("school",y,w).get(),await at("library",y,w).get()])),slow]);if(got.some(([,a,b])=>[a,b].some(x=>!x.exists&&x.metadata?.fromCache)))throw 0;
    for(const[y,sn,ln]of got){const z=N[y],doc=at("school",y,w),lib=at("library",y,w);if(sn.exists)z.S={...blank(),...cp(sn.data())};if(ln.exists){const l=cp(ln.data());z.S.write=l.write||[];z.S.texts=l.texts||[]}
     if(!w)z.S.taught={...old.y?.[y]?.taught,...z.S.taught};

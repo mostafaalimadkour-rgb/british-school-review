@@ -1,6 +1,40 @@
 // The learner's own school books: the units of each book, and the lessons here that teach them. Titles only; every lesson was written for this school
 // A line: number in the book, topic, lessons
-const BOOKS={3:[
+const BOOKS={1:[{k:"maths",n:"Maths",t:"Cambridge Primary Mathematics 1",w:"Learner’s Book and Workbook",u:[
+["1 Numbers to 10",[["1.1","Counting sets of objects","1N5"],["1.2","Say, read and write numbers to 10","1N1 1N2"],["1.3","Comparing numbers","1N5 1N4"],["1.4","Number words","1N6"],["1.5","Odd and even numbers","1Bk1"]]],
+["2 Geometry",[["2.1","3D shapes","1S2"],["2.2","2D shapes","1S1"]]],
+["3 Fractions",[["3.1","Fractions","1F1"]]],
+["4 Measures",[["4.1","Length","1E1"]]],
+["5 Working with numbers to 10",[["5.1","Addition as combining","1A1 1A2"],["5.2","Subtraction as take away","1A1 1A3"]]],
+["6 Position",[["6.1","Position","1P1"]]],
+["7 Statistics",[["7.1","Sets","1Bk2"],["7.2","Venn diagrams","1Bk3"]]],
+["8 Time",[["8.1","Time","1E9 1E8 1E10"]]],
+["9 Numbers to 20",[["9.1","Counting to 20","1N1 1N6"],["9.2","Counting, comparing, ordering and estimating","1N5 1N2 1Bk4"],["9.3","Number patterns","1N3 1N4"]]],
+["10 Geometry (2)",[["10.1","3D shapes","1S2"],["10.2","2D shapes","1S1"]]],
+["11 Fractions (2)",[["11.1","Halves","1F1"]]],
+["12 Measures (2)",[["12.1","Mass and capacity","1E2 1E3"],["12.2","How do we measure?","1E5"]]],
+["13 Working with numbers to 20",[["13.1","Addition by counting on","1Bk5 1A3"],["13.2","Subtraction by counting back","1Bk5 1A3"],["13.3","Using the number line","1Bk5"],["13.4","Money","1E7"]]],
+["14 Statistics (2)",[["14.1","Venn diagrams, Carroll diagrams and pictograms","1Bk3 1Bk6 1Bk7"],["14.2","Lists, tables and block graphs","1Bk8"]]],
+["15 Time (2)",[["15.1","Time","1E10 1E9"]]],
+["16 Position, direction and patterns",[["16.1","Position, direction and patterns","1P1 1Bk9"]]]]},
+{k:"english",n:"English",t:"Cambridge Primary English 1",w:"Learner’s Book and Workbook. The stories and poems are only in your book",u:[
+["1 Places we know",[["1","Stories: what happens first, next and last","1C5 1W2"],["1","Sounding out words","1R2 1R5"],["1","Compound words","1Bk10"],["1","Capital letters","1G3"],["1","Joining words with and","1G2"],["1","Act a story","1L3"]]],
+["2 Let me tell you!",[["2","Tell about a day out: a recount","1Bk11"],["2","Words for the past","1R4"],["2","Write a postcard","1Bk12"],["2","Question words","1Bk13"],["2","One and more than one: -s and -es","1H5"],["2","Pausing at full stops","1G3"],["2","The alphabet: an A to Z","1H4"]]],
+["3 Rhythm and rhyme",[["3","Rhymes and action poems","1C3"],["3","Rhyme and spelling","1Bk14"]]],
+["4 Joining-in stories",[["4","Old stories that people tell again and again","1C2"],["4","What comes next, and a new ending","1C7"],["4","The, a and an","1Bk15"],["4","Capital letters and full stops","1G3"],["4","Spelling with sounds","1H1"]]],
+["5 Do it like this!",[["5","Instructions and recipes","1Bk16"],["5","Maps and signs","1Bk17"],["5","The alphabet","1H4"],["5","Ways to remember spellings","1H2"]]],
+["6 Rhyme time",[["6","Rhyming poems","1Bk14 1C3"],["6","Words for feelings","1C6 1Rh3"],["6","Verb endings","1H7 1R4"],["6","Read your writing again","1W3"]]],
+["7 You’ll never believe it!",[["7","Stories in a make-believe place","1Bk18"],["7","Capital I","1G4"],["7","A, an and the","1Bk15"],["7","What words mean","1C1"]]],
+["8 Finding out",[["8","Covers, contents pages and captions","1Bk19"],["8","Use a dictionary","1Bk20"],["8","Fact files and reports","1Bk21"],["8","Joining with because","1Bk22"],["8","Common words","1R3"]]],
+["9 All kinds of weather",[["9","Weather poems and shape poems","1Bk23"],["9","Say a poem aloud","1W4"],["9","Using and","1G2"]]]]},
+{k:"science",n:"Science",t:"Cambridge Primary Science 1",w:"Learner’s Book and Workbook",u:[
+["1 Living things",[["1.1","Animals and plants alive!","1Bk24"],["1.2","Parts of a plant","1Sc3"],["1.3","Plants and light","1Bk25"],["1.4","Plants need water","1Bk26"]]],
+["2 Sound",[["2.1","Sound sources","1Bk27"],["2.2","Loud and quiet","1Bk28"],["2.3","Sound moves","1Bk29"]]],
+["3 Materials in my world",[["3.1","Different materials","1Sc9 1Sc10"],["3.2","Properties of materials","1Sc11"],["3.3","Sorting materials","1Sc12"],["3.4","Changing materials","1Bk30"]]],
+["4 The Earth",[["4.1","Planet Earth","1Bk31"],["4.2","Heat and light from the Sun","1Bk32"],["4.3","Rocks","1Bk33"],["4.4","Soil","1Bk34"]]],
+["5 Humans",[["5.1","Our bodies","1Sc7"],["5.2","Our amazing senses","1Sc8"],["5.3","Similar and different","1Bk35"],["5.4","Staying alive","1Bk36"]]],
+["6 Forces",[["6.1","Moving things","1Bk37"],["6.2","Push and pull forces","1Bk38"],["6.3","Making things move","1Bk39"],["6.4","Floating and sinking","1Bk40"],["6.5","Magnets can pull","1Bk41"]]],
+["In every unit: thinking like a scientist",[["","Ask, look closely and test","1Sc15 1Sc16"]]]]}],3:[
 {k:"maths",n:"Maths",t:"Cambridge Primary Mathematics 3",w:"Learner’s Book and Workbook",u:[
 ["1 Numbers to 1000",[["1.1","Hundreds, tens and ones","3N2 3N5"],["1.2","Comparing and ordering","3N3"],["1.3","Estimating and rounding","3Bk17 3N4"]]],
 ["2 Tally charts and frequency tables",[["2.1","Tally charts and frequency tables","3Bk18"]]],
@@ -113,6 +147,6 @@ const bookMore=(y,k)=>[...new Set((BOOKS[y]||[]).filter(b=>b.k==k).flatMap(b=>b.
 let BKO="";
 const bookCard=(y,d)=>{const a=[...new Set(BOOKS[y].flatMap(b=>b.u.flatMap(u=>u[1].flatMap(r=>r[2]))))].filter(i=>LSN[y]?.[i]),n=a.filter(i=>d[i]).length;return`<button class="year" data-sub="books"><span class="yn">My school books</span><span>${BOOKS[y].map(b=>b.n).join(", ")}: every unit of your books, in order.</span><span class="track" aria-hidden="true"><i style="width:${n/a.length*100}%"></i></span><small>${n} of ${a.length} lessons finished</small><b class="yb">Open my books</b></button>`};
 function bookView(y,x){const B=BOOKS[y],b=B.find(z=>z.k==BKO),ids=z=>[...new Set(z.u.flatMap(u=>u[1].flatMap(r=>r[2])))].filter(x.has),cnt=z=>{const a=ids(z);return[a.filter(x.done).length,a.length]};
- if(!b)return`<h2>My school books</h2><p>These are the books from your school. Open a book, find the page your class is on, and learn that lesson here.</p><div class="years">${B.map(z=>{const[n,a]=cnt(z);return`<button class="year" data-bkb="${z.k}"><span class="yn">${z.n}</span><span dir="auto">${z.t}</span><span>${z.w}</span><span class="track" aria-hidden="true"><i style="width:${n/a*100}%"></i></span><small>${n} of ${a} lessons finished</small><b class="yb">Open the book</b></button>`}).join("")}</div><div class="fb"><p>📘 A lesson with this mark is in your school book.</p><p>⭐ A lesson with this mark is extra. It is not in your school book, but it is good to know.</p></div><p class="mut">The units and their order come from your books. The words, questions and pictures in the lessons were written for this school.</p>`;
+ if(!b)return`<h2>My school books</h2><p>${y==1?"These are the first books of the Cambridge Primary series.":"These are the books from your school."} Open a book, find the ${y==1?"unit":"page"} your class is on, and learn that lesson here.</p>${y==1?`<p class="mut">For a grown-up: the units come from the publisher’s own contents pages. Please check that the school uses these books in Year 1.</p>`:""}<div class="years">${B.map(z=>{const[n,a]=cnt(z);return`<button class="year" data-bkb="${z.k}"><span class="yn">${z.n}</span><span dir="auto">${z.t}</span><span>${z.w}</span><span class="track" aria-hidden="true"><i style="width:${n/a*100}%"></i></span><small>${n} of ${a} lessons finished</small><b class="yb">Open the book</b></button>`}).join("")}</div><div class="fb"><p>📘 A lesson with this mark is in your school book.</p><p>⭐ A lesson with this mark is extra. It is not in your school book, but it is good to know.</p></div><p class="mut">The units and their order come from your books. The words, questions and pictures in the lessons were written for this school.</p>`;
  return`<div class="row" style="margin-top:0"><button class="o" data-bkb="">All my books</button></div><h2>${b.n}: my school book</h2><p dir="auto">${b.t}</p>${b.u.map(([u,R])=>`<h3 dir="auto">${u}</h3>${R.map(([n,t,l])=>`<div class="bkr"><p dir="auto"><b>${/\D/.test(n)?n+" ":""}${t}</b></p>${l.filter(x.has).map(i=>`<div class="slot les"><div class="ic" ${x.done(i)?'aria-label="Finished"':""}>${x.done(i)?"✓":""}</div><div dir="auto">${x.esc(x.name(i))}</div><button class="${x.done(i)?"o":""}" data-bk="${i}">${x.done(i)?"Again":"Learn"}</button></div>`).join("")}</div>`).join("")}`).join("")}`}
 if(typeof module!="undefined")module.exports={BOOKS,inBook,bookTag,bookMore};

@@ -2711,6 +2711,14 @@ The real teacher answers each one. A separate examiner scores the reply from 0 t
 
 
 
+
+
+
+
+
+
+
+
 <!-- science start -->
 # Science
 
@@ -3533,32 +3541,32 @@ This is a real experiment. Do it away from the screen, with a grown-up. The app 
 
 ## Every Science game question
 
-- Tap all the animals with a backbone. Right: frog, fish, dog, snake. Not right: spider, jellyfish, slug, worm. Clue: Think: does it have a skeleton with a spine inside? Why: Worms, slugs, spiders and jellyfish have no bones inside.
-- Tap all the things a magnet will pull. Right: steel paper clip, steel pin, iron nail. Not right: gold ring, wooden spoon, glass ball, foil, plastic cup. Clue: Iron and steel are magnetic. Most other metals are not. Why: Gold and aluminium foil are metals, but a magnet does not pull them.
-- Tap all the contact forces. Right: pushing a swing, opening a door, kicking a ball. Not right: a magnet pulling a pin, two magnets pushing apart. Clue: In a contact force, two things must touch. Why: Magnets can push and pull without touching.
-- Tap all the opaque things. Right: wooden door, metal tray, thick book, brick. Not right: clean water, clear plastic bag, clear glass. Clue: Opaque means that no light goes through. Why: Clear glass, clear plastic and clean water are transparent. Light goes through them.
-- Tap all the foods with a lot of protein. Right: fish, chicken, eggs, beans. Not right: bread, butter, rice, apple. Clue: Protein helps the body to grow and mend. Why: Rice and bread give energy. Apples give vitamins. Butter is a fat.
-- Tap all the things a plant needs. Right: water, light, room to grow, air. Not right: a name, music, toys, darkness. Clue: Think of what helps a plant to live and grow. Why: Plants need air, light, water, nutrients from soil, and room to grow.
-- What happens in pollination? **Answer: a bee lands on a flower pollen sticks to the bee the bee flies to another flower pollen rubs off on it**. Clue: Follow the bee. Why: a bee lands on a flower, then pollen sticks to the bee, then the bee flies to another flower, then pollen rubs off on it.
+- Tap all the animals with a backbone. Right: fish, dog, frog, snake. Not right: jellyfish, slug, worm, spider. Clue: Think: does it have a skeleton with a spine inside? Why: Worms, slugs, spiders and jellyfish have no bones inside.
+- Tap all the things a magnet will pull. Right: steel paper clip, steel pin, iron nail. Not right: plastic cup, glass ball, foil, wooden spoon, gold ring. Clue: Iron and steel are magnetic. Most other metals are not. Why: Gold and aluminium foil are metals, but a magnet does not pull them.
+- Tap all the opaque things. Right: brick, wooden door, thick book, metal tray. Not right: clear plastic bag, clean water, clear glass. Clue: Opaque means that no light goes through. Why: Clear glass, clear plastic and clean water are transparent. Light goes through them.
+- Tap all the light sources. Right: torch, fire, candle, the Sun. Not right: mirror, white paper, the Moon, window. Clue: A light source makes its own light. Why: The Moon and a mirror only reflect light.
+- Tap all the foods with a lot of protein. Right: chicken, eggs, fish, beans. Not right: butter, rice, bread, apple. Clue: Protein helps the body to grow and mend. Why: Rice and bread give energy. Apples give vitamins. Butter is a fat.
+- Tap all the contact forces. Right: kicking a ball, pushing a swing, opening a door. Not right: a magnet pulling a pin, two magnets pushing apart. Clue: In a contact force, two things must touch. Why: Magnets can push and pull without touching.
 - Which car goes farthest? Start with the smoothest surface. **Answer: wood carpet sandpaper**. Clue: The roughest surface has the most friction. Why: wood, then carpet, then sandpaper.
-- Put the steps of a fair test in order. **Answer: ask a question predict test and measure draw a conclusion**. Clue: The conclusion always comes last. Why: ask a question, then predict, then test and measure, then draw a conclusion.
+- Put the life of a plant in order. Start with the seed. **Answer: seed small plant flower fruit with new seeds**. Clue: The flower comes before the fruit. Why: seed, then small plant, then flower, then fruit with new seeds.
 - How is a fossil made? **Answer: an animal dies mud covers it mud turns to rock the fossil is found**. Clue: It takes millions of years to turn to rock. Why: an animal dies, then mud covers it, then mud turns to rock, then the fossil is found.
 - Follow the water. Start in the soil. **Answer: soil roots stem leaves**. Clue: Water moves up the plant. Why: soil, then roots, then stem, then leaves.
-- Animals can make their own food, as plants do. **Answer: Not true**. Clue: Where do you get your food? Why: Animals must eat plants or other animals.
-- Roots hold a plant in the soil and take in water. **Answer: True**. Clue: Think of two jobs. Why: These are the two main jobs of roots.
-- Two north poles push each other apart. **Answer: True**. Clue: Are the poles the same or different? Why: Same poles repel. Different poles attract.
-- A toy car rolls farther on carpet than on smooth wood. **Answer: Not true**. Clue: Which surface is rougher? Why: Carpet has more friction, so the car stops sooner.
+- What happens in pollination? **Answer: a bee lands on a flower pollen sticks to the bee the bee flies to another flower pollen rubs off on it**. Clue: Follow the bee. Why: a bee lands on a flower, then pollen sticks to the bee, then the bee flies to another flower, then pollen rubs off on it.
 - Soil is made only of rock. **Answer: Not true**. Clue: What about dead leaves? Why: Soil has bits of rock and also organic matter, water and air.
-- A magnet pulls every metal. **Answer: Not true**. Clue: Think of a gold ring or kitchen foil. Why: It pulls iron and steel, but not gold, copper or aluminium.
-- A fossil is made in a few days. **Answer: Not true**. Clue: How long does mud take to turn to rock? Why: It takes millions of years.
+- Animals can make their own food, as plants do. **Answer: Not true**. Clue: Where do you get your food? Why: Animals must eat plants or other animals.
 - It is safe to look at the Sun if you wear dark glasses. **Answer: Not true**. Clue: What do all scientists warn about? Why: Never look straight at the Sun, even with dark glasses.
-- Tap all the light sources. Right: fire, the Sun, candle, torch. Not right: the Moon, white paper, mirror, window. Clue: A light source makes its own light. Why: The Moon and a mirror only reflect light.
-- Put the life of a plant in order. Start with the seed. **Answer: seed small plant flower fruit with new seeds**. Clue: The flower comes before the fruit. Why: seed, then small plant, then flower, then fruit with new seeds.
+- Hard parts, such as shells, become fossils more often than soft parts. **Answer: True**. Clue: Which part lasts longer, a shell or a soft body? Why: Soft parts rot away quickly. Hard parts stay in the mud.
+- A fossil is made in a few days. **Answer: Not true**. Clue: How long does mud take to turn to rock? Why: It takes millions of years.
+- Muscles can only pull. They cannot push. **Answer: True**. Clue: Think of the two muscles in your arm. Why: Muscles work in pairs. One pulls to bend, and the other pulls to straighten.
+- Dark means that there is no light. **Answer: True**. Clue: What changes when you turn off the lamp? Why: Dark is the absence of light.
+- A toy car rolls farther on carpet than on smooth wood. **Answer: Not true**. Clue: Which surface is rougher? Why: Carpet has more friction, so the car stops sooner.
+- Tap all the things a plant needs. Right: water, light, air, room to grow. Not right: darkness, music, a name, toys. Clue: Think of what helps a plant to live and grow. Why: Plants need air, light, water, nutrients from soil, and room to grow.
+- Put the steps of a fair test in order. **Answer: ask a question predict test and measure draw a conclusion**. Clue: The conclusion always comes last. Why: ask a question, then predict, then test and measure, then draw a conclusion.
+- Roots hold a plant in the soil and take in water. **Answer: True**. Clue: Think of two jobs. Why: These are the two main jobs of roots.
 - A shadow gets bigger when the object moves nearer to the lamp. **Answer: True**. Clue: Does it block more light or less light? Why: Near the lamp the object blocks more light, so the shadow is bigger.
 - A rock that lets water in is called permeable. **Answer: True**. Clue: Think of drops of water going into chalk. Why: Chalk and sandstone are permeable.
-- Hard parts, such as shells, become fossils more often than soft parts. **Answer: True**. Clue: Which part lasts longer, a shell or a soft body? Why: Soft parts rot away quickly. Hard parts stay in the mud.
-- Dark means that there is no light. **Answer: True**. Clue: What changes when you turn off the lamp? Why: Dark is the absence of light.
-- Muscles can only pull. They cannot push. **Answer: True**. Clue: Think of the two muscles in your arm. Why: Muscles work in pairs. One pulls to bend, and the other pulls to straighten.
+- A magnet pulls every metal. **Answer: Not true**. Clue: Think of a gold ring or kitchen foil. Why: It pulls iron and steel, but not gold, copper or aluminium.
+- Two north poles push each other apart. **Answer: True**. Clue: Are the poles the same or different? Why: Same poles repel. Different poles attract.
 
 ## Science story
 

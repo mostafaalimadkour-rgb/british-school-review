@@ -2526,6 +2526,14 @@ The real teacher answers each one. A separate examiner scores the reply from 0 t
 
 
 
+
+
+
+
+
+
+
+
 <!-- science start -->
 # Science
 
@@ -3064,31 +3072,31 @@ This is a real experiment. Do it away from the screen, with a grown-up. The app 
 
 ## Every Science game question
 
-- Tap all the things that are bendy. Right: paper, sock, rubber band. Not right: metal key, stone, glass jar, brick. Clue: Think: could you bend it with your hands? Why: A brick, a stone, a glass jar and a metal key are stiff.
-- Tap all the reptiles. Right: tortoise, snake, lizard, crocodile. Not right: duck, mouse, frog, robin, fish. Clue: Reptiles have dry, scaly skin. Why: A frog has wet skin. It is an amphibian.
-- Tap all the mammals. Right: cat, cow, horse, whale, dog. Not right: frog, snake, eagle, duck, goldfish. Clue: Mammals have hair or fur, and they drink milk when they are babies. Why: A whale lives in the sea, but it is a mammal. It breathes air and feeds its baby milk.
-- Tap all the materials. Right: glass, metal, plastic, wood, rock. Not right: window, spoon, chair, toy car. Clue: A material is what a thing is made of. Why: A chair is an object. Wood is a material.
-- Tap all the birds. Right: duck, eagle, owl, penguin. Not right: lizard, frog, shark, bat, cat. Clue: All birds have feathers. Why: A penguin cannot fly, but it has feathers. A bat can fly, but it has fur.
-- Tap all the parts of a plant. Right: leaf, root, petal, stem. Not right: wing, fin, brick, wheel. Clue: Think of a flower from the top down to the soil. Why: Petals, stem, leaves and roots are all parts of a plant.
-- Go from the top of your body to the bottom. **Answer: head neck knee foot**. Clue: Touch each part as you say it. Why: head, then neck, then knee, then foot.
+- Tap all the herbivores. Right: rabbit, horse, cow, sheep. Not right: shark, cat, lion, fox, eagle. Clue: Herbivores eat only plants. Why: Cows, rabbits, sheep and horses eat grass and other plants.
+- Tap all the reptiles. Right: crocodile, snake, tortoise, lizard. Not right: mouse, duck, robin, fish, frog. Clue: Reptiles have dry, scaly skin. Why: A frog has wet skin. It is an amphibian.
+- Tap all the materials. Right: glass, plastic, wood, rock, metal. Not right: spoon, toy car, window, chair. Clue: A material is what a thing is made of. Why: A chair is an object. Wood is a material.
+- Tap all the parts of a plant. Right: petal, leaf, root, stem. Not right: brick, fin, wing, wheel. Clue: Think of a flower from the top down to the soil. Why: Petals, stem, leaves and roots are all parts of a plant.
+- Tap all the evergreen trees. Right: holly, pine. Not right: beech, oak, horse chestnut, apple tree. Clue: Evergreen trees keep green leaves in winter. Why: Holly and pine are green all year. The others lose their leaves in autumn.
+- Tap all the birds. Right: eagle, duck, owl, penguin. Not right: frog, shark, bat, cat, lizard. Clue: All birds have feathers. Why: A penguin cannot fly, but it has feathers. A bat can fly, but it has fur.
 - What happens to an apple tree? Start with spring. **Answer: white flowers green leaves and small apples red leaves fall bare branches**. Clue: Think: spring, summer, autumn, winter. Why: white flowers, then green leaves and small apples, then red leaves fall, then bare branches.
-- Put the seasons in order. Start with spring. **Answer: spring summer autumn winter**. Clue: Flowers come out, then it is hot, then leaves fall, then it is cold. Why: spring, then summer, then autumn, then winter.
-- Put these days in order. Start with the shortest day. **Answer: a day in December a day in March a day in June**. Clue: In Britain, winter days are short and summer days are long. Why: a day in December, then a day in March, then a day in June.
 - Put the steps of a test in order. **Answer: ask a question do the test write what you saw**. Clue: You need a question before you can test it. Why: ask a question, then do the test, then write what you saw.
-- A spoon can be made of wood or metal. **Answer: True**. Clue: Think of spoons in the kitchen. Why: The object is the same. The material can be different.
-- Many trees lose their leaves in autumn. **Answer: True**. Clue: What do you see on the ground in autumn? Why: Deciduous trees lose their leaves in autumn.
-- Roots grow at the top of a plant. **Answer: Not true**. Clue: Where is the water in the soil? Why: Roots grow down into the soil and take in water.
-- A fish has fins. **Answer: True**. Clue: What helps a fish to swim? Why: Fins help a fish to swim and steer.
-- Paper is a good material for a rain coat. **Answer: Not true**. Clue: What happens to paper in the rain? Why: Paper gets wet and tears. Plastic is waterproof.
-- You smell with your ears. **Answer: Not true**. Clue: Point to the part of you that smells a flower. Why: You smell with your nose. You hear with your ears.
-- Glass can be transparent. **Answer: True**. Clue: What are windows made of? Why: You can see through clear glass.
-- In Britain, winter days are longer than summer days. **Answer: Not true**. Clue: When is it dark early? Why: Winter days are short. Summer days are long.
+- Go from the top of your body to the bottom. **Answer: head neck knee foot**. Clue: Touch each part as you say it. Why: head, then neck, then knee, then foot.
 - Go from the top of the plant to the bottom. **Answer: flower stem roots**. Clue: The roots are under the soil. Why: flower, then stem, then roots.
-- A lion is a herbivore. **Answer: Not true**. Clue: What does a lion eat? Why: A lion eats meat. It is a carnivore.
+- Put the seasons in order. Start with spring. **Answer: spring summer autumn winter**. Clue: Flowers come out, then it is hot, then leaves fall, then it is cold. Why: spring, then summer, then autumn, then winter.
+- You smell with your ears. **Answer: Not true**. Clue: Point to the part of you that smells a flower. Why: You smell with your nose. You hear with your ears.
+- In Britain, winter days are longer than summer days. **Answer: Not true**. Clue: When is it dark early? Why: Winter days are short. Summer days are long.
+- Paper is a good material for a rain coat. **Answer: Not true**. Clue: What happens to paper in the rain? Why: Paper gets wet and tears. Plastic is waterproof.
+- Roots grow at the top of a plant. **Answer: Not true**. Clue: Where is the water in the soil? Why: Roots grow down into the soil and take in water.
+- Many trees lose their leaves in autumn. **Answer: True**. Clue: What do you see on the ground in autumn? Why: Deciduous trees lose their leaves in autumn.
+- A spoon can be made of wood or metal. **Answer: True**. Clue: Think of spoons in the kitchen. Why: The object is the same. The material can be different.
 - A whale is a fish. **Answer: Not true**. Clue: How does it breathe, and what does its baby drink? Why: A whale is a mammal. It breathes air, and its baby drinks milk.
+- A fish has fins. **Answer: True**. Clue: What helps a fish to swim? Why: Fins help a fish to swim and steer.
+- Tap all the things that are bendy. Right: rubber band, paper, sock. Not right: glass jar, brick, metal key, stone. Clue: Think: could you bend it with your hands? Why: A brick, a stone, a glass jar and a metal key are stiff.
+- Tap all the mammals. Right: horse, dog, cat, whale, cow. Not right: eagle, goldfish, frog, duck, snake. Clue: Mammals have hair or fur, and they drink milk when they are babies. Why: A whale lives in the sea, but it is a mammal. It breathes air and feeds its baby milk.
+- Put these days in order. Start with the shortest day. **Answer: a day in December a day in March a day in June**. Clue: In Britain, winter days are short and summer days are long. Why: a day in December, then a day in March, then a day in June.
 - A pine tree is green in winter. **Answer: True**. Clue: Is it an evergreen tree? Why: Pine is an evergreen tree.
-- Tap all the evergreen trees. Right: pine, holly. Not right: beech, apple tree, horse chestnut, oak. Clue: Evergreen trees keep green leaves in winter. Why: Holly and pine are green all year. The others lose their leaves in autumn.
-- Tap all the herbivores. Right: horse, cow, sheep, rabbit. Not right: cat, lion, shark, eagle, fox. Clue: Herbivores eat only plants. Why: Cows, rabbits, sheep and horses eat grass and other plants.
+- Glass can be transparent. **Answer: True**. Clue: What are windows made of? Why: You can see through clear glass.
+- A lion is a herbivore. **Answer: Not true**. Clue: What does a lion eat? Why: A lion eats meat. It is a carnivore.
 
 ## Science story
 
@@ -3104,6 +3112,1409 @@ This is a real experiment. Do it away from the screen, with a grown-up. The app 
 
 <!-- subjects start -->
 # The other subjects
+
+# My school books
+
+These lessons follow the unit titles of the learner’s own school books: Cambridge Primary Maths, English and Science in Years 3 and 5, and in Year 5 also an Egyptian Social Studies book. The app has a page, My school books, that lists each book by unit, with the German books and the Year 3 Arabic book too. In the other subjects a blue book marks a lesson that is in the school book, and a star marks an extra one. No text or picture was copied from the books: every explanation, question and picture was written for this app.
+
+## Maths from my book
+
+### 1Bk1 Tell odd numbers from even numbers
+
+Small skills: make pairs; look for one left over; none left over means even; one left over means odd. Usual mistakes: thinks a big number must be even. Stands on: 1N5.
+
+Picture: labelled drawing: oddeven
+
+Take some socks and put them in pairs. A pair is two that go together.
+
+If every sock has a partner, the number is even. 2, 4, 6, 8 and 10 are even.
+
+If one sock is left alone, the number is odd. 1, 3, 5, 7 and 9 are odd.
+
+When you count, the numbers take turns: odd, even, odd, even.
+
+- **even**: makes pairs with none left over
+- **odd**: makes pairs with one left over
+
+Worked example:
+
+1. Is 7 odd or even? I take 7 socks.
+2. I make a pair, and another pair, and another pair. That is 6 socks.
+3. One sock has no partner.
+4. One is left over, so 7 is odd.
+
+Be careful: A big number is not always even. 9 is bigger than 8, but 9 is odd.
+
+Remember: No one alone: even. One alone: odd.
+
+- Which number is even? Options: 6 | 5 | 9. **Answer: 6**. Why: 6 makes three pairs, and none is left over.
+- You have 3 gloves. How many have no partner? Options: 1 | 0 | 2. **Answer: 1**. Why: Two gloves make a pair. One is left over, so 3 is odd.
+- (kept for the later remember check) What comes next? 2, 4, 6, 8 Options: 10 | 9 | 12. **Answer: 10**. Why: These are the even numbers. The next one is 10.
+
+### 1Bk2 Sort things into sets
+
+Small skills: look at each thing; choose one rule; put things that fit together; say your rule. Usual mistakes: changes the rule in the middle. Stands on: 1Bk1.
+
+Picture: {"type":"pics","v":"vs","items":[["Fruit",[["🍎","apple"],["🍌","banana"],["🍇","grapes"]]],["Not fruit",[["🚗","car"],["⚽","ball"],["🎩","hat"]]]]}
+
+A set is a group of things that belong together.
+
+To sort, you need a rule. The rule tells you what goes in the set.
+
+My rule can be: it is a fruit. An apple goes in. A car stays out.
+
+You can sort the same things again with a new rule, such as the colour or the size.
+
+- **set**: a group of things that belong together
+- **rule**: what tells you where each thing goes
+
+Worked example:
+
+1. I have a red ball, a red hat and a blue car.
+2. My rule is: it is red.
+3. The ball and the hat are red, so they go in the set.
+4. The car is blue, so it stays out.
+
+Be careful: Keep the same rule until you finish. If you change it, the set gets mixed up.
+
+Remember: One rule, one set.
+
+- The rule is: it is an animal. What goes in the set? Options: a cat | a chair | a cup. **Answer: a cat**. Why: A cat is an animal. A chair and a cup are not.
+- In a set there is a banana, a lemon and a picture of the Sun. What is the rule? Options: They are yellow. | They are fruit. | They are small.. **Answer: They are yellow.**. Why: All three are yellow. The Sun is not a fruit.
+- (kept for the later remember check) The rule is: it has wheels. What stays out? Options: a boat | a bus | a bike. **Answer: a boat**. Why: A bus and a bike have wheels. A boat does not.
+
+### 1Bk3 Read a Venn diagram
+
+Small skills: read the name of each circle; ask if the thing fits the first; ask if it fits the second; put it in the middle if it fits both. Usual mistakes: leaves the middle empty. Stands on: 1Bk2.
+
+Picture: labelled drawing: venn1
+
+A Venn diagram has two circles that cross. Each circle has its own rule.
+
+A thing that fits only one rule goes in that circle.
+
+A thing that fits both rules goes in the middle, where the circles cross.
+
+A thing that fits no rule stays outside the circles.
+
+- **both**: the one and the other
+- **diagram**: a drawing that shows how things fit together
+
+Worked example:
+
+1. One circle says: can fly. The other circle says: is an animal.
+2. A plane can fly, but it is not an animal. It goes in the first circle only.
+3. A dog is an animal, but it cannot fly. It goes in the second circle only.
+4. A bird can fly, and it is an animal. So it goes in the middle.
+
+Be careful: Do not put a bird in the picture twice. The middle is part of both circles.
+
+Remember: Fits both rules? Put it in the middle.
+
+- One circle says red. The other says fruit. Where does a red apple go? Options: in the middle | in red only | outside. **Answer: in the middle**. Why: It is red, and it is a fruit.
+- One circle says red. The other says fruit. Where does a banana go? Options: in fruit only | in the middle | in red only. **Answer: in fruit only**. Why: A banana is a fruit, but it is yellow.
+- (kept for the later remember check) One circle says red. The other says fruit. Where does a blue car go? Options: outside | in the middle | in fruit only. **Answer: outside**. Why: It is not red, and it is not a fruit.
+
+### 1Bk4 Make a good estimate
+
+Small skills: look, and do not count yet; think of ten; say a number that is close; count to check. Usual mistakes: says any number, or counts first. Stands on: 1N1, 1N5.
+
+Picture: {"type":"objects","n":12}
+
+Sometimes you want to know how many, but you do not need to count each one. You can estimate.
+
+To estimate is to look and say a number that is close. It is a careful guess.
+
+Think of ten first. Does it look like ten, fewer than ten, or more than ten?
+
+Then count, and see how close you were.
+
+- **estimate**: a careful guess that is close
+
+Worked example:
+
+1. I see some counters. I do not count them yet.
+2. I can see about ten, and a few more.
+3. I estimate 13.
+4. I count them now. There are 12. 13 is close to 12, so it was a good estimate.
+
+Be careful: An estimate does not have to be just right. It has to be close.
+
+Remember: Look, think of ten, say a number that is close.
+
+- There are 10 pencils in a pot. Which is the best estimate? Options: 9 | 2 | 50. **Answer: 9**. Why: 9 is very close to 10.
+- What do you do after you estimate? Options: count to check | hide the things | change your name. **Answer: count to check**. Why: Counting tells you how close you were.
+- (kept for the later remember check) Sam sees 19 beads. Which estimate is closest? Options: 20 | 10 | 5. **Answer: 20**. Why: 20 is only one more than 19.
+
+### 1Bk5 Count on and count back on a number line
+
+Small skills: find the first number; add means jump forwards; take away means jump back; say where you land. Usual mistakes: counts the first number as a jump. Stands on: 1A1, 1A3.
+
+Picture: labelled drawing: numline1
+
+A number line is a road of numbers. It goes up to the right and down to the left.
+
+To add, put your finger on the bigger number and jump forwards.
+
+To take away, put your finger on the first number and jump back.
+
+The number where you land is your answer.
+
+- **count on**: start at a number and go forwards
+- **count back**: start at a number and go backwards
+
+Worked example:
+
+1. 12 + 4. I put my finger on 12.
+2. I jump forwards 4 times: 13, 14, 15, 16. So 12 + 4 = 16.
+3. 9 − 3. I put my finger on 9.
+4. I jump back 3 times: 8, 7, 6. So 9 − 3 = 6.
+
+Be careful: Do not count the number where you start. The first jump takes you to the next number.
+
+Remember: Add: jump forwards. Take away: jump back.
+
+- Start at 14. Jump forwards 3. Where do you land? Options: 17 | 16 | 11. **Answer: 17**. Why: 15, 16, 17. So 14 + 3 = 17.
+- Start at 15. Jump back 2. Where do you land? Options: 13 | 14 | 17. **Answer: 13**. Why: 14, 13. So 15 − 2 = 13.
+- (kept for the later remember check) For 3 + 11, which number is it best to start at? Options: 11 | 3 | 1. **Answer: 11**. Why: Start at the bigger number. Then you make only 3 jumps.
+
+### 1Bk6 Sort with a Carroll diagram
+
+Small skills: read the two rules; answer yes or no to each; find the row; find the column. Usual mistakes: looks at only one rule. Stands on: 1Bk3.
+
+Picture: labelled drawing: carroll1
+
+A Carroll diagram is a box with four small boxes. It sorts with yes and no.
+
+The top says one rule, such as: red, and not red.
+
+The side says another rule, such as: a circle, and not a circle.
+
+Ask both questions. Then go down and across, and find the box.
+
+- **row**: goes across, from side to side
+- **column**: goes up and down
+
+Worked example:
+
+1. I have a red circle. Is it red? Yes. Is it a circle? Yes.
+2. So it goes in the box for red and circle.
+3. Now I have a blue circle. Is it red? No. Is it a circle? Yes.
+4. It goes in the box for not red and circle.
+
+Be careful: Ask both questions each time. One answer is not enough to find the box.
+
+Remember: Two questions, two answers, one box.
+
+- How many small boxes does our Carroll diagram have? Options: 4 | 2 | 10. **Answer: 4**. Why: Two rules with yes and no make four boxes.
+- Where does a red square go? Options: red, not a circle | red, circle | not red, circle. **Answer: red, not a circle**. Why: It is red, but a square is not a circle.
+- (kept for the later remember check) Where does a green triangle go? Options: not red, not a circle | red, circle | red, not a circle. **Answer: not red, not a circle**. Why: It is green, so not red. It is a triangle, so not a circle.
+
+### 1Bk7 Read a pictogram
+
+Small skills: read the title; read the key; count the pictures in a row; compare the rows. Usual mistakes: thinks the longest row has the biggest pictures. Stands on: 1N5.
+
+Picture: labelled drawing: pictogram1
+
+A pictogram shows how many with little pictures.
+
+Each row is about one thing. One picture means one child in our pictogram.
+
+Count the pictures in a row to find how many.
+
+The longest row has the most. The shortest row has the fewest.
+
+- **most**: the biggest number
+- **fewest**: the smallest number
+
+Worked example:
+
+1. I want to know how many children like apples.
+2. I find the row with the word apples.
+3. I count the smiley faces: 1, 2, 3, 4, 5.
+4. So 5 children like apples.
+
+Be careful: Draw all the pictures the same size, one under the other. Then you can compare the rows.
+
+Remember: Find the row. Count the pictures.
+
+- The dog row has 6 pictures. One picture is one child. How many children like dogs? Options: 6 | 1 | 5. **Answer: 6**. Why: Count the pictures: 6.
+- Cats have 4 pictures and fish have 2. How many more children like cats? Options: 2 | 6 | 4. **Answer: 2**. Why: 4 − 2 = 2.
+- (kept for the later remember check) Which row shows the fewest? Options: the shortest row | the longest row | the first row. **Answer: the shortest row**. Why: Fewest means the smallest number of pictures.
+
+### 1Bk8 Use lists, tables and block graphs
+
+Small skills: write a list; count and put the numbers in a table; build one block for each; read the tallest and the shortest. Usual mistakes: starts the blocks at different heights. Stands on: 1Bk7.
+
+Picture: labelled drawing: blockgraph1
+
+A list is words one under the other. You write a list before you go to the shop.
+
+A table has rows and columns. It keeps words and numbers tidy.
+
+A block graph shows the numbers as towers. One block means one.
+
+The tallest tower shows the most.
+
+- **list**: words or things written one under the other
+- **block graph**: a picture with one block for each thing
+
+Worked example:
+
+1. Some children choose the colour they like best.
+2. I write the numbers in a table: red 5, blue 3, green 2, yellow 4.
+3. I build a tower for each colour. Red has 5 blocks.
+4. Red is the tallest tower, so most children chose red.
+
+Be careful: All the towers must start on the same line. If not, you cannot compare them.
+
+Remember: One block for each one. The tallest tower is the most.
+
+- Bus has 4 blocks, and car has 7 blocks. Which has more? Options: car | bus | they are the same. **Answer: car**. Why: 7 is more than 4, so the car tower is taller.
+- What do you write before you go to the shop? Options: a list | a tower | a circle. **Answer: a list**. Why: A list helps you to remember what to buy.
+- (kept for the later remember check) Look at the picture. How many children chose blue? Options: 3 | 5 | 2. **Answer: 3**. Why: The blue tower has 3 blocks.
+
+### 1Bk9 Find the next one in a pattern
+
+Small skills: say the pattern aloud; find the part that comes again; point to the last one; say what comes next. Usual mistakes: looks only at the last shape. Stands on: 1N3.
+
+Picture: {"type":"pics","v":"row","items":[["🔴","red"],["🔵","blue"],["🔴","red"],["🔵","blue"],["🔴","red"]]}
+
+A pattern is something that comes again and again in the same order.
+
+Say it aloud: red, blue, red, blue, red. Can you hear it?
+
+The part that comes again is: red, blue.
+
+When you know that part, you know what comes next.
+
+- **pattern**: something that comes again in the same order
+- **repeat**: do or say again
+
+Worked example:
+
+1. Star, star, moon, star, star, moon, star, star. What comes next?
+2. I say it aloud. The part that comes again is: star, star, moon.
+3. At the end I see star, star.
+4. So the next one is the moon.
+
+Be careful: Do not look only at the last one. Look for the whole part that comes again.
+
+Remember: Say it aloud, and find the part that comes again.
+
+- Clap, stamp, clap, stamp, clap. What comes next? Options: stamp | clap | jump. **Answer: stamp**. Why: The part that comes again is: clap, stamp.
+- Circle, circle, square, circle, circle. What comes next? Options: square | circle | triangle. **Answer: square**. Why: After two circles comes a square.
+- (kept for the later remember check) Which one goes in a pattern? Options: big, small, big, small | big, red, dog, cup | one, tree, blue, six. **Answer: big, small, big, small**. Why: Big, small comes again in the same order.
+
+## English from my book
+
+### 1Bk10 Make compound words
+
+Small skills: look at the two pictures; say each word; push the words together; say the new word. Usual mistakes: leaves a space in the middle. Stands on: 1R5.
+
+Picture: {"type":"pics","v":"steps","items":[["☀️","sun"],["🌸","flower"],["🌻","sunflower"]]}
+
+Sometimes two small words join and make a new word. We call it a compound word.
+
+Sun and flower make sunflower. Rain and bow make rainbow.
+
+The two words stand together with no space.
+
+If a word looks long, look for two small words that you know.
+
+- **compound word**: a word made of two words
+
+Worked example:
+
+1. I see the word football. It looks long.
+2. I find two small words in it: foot and ball.
+3. I read them one after the other: foot, ball.
+4. Now I say them together: football!
+
+Be careful: Write no space between the two words. Write starfish, not star fish.
+
+Remember: Two small words, one new word.
+
+- What do rain and coat make? Options: raincoat | rainbow | coat rain. **Answer: raincoat**. Why: Push rain and coat together.
+- Which two words are in snowman? Options: snow and man | now and me | son and man. **Answer: snow and man**. Why: Snow comes first, and then man.
+- (kept for the later remember check) Which one is a compound word? Options: toothbrush | yellow | rabbit. **Answer: toothbrush**. Why: Tooth and brush are two words that you can say alone.
+
+### 1Bk11 Tell about a day out
+
+Small skills: say where and when; use first, next and at the end; use words for the past; tell how you felt. Usual mistakes: tells the end before the start. Stands on: 1W2.
+
+Picture: {"type":"pics","v":"steps","items":[["🚌","first: we took a bus"],["🎡","next: we rode a big wheel"],["🍦","then: we had ice cream"],["😴","at the end: I fell asleep"]]}
+
+When you tell people about something that you did, it is called a recount.
+
+Start with who, where and when. On Friday, I went to the park with Dad.
+
+Then tell things in the order that they happened. Use first, next, then and at the end.
+
+It is finished, so use past words: I went, I saw, I played, I had.
+
+- **recount**: a true story about something that you did
+- **past**: the time before now
+
+Worked example:
+
+1. Where and when? On Saturday, we went to the sea.
+2. First, we made a sandcastle.
+3. Next, a big wave came and washed it away!
+4. At the end, we laughed and went home. I felt happy.
+
+Be careful: Do not write I go to the park yesterday. Yesterday is past, so write I went.
+
+Remember: Who, where, when. Then first, next, then, at the end.
+
+- Which sentence is about the past? Options: I went to the zoo. | I go to the zoo. | I will go to the zoo.. **Answer: I went to the zoo.**. Why: Went tells us that it is finished.
+- Which word starts a recount best? Options: First | Then | At the end. **Answer: First**. Why: First tells what happened at the start.
+- (kept for the later remember check) Yesterday I ____ a camel. Which word fits? Options: saw | see | sees. **Answer: saw**. Why: Yesterday is past, so we say saw.
+
+### 1Bk12 Write a postcard
+
+Small skills: write the name with Dear; tell one or two things; say goodbye; write your own name. Usual mistakes: forgets to say who wrote it. Stands on: 1Bk11, 1G3.
+
+Picture: labelled drawing: postcard
+
+A postcard is a card with a picture on one side. You send it when you are away.
+
+Start with Dear and the name: Dear Grandma,
+
+Then tell one or two things. We are at the beach. I found a pink shell!
+
+End with Love from, and your name. On the right, write the address.
+
+- **address**: where a person lives, so that the card can get there
+- **postcard**: a card that you can send with no envelope
+
+Worked example:
+
+1. Dear Omar,
+2. We are in the mountains. It is very cold! Today I made a snowman.
+3. Love from Sara
+4. I forgot something, so I write P.S. The snowman has your hat!
+
+Be careful: There is not much room, so write short sentences. Tell the best thing first.
+
+Remember: Dear, my news, love from, my name.
+
+- How does a postcard start? Options: Dear Grandma, | Love from Sara | Once upon a time. **Answer: Dear Grandma,**. Why: Dear and a name say who the card is for.
+- Why do we write the address? Options: so that it gets to the right home | to make it pretty | to say how we feel. **Answer: so that it gets to the right home**. Why: The address tells the postman where to go.
+- (kept for the later remember check) What does P.S. let you do? Options: add one more thing at the end | start the card | draw a picture. **Answer: add one more thing at the end**. Why: You write P.S. after your name when you forgot something.
+
+### 1Bk13 Ask with question words
+
+Small skills: think about what you want to know; choose the question word; put it first; end with a question mark. Usual mistakes: mixes up who and where. Stands on: 1G3, 1L1.
+
+Picture: {"type":"pics","v":"row","items":[["👤","who"],["🏠","where"],["🕒","when"],["🎁","what"],["🤔","why"]]}
+
+Question words help you to find out things.
+
+Who asks about a person. Where asks about a place. When asks about a time.
+
+What asks about a thing. Why asks for a reason.
+
+The question word goes first, and the question mark goes last.
+
+- **reason**: what tells you why
+
+Worked example:
+
+1. I want to know about a person. I ask: Who is at the door?
+2. I want to know about a place. I ask: Where is my shoe?
+3. I want to know about a time. I ask: When is lunch?
+4. I want a reason. I ask: Why is the baby crying?
+
+Be careful: Who is for people. Where is for places. They look a little alike, so read slowly.
+
+Remember: Who: person. Where: place. When: time. Why: reason.
+
+- ____ is my bag? It is under the bed. Which word fits? Options: Where | Who | When. **Answer: Where**. Why: Under the bed is a place.
+- ____ made this cake? Grandpa made it. Which word fits? Options: Who | When | Where. **Answer: Who**. Why: Grandpa is a person.
+- (kept for the later remember check) What goes at the end of a question? Options: a question mark | a full stop | nothing. **Answer: a question mark**. Why: A question mark shows that you are asking.
+
+### 1Bk14 Hear and write words that rhyme
+
+Small skills: say the two words; listen to the end; keep the end the same; change the first sound. Usual mistakes: listens to the start of the word. Stands on: 1R2, 1H1.
+
+Picture: {"type":"pics","v":"row","items":[["🐱","cat"],["🎩","hat"],["🦇","bat"]]}
+
+Words rhyme when they sound the same at the end. Cat, hat and bat rhyme.
+
+Many words that rhyme have the same letters at the end. Look at cat, hat and bat.
+
+To make a new rhyme, keep the end and change the first sound.
+
+Poems and songs like to put rhymes at the end of a line.
+
+- **rhyme**: sounds the same at the end
+
+Worked example:
+
+1. I want a word that rhymes with dog.
+2. I keep the end of dog, and I change the start.
+3. I try frog. I try log.
+4. Dog, frog and log all rhyme.
+
+Be careful: Dog and door start the same, but they do not rhyme. Listen to the end.
+
+Remember: Same end, new start.
+
+- Which word rhymes with king? Options: ring | kind | queen. **Answer: ring**. Why: King and ring end the same way.
+- Which word rhymes with bed? Options: red | bad | bell. **Answer: red**. Why: Bed and red sound the same at the end.
+- (kept for the later remember check) The frog sat on a ____. Which word rhymes with frog? Options: log | lake | leaf. **Answer: log**. Why: Frog and log sound the same at the end.
+
+### 1Bk15 Choose a, an or the
+
+Small skills: listen to the first sound; a before most sounds; an before a, e, i, o, u sounds; the for the one that we know. Usual mistakes: says a apple. Stands on: 1G2.
+
+Picture: {"type":"pics","v":"vs","items":[["a",[["🍌","a banana"],["🐶","a dog"]]],["an",[["🍎","an apple"],["🥚","an egg"]]]]}
+
+A, an and the are little words that stand before a name of a thing.
+
+Say a for one of many things: a dog, a cup, a tree.
+
+Say an if the next word starts with the sound of a, e, i, o or u: an apple, an egg, an orange.
+
+Say the when we both know which one: The dog in our garden is asleep.
+
+- **vowels**: the letters a, e, i, o and u
+
+Worked example:
+
+1. I see one elephant. Is it a or an?
+2. Elephant starts with e. So I say an elephant.
+3. It is big: a big elephant. Now the next word is big, and it starts with b. So I say a.
+4. We saw it before, so now I say: the elephant is hungry.
+
+Be careful: Do not say a apple. It is hard to say. Say an apple.
+
+Remember: An before a, e, i, o, u. A before the others. The for the one that we know.
+
+- I ate ____ orange. Which word fits? Options: an | a | on. **Answer: an**. Why: Orange starts with o, so we say an.
+- She has ____ kite. Which word fits? Options: a | an | and. **Answer: a**. Why: Kite starts with k, so we say a.
+- (kept for the later remember check) Look at ____ Sun. Which word fits? Options: the | an | a. **Answer: the**. Why: There is one Sun, and we all know it.
+
+### 1Bk16 Follow and write instructions
+
+Small skills: say what you will make; list what you need; number the steps; start each step with a doing word. Usual mistakes: puts the steps in the wrong order. Stands on: 1W1, 1W2.
+
+Picture: {"type":"pics","v":"steps","items":[["🍞","take the bread"],["🧈","spread the butter"],["🧀","put the cheese on top"],["😋","eat it"]]}
+
+Instructions tell you how to do something. A recipe is one kind.
+
+First comes a title that says what you will make. Then comes a list of what you need.
+
+Then come the steps, with numbers: 1, 2, 3.
+
+Each step starts with a doing word: cut, mix, stick, put.
+
+- **instructions**: words that tell you how to do something
+- **recipe**: instructions for making food
+
+Worked example:
+
+1. How to make a paper hat. You need paper and tape.
+2. 1. Fold the paper in half.
+3. 2. Fold the top corners to the middle.
+4. 3. Turn up the edge. 4. Put on the hat!
+
+Be careful: Read the steps in order. If you do step 3 before step 1, it will not work.
+
+Remember: Title, what you need, steps in order.
+
+- Which one is an instruction? Options: Mix the paint. | I like paint. | The paint was red.. **Answer: Mix the paint.**. Why: It starts with a doing word, and it tells you what to do.
+- Why do the steps have numbers? Options: to show the order | to make it longer | to count the words. **Answer: to show the order**. Why: You do step 1 first, then step 2.
+- (kept for the later remember check) How do you plant a seed? What is the first step? Options: Put soil in the pot. | Water the seed. | Wait for the flower.. **Answer: Put soil in the pot.**. Why: The pot needs soil before the seed goes in.
+
+### 1Bk17 Read signs around you
+
+Small skills: look at the picture; look at the colour; read the word; say what to do. Usual mistakes: looks at the picture and does not think what to do. Stands on: 1C1.
+
+Picture: {"type":"pics","v":"row","items":[["🛑","stop"],["🚭","no smoking"],["♿","for wheelchairs"],["♻️","recycle here"]]}
+
+A sign tells you something quickly. It has a picture, one or two words, or both.
+
+Some signs tell you what to do. Stop! Wash your hands.
+
+Some signs tell you what not to do. A red circle with a line often means: do not do this.
+
+Some signs show you the way: toilets, exit, lift.
+
+- **sign**: a picture or words that tell people something
+- **exit**: the way out
+
+Worked example:
+
+1. I see a sign with a red circle and a line. In it is an ice cream.
+2. The line means no.
+3. The picture is an ice cream.
+4. So the sign says: no ice cream in here.
+
+Be careful: A sign must be quick to read. If you make one, use a big picture and few words.
+
+Remember: Picture, colour, word. Then do what it says.
+
+- What does an exit sign show you? Options: the way out | the way to eat | a place to sleep. **Answer: the way out**. Why: Exit means the way out.
+- A sign shows a dog with a red line on it. What does it say? Options: No dogs here | Dogs live here | Dogs are red. **Answer: No dogs here**. Why: A red line means that you must not.
+- (kept for the later remember check) Which words are best on a sign? Options: Please be quiet | Once upon a time there was a dog | I like my school very much. **Answer: Please be quiet**. Why: A sign needs few words, and tells you what to do.
+
+### 1Bk18 Make up a story place
+
+Small skills: choose a place that is not real; say what you see; say what you hear; let something happen there. Usual mistakes: tells the story with no place. Stands on: 1C2, 1W2.
+
+Picture: {"type":"pics","v":"row","items":[["🐉","a dragon"],["🏰","a castle"],["🌈","a rainbow bridge"],["⭐","a star to catch"]]}
+
+The place where a story happens is called the setting.
+
+Some stories happen in a real place, like a home or a park.
+
+Other stories happen in a place that is not real, like a land of dragons. These are fantasy stories.
+
+Tell what you can see, hear and smell there. Then the reader can see it too.
+
+- **setting**: the place where a story happens
+- **fantasy**: about things that cannot be real
+
+Worked example:
+
+1. My place is an island made of cake.
+2. I can see chocolate hills and a river of milk.
+3. I can hear the jelly fish sing.
+4. One day, a hungry giant came to the island. Now my story can start!
+
+Be careful: Do not write only It was nice. Tell what is there, so that we can see it.
+
+Remember: Where am I? What do I see and hear? What happens?
+
+- Which place is a fantasy place? Options: a city on a cloud | a school | a shop. **Answer: a city on a cloud**. Why: Nobody can build a city on a cloud.
+- What is the setting of a story? Options: where it happens | who wrote it | the last page. **Answer: where it happens**. Why: The setting is the place.
+- (kept for the later remember check) Which sentence helps us to see the place? Options: Tall blue trees touched the two moons. | It was good. | He went there.. **Answer: Tall blue trees touched the two moons.**. Why: It tells us the size, the colour and what is there.
+
+### 1Bk19 Find your way in an information book
+
+Small skills: look at the cover; read the contents page; find the page number; look at the photos and the labels. Usual mistakes: starts at page one each time. Stands on: 1C5, 1H4.
+
+Picture: labelled drawing: contents1
+
+Some books tell stories. Other books tell you true things about the world. We call them information books.
+
+The cover shows what the book is about. It has the title and the name of the writer.
+
+The contents page is near the front. It shows what is in the book and on which page.
+
+Photos, labels and captions help you to understand. A caption is a short line under a picture.
+
+- **information**: true things that you can find out
+- **contents page**: the page that shows what is in the book
+- **caption**: a short line that tells about a picture
+
+Worked example:
+
+1. I have a book about animals. I want to read about owls.
+2. I open the contents page and look for the word owls.
+3. It says owls, and the number 8.
+4. So I turn to page 8. There is an owl!
+
+Be careful: You do not need to read an information book from start to end. Go to the page that you need.
+
+Remember: Cover, contents, page number.
+
+- The contents page says: Penguins 12. Where do you read about penguins? Options: on page 12 | on page 1 | on the cover. **Answer: on page 12**. Why: The number shows the page.
+- Which one is an information book? Options: All About Sharks | The Magic Shoe | Princess Pia and the Dragon. **Answer: All About Sharks**. Why: It tells true things about sharks.
+- (kept for the later remember check) What is a caption? Options: a short line about a picture | the name of the writer | the last page. **Answer: a short line about a picture**. Why: It stands by the picture, and tells you what you see.
+
+### 1Bk20 Use a dictionary
+
+Small skills: say the first letter; think where it comes in the alphabet; find that page; read what the word means. Usual mistakes: turns the pages from the start each time. Stands on: 1H4.
+
+Picture: {"type":"pics","v":"steps","items":[["🔤","first letter"],["📖","find the page"],["👀","find the word"],["💡","read what it means"]]}
+
+A dictionary is a book of words. It tells you what a word means and how to spell it.
+
+The words stand in the order of the alphabet: a, b, c, d.
+
+Ant is near the front. Zebra is near the back. Monkey is in the middle.
+
+Some dictionaries have pictures too.
+
+- **dictionary**: a book that tells what words mean
+- **alphabet**: all the letters in order, from a to z
+
+Worked example:
+
+1. I want to find the word nest. It starts with n.
+2. N is near the middle of the alphabet, so I open the book in the middle.
+3. I see words with m. N comes after m, so I turn on.
+4. Here it is. Nest: a home that a bird makes.
+
+Be careful: Look at the first letter of the word, not the last one.
+
+Remember: First letter, right page, find the word.
+
+- Which word comes first in a dictionary? Options: apple | cat | moon. **Answer: apple**. Why: A is the first letter of the alphabet.
+- Where do you find the word zoo? Options: near the back | near the front | in the middle. **Answer: near the back**. Why: Z is the last letter of the alphabet.
+- (kept for the later remember check) What does a dictionary tell you? Options: what a word means | what time it is | how a story ends. **Answer: what a word means**. Why: It tells you the meaning and the spelling.
+
+### 1Bk21 Write a fact file
+
+Small skills: choose one animal; find true facts; write a short sentence for each heading; draw and label it. Usual mistakes: writes what they like and not what is true. Stands on: 1Bk19, 1W1.
+
+Picture: labelled drawing: factfile
+
+A fact file is a page of true things about one animal, one place or one person.
+
+A fact is something that is true and that you can check.
+
+Use small titles, called headings: What it looks like. Where it lives. What it eats.
+
+Write one or two short sentences under each heading. Add a picture with labels.
+
+- **fact**: something that is true
+- **heading**: a small title over a part of a page
+
+Worked example:
+
+1. My fact file is about penguins.
+2. What they look like: penguins are black and white birds.
+3. What they eat: penguins eat fish.
+4. What they can do: penguins cannot fly, but they swim very well.
+
+Be careful: Penguins are the best is not a fact. It is only what I think.
+
+Remember: Headings, short true sentences, a picture with labels.
+
+- Which one is a fact? Options: Owls have big eyes. | Owls are the best birds. | I want an owl.. **Answer: Owls have big eyes.**. Why: You can look and check that owls have big eyes.
+- Under which heading do you write: Camels eat plants? Options: What they eat | Where they live | What they look like. **Answer: What they eat**. Why: The sentence tells about food.
+- (kept for the later remember check) What do labels do? Options: They name the parts of a picture. | They end the story. | They tell a joke.. **Answer: They name the parts of a picture.**. Why: A label can say beak, wing or foot.
+
+### 1Bk22 Give a reason with because
+
+Small skills: say what happens; ask why; put because in the middle; say the reason. Usual mistakes: stops after because. Stands on: 1G2.
+
+Picture: {"type":"pics","v":"steps","items":[["☂️","I took an umbrella"],["❓","why?"],["🌧️","because it was raining"]]}
+
+Because is a joining word. It joins what happens and why it happens.
+
+I am happy because it is my birthday. The first part says what. The second part says why.
+
+Ask yourself: why? Your answer comes after because.
+
+We use and to add one more thing. We use because to give a reason.
+
+- **because**: a word that brings the reason
+
+Worked example:
+
+1. The cat is wet. Why?
+2. It was out in the rain.
+3. I join them with because.
+4. The cat is wet because it was out in the rain.
+
+Be careful: Do not stop after because. The reader is waiting for the reason.
+
+Remember: What happened, because, why it happened.
+
+- I wear a coat because ____ . Which ending fits? Options: it is cold | it is blue tea | I have a cat. **Answer: it is cold**. Why: The cold is the reason for the coat.
+- She is tired ____ she ran fast. Which word fits? Options: because | but | or. **Answer: because**. Why: Running fast is the reason.
+- (kept for the later remember check) Which part tells the reason? The plant died because nobody watered it. Options: nobody watered it | the plant died | the plant. **Answer: nobody watered it**. Why: The reason comes after because.
+
+### 1Bk23 Write a shape poem about the weather
+
+Small skills: choose the weather; think how it looks, sounds and feels; choose strong words; write them in the shape. Usual mistakes: writes a story and not a poem. Stands on: 1Bk14, 1Ge6.
+
+Picture: labelled drawing: shapepoem
+
+A shape poem is a poem that looks like the thing it is about.
+
+A poem about rain can fall down the page like drops. A poem about the Sun can go round in a ring.
+
+Think with your senses. What do you see? What do you hear? How does it feel?
+
+Use words that sound like the weather: drip, drop, splash, whoosh, boom!
+
+- **shape poem**: a poem that makes a picture with its words
+- **senses**: seeing, hearing, touching, tasting and smelling
+
+Worked example:
+
+1. My poem is about the wind.
+2. What do I hear? Whoosh!
+3. What do I see? Leaves dance, and hats fly.
+4. I write the words in a long line that goes round and round, like the wind.
+
+Be careful: A poem does not need long sentences. A few strong words are enough.
+
+Remember: Look, listen, feel. Then write the words in the shape.
+
+- Which words are best for a poem about a storm? Options: Boom! Crash! Flash! | It was a day. | I have a storm.. **Answer: Boom! Crash! Flash!**. Why: They sound and look like thunder and lightning.
+- What does a shape poem about a snowman look like? Options: a snowman | a bus | a long list. **Answer: a snowman**. Why: The words make the shape of the thing.
+- (kept for the later remember check) Which word sounds like rain? Options: drip | roar | crunch. **Answer: drip**. Why: Drip, drip is the sound of drops.
+
+## Science from my book
+
+### 1Bk24 Tell if something is alive
+
+Small skills: ask if it grows; ask if it feeds; ask if it has young; say alive or not alive. Usual mistakes: thinks that a toy that moves is alive. Stands on: nothing earlier.
+
+Picture: {"type":"pics","v":"vs","items":[["Alive",[["🐶","dog"],["🌳","tree"],["🐦","bird"]]],["Not alive",[["🧸","teddy"],["🪨","stone"],["🚗","car"]]]]}
+
+Animals and plants are living things. They are alive.
+
+Living things grow. A puppy grows into a dog. A seed grows into a plant.
+
+Living things need food and water, and they can have young.
+
+A stone, a cup and a teddy are not alive. They do not grow and they do not eat.
+
+- **alive**: living
+- **young**: the babies of an animal
+
+Worked example:
+
+1. Is a tree alive?
+2. It does not walk or talk.
+3. But it grows, it needs water, and it makes seeds for new trees.
+4. So a tree is alive.
+
+Be careful: A toy car can move, but it is not alive. It cannot grow or eat.
+
+Remember: It grows, it feeds, it has young: it is alive.
+
+- Which one is alive? Options: a flower | a spoon | a shoe. **Answer: a flower**. Why: A flower grows and needs water.
+- Why is a teddy not alive? Options: It does not grow or eat. | It is soft. | It is brown.. **Answer: It does not grow or eat.**. Why: Living things grow and need food.
+- (kept for the later remember check) What does a kitten do because it is alive? Options: It grows into a cat. | It turns into a stone. | It stays the same for ever.. **Answer: It grows into a cat.**. Why: Living things grow.
+
+### 1Bk25 Find out why plants need light
+
+Small skills: look at a plant by a window; look at a plant in the dark; compare the leaves; say what light does. Usual mistakes: thinks plants eat soil. Stands on: 1Sc3, 1Bk24.
+
+Picture: {"type":"pics","v":"vs","items":[["In the light",[["🌿","green"],["💪","strong"]]],["In the dark",[["🥀","weak"],["🟡","yellow"]]]]}
+
+Plants need light to live and grow. The light comes from the Sun.
+
+A plant uses light to make its own food in its leaves.
+
+A plant in the light has green leaves and a strong stem.
+
+A plant that stays in the dark gets weak and yellow. If it stays there too long, it dies.
+
+- **stem**: the part that holds the plant up
+
+Worked example:
+
+1. I put one plant by the window, and one in a dark cupboard.
+2. I give the same water to both of them.
+3. After two weeks, I look. The plant by the window is green and strong.
+4. The plant in the cupboard is yellow and weak. So plants need light.
+
+Be careful: Plants do not eat soil. They make their food in their leaves with light.
+
+Remember: Light helps a plant to grow green and strong.
+
+- Where does a plant grow best? Options: by a sunny window | in a dark box | under the bed. **Answer: by a sunny window**. Why: There is light by the window.
+- What colour do leaves get in the dark? Options: yellow | blue | dark green. **Answer: yellow**. Why: With no light the leaves lose their green colour.
+- (kept for the later remember check) Where does a plant make its food? Options: in its leaves | in its flowers | in the pot. **Answer: in its leaves**. Why: The leaves catch the light.
+
+### 1Bk26 Find out why plants need water
+
+Small skills: feel the soil; look at the leaves; water the plant; look again later. Usual mistakes: thinks more water is always better. Stands on: 1Bk25.
+
+Picture: {"type":"pics","v":"steps","items":[["🥀","dry plant"],["💧","water it"],["🌱","roots take in water"],["🌷","it stands up again"]]}
+
+Plants need water to live. They drink with their roots.
+
+The roots are under the soil. They take in water, and the water goes up the stem to the leaves.
+
+A plant with no water gets soft and hangs down. We say that it wilts.
+
+Too much water is bad too. Then the roots cannot get air.
+
+- **roots**: the parts under the soil that take in water
+- **wilt**: get soft and hang down
+
+Worked example:
+
+1. My plant hangs its head. What is wrong?
+2. I touch the soil. It is very dry.
+3. I give the plant some water, and I wait.
+4. After some hours it stands up again. It needed water.
+
+Be careful: Do not fill the pot with water every hour. Touch the soil first. Is it dry?
+
+Remember: Roots drink. The water goes up to the leaves.
+
+- Which part takes in water? Options: the roots | the flower | the leaves. **Answer: the roots**. Why: The roots are in the soil, where the water is.
+- What does a plant do with no water? Options: It wilts. | It sings. | It grows faster.. **Answer: It wilts.**. Why: It gets soft and hangs down.
+- (kept for the later remember check) What do you do before you water a plant? Options: touch the soil | cut the roots | paint the pot. **Answer: touch the soil**. Why: Dry soil means that the plant needs water.
+
+### 1Bk27 Find where sounds come from
+
+Small skills: be quiet and listen; ask what made the sound; look for what moves; name the sound source. Usual mistakes: thinks that sound comes from the ear. Stands on: 1Sc8.
+
+Picture: {"type":"pics","v":"row","items":[["🥁","drum"],["🐕","dog"],["🔔","bell"],["⏰","alarm clock"]]}
+
+The world is full of sounds. A thing that makes a sound is called a sound source.
+
+A dog barks. A bell rings. A baby cries. They are all sound sources.
+
+When something makes a sound, a part of it shakes very fast.
+
+Put your hand on your throat and hum. Can you feel it shake?
+
+- **sound source**: a thing that makes a sound
+- **shake**: move fast from side to side
+
+Worked example:
+
+1. I close my eyes and listen for one minute.
+2. I hear tick, tock. The sound source is a clock.
+3. I hear woof! The sound source is a dog.
+4. I hear brrrm. The sound source is a car in the street.
+
+Be careful: Your ears do not make the sound. They catch it.
+
+Remember: Every sound has a source. Listen and find it.
+
+- You hear a ring at the door. What is the sound source? Options: the bell | the door mat | your ear. **Answer: the bell**. Why: The bell makes the sound.
+- How do you make a sound with a drum? Options: hit it | look at it | paint it. **Answer: hit it**. Why: When you hit it, the skin shakes.
+- (kept for the later remember check) What do you feel on your throat when you hum? Options: It shakes. | It gets wet. | It gets cold.. **Answer: It shakes.**. Why: A part inside you shakes and makes the sound.
+
+### 1Bk28 Tell loud sounds from quiet sounds
+
+Small skills: listen to the sound; say loud or quiet; put sounds in order; make the same thing louder and quieter. Usual mistakes: mixes up loud and high. Stands on: 1Bk27.
+
+Picture: {"type":"pics","v":"vs","items":[["Loud",[["🚒","fire engine"],["🦁","lion"]]],["Quiet",[["🍃","leaves"],["🐭","mouse"]]]]}
+
+Some sounds are loud. A fire engine is loud, so that all people hear it and move.
+
+Some sounds are quiet. Leaves in the wind are quiet.
+
+You can change a sound. Hit a drum hard, and it is loud. Tap it softly, and it is quiet.
+
+Very loud sounds can hurt your ears. Cover your ears or go away from them.
+
+- **loud**: easy to hear, even from far away
+- **quiet**: hard to hear
+
+Worked example:
+
+1. I have a drum. First I tap it with one finger.
+2. The sound is quiet.
+3. Then I hit it with my whole hand.
+4. The sound is loud. A harder hit makes a louder sound.
+
+Be careful: Loud is not the same as high. A mouse makes a high sound, but it is quiet.
+
+Remember: Hit hard: loud. Tap softly: quiet.
+
+- Which sound is the loudest? Options: a plane taking off | a clock | a whisper. **Answer: a plane taking off**. Why: You can hear a plane from very far away.
+- How do you make a drum quieter? Options: tap it softly | hit it harder | hit it with a big stick. **Answer: tap it softly**. Why: A soft tap makes a quiet sound.
+- (kept for the later remember check) What do you do near a very loud sound? Options: cover your ears | go closer | shout at it. **Answer: cover your ears**. Why: Very loud sounds can hurt your ears.
+
+### 1Bk29 Find out how sound changes far away
+
+Small skills: stand near and listen; take ten steps back; listen again; say what changed. Usual mistakes: thinks the sound stops at the wall. Stands on: 1Bk28.
+
+Picture: {"type":"pics","v":"steps","items":[["🔔","the bell rings"],["👂","near: loud"],["🚶","walk away"],["👂","far: quiet"]]}
+
+A sound moves out from its source, all around, like rings on water.
+
+When you stand near the source, the sound is loud.
+
+When you go far away, the same sound gets quieter. If you go very far, you cannot hear it.
+
+Sound can go through air, through water, and through a door or a wall.
+
+- **near**: not far
+- **far**: a long way away
+
+Worked example:
+
+1. My friend rings a bell. I stand next to the bell. It is loud!
+2. I walk ten steps away. It is quieter.
+3. I walk to the end of the field. I can only just hear it.
+4. The bell did not change. I moved away from it.
+
+Be careful: The bell does not get weaker when you walk away. The sound is quieter for you because you are far.
+
+Remember: Near: louder. Far: quieter.
+
+- Where is a radio loudest? Options: next to it | in the next room | at the end of the street. **Answer: next to it**. Why: Near the source, the sound is loud.
+- You hear a siren get louder and louder. What does the car do? Options: It comes nearer. | It goes away. | It stops for ever.. **Answer: It comes nearer.**. Why: Near sounds are louder.
+- (kept for the later remember check) Can you hear somebody knock on a closed door? Options: Yes, sound goes through the door. | No, a door stops every sound. | Only at night. **Answer: Yes, sound goes through the door.**. Why: Sound can move through wood.
+
+### 1Bk30 Change the shape of materials
+
+Small skills: press it; bend it; stretch it; twist it; see if it goes back. Usual mistakes: thinks a new shape is a new material. Stands on: 1Sc11, 1Sc12.
+
+Picture: {"type":"pics","v":"row","items":[["👇","press"],["↪️","bend"],["↔️","stretch"],["🌀","twist"]]}
+
+You can change the shape of some materials with your hands.
+
+Press clay, and it gets flat. Bend a wire, and it stays bent. Stretch a rubber band, and it gets long. Twist a towel, and the water comes out.
+
+Some things go back to their old shape. A sponge and a rubber band do.
+
+Some things stay in the new shape. Clay does.
+
+- **stretch**: pull to make longer
+- **twist**: turn the two ends in different ways
+
+Worked example:
+
+1. I have a ball of clay. I roll it, and it turns into a long snake.
+2. I press it, and it is flat like a coin.
+3. It is still clay. Only the shape is new.
+4. Now I try a stone. I press and I pull, but the stone does not change.
+
+Be careful: A flat piece of clay is still clay. A new shape is not a new material.
+
+Remember: Press, bend, stretch, twist. What happens?
+
+- What happens when you pull a rubber band? Options: It gets longer. | It turns into wood. | It gets heavier.. **Answer: It gets longer.**. Why: Rubber stretches.
+- Which one can you bend with your hands? Options: a wire | a brick | a glass cup. **Answer: a wire**. Why: A thin wire bends. A brick does not.
+- (kept for the later remember check) You press a sponge and let go. What happens? Options: It goes back to its old shape. | It stays flat for ever. | It turns to water.. **Answer: It goes back to its old shape.**. Why: A sponge is springy.
+
+### 1Bk31 Know our planet Earth
+
+Small skills: look at a globe; blue is water; green and brown is land; say what shape it is. Usual mistakes: thinks the Earth is flat. Stands on: 1Ge3, 1Ge4.
+
+Picture: labelled drawing: spheres
+
+We live on a planet. Its name is Earth.
+
+The Earth is round like a ball. From space, it looks blue, white, green and brown.
+
+The blue is water. There is much more water than land. The white is clouds and ice.
+
+People, animals and plants live here because there is air, water and light.
+
+- **planet**: a big round world that goes round the Sun
+- **globe**: a ball that shows the Earth
+
+Worked example:
+
+1. I hold a globe. It is round, like the Earth.
+2. I turn it slowly. I see a lot of blue. That is the sea.
+3. I see green and brown. That is land.
+4. I find the place where I live, and I put my finger on it.
+
+Be careful: The ground looks flat because the Earth is very, very big. But it is round.
+
+Remember: The Earth is a big round ball of rock, with water, land and air.
+
+- What shape is the Earth? Options: round like a ball | flat like a plate | like a box. **Answer: round like a ball**. Why: Photos from space show a ball.
+- What is the blue part on a globe? Options: water | grass | the sky. **Answer: water**. Why: The blue parts are the seas and the oceans.
+- (kept for the later remember check) Is there more water or more land on the Earth? Options: more water | more land | the same. **Answer: more water**. Why: Most of the Earth is under water.
+
+### 1Bk32 Feel the heat and light of the Sun
+
+Small skills: stand in the Sun with a grown-up; stand in the shade; compare how it feels; keep safe. Usual mistakes: looks at the Sun. Stands on: 1Bk31, 1Sc13.
+
+Picture: {"type":"pics","v":"row","items":[["🌞","light"],["🔥","heat"],["🧢","hat"],["🧴","sun cream"],["🕶️","sunglasses"]]}
+
+The Sun is a star. It is very big, very hot and very far away.
+
+The Sun gives us light. When our side of the Earth turns to the Sun, it is day.
+
+The Sun gives us heat too. A stone in the Sun gets warm. A stone in the shade stays cool.
+
+Without the Sun, the Earth would be dark and frozen, and nothing could grow.
+
+- **shade**: a place where the light of the Sun does not come
+- **heat**: what makes things warm
+
+Worked example:
+
+1. I put one cup of water in the Sun, and one in the shade.
+2. After two hours, I touch the water.
+3. The water in the Sun is warm. The water in the shade is cool.
+4. So the Sun heats things.
+
+Be careful: Never look at the Sun, not even with sunglasses. It can hurt your eyes for ever.
+
+Remember: The Sun gives us light and heat.
+
+- What does the Sun give us? Options: light and heat | rain and snow | only light. **Answer: light and heat**. Why: It lights the day, and it makes us warm.
+- Where is it cooler on a sunny day? Options: under a tree | on the sand | on the road. **Answer: under a tree**. Why: A tree gives shade.
+- (kept for the later remember check) What must you never do? Options: look at the Sun | wear a hat | stand in the shade. **Answer: look at the Sun**. Why: The strong light hurts your eyes.
+
+### 1Bk33 Look closely at rocks
+
+Small skills: look at the colour; feel it; look for dots, stripes and shine; sort the rocks. Usual mistakes: thinks all rocks are grey. Stands on: 1Sc15.
+
+Picture: {"type":"pics","v":"row","items":[["🪨","rough rock"],["⛰️","mountain"],["🏖️","sand"],["💎","shiny stone"]]}
+
+The ground under us is made of rock. Sometimes soil, grass or a road covers it.
+
+Rocks are not all the same. They can be grey, black, white, red or brown.
+
+Some are smooth, and some are rough. Some have dots, stripes or shiny bits.
+
+A big rock can break into smaller stones. Very tiny bits of rock are sand.
+
+- **rough**: not smooth
+- **smooth**: with nothing rough on it
+
+Worked example:
+
+1. I find three rocks in the garden.
+2. The first one is grey and rough.
+3. The second one is white and smooth. The third one has stripes.
+4. I sort them: the rough one here, the smooth ones there.
+
+Be careful: Do not say only It is a rock. Look closely, and say how it looks and feels.
+
+Remember: Look, touch, and say: colour, rough or smooth, dots or stripes.
+
+- What is sand made of? Options: tiny bits of rock | sugar | water. **Answer: tiny bits of rock**. Why: Rock breaks into smaller and smaller bits.
+- Which word tells how a rock feels? Options: rough | red | round. **Answer: rough**. Why: You feel rough with your fingers.
+- (kept for the later remember check) What is under the soil in your garden? Options: rock | a big ball of air | wood. **Answer: rock**. Why: Deep down there is always rock.
+
+### 1Bk34 Find out what is in soil
+
+Small skills: take a little soil; look with a magnifying glass; find bits of rock and old leaves; look for animals. Usual mistakes: thinks soil is just dirt. Stands on: 1Bk33.
+
+Picture: labelled drawing: soil1
+
+Soil is the brown stuff that plants grow in.
+
+Soil has tiny bits of rock in it. It has bits of old leaves and old plants too. It also has air and water.
+
+Small animals live in it, such as worms, ants and beetles. Worms make little tunnels that let in air.
+
+Not all soil is the same. Some is dark and sticky, and some is light and sandy.
+
+- **soil**: what plants grow in
+- **sticky**: stays on your fingers
+
+Worked example:
+
+1. I put a spoon of soil on white paper.
+2. I look closely with a magnifying glass.
+3. I see tiny stones, a bit of a leaf and a small root.
+4. Something moves. It is a worm! I put it back.
+
+Be careful: Soil is not just dirt. Most of our food needs it, because plants grow in it.
+
+Remember: Bits of rock, old leaves, air, water and small animals.
+
+- What can you find in soil? Options: bits of rock and old leaves | milk and sugar | only water. **Answer: bits of rock and old leaves**. Why: Soil is a mixture of tiny rocks and old plants.
+- How do worms help? Options: They make tunnels that let in air. | They eat the stones. | They paint the soil.. **Answer: They make tunnels that let in air.**. Why: Air gets into the soil through the tunnels.
+- (kept for the later remember check) Why is soil important for us? Options: Plants grow in it. | We drink it. | We build ships with it.. **Answer: Plants grow in it.**. Why: Plants give us food.
+
+### 1Bk35 See how we are similar and different
+
+Small skills: look at your friend; find three things that are the same; find three things that are different; be kind. Usual mistakes: thinks different means worse. Stands on: 1Sc7.
+
+Picture: {"type":"pics","v":"vs","items":[["The same",[["👀","two eyes"],["🦷","teeth"],["❤️","a heart"]]],["Different",[["💇","hair"],["👣","size of feet"],["👓","glasses"]]]]}
+
+All people are similar in many ways. We all have skin, bones and a heart. We all need food, water and sleep.
+
+We are different too. Hair can be straight or curly. Eyes can be brown, blue or green. Some people are tall, and some are short.
+
+Some people wear glasses, hear with a hearing aid, or move with a wheelchair.
+
+Nobody in the world is just like you. Even twins have different lines on their fingers.
+
+- **similar**: nearly the same
+- **different**: not the same
+
+Worked example:
+
+1. I look at my friend and at myself.
+2. We both have two eyes and a nose. That is the same.
+3. My hair is short and black. Hers is long and brown. That is different.
+4. We both like to laugh. That is the same.
+
+Be careful: Different does not mean better or worse. It is just different, so be kind.
+
+Remember: We are similar in many ways, and each of us is special.
+
+- What is the same for all people? Options: We all need water. | We all have brown eyes. | We are all tall.. **Answer: We all need water.**. Why: Nobody can live without water.
+- Which one can be different? Options: the colour of our eyes | that we need food | that we have a heart. **Answer: the colour of our eyes**. Why: Eyes can be brown, blue or green.
+- (kept for the later remember check) Your friend looks different from you. What do you do? Options: be kind and play together | laugh at them | go away. **Answer: be kind and play together**. Why: People can be different and be good friends.
+
+### 1Bk36 Know what we need to stay alive
+
+Small skills: name air, water, food and sleep; say why we need each; choose good things for your body. Usual mistakes: thinks sweets are enough. Stands on: 1Bk35, 1Rh5.
+
+Picture: {"type":"pics","v":"row","items":[["💨","air"],["💧","water"],["🍎","food"],["😴","sleep"],["🏠","a safe place"]]}
+
+Our body needs some things to stay alive. We cannot live without them.
+
+We need air to breathe, all day and all night. We need clean water to drink.
+
+We need food. It gives us energy to move and helps us to grow.
+
+We need sleep and a safe, warm place. Animals need these things too.
+
+- **breathe**: take air in and let it out
+- **energy**: what you need to move and to play
+
+Worked example:
+
+1. I run fast. Now I breathe quickly. My body needs more air.
+2. I am hot and thirsty. I drink water.
+3. I am hungry. I eat rice, beans and a banana.
+4. In the evening I am tired. I sleep, and in the morning I am strong again.
+
+Be careful: A toy is nice, but you do not need it to stay alive. You need water.
+
+Remember: Air, water, food, sleep and a safe place.
+
+- What do we need to breathe? Options: air | juice | sand. **Answer: air**. Why: We take in air through the nose and the mouth.
+- What does food give us? Options: energy | rain | shoes. **Answer: energy**. Why: Energy lets us move, play and grow.
+- (kept for the later remember check) Which one do you need to stay alive? Options: water | a ball | a television. **Answer: water**. Why: Nobody can live long without water.
+
+### 1Bk37 Say how things move
+
+Small skills: watch the thing; find the word for how it moves; show it with your body; say fast or slow. Usual mistakes: says only it moves. Stands on: 1Pe2.
+
+Picture: {"type":"pics","v":"row","items":[["🎠","go round"],["🛝","slide"],["🐇","jump"],["⚽","roll"],["🐌","crawl"]]}
+
+Things move in many ways. A ball rolls. A top spins. A swing goes to and fro.
+
+Your body can move in many ways too: walk, run, jump, bend and turn.
+
+Things can move fast or slowly. A cheetah is fast, and a snail is slow.
+
+A thing that does not move is still.
+
+- **still**: not moving
+- **spin**: turn round and round
+
+Worked example:
+
+1. I look at the playground.
+2. A child goes down the slide. She slides.
+3. The roundabout spins. The swing goes to and fro.
+4. The bench does not move. It is still.
+
+Be careful: Do not say only It moves. Say how: it rolls, it spins, it slides.
+
+Remember: Which way? How fast? Find the right word.
+
+- How does a ball move on the ground? Options: It rolls. | It flaps. | It swims.. **Answer: It rolls.**. Why: A ball is round, so it rolls.
+- How does a wheel move? Options: It turns round and round. | It jumps. | It stays still.. **Answer: It turns round and round.**. Why: A wheel turns, and the car goes forwards.
+- (kept for the later remember check) Which animal moves slowly? Options: a snail | a horse | a cheetah. **Answer: a snail**. Why: A snail needs a long time for one step of yours.
+
+### 1Bk38 Find pushes and pulls
+
+Small skills: look at your hands; away from you is a push; to you is a pull; say push or pull. Usual mistakes: mixes up push and pull. Stands on: 1Bk37.
+
+Picture: {"type":"pics","v":"vs","items":[["Push",[["🛒","a trolley"],["🔘","a button"]]],["Pull",[["🪢","a rope"],["🧦","a sock"]]]]}
+
+A push moves something away from you. You push a trolley.
+
+A pull moves something to you. You pull a rope.
+
+Pushes and pulls are called forces. Every time you make something move, you use a force.
+
+The wind pushes too. It pushes a sail, and the boat moves.
+
+- **force**: a push or a pull
+- **push**: move something away from you
+- **pull**: move something to you
+
+Worked example:
+
+1. I want to open a drawer. I take the handle, and the drawer comes to me. That is a pull.
+2. I want to close it. I move it away from me. That is a push.
+3. I put on my socks. I pull them up.
+4. I press the button in the lift. That is a push.
+
+Be careful: Think about the way it goes. Away from you is a push. To you is a pull.
+
+Remember: Away: push. To me: pull.
+
+- You kick a ball. Is it a push or a pull? Options: a push | a pull | neither. **Answer: a push**. Why: Your foot sends the ball away from you.
+- You take a book out of your bag. What do you do? Options: I pull it. | I push it. | I roll it.. **Answer: I pull it.**. Why: The book comes to you.
+- (kept for the later remember check) What pushes a sailing boat? Options: the wind | the Moon | a fish. **Answer: the wind**. Why: The wind pushes on the sail.
+
+### 1Bk39 Make things go faster, slower and turn
+
+Small skills: push gently; push harder; push from the side; say what changed. Usual mistakes: thinks things turn by themselves. Stands on: 1Bk38.
+
+Picture: {"type":"pics","v":"steps","items":[["🤏","small push: slow"],["💪","big push: fast"],["👈","push from the side: it turns"],["✋","push back: it stops"]]}
+
+A force can start something, stop it, or make it change.
+
+A small push makes a toy car go slowly. A bigger push makes it go faster.
+
+A push from the side makes a ball turn another way.
+
+To stop a ball, you push against it with your hands or your foot.
+
+- **faster**: with more speed
+- **direction**: the way that something goes
+
+Worked example:
+
+1. I push the toy car gently. It goes slowly and stops soon.
+2. I push it harder. It goes faster and farther.
+3. A ball rolls to the left. My friend taps it from the side, and it turns.
+4. I put my foot in front of the ball. It stops.
+
+Be careful: A ball on flat ground does not start by itself. Something must push it or pull it.
+
+Remember: Bigger push: faster. Push from the side: turn. Push against it: stop.
+
+- How do you make a swing go higher? Options: push harder | push softly | look at it. **Answer: push harder**. Why: A bigger push makes a bigger move.
+- The ball rolls to you. How do you stop it? Options: put your foot in its way | push it from behind | blow on it softly. **Answer: put your foot in its way**. Why: Your foot pushes against the ball.
+- (kept for the later remember check) You tap a rolling ball from the side. What happens? Options: It turns another way. | It turns into a box. | It goes to sleep.. **Answer: It turns another way.**. Why: A push from the side changes the direction.
+
+### 1Bk40 Find out what floats and what sinks
+
+Small skills: guess first; put it in the water; look: on top or at the bottom; write it down. Usual mistakes: thinks all big things sink. Stands on: 1Sc12.
+
+Picture: labelled drawing: floatsink
+
+Some things stay on top of the water. They float. Some things go down to the bottom. They sink.
+
+A cork, a leaf and a plastic duck float. A stone, a coin and a key sink.
+
+It does not matter only how big a thing is. A big log floats, and a small coin sinks.
+
+The shape can matter too. A ball of clay sinks, but a clay boat can float.
+
+- **float**: stay on top of the water
+- **sink**: go down in the water
+
+Worked example:
+
+1. I have an apple and a coin. I guess first: both of them sink.
+2. I put the coin in. Plop! It goes to the bottom. It sinks.
+3. I put the apple in. It comes up and stays on top. It floats!
+4. My guess was wrong for the apple. Now I know something new.
+
+Be careful: Big things do not always sink. A ship is very big, and it floats.
+
+Remember: On top: it floats. At the bottom: it sinks.
+
+- A stone goes to the bottom of the pond. What does it do? Options: It sinks. | It floats. | It flies.. **Answer: It sinks.**. Why: To go down in the water is to sink.
+- Which one floats? Options: a leaf | a key | a coin. **Answer: a leaf**. Why: A leaf stays on top of the water.
+- (kept for the later remember check) What do you do before you test? Options: guess | dry the water | throw the thing away. **Answer: guess**. Why: First you guess. Then the test tells you if you were right.
+
+### 1Bk41 See what a magnet pulls
+
+Small skills: hold the magnet near; feel if it pulls; sort the things; look for iron or steel. Usual mistakes: thinks magnets pull all metals. Stands on: 1Bk38, 1Sc10.
+
+Picture: {"type":"pics","v":"vs","items":[["A magnet pulls",[["📎","paper clip"],["🔩","steel bolt"]]],["It does not pull",[["🧸","teddy"],["🥤","plastic cup"],["🪵","wood"]]]]}
+
+A magnet is a special piece of metal. It can pull some things to it, even before it touches them.
+
+A magnet pulls things made of iron or steel, such as a paper clip or a nail.
+
+It does not pull wood, plastic, paper or glass.
+
+It does not pull all metals. It does not pull a gold ring.
+
+- **magnet**: a thing that pulls iron and steel
+- **steel**: a strong metal made with iron
+
+Worked example:
+
+1. I hold a magnet over a paper clip. Click! The clip jumps up to the magnet.
+2. I hold it over a pencil. Nothing happens. The pencil is wood.
+3. I hold it over a plastic brick. Nothing happens.
+4. I hold it over a steel nail. Click! The magnet pulls it.
+
+Be careful: Not all shiny things are pulled by a magnet. A gold ring and foil are not.
+
+Remember: A magnet pulls iron and steel.
+
+- What does a magnet pull? Options: a steel nail | a wooden stick | a paper cup. **Answer: a steel nail**. Why: The nail is steel. The others are not metal.
+- A magnet does not pull a cup. What can the cup be made of? Options: plastic | iron | steel. **Answer: plastic**. Why: Magnets pull iron and steel, but not plastic.
+- (kept for the later remember check) What is on many fridge doors? Options: a magnet that holds a picture | a stone that sticks | a leaf that pulls. **Answer: a magnet that holds a picture**. Why: The door is steel, so the magnet stays on it.
+
+## My school books: the lines and where each is taught
+
+! also needs another person, ^ also needs real things, ~ is planned for the next year.
+
+
+
+## My school books: games
+
+- Tap all the even numbers. Right: 2, 4, 8, 10. Not right: 1, 3, 5, 7. Clue: Can you make pairs with none left over? Why: The other numbers leave one alone, so they are odd.
+- Tap all the things with wheels. Right: 🚗 car, 🚌 bus, 🚲 bike, 🚜 tractor. Not right: 🍎 apple, 🐟 fish, 🎩 hat, 🪑 chair. Clue: What touches the road and turns? Why: The others have no wheels.
+- Tap all the compound words. Right: football, rainbow, snowman, sunflower. Not right: yellow, banana, tiger, pencil. Clue: Can you find two small words inside? Why: The others are not made of two words.
+- Tap all the words that rhyme with cat. Right: hat, bat, mat, rat. Not right: cup, can, dog, cot. Clue: Say cat, and then say the word. Why: The others do not end like cat.
+- Tap all the words after an. Right: apple, egg, ant, igloo. Not right: banana, dog, cup, tree. Clue: Does the word start with the sound of a, e, i, o or u? Why: The others take a.
+- Tap all the things from fantasy stories. Right: a dragon, a flying carpet, a talking tree, a giant. Not right: a bus, a dog, a farmer, a bridge. Clue: Can you meet it in real life? Why: The others are real.
+- Tap all the in an information book. Right: true facts, a contents page, labels, captions. Not right: a talking wolf, a magic wand, a giant, a flying horse. Clue: Is it true, or is it made up? Why: The others belong in a made-up story.
+- Tap all the facts. Right: Fish live in water., Bees can fly., A cow has four legs., Snow is cold.. Not right: I love bees., Cows are funny., Snow is the best., Fish are boring.. Clue: Can you check it, or is it what somebody thinks? Why: The others tell only what somebody thinks.
+- Tap all the words for a rainy day. Right: drip, splash, wet, puddle. Not right: hot, sunny, dry, sand. Clue: What do you see and hear when it rains? Why: The others are for a hot, dry day.
+- Tap all the things that are alive. Right: 🐟 fish, 🌻 sunflower, 🐝 bee, 🐈 cat. Not right: 🧸 teddy, 🪨 stone, 🥄 spoon, 🚲 bike. Clue: Does it grow and need food? Why: The others do not grow or feed.
+- Tap all the things that make a sound on their own. Right: 🐕 a barking dog, 🔔 a ringing bell, 👶 a crying baby, 🐦 a singing bird. Not right: 🪨 a stone on the ground, 📄 a sheet on the table, ☁️ a cloud, 🍎 an apple. Clue: Close your eyes. Can you hear it? Why: The others are quiet.
+- Tap all the things you can change with your hands. Right: clay, a rubber band, a sponge, paper. Not right: a brick, a stone, a glass cup, a metal spoon. Clue: Can you press it, bend it or pull it? Why: The others are too hard for your hands.
+- Tap all the things that keep you safe in the Sun. Right: 🧢 a hat, 🧴 sun cream, 🌳 shade, 💧 water to drink. Not right: 🧤 gloves, ⛷️ skis, 🧣 a scarf, ⛄ a snowman. Clue: What helps on a hot day? Why: The others are for cold days.
+- Tap all the things that all people need. Right: food, water, air, sleep. Not right: glasses, long hair, a red hat, a bike. Clue: Can anybody live without it? Why: The others are different from person to person.
+- Tap all the what we need to stay alive. Right: air, water, food, sleep. Not right: a kite, sweets, a game, a sticker. Clue: Could you live for a month without it? Why: The others are nice, but we can live without them.
+- Tap all the things that can roll. Right: ⚽ ball, 🍊 orange, 🛞 wheel, 🔮 glass ball. Not right: 📕 book, 🧱 brick, 📦 box, 🪑 chair. Clue: Is it round? Why: The others have flat sides.
+- Tap all the pushes. Right: 🛒 move a trolley, 🔘 press a button, 🔔 ring a door bell, ⚽ kick a ball. Not right: 🧦 put on a sock, 🪢 bring a rope to you, 🎣 bring in a fish, 🥕 take a carrot out of the ground. Clue: Does it go away from you? Why: The others come to you, so they are pulls.
+- Tap all the things that float. Right: 🍃 leaf, 🍎 apple, 🪵 wood, 🦆 plastic duck. Not right: 🔑 key, 🪨 stone, 🥄 metal spoon, 🪙 coin. Clue: Is it on top of the water? Why: The others go to the bottom.
+- Tap all the things a magnet pulls. Right: 📎 steel paper clip, 🔩 steel bolt, 🔨 iron hammer head, 📌 steel pin. Not right: 🧸 teddy, 🥤 plastic cup, 📄 paper, 💍 gold ring. Clue: Is it made of iron or steel? Why: A magnet does not pull the others, not even gold.
+- Make an estimate. Order: look at the group > think of ten > say a number that is close > count to check. Clue: First you look. You count at the end.
+- Tell about a day at the beach. Order: We drove to the beach. > We swam in the sea. > We dried in the sun. > We drove home.. Clue: What had to happen first?
+- Brush your teeth. Order: Put toothpaste on the brush. > Brush your teeth. > Spit out the toothpaste. > Wash the brush.. Clue: What do you need on the brush first?
+- Put the words in the order of the alphabet. Order: ant > ball > cup > dog. Clue: Say the alphabet: a, b, c, d.
+- Follow the water in a plant. Order: soil > roots > stem > leaves. Clue: The water starts in the soil and goes up.
+- Start with the quietest sound. Order: a whisper > talking > shouting > a plane taking off. Clue: A whisper is very hard to hear.
+- 5 is an odd number. **True**. Clue: Make pairs with 5 fingers. Why: Two pairs, and one finger is left over.
+- You can sort the same toys in two different ways. **True**. Clue: Try the colour first, and then the size. Why: A new rule makes new sets.
+- In a Venn diagram, the middle is for things that fit both rules. **True**. Clue: Which circles is the middle part of? Why: The middle belongs to both circles.
+- An estimate must be exactly right. **Not true**. Clue: Is it a count or a careful guess? Why: It only needs to be close.
+- To take away, you jump back on the number line. **True**. Clue: Do the numbers get smaller or bigger? Why: Taking away makes a number smaller, so you go back.
+- Each thing goes in only one box of a Carroll diagram. **True**. Clue: Can a shape be red and not red? Why: Each question has one answer, so there is one box.
+- In a block graph, the tallest tower shows the fewest. **Not true**. Clue: Does a tall tower have many blocks or few? Why: The tallest tower has the most blocks.
+- A repeating pattern goes in the same order again and again. **True**. Clue: Say red, blue, red, blue. Why: The same part comes back each time.
+- Bed and room make bedroom. **True**. Clue: Say them one after the other. Why: Bedroom is one word made of two.
+- We use when to ask about a time. **True**. Clue: When is your birthday? Why: The answer is a day or a time.
+- Sun and run rhyme. **True**. Clue: Listen to the end of each word. Why: They sound the same at the end.
+- We say an umbrella. **True**. Clue: What letter does umbrella start with? Why: Umbrella starts with the sound of u, so we say an.
+- A good sign is very long. **Not true**. Clue: How much time do people have to read it? Why: People walk past, so a sign must be short.
+- A story about a talking teapot is a fantasy story. **True**. Clue: Can a real teapot talk? Why: A teapot cannot talk, so the story is not real.
+- You can start an information book at any page. **True**. Clue: What does the contents page help you to do? Why: You can go to the part that you want.
+- In a dictionary, bus comes before car. **True**. Clue: Which letter comes first, b or c? Why: B comes before c.
+- Because helps us to say why. **True**. Clue: Say: I am sad because … Why: A reason comes after because.
+- A poem must always rhyme. **Not true**. Clue: Think of a shape poem. Why: Many poems rhyme, but not all of them.
+- Plants are alive. **True**. Clue: Does a plant grow? Why: Plants grow, need water and make seeds.
+- A plant in a dark cupboard grows green and strong. **Not true**. Clue: What is missing in the cupboard? Why: There is no light, so it gets yellow and weak.
+- A sound source is a thing that makes a sound. **True**. Clue: Think of a bell. Why: The bell is the source of the ring.
+- Loud sounds can hurt your ears. **True**. Clue: Why do workers by planes cover their ears? Why: Very loud sounds are bad for ears.
+- A clay snake is made of a different material from a clay ball. **Not true**. Clue: What did you change? Why: Only the shape is new. It is still clay.
+- The Earth is a planet. **True**. Clue: What do we call a big round world that goes round the Sun? Why: The Earth goes round the Sun, so it is a planet.
+- The Sun is a star. **True**. Clue: Why does it look bigger than the other stars? Why: It is a star that is much nearer to us.
+- Soil is made only of rock. **Not true**. Clue: What falls from the trees? Why: It has old leaves, air and water in it too.
+- Nobody in the world is just like you. **True**. Clue: Look at the lines on your finger. Why: Nobody else has the same lines on their fingers.
+- Animals need water to stay alive. **True**. Clue: Think of a dog on a hot day. Why: All living things need water.
+- A thing that is still does not move. **True**. Clue: Stand still! What do you do? Why: Still means not moving.
+- A force is a push or a pull. **True**. Clue: What do you do to open a door? Why: Each push and each pull is a force.
+- All big things sink. **Not true**. Clue: Think of a ship. Why: A ship is very big, and it floats.
+- A magnet pulls every metal. **Not true**. Clue: Think of a gold ring. Why: It pulls iron and steel, but not gold.
+
+## My school books: real tasks
+
+- **My toy pictogram** (1Bk7): Which kind of toy do I have the most of? Needs: paper, a pencil, some toys. Steps: Choose three kinds of toys, such as cars, bears and balls. Count the toys of each kind. Draw a row for each kind, with one small circle for each toy. Look at the rows. Which kind has the most? Safety: Ask before you use toys that are not yours.
+- **My own postcard** (1Bk12): Can I tell my news in two sentences? Needs: a piece of card, a pencil, colours. Steps: Draw a picture of a place on one side. Write Dear and a name on the other side. Write two short sentences about the place. Write Love from and your name. Safety: Ask a grown-up to write the address and to post the card.
+- **My animal fact file** (1Bk21): What can I find out about one animal? Needs: paper, a pencil, colours, a book about animals. Steps: Choose an animal and draw it in the middle of the page. Write labels for three parts of its body. Write where it lives and what it eats. Read your facts to somebody. Can they guess the animal? Safety: If you look for facts online, do it with a grown-up.
+- **Which seed grows?** (1Bk26): Do seeds need water to start to grow? Needs: two saucers, cotton wool, some bean seeds, water. Steps: Put cotton wool and three seeds on each saucer. Wet the cotton wool on one saucer. Keep the other one dry. Look every day for a week, and draw what you see. Which seeds started to grow? Safety: Do not put seeds in your mouth, nose or ears.
+- **A cup telephone** (1Bk29): Can a sound move along a string? Needs: two paper cups, a long string, a pencil. Steps: Ask a grown-up to make a small hole in the bottom of each cup. Push the string through the holes and tie a knot inside each cup. Hold one cup each and walk apart until the string is tight. One of you talks into the cup, and the other one listens. Safety: Never pull the string round your neck or across a door.
+- **My rock collection** (1Bk33): How many ways can I sort my rocks? Needs: six small stones, water, an old toothbrush, paper. Steps: Find six small stones on a walk. Wash them with water and the brush. Sort them into rough and smooth. Then sort them by colour. Draw the stone that you like best, and write two words about it. Safety: Never throw stones. Wash your hands at the end.
+- **How far does the car roll?** (1Bk39): Does a higher ramp make the car go farther? Needs: a toy car, a flat board, some books, a string. Steps: Put one end of the board on one book. Let the car go from the top. Do not push it. Put a string where it stops. Now use three books, and do it again. Which time did it go farther? Safety: Build your ramp on the floor, away from stairs.
+
+## My school books: story
+
+**The little clay boat** (1Bk40)
+
+1. Zaki has a ball of clay. He wants it to swim like a duck.
+2. He puts it in the water. Plop! It goes down to the bottom. It sinks.
+3. Zaki does not give up. He looks at the plastic duck. It is not a hard ball. It has air inside!
+4. So he makes the clay wide and thin, with high sides, like a bowl.
+5. He puts the clay boat on the water. It floats! It is the same clay, but it has a new shape.
 
 # Computing
 
