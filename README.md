@@ -13,7 +13,7 @@ Each year page has the full written lessons, the objectives, the official requir
 ## Program code
 [app.js](app/app.js) (lessons, mastery, reports), [lesson.js](app/lesson.js) and [lessons1.js](app/lessons1.js), [lessons3.js](app/lessons3.js), [lessons5.js](app/lessons5.js) (the written lessons), [games.js](app/games.js), [years.js](app/years.js), [data.js](app/data.js), [skills.js](app/skills.js), [english.js](app/english.js), [phonics.js](app/phonics.js), [cover.js](app/cover.js) (official requirements), [trials.js](app/trials.js) (teacher tests)
 
-Real screens are in the [screens](screens) folder. The recorded voice files are not in this copy, so lessons, stories and games are silent or use the browser voice here. AI teaching, AI marking and the microphone work only in the owner's signed-in copy.
+Real screens are in the [screens](screens) folder. The recorded lesson sound is in app/voice, so lessons, stories and games speak here too. AI teaching, AI marking and the microphone work only in the owner's signed-in copy.
 
 ## Science and pictures
 - Science has 66 written lessons: 16 in Year 1, 24 in Year 3 and 26 in Year 5. Each has an explanation, a worked example, two questions, and a third question kept for a later check.
